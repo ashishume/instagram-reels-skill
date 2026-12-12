@@ -1,6 +1,6 @@
 # Script format (SCRIPT.md)
 
-Every script has the same sections, in this order. A finished example is `reels/protein-powder-file/script/SCRIPT.md`.
+Every script has the same sections, in this order. Finished examples: `reels/protein-powder-file/script/SCRIPT.md` and `reels/gold-printing-file/script/SCRIPT.md`. The examples in these files are only examples; the topic can be anything.
 
 ## 1. Header
 
@@ -33,12 +33,12 @@ Subtitles (k cards):
 
 The usual arc for a myth-buster:
 
-1. **Hook (0–4 s):** the myth in the words people say at home, plus a visual "accusation" (a stamp, an evidence bag, a question mark).
-2. **What it is:** the simple truth, tied to an everyday Indian food.
+1. **Hook (0–4 s):** the myth or question in the words people say at home, plus a visual "accusation" (a stamp, an evidence bag, a question mark).
+2. **What it is:** the simple truth, tied to an everyday Indian example.
 3. **How it's made or how it works:** one concrete process. This is the scene that teaches something.
 4. **Comparison or types:** side by side, with numbers.
 5. **The myths:** asked as full questions, each answered and stamped.
-6. **Who it's for:** everyday people, not just gym-goers.
+6. **Why it matters to you:** what it means for an everyday viewer (no niche audience).
 7. **Verdict:** a practical tip, a caution, and the closing line.
 
 ## 3. VO only (clean reading copy)

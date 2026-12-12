@@ -12,7 +12,7 @@ The voiceover is the user's voice talking to a friend who believes a myth. It sh
   - ❌ "Kidney kharab? Myth."
 - **Open with the myth in the words people actually say at home.** "Ghar mein sab kehte hain, protein powder mat lo, steroid hota hai."
 - **Explain the how.** One concrete process detail beats three adjectives: filtered, dried with hot air, like milk powder.
-- **Use everyday comparisons**: milk powder, paneer water, dal, roti.
+- **Use everyday Indian comparisons** that anyone gets: ghar ka budget, kirana dukaan, chai, dal-roti, salary, EMI.
 - **Vary sentence length**, but most lines should be a full thought of 8–18 words.
 - **Close on a practical line plus a caution.** "Bas lab-tested powder lo, aur koi bimari ho toh pehle doctor se poochh lo."
 
@@ -36,8 +36,9 @@ Put `/` where a person naturally breathes, not after every two words.
 
 ## Self-check before showing the script
 
-1. Read every line aloud in Hindi. Would a 30-year-old say it that way to their cousin? If not, rewrite it.
-2. Count lines under 5 words. More than three in the whole script means it's too choppy, so merge them.
-3. Is every claim in Fact notes, and does each health line carry the right hedge?
-4. Search the script for any brand, product name or "next video" mention, and remove it.
-5. Estimate the length: spoken words ÷ 2.3 + pauses. Flag it if it's over 60 s.
+1. Is it written for anyone, not one niche (gym-goers, traders, coders)? Rewrite niche lines for a general viewer.
+2. Read every line aloud in Hindi. Would a 30-year-old say it that way to their cousin? If not, rewrite it.
+3. Count lines under 5 words. More than three in the whole script means it's too choppy, so merge them.
+4. Is every claim in Fact notes, and does each health line carry the right hedge?
+5. Search the script for any brand, product name or "next video" mention, and remove it.
+6. Estimate the length: spoken words ÷ 2.3 + pauses. Flag it if it's over 60 s, and offer cuts, unless the user asked for a longer reel.

@@ -20,7 +20,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
   4. "Save karo aur us dost ko bhejo jo …": a save and share line.
   5. **"Follow @aaashishdev for more …"**, always, to grow reach (the user's account: instagram.com/aaashishdev).
   6. "Not medical advice." for health topics.
-  7. 5 hashtags (topic, fitness, Indian audience). No brand names anywhere.
+  7. 5 hashtags (topic, the topic's broad field, Indian audience). No brand names anywhere.
 - **Language:** Hinglish, natural, with no hype words (see [writing-style.md](writing-style.md)).
 
 ## Flow

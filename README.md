@@ -1,6 +1,6 @@
 # instagram-reels-skill
 
-A Claude Code skill for making Instagram Reels in one house format: fitness and nutrition explainers and myth-busters for an Indian audience, with a Hindi voiceover, Hinglish subtitles, natural non-AI-sounding scripts and coded animation in any [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) style.
+A Claude Code skill for making Instagram Reels in one house format: explainers and myth-busters on any topic for a general Indian audience, with a Hindi voiceover, Hinglish subtitles, natural non-AI-sounding scripts and coded animation in any [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) style.
 
 ## Install the skill
 
@@ -9,7 +9,7 @@ mkdir -p ~/.claude/skills
 cp -R skills/instagram-reels ~/.claude/skills/
 ```
 
-Then ask Claude for something like "make a reel on creatine myths" or "write a reel script on ghee vs butter".
+Then ask Claude for something like "make a reel on why India can't just print money" or "write a reel script on ghee vs butter".
 
 The skill covers:
 
@@ -54,3 +54,4 @@ sh reels/protein-powder-file/build.sh
 | Reel | Style | Length |
 |---|---|---|
 | `protein-powder-file`: what protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | 58 s |
+| `gold-printing-file`: why India can't just print money and buy gold (inflation, Zimbabwe, the rupee) | Tablet Sketch Explainer | 99 s |

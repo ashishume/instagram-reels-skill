@@ -25,7 +25,8 @@ Every reel goes through the same steps (the sixth only when the user asks to pos
 - **No background music unless the user asks for it.** By default the mix is the voiceover plus a few dry sound effects (stamps, paper, pops) and a very low room tone, with no score, beat, pad or melody. Add music only when the user asks for it in that reel's request, and follow their direction.
 - **No whooshes, chimes or bells.** The user finds them irritating. That means no whoosh or swoosh on transitions, wipes, zooms or risers, and no chime, ding, bell, music-box, glockenspiel, sparkle, plink or clink, in the foley or in the music. Use dry, low, physical sounds instead: stamp thumps, paper, soft pops, clicks, plops, and a drum and bass groove with plucked strings. Details in [references/production.md](references/production.md).
 - **Length**: aim for 40–60 s. Hindi TTS runs slow (about 2.3 spoken words per second including pauses), so estimate from that and warn early if the script will run over.
-- **Format**: 1080×1920, 30 fps, about −14 LUFS, subtitles burned in plus a `.srt`.
+- **Format**: export at **4K, 60 fps** (2160×3840, 9:16), H.264, SDR, about −14 LUFS, subtitles burned in plus a `.srt`. Lay out in 1080×1920 units and render at 2× (see [references/production.md](references/production.md)).
+- **Keep a gap from the phone edges.** Background art can fill the whole frame. Text, headlines, labels and key visuals stay inside the **safe frame: x 60–1020, y 300–1540**. That way nothing is cut by Instagram's feed crop (4:5), grid crop (3:4) or the app's top bar, caption and buttons. Details are in [references/production.md](references/production.md#safe-frame-gap-from-the-phone-edges).
 
 ## Repo layout (where things go)
 

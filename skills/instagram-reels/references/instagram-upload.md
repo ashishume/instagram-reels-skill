@@ -5,7 +5,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
 ## Defaults
 
 - **Post as a trial reel**, Instagram's option that first shows the reel to non-followers only. Turn the trial option on in the share flow, every time, unless the user says otherwise.
-- **The file** is `reels/<slug>/output/<slug>.mp4` (1080×1920). Burned-in subtitles stay as they are. Upload `output/subtitles_hinglish.srt` too if the flow allows captions files.
+- **The file** is `reels/<slug>/output/<slug>.mp4` (4K 2160×3840, 60 fps, SDR). Burned-in subtitles stay as they are. Upload `output/subtitles_hinglish.srt` too if the flow allows captions files.
 - **Cover:** `output/poster.jpg`, or the frame the user picks.
 
 ## Caption rules
@@ -29,6 +29,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
 2. Post through the Edits Mac app. The Edits connector (`mcp__edits__*`) has **no publish tool**, so it takes both the connector and computer use on Edits (`com.burbn.basel.mac`):
    - copy the MP4 to `~/Movies/` (the only folder the connector can import from)
    - `newProject`, `importMedia` with that path, `setTitle`, `saveProject`
+   - `setExportSettings`: 4K, nineBySixteen, High, **SDR**, 60 fps (4K 60 fps, but never HDR)
    - in the app: **Export** (top right). It renders for about 1 minute, then shows **Share to Instagram**
    - the Share to Instagram window: check **"Sharing as aaashishdev"**. Click the Caption box, then type with `target: "focused"`
    - scroll down and turn on **Trial reel**. Trial settings stays on Manual; Audience greys out when trial is on

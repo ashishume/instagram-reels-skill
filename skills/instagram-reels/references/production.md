@@ -17,7 +17,32 @@ Styles marked ✦ need an image generator. Say so before suggesting one.
 
 Use the `lemo-opuscar` skill: read its `STYLE.md`, write `script/TREATMENT.md` before opening the demo, and copy only techniques from the demo. Then:
 
-- **Canvas:** 1080×1920 at 30 fps. Pass `--size 1080x1920` to every render tool and lay the page out for that size.
+- **Canvas: design in 1080×1920 units, deliver 4K 60 fps (2160×3840).** All coordinates in this skill (safe frame, subtitle y, and so on) are in 1080×1920 units.
+  - Make the page scale to the viewport. Put the SVG stage at `viewBox="0 0 1080 1920"` with `width: 100vw; height: 100vh`. Give canvases a backing size of `innerWidth × innerHeight`, and call `ctx.setTransform(innerWidth/1080, 0, 0, innerWidth/1080, 0, 0)` before drawing. Use `const FPS = 60`.
+  - Check stills and the contact sheet at `--size 1080x1920` (fast). Render the final video with `video.mjs … --fps 60 --size 2160x3840`, and pass `60` as the fps to `mux.sh`.
+  - 4K60 takes roughly 8× longer to render than 1080p30. Use as many `--workers` as the machine allows, and say up front how long it will take.
+
+### Safe frame: gap from the phone edges
+
+A reel is 9:16, but Instagram doesn't always show all of it, so nothing that matters may touch the edges.
+
+| Where it's seen | What's visible (on 1080×1920) |
+|---|---|
+| Reels tab, full screen | the whole frame, but the top bar covers y < 220. Caption, audio and username cover y > 1540. Like, comment and share buttons cover x > 960 from y 1100–1700 |
+| Home feed | about a **4:5** centre crop: y 285–1635 |
+| Profile grid | a **3:4** centre crop: y 240–1680 |
+
+**Rule: everything important goes inside the safe frame, x 60–1020 and y 300–1540.** Headlines, HUD and case labels, stamps, numbers, key illustrations and subtitles all count.
+- Headlines start at **y ≥ 320**, never at the top edge.
+- HUD and corner labels (case no., REC, exhibit tags) sit at y ≥ 300 or are purely decorative. Treat them as decorative if losing them loses nothing.
+- Leave **60 px left and right** for text. Keep the middle-right (x > 960, y 1100–1700) free of text because the buttons sit there.
+- Subtitles sit around y 1400–1500 (see [subtitles.md](subtitles.md)).
+- Only full-bleed background art, textures, halftone fields and colour may run to the edges.
+- **Check before delivering:** render the contact sheet with the safe frame drawn on it (boxes at y 300 and 1540, x 60 and 1020), and fix anything that crosses a line.
+
+### Export / upload format
+
+Upload the **4K (2160×3840), 60 fps**, H.264, **SDR** MP4 from `output/`. If the Edits app re-exports it, set its export first: `setExportSettings` with resolutionType 4K, aspectRatio nineBySixteen, quality High, **dynamicRange SDR**, frameRate 60. Don't use HDR: it is HLG and looks washed out or too bright on some phones.
 - **Page:** `reels/<slug>/html/index.html` exposes `window.render(t)`, `window.DUR`, `window.EV` (sound events) and `window.READY`. Its scene times come from `audio/segments.json`.
 - **Fonts:** OFL Google Fonts, fetched into `html/fonts/` by `html/fetch_fonts.mjs` (ignored; re-fetched by `build.sh`).
 - **No background music by default.** Leave out any score, beat, pad or melody unless the user asks for music for this reel. This overrides the style's sound palette and the library's "sound is half the film" guidance. The default mix is the voice, dry foley and a very low room tone. When music is requested, add it under the rules below.

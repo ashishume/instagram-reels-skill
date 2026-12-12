@@ -21,6 +21,12 @@ Use the `lemo-opuscar` skill: read its `STYLE.md`, write `script/TREATMENT.md` b
 - **Page:** `reels/<slug>/html/index.html` exposes `window.render(t)`, `window.DUR`, `window.EV` (sound events) and `window.READY`. Its scene times come from `audio/segments.json`.
 - **Fonts:** OFL Google Fonts, fetched into `html/fonts/` by `html/fetch_fonts.mjs` (ignored; re-fetched by `build.sh`).
 - **Score and foley:** `mix.py` synthesises music in the style's sound palette, places foley from `output/events.json`, compresses the voice, keeps the voice about 10 dB over the music, and ducks the music under speech. It writes `output/mix.wav`.
+- **Sound rule: no whooshes, chimes or bells, ever.** This overrides any style's sound palette, including the `lemo-opuscar` styles that list whooshes, bells or music-box tags.
+  - **Banned foley:** whoosh or swoosh (transitions, dot wipes, zooms, risers, drawer slides), dings, chimes, bells, sparkles, plinks, clinks, glass.
+  - **Banned music:** bell, music-box, glockenspiel, celesta and bright mallet arpeggios or tags. Use plucked strings or pizzicato for melody instead of marimba.
+  - **What to use instead:** stamp thumps, paper slides and flaps, soft low pops, plops, ticks and clicks, kick, snare, snaps, bass and a soft pad.
+  - **Silent cuts are fine.** A transition doesn't need a sound.
+  - **Check:** before mixing, search `mix.py` for `whoosh|bell|ding|chime|clink|plink|sparkle`. Nothing should be called.
 - **Master:** `core/render/mux.sh` brings it to −14 LUFS, with no grain for print and vector styles.
 - **One command:** `sh reels/<slug>/build.sh` rebuilds everything into `output/`.
 

@@ -1,5 +1,6 @@
 # Score + foley + voice mix for "The Protein Powder File" (Halftone Dossier).
-# Synth pop-print palette: kick, snare, clap, hats, square-ish bass, marimba pluck, music-box bell, triangle pad.
+# Palette: kick, snare, clap, snaps, hats, square-ish bass, pizzicato melody, triangle pad.
+# House rule: no whooshes, chimes, bells, dings, sparkles, plinks or clinks (see skills/instagram-reels).
 # Reads output/events.json (from core/render/events.mjs) and audio/vo_final.wav; writes output/mix.wav (48 kHz stereo).
 import json, os, sys, wave
 import numpy as np
@@ -53,16 +54,6 @@ def snap():
 def hat(open_=False):
     n = int((0.18 if open_ else 0.05) * SR); t = np.arange(n) / SR
     return hp(rng.standard_normal(n), 7000) * np.exp(-t * (18 if open_ else 90)) * 0.35
-def pluck(m, dur=0.35, bright=1.0):
-    n = int(dur * SR); t = np.arange(n) / SR; f = mtof(m)
-    s = (np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + 0.35 * bright * np.sin(2 * np.pi * f * 3.99 * t) * np.exp(-t * 30)
-         + 0.12 * np.sin(2 * np.pi * f * 2 * t) * np.exp(-t * 12))
-    return s * np.minimum(1, t / 0.002)
-def bell(m, dur=1.6):
-    n = int(dur * SR); t = np.arange(n) / SR; f = mtof(m)
-    s = (np.sin(2 * np.pi * f * t) * np.exp(-t * 2.6) + 0.4 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 6)
-         + 0.2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 11))
-    return s * np.minimum(1, t / 0.001)
 def bass(m, dur=0.22):
     n = int(dur * SR); t = np.arange(n) / SR; f = mtof(m); ph = 2 * np.pi * f * t
     s = lp(np.sin(ph) + 0.35 * np.sign(np.sin(ph)) * 0.5 + 0.25 * np.sin(2 * ph), 1100)   # harmonics so it speaks on phones
@@ -96,15 +87,6 @@ def shutter():
 def popf(f=900):
     n = int(0.12 * SR); t = np.arange(n) / SR
     return np.sin(2 * np.pi * np.cumsum(f * (1 + 1.2 * np.exp(-t * 60))) / SR) * np.exp(-t * 35)
-def clink(f=2600):
-    n = int(0.3 * SR); t = np.arange(n) / SR
-    return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 2.3 * t)) * np.exp(-t * 22) * 0.4
-def whoosh(dur=0.55, up=True):
-    n = int(dur * SR); t = np.arange(n) / SR; x = rng.standard_normal(n); out = np.zeros(n); sg = 512
-    for i in range(0, n, sg):
-        p = i / n; fc = 400 + 3500 * (p if up else 1 - p)
-        out[i:i + sg] = bp(x[max(0, i - 2048):i + sg], fc * 0.7, fc * 1.3)[-len(x[i:i + sg]):]
-    return out * np.sin(np.pi * t / dur) ** 2 * 1.2
 def plop():
     n = int(0.25 * SR); t = np.arange(n) / SR
     return np.sin(2 * np.pi * np.cumsum(260 * np.exp(-t * 6) + 80) / SR) * np.exp(-t * 14) * 0.9
@@ -117,11 +99,6 @@ def paper(dur=0.4):
 def tick():
     n = int(0.06 * SR); t = np.arange(n) / SR
     return bp(rng.standard_normal(n), 2500, 9000) * np.exp(-t * 120) * 0.6 + popf(1400)[:n] * 0.3
-def sparkle():
-    out = np.zeros(int(1.4 * SR))
-    for k, m in enumerate([79, 84, 88, 91, 96]):
-        b = bell(m, 1.0) * 0.35; i = int(k * 0.07 * SR); out[i:i + len(b)] += b[: len(out) - i]
-    return out
 
 # ---------- score ----------
 CHORDS = [(48, [60, 64, 67]), (43, [59, 62, 67]), (45, [60, 64, 69]), (41, [60, 65, 69])]   # C G Am F
@@ -143,7 +120,7 @@ def groove(t0, t1, layer):
                     add(hat(), bt + e * BEAT, 0.28 if e else 0.18, pan=-0.3)
         for i in range(8):
             m = MEL[(b % 2) * 8 + i]; et = t + i * BEAT / 2
-            if m is not None and et < t1: add(pluck(m - (12 if layer == 'A' else 0), 0.45), et, 0.22, pan=0.15)
+            if m is not None and et < t1: add(pizz(m - (24 if layer == 'A' else 12), 0.22), et, 0.20, pan=0.15)
         if layer == 'D':
             add(pad(ch, BAR), t, 0.10)
         t += BAR; b += 1
@@ -160,10 +137,8 @@ for (a, b) in [(S5, 34.15), (34.9, 40.05), (40.8, S6)]:
             if t + k * BEAT < b - 0.15: add(pizz([45, 52, 57, 52][k], 0.18), t + k * BEAT, 0.25)
         t += BAR
 groove(S6, S7, 'D')
-for k, m in enumerate([72, 76, 79, 84]): add(bell(m, 1.2), S6 + 2 * BAR + k * BEAT / 2, 0.12)
-# verdict: soft pad, silence before SAFE, bell tag after
+# verdict: soft pad, silence before SAFE, low pad after (no bell tag)
 add(pad([60, 64, 67], 53.1 - S7), S7, 0.08)
-for k, m in enumerate([72, 76, 79, 84, 88]): add(bell(m, 1.8), 55.4 + k * 0.12, 0.16)
 add(pad([48, 55, 64], 2.4), 55.3, 0.07)
 
 # ---------- foley from page events ----------
@@ -173,19 +148,14 @@ for e in ev['ev']:
         if e.get('small'): sfx(stamp(False), t, 0.5)
         else: sfx(stamp(bool(e.get('big'))), t, 0.95 if e.get('big') else 0.8)
     elif ty == 'shutter': sfx(shutter(), t, 0.5)
-    elif ty in ('whoosh', 'wipe'): sfx(whoosh(0.45), t, 0.32)
-    elif ty == 'zoom': sfx(whoosh(0.35), t - 0.1, 0.3)
-    elif ty == 'rise': sfx(whoosh(1.2, True), t, 0.22)
     elif ty == 'plop': sfx(plop(), t, 0.45)
     elif ty == 'drip': sfx(drip(), t, 0.35, pan=0.2)
-    elif ty == 'plink': sfx(clink(2200 + 800 * rng.random()), t, 0.35 * e.get('v', 1), pan=rng.uniform(-.4, .4))
+    elif ty == 'plink': sfx(popf(420 + 120 * rng.random()), t, 0.22 * e.get('v', 1), pan=rng.uniform(-.4, .4))   # soft low pop, not a chime
     elif ty == 'pop': sfx(popf(1100), t, 0.35)
-    elif ty == 'ding': sfx(bell(84, 0.8), t, 0.18)
     elif ty == 'tick': sfx(tick(), t, 0.5)
     elif ty == 'cut': sfx(paper(0.3), t, 0.3)
     elif ty == 'folder': sfx(paper(0.45), t, 0.5); sfx(plop(), t + 0.45, 0.4)
-    elif ty == 'drawer': sfx(whoosh(0.5, False), t + 1.7, 0.3)
-    elif ty == 'bell': pass
+    elif ty == 'drawer': sfx(paper(0.35), t + 1.75, 0.35); sfx(plop(), t + 2.1, 0.3)
 
 # room tone bed
 bed = lp(rng.standard_normal(N), 300) * 0.012

@@ -21,6 +21,7 @@ Every reel goes through the same five steps. **Stop for the user's approval afte
 - **No brand names.** No product, company or logo, on screen or in the voiceover.
 - **No "next reel" teasers.** Never mention what the next video is ("Next file → Creatine" and the like). The user may already have posted it.
 - **Facts are checkable and careful.** Health claims are hedged correctly ("healthy logon mein koi saboot nahi", not "100% safe for everyone"). Add a doctor line when the topic involves medical conditions. Every claim goes in the script's Fact notes with its basis.
+- **No whooshes, chimes or bells.** The user finds them irritating. That means no whoosh or swoosh on transitions, wipes, zooms or risers, and no chime, ding, bell, music-box, glockenspiel, sparkle, plink or clink, in the foley or in the music. Use dry, low, physical sounds instead: stamp thumps, paper, soft pops, clicks, plops, and a drum and bass groove with plucked strings. Details in [references/production.md](references/production.md).
 - **Length**: aim for 40–60 s. Hindi TTS runs slow (about 2.3 spoken words per second including pauses), so estimate from that and warn early if the script will run over.
 - **Format**: 1080×1920, 30 fps, about −14 LUFS, subtitles burned in plus a `.srt`.
 

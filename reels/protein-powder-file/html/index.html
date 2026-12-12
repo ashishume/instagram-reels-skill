@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>The Protein Powder File</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #F2E8D5; }
+  svg, canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #paper { mix-blend-mode: multiply; pointer-events: none; }
+  #fx { pointer-events: none; }
+  .mul { mix-blend-mode: multiply; }
+</style>
+</head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="boil" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="boilT" type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="1" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -22 15.2" result="gm"/>
+      <feComposite in="d" in2="gm" operator="in"/>
+    </filter>
+    <filter id="stampInk" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="11" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="3" seed="21" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 5.9" result="gm"/>
+      <feComposite in="d" in2="gm" operator="in"/>
+    </filter>
+    <clipPath id="frameClip"><rect width="1080" height="1920"/></clipPath>
+  </defs>
+  <g clip-path="url(#frameClip)">
+    <g id="cam"><g id="world"></g></g>
+    <g id="caps"></g>
+    <g id="hud"></g>
+    <g id="wipe"></g>
+    <rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+    <rect id="fade" width="1080" height="1920" fill="#1C2541" opacity="0"/>
+  </g>
+</svg>
+<canvas id="paper" width="1080" height="1920"></canvas>
+<canvas id="fx" width="1080" height="1920"></canvas>
+
+<script>
+// ============================================================
+// "The Protein Powder File" — Halftone Dossier, 1080x1920, 30 fps
+// Timeline is locked to the voiceover phrase segments (audio/segments.json).
+// ============================================================
+const W = 1080, H = 1920, FPS = 30, DUR = 58.0;
+const NS = 'http://www.w3.org/2000/svg';
+const C = {
+  paper: '#F2E8D5', navy: '#1C2541', cobalt: '#3A5BD9', yellow: '#F6C324', red: '#E2392D',
+  milk: '#8FB8DE', cream: '#FBF4E6', steel: '#C9D3E6', skin: '#E2A97E', skin2: '#C98B5E',
+};
+const F = { slab: "'Alfa Slab One'", bagel: "'Bagel Fat One'", mono: "'JetBrains Mono'", sans: "'Archivo Black'" };
+const LW = 7;
+
+// voice phrase segments [t0, t1] (after 1.15x tempo, 0.5 s lead, stamp silences)
+const S = [[0.5,1.89],[2.12,3.14],[3.44,4.3],[5.09,8.36],[8.77,11.93],[12.21,15.01],[15.35,17.02],[17.32,18.64],[19.33,20.08],[20.29,21.03],[21.34,23.01],[23.28,24.98],[25.36,27.07],[27.39,29.06],[29.33,30.58],[30.98,34.13],[35.09,35.43],[35.75,37.71],[38.09,40.02],[40.94,43.09],[43.51,45.84],[46.24,48.55],[48.91,50.34],[50.61,52.96],[54.03,54.86]];
+// scene cuts
+const CUT = { s2: 4.9, s3: 12.1, s4: 19.2, s5: 30.8, s6: 43.3, s7: 48.8 };
+// key hits
+const HIT = { steroid: 3.5, myth1: 34.6, myth2: 40.48, safe: 53.5 };
+
+const EV = [];   // sound events for the mixer
+function ev(t, type, extra = {}) { EV.push({ t: +t.toFixed(3), type, ...extra }); }
+
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function txt(parent, str, attrs) { const e = el('text', attrs, parent); e.textContent = str; return e; }
+function tf(e, x = 0, y = 0, s = 1, r = 0, sy) {
+  e.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(4)} ${(sy ?? s).toFixed(4)})`);
+}
+function op(e, o) { e.setAttribute('opacity', Math.max(0, Math.min(1, o)).toFixed(3)); }
+function show(e, v) { e.style.display = v ? '' : 'none'; }
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const lerp = (a, b, p) => a + (b - a) * p;
+const E = {
+  out: p => 1 - Math.pow(1 - p, 3),
+  in: p => p * p * p,
+  io: p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2,
+  back: p => { const c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); },
+};
+const pop = (t, t0, d = 0.35) => t < t0 ? 0 : E.back(seg(t, t0, t0 + d));
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const mctx = document.createElement('canvas').getContext('2d');
+function measure(str, size, family, weight = 400) { mctx.font = `${weight} ${size}px ${family}`; return mctx.measureText(str).width; }
+function wt(family) { return family === F.mono ? 800 : 400; }
+
+// ---------- per-character text with misregistration shadow ----------
+function chars(parent, str, o) {
+  const { x, y, size, family = F.slab, fill = C.navy, anchor = 'start', ls = 0, shadow, stroke, sw = 0 } = o;
+  const weight = wt(family);
+  const g = el('g', {}, parent);
+  const arr = [...str];
+  const widths = arr.map(c => measure(c, size, family, weight));
+  const total = widths.reduce((a, b) => a + b, 0) + ls * (arr.length - 1);
+  let cx = anchor === 'middle' ? x - total / 2 : anchor === 'end' ? x - total : x;
+  const items = arr.map((ch, i) => {
+    const cg = el('g', {}, g);
+    const base = { x: 0, y: 0, 'font-size': size, 'font-family': family, 'font-weight': weight, 'text-anchor': 'middle' };
+    if (shadow) txt(cg, ch, { ...base, x: shadow.dx, y: shadow.dy, fill: shadow.fill, class: 'mul' });
+    const st = stroke ? { stroke, 'stroke-width': sw, 'paint-order': 'stroke', 'stroke-linejoin': 'round' } : {};
+    txt(cg, ch, { ...base, fill, ...st });
+    const it = { g: cg, x: cx + widths[i] / 2, y, w: widths[i], size };
+    cx += widths[i] + ls;
+    tf(cg, it.x, it.y);
+    return it;
+  });
+  return { g, items, total, str, x: anchor === 'middle' ? x - total / 2 : x, y, size };
+}
+function charsPop(c, t, t0, stagger = 0.045, d = 0.36, from = 60) {
+  c.items.forEach((it, i) => {
+    const s = t0 + i * stagger;
+    const p = seg(t, s, s + d);
+    const h = it.size * 0.35;
+    if (t < s) { op(it.g, 0); return; }
+    op(it.g, 1);
+    const sc = E.back(p);
+    const sq = 1 + 0.25 * Math.sin(p * Math.PI) * (1 - p);
+    it.g.setAttribute('transform', `translate(${it.x} ${it.y + from * (1 - E.out(p))}) translate(0 ${-h}) scale(${(sc / sq).toFixed(3)} ${(sc * sq).toFixed(3)}) translate(0 ${h})`);
+  });
+}
+// a two-line headline, top-left, with cobalt misregistration shadow
+function headline(g, l1, l2, { y = 330, size = 104, fill = C.navy, sh = C.cobalt } = {}) {
+  const a = chars(g, l1, { x: 64, y, size, fill, shadow: { fill: sh, dx: 8, dy: 8 } });
+  const b = l2 ? chars(g, l2, { x: 64, y: y + size * 1.08, size, fill, shadow: { fill: sh, dx: 8, dy: 8 } }) : null;
+  return { a, b, anim(t, t0) { charsPop(a, t, t0); if (b) charsPop(b, t, t0 + a.items.length * 0.045 * 0.6); } };
+}
+
+// ---------- halftone ----------
+function halftone(parent, { x0 = 0, y0 = 0, w = W, h = H, step = 22, angle = 15, color, f, maxK = 0.64 }) {
+  const a = angle * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a);
+  const n = Math.ceil(Math.hypot(w, h) / step / 2) + 2;
+  let d = '';
+  for (let i = -n; i <= n; i++) for (let j = -n; j <= n; j++) {
+    const u = i * step, v = j * step;
+    const x = x0 + w / 2 + u * ca - v * sa, y = y0 + h / 2 + u * sa + v * ca;
+    if (x < x0 - step || x > x0 + w + step || y < y0 - step || y > y0 + h + step) continue;
+    const s = clamp(f(x, y)); if (s < 0.05) continue;
+    const r = s * step * maxK;
+    d += `M${(x - r).toFixed(1)} ${y.toFixed(1)}a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(2 * r).toFixed(1)} 0a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(-2 * r).toFixed(1)} 0`;
+  }
+  return el('path', { d, fill: color }, parent);
+}
+const radial = (cx, cy, R, pw = 1.2) => (x, y) => Math.pow(clamp(1 - Math.hypot(x - cx, y - cy) / R), pw);
+const edge = (R = 1100, pw = 1.6) => (x, y) => Math.pow(clamp(Math.hypot(x - W / 2, y - H / 2) / R - 0.45), pw) * 1.4;
+const ramp = (y0, y1) => (x, y) => clamp((y - y0) / (y1 - y0));
+function bg(parent, color) { return el('rect', { width: W, height: H, fill: color }, parent); }
+
+// giant halftone-filled numeral (flat fill + darker dots clipped to the glyph)
+let clipN = 0;
+function numeral(parent, str, { x, y, size = 760, fill = C.yellow, dots = C.cobalt }) {
+  const g = el('g', {}, parent);
+  const id = 'nclip' + (clipN++);
+  const cp = el('clipPath', { id }, g);
+  txt(cp, str, { x, y, 'font-size': size, 'font-family': F.bagel, 'text-anchor': 'middle' });
+  txt(g, str, { x, y, 'font-size': size, 'font-family': F.bagel, 'text-anchor': 'middle', fill, class: 'mul' });
+  const dg = el('g', { 'clip-path': `url(#${id})` }, g);
+  halftone(dg, { x0: x - size * 0.6, y0: y - size * 0.9, w: size * 1.2, h: size * 1.1, step: 20, angle: 45, color: dots, f: ramp(y - size * 0.8, y + size * 0.1), maxK: 0.6 }).setAttribute('class', 'mul');
+  return g;
+}
+
+// ---------- caption bar (multi-line), keyword in yellow ----------
+function caption(lines, { y = 1475, size = 46 } = {}) {
+  const parent = document.getElementById('caps');
+  const g = el('g', {}, parent);
+  const inner = el('g', {}, g);
+  const lh = size * 1.32;
+  const widths = lines.map(parts => parts.reduce((a, [s]) => a + measure(s, size, F.sans), 0));
+  const w = Math.max(...widths), padX = 34, padY = size * 0.5;
+  const hgt = lines.length * lh + padY * 2 - (lh - size);
+  el('rect', { x: -w / 2 - padX + 8, y: -hgt / 2 + 8, width: w + padX * 2, height: hgt, rx: 16, fill: C.cobalt, class: 'mul' }, inner);
+  el('rect', { x: -w / 2 - padX, y: -hgt / 2, width: w + padX * 2, height: hgt, rx: 16, fill: C.navy }, inner);
+  lines.forEach((parts, i) => {
+    const ty = -hgt / 2 + padY + size * 0.8 + i * lh;
+    const t = el('text', { x: -widths[i] / 2, y: ty, 'font-size': size, 'font-family': F.sans }, inner);
+    parts.forEach(([s, col]) => { const sp = el('tspan', { fill: col || C.cream }, t); sp.textContent = s; });
+  });
+  const c = { g, y, t0: 0, t1: 0, text: lines.map(l => l.map(p => p[0]).join('')).join(' / '), w: w + padX * 2, h: hgt };
+  op(g, 0);
+  return c;
+}
+const CAPS = [];
+function cap(t0, t1, lines) { const c = caption(lines); c.t0 = t0; c.t1 = t1; CAPS.push(c); return c; }
+function capsUpdate(t) {
+  for (const c of CAPS) {
+    if (t < c.t0 || t >= c.t1) { op(c.g, 0); continue; }
+    const p = seg(t, c.t0, c.t0 + 0.4);
+    const out = seg(t, c.t1 - 0.12, c.t1);
+    op(c.g, seg(t, c.t0, c.t0 + 0.12) * (1 - out));
+    tf(c.g, W / 2, c.y + 40 * (1 - E.out(p)), lerp(0.8, 1, E.back(p)), -1.2 * (1 - p) - 0.6);
+  }
+}
+
+// ---------- stamp ----------
+function stampEl(parent, str, { size = 150, color = C.red, family = F.sans, padX = 44, padY = 22, border = 11 } = {}) {
+  const g = el('g', {}, parent);
+  const inner = el('g', { filter: 'url(#stampInk)' }, g);
+  const w = measure(str, size, family) + padX * 2, h = size * 1.08 + padY * 2;
+  el('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 20, fill: 'none', stroke: color, 'stroke-width': border }, inner);
+  el('rect', { x: -w / 2 + border * 1.8, y: -h / 2 + border * 1.8, width: w - border * 3.6, height: h - border * 3.6, rx: 10, fill: 'none', stroke: color, 'stroke-width': border * 0.35 }, inner);
+  txt(inner, str, { x: 0, y: size * 0.37, 'font-size': size, 'font-family': family, fill: color, 'text-anchor': 'middle' });
+  op(g, 0);
+  return { g, w, h };
+}
+function stampAnim(s, t, t0, x, y, rot) {
+  if (t < t0 - 0.09) { op(s.g, 0); return; }
+  const p = seg(t, t0 - 0.09, t0);
+  const after = Math.max(0, t - t0);
+  const bounce = 1 + 0.05 * Math.sin(after * 30) * Math.exp(-after * 9);
+  op(s.g, p < 1 ? 0.3 + 0.7 * p : 0.93);
+  tf(s.g, x, y, lerp(2.6, 1, E.in(p)) * bounce, rot);
+}
+
+// ---------- props ----------
+// evidence bag with a heap of powder and a scoop
+function evidenceBag(parent) {
+  const g = el('g', {}, parent);
+  const b = el('g', { filter: 'url(#boil)' }, g);
+  el('path', { d: 'M -200 -250 L 200 -250 L 214 250 Q 214 280 184 280 L -184 280 Q -214 280 -214 250 Z', fill: C.cream, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, b);
+  el('rect', { x: -200, y: -250, width: 400, height: 34, fill: C.cobalt, stroke: C.navy, 'stroke-width': LW }, b);
+  el('line', { x1: -200, x2: 200, y1: -200, y2: -200, stroke: C.navy, 'stroke-width': 4, 'stroke-dasharray': '14 10' }, b);
+  // powder heap
+  el('path', { d: 'M -170 250 C -150 120 -60 60 0 60 C 70 60 150 130 172 250 Z', fill: '#FFF9EE', stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, b);
+  halftone(b, { x0: -170, y0: 60, w: 340, h: 190, step: 16, angle: 30, color: C.yellow, f: (x, y) => clamp((y - 120) / 160) * 0.9, maxK: 0.55 }).setAttribute('class', 'mul');
+  // scoop
+  el('rect', { x: 20, y: 18, width: 190, height: 34, rx: 17, fill: C.yellow, stroke: C.navy, 'stroke-width': LW, transform: 'rotate(-28 20 35)' }, b);
+  el('path', { d: 'M -90 70 Q -90 150 -10 150 Q 70 150 70 70 Z', fill: C.cobalt, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round', transform: 'rotate(-10 -10 110)' }, b);
+  el('ellipse', { cx: -10, cy: 70, rx: 80, ry: 18, fill: '#FFF9EE', stroke: C.navy, 'stroke-width': LW, transform: 'rotate(-10 -10 110)' }, b);
+  // tag
+  const tag = el('g', { transform: 'translate(150 -170) rotate(12)' }, g);
+  el('path', { d: 'M -10 -30 L 0 -80', stroke: C.navy, 'stroke-width': 4 }, tag);
+  el('rect', { x: -10, y: -30, width: 200, height: 78, rx: 8, fill: C.paper, stroke: C.navy, 'stroke-width': 5 }, tag);
+  txt(tag, 'EXHIBIT A', { x: 90, y: 5, 'font-size': 26, 'font-family': F.mono, 'font-weight': 800, fill: C.navy, 'text-anchor': 'middle' });
+  txt(tag, '1 SCOOP', { x: 90, y: 36, 'font-size': 22, 'font-family': F.mono, 'font-weight': 800, fill: C.cobalt, 'text-anchor': 'middle' });
+  return g;
+}
+function panelFrame(g, w, h, label) {
+  el('rect', { x: -w / 2 + 8, y: -h / 2 + 8, width: w, height: h, rx: 14, fill: C.cobalt, class: 'mul' }, g);
+  el('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 14, fill: C.cream, stroke: C.navy, 'stroke-width': 6 }, g);
+  el('rect', { x: -w / 2, y: h / 2 - 66, width: w, height: 66, fill: C.navy }, g);
+  txt(g, label, { x: 0, y: h / 2 - 22, 'font-size': 32, 'font-family': F.mono, 'font-weight': 800, fill: C.cream, 'text-anchor': 'middle' });
+}
+function milkPot(parent) {
+  const g = el('g', {}, parent);
+  panelFrame(g, 300, 420, 'DOODH');
+  const d = el('g', { filter: 'url(#boil)' }, g);
+  el('path', { d: 'M -100 -60 L 100 -60 L 92 90 Q 90 118 62 118 L -62 118 Q -90 118 -92 90 Z', fill: C.steel, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, d);
+  el('ellipse', { cx: 0, cy: -60, rx: 100, ry: 22, fill: C.cream, stroke: C.navy, 'stroke-width': LW }, d);
+  el('path', { d: 'M -100 -40 Q -130 -40 -128 -10', fill: 'none', stroke: C.navy, 'stroke-width': LW, 'stroke-linecap': 'round' }, d);
+  el('path', { d: 'M 100 -40 Q 130 -40 128 -10', fill: 'none', stroke: C.navy, 'stroke-width': LW, 'stroke-linecap': 'round' }, d);
+  const steam = el('g', {}, d);
+  for (const x of [-40, 0, 40]) el('path', { d: `M ${x} -100 q -14 -20 0 -40 q 14 -20 0 -40`, fill: 'none', stroke: C.cobalt, 'stroke-width': 6, 'stroke-linecap': 'round' }, steam);
+  return { g, steam };
+}
+function strainer(parent) {
+  const g = el('g', {}, parent);
+  panelFrame(g, 300, 420, 'PANEER');
+  const d = el('g', { filter: 'url(#boil)' }, g);
+  el('path', { d: 'M -110 40 L 110 40 Q 100 125 0 125 Q -100 125 -110 40 Z', fill: C.cobalt, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, d);
+  el('ellipse', { cx: 0, cy: 40, rx: 110, ry: 18, fill: C.milk, stroke: C.navy, 'stroke-width': LW }, d);
+  // cloth bundle with paneer
+  el('path', { d: 'M -80 -10 Q -95 -120 -20 -150 L 0 -175 L 20 -150 Q 95 -120 80 -10 Q 0 18 -80 -10 Z', fill: C.cream, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, d);
+  el('path', { d: 'M -40 -120 Q -30 -60 -45 -20 M 30 -125 Q 25 -70 40 -25', fill: 'none', stroke: C.navy, 'stroke-width': 4, 'stroke-linecap': 'round' }, d);
+  const drips = [];
+  for (const x of [-30, 10, 45]) drips.push(el('path', { d: 'M 0 -12 Q 9 4 0 12 Q -9 4 0 -12 Z', fill: C.milk, stroke: C.navy, 'stroke-width': 3, transform: `translate(${x} 10)` }, d));
+  return { g, drips, xs: [-30, 10, 45] };
+}
+function wheyJar(parent) {
+  const g = el('g', {}, parent);
+  panelFrame(g, 300, 420, 'WHEY');
+  const d = el('g', { filter: 'url(#boil)' }, g);
+  el('rect', { x: -80, y: -110, width: 160, height: 26, rx: 6, fill: C.navy }, d);
+  el('path', { d: 'M -90 -84 L 90 -84 L 90 100 Q 90 124 66 124 L -66 124 Q -90 124 -90 100 Z', fill: C.cream, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, d);
+  const liquid = el('rect', { x: -84, y: 0, width: 168, height: 118, fill: C.milk }, d);
+  const tag = el('g', { transform: 'translate(0 40) rotate(-6)' }, d);
+  el('rect', { x: -62, y: -24, width: 124, height: 48, rx: 6, fill: C.yellow, stroke: C.navy, 'stroke-width': 5 }, tag);
+  txt(tag, 'WHEY', { x: 0, y: 12, 'font-size': 30, 'font-family': F.sans, fill: C.navy, 'text-anchor': 'middle' });
+  return { g, liquid };
+}
+function arrow(parent, x, y, s = 1) {
+  const g = el('g', { transform: `translate(${x} ${y}) scale(${s})` }, parent);
+  el('path', { d: 'M -22 -10 L 6 -10 L 6 -24 L 30 0 L 6 24 L 6 10 L -22 10 Z', fill: C.navy }, g);
+  return g;
+}
+function pin(parent, x, y) {
+  el('circle', { cx: x + 3, cy: y + 4, r: 14, fill: C.cobalt, class: 'mul' }, parent);
+  el('circle', { cx: x, cy: y, r: 14, fill: C.red, stroke: C.navy, 'stroke-width': 4 }, parent);
+}
+// simple mugshot person: kind = student | office | mummy | papa
+function person(parent, kind) {
+  const g = el('g', { filter: 'url(#boil)' }, parent);
+  const shirt = { student: C.cobalt, office: C.steel, mummy: C.yellow, papa: C.milk }[kind];
+  el('path', { d: 'M -120 170 Q -120 70 -40 60 L 40 60 Q 120 70 120 170 Z', fill: shirt, stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, g);
+  if (kind === 'office') el('path', { d: 'M 0 62 L -14 80 L 0 150 L 14 80 Z', fill: C.red, stroke: C.navy, 'stroke-width': 4 }, g);
+  if (kind === 'student') el('path', { d: 'M -95 80 L -110 170 M 95 80 L 110 170', stroke: C.navy, 'stroke-width': 10, 'stroke-linecap': 'round' }, g);
+  if (kind === 'mummy') el('ellipse', { cx: 0, cy: -105, rx: 40, ry: 30, fill: C.navy }, g); // bun
+  el('circle', { cx: 0, cy: -10, r: 70, fill: C.skin, stroke: C.navy, 'stroke-width': LW }, g);
+  // hair
+  if (kind === 'student') el('path', { d: 'M -70 -20 Q -70 -88 0 -88 Q 70 -88 70 -20 Q 40 -60 -10 -55 Q -50 -52 -70 -20 Z', fill: C.navy }, g);
+  if (kind === 'office') el('path', { d: 'M -68 -25 Q -60 -85 0 -84 Q 62 -85 68 -25 Q 30 -50 -68 -25 Z', fill: C.navy }, g);
+  if (kind === 'mummy') el('path', { d: 'M -72 10 Q -76 -84 0 -82 Q 76 -84 72 10 L 60 -30 Q 0 -60 -60 -30 Z', fill: C.navy }, g);
+  if (kind === 'papa') el('path', { d: 'M -70 -20 Q -66 -60 -40 -70 M 70 -20 Q 66 -60 40 -70', fill: 'none', stroke: C.navy, 'stroke-width': 12, 'stroke-linecap': 'round' }, g);
+  // eyes
+  for (const x of [-24, 24]) el('circle', { cx: x, cy: -14, r: 7, fill: C.navy }, g);
+  if (kind === 'papa') {
+    for (const x of [-24, 24]) el('circle', { cx: x, cy: -14, r: 18, fill: 'none', stroke: C.navy, 'stroke-width': 5 }, g);
+    el('path', { d: 'M -6 -14 L 6 -14', stroke: C.navy, 'stroke-width': 5 }, g);
+    el('path', { d: 'M -30 22 Q 0 8 30 22 Q 0 30 -30 22 Z', fill: C.navy }, g);
+  }
+  if (kind === 'mummy') el('circle', { cx: 0, cy: -38, r: 6, fill: C.red }, g);
+  el('path', { d: 'M -22 30 Q 0 46 22 30', fill: 'none', stroke: C.navy, 'stroke-width': 6, 'stroke-linecap': 'round' }, g);
+  return g;
+}
+
+// ============================================================
+// stage
+// ============================================================
+const world = document.getElementById('world');
+const cam = document.getElementById('cam');
+const hud = document.getElementById('hud');
+const wipe = document.getElementById('wipe');
+const flash = document.getElementById('flash');
+const fade = document.getElementById('fade');
+const scenes = [];
+function scene(t0, t1, build) {
+  const g = el('g', {}, world);
+  const s = { g, t0, t1 };
+  s.update = build(g, s);
+  scenes.push(s);
+  return s;
+}
+const TXT = [];   // texts for readcheck: {id, el(chars obj), t0, t1, text}
+function regText(id, c, t0, t1, pass = false) { TXT.push({ id, c, t0, t1, pass }); }
+
+function buildAll() {
+  // ---------------- S1 HOOK 0 – 4.9: the rumour, on a navy "night" page ----------------
+  scene(0, CUT.s2, (g) => {
+    bg(g, C.navy);
+    halftone(g, { color: C.cobalt, step: 24, angle: 20, f: radial(540, 1000, 620, 0.9), maxK: 0.62 });
+    const h = headline(g, 'THE CASE OF', 'PROTEIN POWDER', { y: 330, size: 92, fill: C.cream, sh: C.cobalt });
+    regText('h1', h.a, 0.6, CUT.s2); regText('h1b', h.b, 0.6, CUT.s2);
+    const bagW = el('g', {}, g);
+    const bag = evidenceBag(bagW);
+    const st = stampEl(g, 'STEROID?', { size: 120 });
+    ev(0.15, 'whoosh'); ev(HIT.steroid, 'stamp', { big: 1 }); ev(HIT.steroid, 'shutter');
+    return (t) => {
+      h.anim(t, 0.55);
+      const z = lerp(0.92, 1.06, E.io(seg(t, 0, 4.9)));
+      tf(bagW, 540, lerp(1500, 1000, E.back(seg(t, 0.1, 0.55))), z, -3 + Math.sin(t * 1.6) * 1.2);
+      stampAnim(st, t, HIT.steroid, 540, 1080, -9);
+    };
+  });
+
+  // ---------------- S2 EXHIBIT 1: it starts as milk 4.9 – 12.1 ----------------
+  scene(CUT.s2, CUT.s3, (g) => {
+    bg(g, C.paper);
+    numeral(g, '1', { x: 860, y: 900, size: 900 });
+    halftone(g, { color: C.yellow, step: 22, angle: 15, f: edge(1150, 1.5), maxK: 0.6 }).setAttribute('class', 'mul');
+    const h = headline(g, 'IT STARTS', 'AS MILK', { y: 360, size: 108 });
+    regText('h2', h.a, 5.0, CUT.s3); regText('h2b', h.b, 5.0, CUT.s3);
+    const row = el('g', {}, g);
+    const pot = milkPot(el('g', {}, row));
+    const str = strainer(el('g', {}, row));
+    const jar = wheyJar(el('g', {}, row));
+    const a1 = arrow(row, 0, 0, 1), a2 = arrow(row, 0, 0, 1);
+    const P = [[180, 930], [540, 930], [900, 930]];
+    const T = [5.2, 8.85, 10.6];
+    T.forEach(tt => ev(tt, 'plop'));
+    ev(9.6, 'drip'); ev(10.05, 'drip'); ev(10.9, 'drip');
+    return (t) => {
+      h.anim(t, 5.0);
+      const z = lerp(1, 1.05, E.io(seg(t, CUT.s2, CUT.s3)));
+      tf(row, 540 - 540 * z, 930 - 930 * z, z);
+      [pot.g, str.g, jar.g].forEach((e, i) => {
+        const p = pop(t, T[i], 0.42);
+        op(e, t >= T[i] ? 1 : 0);
+        tf(e, P[i][0], P[i][1] + 300 * (1 - clamp(p)), Math.max(0.001, p), i === 1 ? 1.5 : -1.5);
+      });
+      op(a1, seg(t, 8.6, 8.8)); tf(a1, 360, 930, 1);
+      op(a2, seg(t, 10.35, 10.55)); tf(a2, 720, 930, 1);
+      // steam rises
+      tf(pot.steam, 0, -8 * Math.sin(t * 3), 1);
+      // drips fall from cloth into bowl
+      str.drips.forEach((dr, i) => {
+        const ph = ((t * 1.1 + i * 0.37) % 1);
+        tf(dr, str.xs[i], 10 + ph * 30, 1 - ph * 0.3);
+        op(dr, t > 9.1 ? 1 - ph * 0.6 : 0);
+      });
+      // whey liquid fills the jar
+      const fill = lerp(20, 118, E.out(seg(t, 10.8, 11.9)));
+      jar.liquid.setAttribute('y', (118 - fill).toFixed(1)); jar.liquid.setAttribute('height', fill.toFixed(1));
+    };
+  });
+
+  // ---------------- S3 EXHIBIT 2: filter → dry (signature: dots are molecules) 12.1 – 19.2 ----------------
+  scene(CUT.s3, CUT.s4, (g) => {
+    bg(g, C.paper);
+    numeral(g, '2', { x: 880, y: 820, size: 820, fill: C.milk });
+    const h = headline(g, 'FILTER', '→ DRY', { y: 360, size: 108 });
+    regText('h3', h.a, 12.2, CUT.s4); regText('h3b', h.b, 12.2, CUT.s4);
+    const lab = el('g', {}, g);
+    // legend
+    const leg = el('g', {}, g);
+    el('circle', { cx: 80, cy: 560, r: 22, fill: C.yellow, stroke: C.navy, 'stroke-width': 4 }, leg);
+    txt(leg, 'PROTEIN', { x: 116, y: 571, 'font-size': 30, 'font-family': F.mono, 'font-weight': 800, fill: C.navy });
+    el('circle', { cx: 560, cy: 560, r: 10, fill: C.milk, stroke: C.navy, 'stroke-width': 3 }, leg);
+    txt(leg, 'PAANI · LACTOSE · FAT', { x: 584, y: 571, 'font-size': 30, 'font-family': F.mono, 'font-weight': 800, fill: C.navy });
+    // mesh
+    const MY = 1000;
+    const mesh = el('g', {}, lab);
+    el('rect', { x: 60, y: MY, width: 960, height: 26, fill: C.navy }, mesh);
+    for (let x = 80; x < 1010; x += 34) el('rect', { x, y: MY + 4, width: 16, height: 18, fill: C.paper }, mesh);
+    txt(mesh, 'BAARIK FILTER', { x: 1020, y: MY + 70, 'font-size': 26, 'font-family': F.mono, 'font-weight': 800, fill: C.navy, 'text-anchor': 'end' });
+    // tray below
+    const tray = el('g', {}, lab);
+    el('path', { d: 'M 120 1330 L 960 1330 L 920 1390 L 160 1390 Z', fill: C.milk, stroke: C.navy, 'stroke-width': 6, 'stroke-linejoin': 'round' }, tray);
+    // particles
+    const r = rng(42);
+    const big = [], small = [];
+    for (let i = 0; i < 22; i++) big.push({ x: 110 + r() * 860, y0: 640 + r() * 240, d: r() * 0.5, sx: (i % 11) * 82 + 130 + (Math.floor(i / 11) ? 41 : 0), row: Math.floor(i / 11) });
+    for (let i = 0; i < 44; i++) small.push({ x: 90 + r() * 900, y0: 640 + r() * 260, d: r() * 0.6, ly: 1240 + r() * 70, lx: 170 + r() * 740 });
+    const pg = el('g', {}, lab);
+    big.forEach(b => b.e = el('circle', { r: 28, fill: C.yellow, stroke: C.navy, 'stroke-width': 5 }, pg));
+    small.forEach(s => s.e = el('circle', { r: 10, fill: C.milk, stroke: C.navy, 'stroke-width': 3 }, pg));
+    // dryer part
+    const dry = el('g', {}, g);
+    const heap = el('g', { filter: 'url(#boil)' }, dry);
+    el('path', { d: 'M 260 1300 C 300 1110 440 1050 540 1050 C 650 1050 780 1110 820 1300 Z', fill: '#FFF9EE', stroke: C.navy, 'stroke-width': LW, 'stroke-linejoin': 'round' }, heap);
+    halftone(heap, { x0: 260, y0: 1050, w: 560, h: 250, step: 18, angle: 30, color: C.yellow, f: (x, y) => clamp((y - 1100) / 220) * 0.95, maxK: 0.55 }).setAttribute('class', 'mul');
+    el('rect', { x: 200, y: 1300, width: 680, height: 24, rx: 10, fill: C.navy }, heap);
+    const waves = el('g', {}, dry);
+    for (let i = 0; i < 5; i++) el('path', { d: `M ${300 + i * 120} 1010 q 22 -30 0 -60 q -22 -30 0 -60 q 22 -30 0 -60`, fill: 'none', stroke: C.red, 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0.85 }, waves);
+    const hot = el('g', {}, dry);
+    el('rect', { x: -150, y: -34, width: 300, height: 68, rx: 8, fill: C.navy }, hot);
+    txt(hot, 'GARAM HAWA', { x: 0, y: 12, 'font-size': 34, 'font-family': F.mono, 'font-weight': 800, fill: C.yellow, 'text-anchor': 'middle' });
+    const mp = el('g', {}, dry);
+    el('rect', { x: -230, y: -34, width: 460, height: 68, rx: 8, fill: C.yellow, stroke: C.navy, 'stroke-width': 5 }, mp);
+    txt(mp, '= MILK POWDER JAISA', { x: 0, y: 12, 'font-size': 32, 'font-family': F.mono, 'font-weight': 800, fill: C.navy, 'text-anchor': 'middle' });
+    ev(12.45, 'whoosh'); ev(13.9, 'zoom'); ev(15.3, 'whoosh'); ev(15.7, 'plop'); ev(17.45, 'plop');
+    for (let i = 0; i < 9; i++) ev(12.9 + i * 0.13, 'plink', { v: 0.35 });
+    return (t) => {
+      h.anim(t, 12.2);
+      op(leg, seg(t, 12.3, 12.6));
+      const fall = seg(t, 12.45, 14.0);
+      big.forEach(b => {
+        const p = E.in(clamp((fall - b.d * 0.4) / 0.6));
+        const yStop = MY - 30 - b.row * 54;
+        const x = lerp(b.x, b.sx, E.io(seg(t, 13.6, 14.6)));
+        b.e.setAttribute('cx', x.toFixed(1)); b.e.setAttribute('cy', lerp(b.y0, yStop, p).toFixed(1));
+      });
+      small.forEach(s => {
+        const p = E.in(clamp((fall - s.d * 0.4) / 0.6));
+        s.e.setAttribute('cx', lerp(s.x, s.lx, p).toFixed(1)); s.e.setAttribute('cy', lerp(s.y0, s.ly, p).toFixed(1));
+      });
+      // snap zoom into the dots on the mesh, then out
+      const zin = E.out(seg(t, 13.9, 14.25)), zout = E.io(seg(t, 14.9, 15.3));
+      const z = lerp(1, 1.7, zin * (1 - zout));
+      tf(lab, 540 - 540 * z, (MY - 40) - (MY - 40) * z, z);
+      // switch to drying
+      const sw = seg(t, 15.3, 15.7);
+      op(lab, 1 - sw); op(dry, sw);
+      tf(heap, 0, 120 * (1 - E.back(seg(t, 15.5, 15.95))));
+      waves.childNodes.forEach((w, i) => tf(w, Math.sin(t * 5 + i) * 6, -((t * 60 + i * 23) % 40)));
+      op(waves, seg(t, 15.8, 16.1));
+      tf(hot, 540, lerp(700, 740, E.back(seg(t, 15.7, 16.0))), pop(t, 15.7));
+      tf(mp, 540, 1440 - 60, pop(t, 17.45));
+      op(mp, t >= 17.45 ? 1 : 0);
+    };
+  });
+
+  // ---------------- S4 EXHIBIT 3: concentrate vs isolate 19.2 – 30.8 ----------------
+  scene(CUT.s4, CUT.s5, (g) => {
+    bg(g, C.paper);
+    numeral(g, '3', { x: 900, y: 760, size: 700, fill: C.yellow });
+    const h = headline(g, 'CONCENTRATE', 'vs ISOLATE', { y: 350, size: 80 });
+    regText('h4', h.a, 19.3, CUT.s5); regText('h4b', h.b, 19.3, CUT.s5);
+    const stage = el('g', {}, g);
+    function plate(cx, name, nBig, nSmall, pct, pctLabel, seed) {
+      const p = el('g', {}, stage);
+      el('rect', { x: -215 + 8, y: -380 + 8, width: 430, height: 780, rx: 16, fill: C.cobalt, class: 'mul' }, p);
+      el('rect', { x: -215, y: -380, width: 430, height: 780, rx: 16, fill: C.cream, stroke: C.navy, 'stroke-width': 6 }, p);
+      el('rect', { x: -215, y: -380, width: 430, height: 80, rx: 16, fill: C.navy }, p);
+      el('rect', { x: -215, y: -320, width: 430, height: 20, fill: C.navy }, p);
+      txt(p, name, { x: 0, y: -326, 'font-size': 38, 'font-family': F.sans, fill: C.cream, 'text-anchor': 'middle' });
+      // composition circle
+      el('circle', { cx: -40, cy: -120, r: 140, fill: C.paper, stroke: C.navy, 'stroke-width': 5 }, p);
+      const r = rng(seed);
+      const pts = [];
+      let tries = 0;
+      while (pts.length < nBig + nSmall && tries++ < 20000) {
+        const a = r() * Math.PI * 2, rr = Math.sqrt(r()) * 114;
+        const x = -40 + Math.cos(a) * rr, y = -120 + Math.sin(a) * rr;
+        const isBig = pts.length < nBig, rad = isBig ? 16 : 8;
+        if (pts.every(q => Math.hypot(q.x - x, q.y - y) > q.rad + rad + 3)) pts.push({ x, y, rad, isBig });
+      }
+      const dots = pts.map(q => el('circle', { cx: q.x, cy: q.y, r: q.rad, fill: q.isBig ? C.yellow : C.milk, stroke: C.navy, 'stroke-width': q.isBig ? 4 : 3 }, p));
+      // gauge
+      const gx = 150, gy0 = -280, gh = 520;
+      el('rect', { x: gx - 30, y: gy0, width: 60, height: gh, rx: 8, fill: C.paper, stroke: C.navy, 'stroke-width': 5 }, p);
+      const fill = el('rect', { x: gx - 25, width: 50, fill: C.yellow }, p);
+      for (let k = 0; k <= 10; k++) {
+        const y = gy0 + gh - gh * k / 10;
+        el('line', { x1: gx - 30, x2: gx - (k % 5 ? 44 : 54), y1: y, y2: y, stroke: C.navy, 'stroke-width': 3 }, p);
+        if (k % 5 === 0) txt(p, `${k * 10}`, { x: gx - 60, y: y + 9, 'font-size': 22, 'font-family': F.mono, 'font-weight': 800, fill: C.navy, 'text-anchor': 'end' });
+      }
+      const big = txt(p, pctLabel, { x: -40, y: 150, 'font-size': 92, 'font-family': F.bagel, fill: C.navy, 'text-anchor': 'middle' });
+      const sub = txt(p, 'PROTEIN', { x: -40, y: 196, 'font-size': 30, 'font-family': F.mono, 'font-weight': 800, fill: C.cobalt, 'text-anchor': 'middle' });
+      return { p, dots, fill, gy0, gh, pct, big, sub, cx };
+    }
+    const L = plate(-250, 'CONCENTRATE', 16, 16, 0.75, '70–80%', 7);
+    const R = plate(250, 'ISOLATE', 24, 2, 0.92, '90%+', 9);
+    // tags
+    function tagEl(label, color = C.paper) {
+      const t = el('g', {}, stage);
+      const w = measure(label, 30, F.mono, 800) + 36;
+      el('rect', { x: -w / 2, y: -28, width: w, height: 56, rx: 28, fill: color, stroke: C.navy, 'stroke-width': 5 }, t);
+      txt(t, label, { x: 0, y: 11, 'font-size': 30, 'font-family': F.mono, 'font-weight': 800, fill: C.navy, 'text-anchor': 'middle' });
+      return t;
+    }
+    const tL1 = tagEl('+ thoda lactose', C.milk), tL2 = tagEl('+ thoda fat', C.milk);
+    const tR1 = tagEl('lactose ≈ 0', C.yellow);
+    const TL = 19.4, TR = 25.4;
+    ev(TL, 'plop'); ev(TR, 'plop'); ev(21.4, 'rise'); ev(27.45, 'rise'); ev(23.3, 'pop'); ev(24.2, 'pop'); ev(29.4, 'pop');
+    ev(22.7, 'ding'); ev(28.8, 'ding');
+    return (t) => {
+      h.anim(t, 19.3);
+      // push toward the isolate in the second half
+      const k = E.io(seg(t, 25.2, 26.4));
+      const z = lerp(1, 1.06, k);
+      tf(stage, lerp(540, 528, k), 930, lerp(1, 1.035, k));
+      for (const [P, t0, fill0, fill1] of [[L, TL, 21.4, 22.9], [R, TR, 27.45, 28.9]]) {
+        const pp = pop(t, t0, 0.45);
+        op(P.p, t >= t0 ? 1 : 0);
+        tf(P.p, P.cx, 260 * (1 - clamp(pp)), Math.max(0.001, pp), P.cx < 0 ? -1.2 : 1.2);
+        const f = P.pct * E.out(seg(t, fill0, fill1));
+        P.fill.setAttribute('y', (P.gy0 + P.gh - P.gh * f).toFixed(1)); P.fill.setAttribute('height', (P.gh * f).toFixed(1));
+        op(P.big, seg(t, fill1 - 0.2, fill1)); op(P.sub, seg(t, fill1 - 0.2, fill1));
+        tf(P.big, 0, 0, 1);
+      }
+      tf(tL1, -250, 282, pop(t, 23.3)); op(tL1, t >= 23.3 ? 1 : 0);
+      tf(tL2, -250, 350, pop(t, 24.2)); op(tL2, t >= 24.2 ? 1 : 0);
+      tf(tR1, 250, 282, pop(t, 29.4)); op(tR1, t >= 29.4 ? 1 : 0);
+      // isolate: dim the concentrate slightly once the isolate is the subject
+      op(L.p, t >= TL ? lerp(1, 0.55, seg(t, 25.4, 26.0)) : 0);
+    };
+  });
+
+  // ---------------- S5 EXHIBIT 4: the two hard questions 30.8 – 43.3 ----------------
+  scene(CUT.s5, CUT.s6, (g) => {
+    bg(g, C.paper);
+    halftone(g, { color: C.cobalt, step: 24, angle: 40, f: edge(1050, 1.7), maxK: 0.6 }).setAttribute('class', 'mul');
+    numeral(g, '4', { x: 860, y: 700, size: 640, fill: C.milk });
+    const h = headline(g, 'KYA YEH', 'SAFE HAI?', { y: 350, size: 108 });
+    regText('h5', h.a, 30.9, CUT.s6); regText('h5b', h.b, 30.9, CUT.s6);
+    const board = el('g', {}, g);
+    function card(cy, l1, l2, rot) {
+      const c = el('g', {}, board);
+      el('rect', { x: -420 + 10, y: -150 + 10, width: 840, height: 300, rx: 10, fill: C.cobalt, class: 'mul' }, c);
+      el('rect', { x: -420, y: -150, width: 840, height: 300, rx: 10, fill: C.cream, stroke: C.navy, 'stroke-width': 6 }, c);
+      txt(c, 'RUMOUR', { x: -380, y: -96, 'font-size': 28, 'font-family': F.mono, 'font-weight': 800, fill: C.red });
+      txt(c, l1, { x: -380, y: -10, 'font-size': 64, 'font-family': F.sans, fill: C.navy });
+      txt(c, l2, { x: -380, y: 72, 'font-size': 64, 'font-family': F.sans, fill: C.navy });
+      pin(c, 0, -150);
+      return { c, cy, rot };
+    }
+    const c1 = card(0, 'CHEMICAL / STEROID', 'MILATE HAIN?', -2);
+    const c2 = card(0, 'KIDNEY KHARAB', 'KARTA HAI?', 1.8);
+    const note = el('g', {}, board);
+    txt(note, '* healthy logon mein', { x: 0, y: 0, 'font-size': 32, 'font-family': F.mono, 'font-weight': 800, fill: C.red, 'text-anchor': 'middle' });
+    const string = el('path', { fill: 'none', stroke: C.red, 'stroke-width': 4, 'stroke-dasharray': '2 0' }, board);
+    const st1 = stampEl(board, 'MYTH', { size: 120 }), st2 = stampEl(board, 'MYTH', { size: 120 });
+    ev(31.0, 'plop'); ev(38.05, 'plop'); ev(HIT.myth1, 'stamp'); ev(HIT.myth2, 'stamp'); ev(40.9, 'pop');
+    return (t) => {
+      h.anim(t, 30.9);
+      const Y1 = 760, Y2 = 1140;
+      const p1 = pop(t, 31.0, 0.45), p2 = pop(t, 38.05, 0.45);
+      op(c1.c, t >= 31.0 ? 1 : 0); tf(c1.c, 540, Y1 + 300 * (1 - clamp(p1)), Math.max(0.001, p1), c1.rot);
+      op(c2.c, t >= 38.05 ? 1 : 0); tf(c2.c, 540, Y2 + 300 * (1 - clamp(p2)), Math.max(0.001, p2), c2.rot);
+      string.setAttribute('d', `M 540 ${Y1 - 150} Q 760 ${(Y1 + Y2) / 2 - 80} 540 ${Y2 - 150}`);
+      op(string, seg(t, 38.4, 38.7));
+      stampAnim(st1, t, HIT.myth1, 800, Y1 + 135, -10);
+      stampAnim(st2, t, HIT.myth2, 800, Y2 + 135, 8);
+      tf(note, 330, Y2 + 205, pop(t, 40.9)); op(note, t >= 40.9 ? 1 : 0);
+      // camera: focus card 1, then card 2
+      const z = lerp(1, 1.04, E.io(seg(t, CUT.s5, CUT.s6)));
+      tf(board, 540 - 540 * z, 950 - 950 * z, z);
+    };
+  });
+
+  // ---------------- S6 EXHIBIT 5: everyone 43.3 – 48.8 ----------------
+  scene(CUT.s6, CUT.s7, (g) => {
+    bg(g, C.paper);
+    halftone(g, { color: C.yellow, step: 24, angle: 15, f: radial(540, 960, 760, 0.9), maxK: 0.64 }).setAttribute('class', 'mul');
+    const h = headline(g, 'NOT JUST', 'FOR GYM', { y: 350, size: 108 });
+    regText('h6', h.a, 43.4, CUT.s7); regText('h6b', h.b, 43.4, CUT.s7);
+    const grid = el('g', {}, g);
+    const kinds = [['student', 'STUDENT'], ['office', 'OFFICE'], ['mummy', 'MUMMY'], ['papa', 'PAPA']];
+    const cards = kinds.map(([k, lab], i) => {
+      const c = el('g', {}, grid);
+      el('rect', { x: -200 + 8, y: -200 + 8, width: 400, height: 400, rx: 12, fill: C.cobalt, class: 'mul' }, c);
+      el('rect', { x: -200, y: -200, width: 400, height: 400, rx: 12, fill: C.cream, stroke: C.navy, 'stroke-width': 6 }, c);
+      for (let j = 0; j < 4; j++) el('line', { x1: -200, x2: 200, y1: -150 + j * 70, y2: -150 + j * 70, stroke: C.navy, 'stroke-width': 2, opacity: 0.35 }, c);
+      const pg = el('g', { transform: 'translate(0 -10) scale(0.95)' }, c);
+      person(pg, k);
+      el('rect', { x: -200, y: 136, width: 400, height: 64, fill: C.navy }, c);
+      txt(c, lab, { x: 0, y: 180, 'font-size': 34, 'font-family': F.mono, 'font-weight': 800, fill: C.cream, 'text-anchor': 'middle' });
+      return { c, x: i % 2 ? 765 : 315, y: i < 2 ? 760 : 1180, t0: 43.55 + i * 0.28 };
+    });
+    const plate = el('g', {}, g);
+    el('rect', { x: -330 + 10, y: -95 + 10, width: 660, height: 190, rx: 14, fill: C.cobalt, class: 'mul' }, plate);
+    el('rect', { x: -330, y: -95, width: 660, height: 190, rx: 14, fill: C.yellow, stroke: C.navy, 'stroke-width': 6 }, plate);
+    txt(plate, '1 SCOOP ≈', { x: -300, y: 30, 'font-size': 52, 'font-family': F.sans, fill: C.navy });
+    txt(plate, '24g', { x: 200, y: 52, 'font-size': 130, 'font-family': F.bagel, fill: C.navy, 'text-anchor': 'middle' });
+    cards.forEach(c => ev(c.t0, 'plop'));
+    ev(46.3, 'stamp', { small: 1 }); ev(46.3, 'ding');
+    return (t) => {
+      h.anim(t, 43.4);
+      const z = lerp(1.22, 1, E.io(seg(t, 43.3, 45.6)));
+      tf(grid, 540 - 540 * z, 970 - 970 * z, z);
+      cards.forEach((c, i) => {
+        const p = pop(t, c.t0, 0.4);
+        op(c.c, t >= c.t0 ? 1 : 0);
+        tf(c.c, c.x, c.y + 200 * (1 - clamp(p)), Math.max(0.001, p) * 0.95, [-2, 1.5, 2, -1.5][i]);
+      });
+      const pp = seg(t, 46.21, 46.3);
+      op(plate, t >= 46.21 ? 1 : 0);
+      tf(plate, 540, 980, lerp(2.2, 1, E.in(pp)) * (1 + 0.05 * Math.sin(Math.max(0, t - 46.3) * 30) * Math.exp(-Math.max(0, t - 46.3) * 9)), -3);
+    };
+  });
+
+  // ---------------- S7 VERDICT 48.8 – 58: the bag returns, SAFE, case closed ----------------
+  scene(CUT.s7, DUR + 1, (g) => {
+    bg(g, C.paper);
+    const halo = halftone(g, { color: C.yellow, step: 24, angle: 25, f: radial(540, 1000, 700, 0.8), maxK: 0.66 });
+    halo.setAttribute('class', 'mul');
+    const hA = headline(g, 'VERDICT', null, { y: 330, size: 108 });
+    regText('h7', hA.a, 48.9, 53.9);
+    const hB = headline(g, 'CASE', 'CLOSED', { y: 330, size: 120, fill: C.navy, sh: C.red });
+    regText('h7b', hB.a, 54.05, 57.3); regText('h7c', hB.b, 54.05, 57.3);
+    // checklist
+    const list = el('g', {}, g);
+    const items = [['PEHLE KHANA', 48.95], ['LAB-TESTED HI LO', 49.6], ['BIMARI? DOCTOR SE POOCHHO', 50.65]];
+    const rows = items.map(([s, t0], i) => {
+      const r = el('g', {}, list);
+      el('rect', { x: 0, y: -30, width: 46, height: 46, rx: 6, fill: C.cream, stroke: C.navy, 'stroke-width': 5 }, r);
+      el('path', { d: 'M 8 -8 L 20 6 L 40 -22', fill: 'none', stroke: C.red, 'stroke-width': 8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, r);
+      txt(r, s, { x: 66, y: 6, 'font-size': 36, 'font-family': F.mono, 'font-weight': 800, fill: C.navy });
+      ev(t0, 'tick');
+      return { r, t0, y: 520 + i * 70 };
+    });
+    const bagW = el('g', {}, g);
+    evidenceBag(bagW);
+    const st = stampEl(g, 'SAFE', { size: 190 });
+    // folder front that closes over everything
+    const folder = el('g', {}, g);
+    el('path', { d: 'M 0 0 L 300 0 L 340 -60 L 560 -60 L 600 0 L 1080 0 L 1080 1920 L 0 1920 Z', fill: '#D9B97A', stroke: C.navy, 'stroke-width': 7 }, folder);
+    halftone(folder, { x0: 0, y0: 0, w: W, h: H, step: 22, angle: 45, color: '#B8924F', f: ramp(0, 1400), maxK: 0.5 }).setAttribute('class', 'mul');
+    txt(folder, 'CASE NO. PP-01', { x: 80, y: 140, 'font-size': 44, 'font-family': F.mono, 'font-weight': 800, fill: C.navy });
+    const fl = el('g', { transform: 'translate(540 560) rotate(-6)' }, folder);
+    const fs = stampEl(fl, 'CLOSED', { size: 150 }); op(fs.g, 0.93); tf(fs.g, 0, 0, 1, 0);
+    ev(HIT.safe, 'stamp', { big: 1 }); ev(HIT.safe, 'shutter'); ev(54.05, 'whoosh'); ev(55.05, 'folder'); ev(55.6, 'drawer'); ev(55.4, 'bell');
+    return (t) => {
+      // headline swap: VERDICT → CASE CLOSED
+      const swapped = t >= 54.0;
+      show(hA.a.g, !swapped); show(hB.a.g, swapped); show(hB.b.g, swapped);
+      hA.anim(t, 48.9); hB.anim(t, 54.05);
+      rows.forEach(r => { tf(r.r, 70 + 40 * (1 - E.out(seg(t, r.t0, r.t0 + 0.3))), r.y); op(r.r, seg(t, r.t0, r.t0 + 0.2)); });
+      op(list, 1 - seg(t, 53.9, 54.1));
+      const z = lerp(1.0, 1.08, E.io(seg(t, 48.8, 53.4)));
+      tf(bagW, 540, lerp(1500, 1080, E.back(seg(t, 48.85, 49.3))), z * 0.95, -3 + Math.sin(t * 1.6) * 1.0);
+      stampAnim(st, t, HIT.safe, 540, 1120, -8);
+      // folder slides up and closes, then the whole file drops into the drawer
+      const fp = E.out(seg(t, 55.0, 55.5));
+      const drop = E.in(seg(t, 57.35, 57.9));
+      tf(folder, 0, lerp(H + 80, 0, fp) + drop * 700, 1);
+      op(folder, t >= 55.0 ? 1 : 0);
+    };
+  });
+
+  // ---------------- HUD ----------------
+  const hudG = el('g', {}, hud);
+  const caseNo = txt(hudG, 'CASE NO. PP-01', { x: 64, y: 168, 'font-size': 28, 'font-family': F.mono, 'font-weight': 800 });
+  const chip = el('g', {}, hudG);
+  const chipBg = el('rect', { x: 64, y: 186, height: 46, rx: 6 }, chip);
+  const chipA = txt(chip, '', { x: 80, y: 219, 'font-size': 28, 'font-family': F.sans });
+  const chipB = txt(chip, '', { y: 219, 'font-size': 28, 'font-family': F.sans });
+  const dateG = el('g', {}, hudG);
+  const dateBg = el('rect', { x: 846, y: 138, width: 170, height: 54, rx: 8, fill: 'none', 'stroke-width': 4 }, dateG);
+  const rec = el('circle', { cx: 874, cy: 165, r: 10, fill: C.red }, dateG);
+  const dateT = txt(dateG, 'REC', { x: 898, y: 176, 'font-size': 30, 'font-family': F.mono, 'font-weight': 800 });
+  const chips = [
+    [0, CUT.s2, 'OPEN', 'RUMOUR'], [CUT.s2, CUT.s3, 'EXHIBIT 1', 'SOURCE'], [CUT.s3, CUT.s4, 'EXHIBIT 2', 'PROCESS'],
+    [CUT.s4, CUT.s5, 'EXHIBIT 3', 'TYPES'], [CUT.s5, CUT.s6, 'EXHIBIT 4', 'SAFETY'], [CUT.s6, CUT.s7, 'EXHIBIT 5', 'WHO'],
+    [CUT.s7, 55.0, 'VERDICT', 'SAFE'],
+  ];
+  hudUpdate = (t) => {
+    const c = chips.find(c => t >= c[0] && t < c[1]);
+    show(hudG, !!c);
+    if (!c) return;
+    const dark = t < CUT.s2;
+    const ink = dark ? C.cream : C.navy;
+    caseNo.setAttribute('fill', ink);
+    chipBg.setAttribute('fill', dark ? C.cream : C.navy);
+    chipA.textContent = c[2]; chipA.setAttribute('fill', dark ? C.red : C.yellow);
+    chipB.textContent = c[3]; chipB.setAttribute('fill', dark ? C.navy : C.cream);
+    const wa = measure(c[2], 28, F.sans), wb = measure(c[3], 28, F.sans);
+    chipB.setAttribute('x', 80 + wa + 14);
+    chipBg.setAttribute('width', wa + wb + 46);
+    dateBg.setAttribute('stroke', ink); dateT.setAttribute('fill', ink);
+    op(rec, Math.floor(t * 2) % 2 ? 0.25 : 1);
+  };
+
+  // ---------------- captions (Hinglish), timed to the voice ----------------
+  const Y = C.yellow;
+  cap(S[0][0], CUT.s2 - 0.05, [[['"Protein powder mat lo,']], [['steroid', Y], [' hota hai"']]]);
+  cap(S[3][0], S[4][0] - 0.05, [[['Protein powder '], ['doodh', Y]], [['se banta hai']]]);
+  cap(S[4][0], CUT.s3 - 0.05, [[['Paneer ka bacha paani']], [['= '], ['whey', Y]]]);
+  cap(S[5][0], S[6][0] - 0.05, [[['Baarik '], ['filter', Y], [' se chhaana…']]]);
+  cap(S[6][0], CUT.s4 - 0.05, [[['…garam hawa mein '], ['sukhaya', Y]], [['milk powder jaisa']]]);
+  cap(S[8][0], S[12][0] - 0.05, [[['Concentrate: '], ['70–80%', Y], [' protein']], [['+ thoda lactose / fat']]]);
+  cap(S[12][0], CUT.s5 - 0.05, [[['Isolate: '], ['90%+', Y], [' protein']], [['lactose na ke barabar']]]);
+  cap(S[15][0], S[18][0] - 0.05, [[['Chemical ya steroid? '], ['Nahi', Y]], [['sirf filter + drying']]]);
+  cap(S[18][0], CUT.s6 - 0.05, [[['Kidney kharab?']], [['Healthy logon mein '], ['koi saboot nahi', Y]]]);
+  cap(S[20][0], S[21][0] - 0.05, [[['Indian diet mein '], ['protein kam', Y]]]);
+  cap(S[21][0], CUT.s7 - 0.05, [[['1 scoop ≈ '], ['24g', Y], [' protein']], [['sabke kaam ka']]]);
+  cap(S[22][0], S[23][0] - 0.05, [[['Bas '], ['lab-tested', Y], [' powder lo']]]);
+  cap(S[23][0], HIT.safe - 0.1, [[['Bimari ho toh pehle']], [['doctor', Y], [' se poochh lo']]]);
+
+  // ---------------- dot-wipe transitions ----------------
+  const dotsG = el('g', {}, wipe);
+  const wipeDots = [];
+  for (let y = 0; y <= H + 90; y += 90) for (let x = 0; x <= W + 90; x += 90) wipeDots.push({ el: el('circle', { cx: x, cy: y, r: 0 }, dotsG), x, y });
+  const WIPES = [[CUT.s2, C.yellow], [CUT.s3, C.cobalt], [CUT.s4, C.yellow], [CUT.s5, C.cobalt], [CUT.s6, C.yellow]];
+  WIPES.forEach(([tt]) => ev(tt - 0.2, 'wipe'));
+  ev(CUT.s7, 'cut');
+  wipeUpdate = (t) => {
+    const w = WIPES.find(([b]) => Math.abs(t - b) < 0.22);
+    show(dotsG, !!w);
+    if (!w) return;
+    dotsG.setAttribute('fill', w[1]);
+    const u = (t - w[0] + 0.22) / 0.44;
+    wipeDots.forEach(d => {
+      const delay = (d.x / W * 0.4 + d.y / H * 0.6) * 0.35;
+      const p = clamp((u - delay) / 0.65);
+      d.el.setAttribute('r', (Math.sin(p * Math.PI) * 70).toFixed(1));
+    });
+  };
+}
+let hudUpdate = () => {}, wipeUpdate = () => {};
+
+// ============================================================
+// paper & grain
+// ============================================================
+function buildPaper() {
+  const cv = document.getElementById('paper'), ctx = cv.getContext('2d');
+  const r = rng(3);
+  const small = document.createElement('canvas'); small.width = 54; small.height = 96;
+  const sctx = small.getContext('2d'); const sim = sctx.createImageData(54, 96);
+  for (let i = 0; i < sim.data.length; i += 4) { const v = 242 + r() * 13; sim.data[i] = sim.data[i + 1] = sim.data[i + 2] = v; sim.data[i + 3] = 255; }
+  sctx.putImageData(sim, 0, 0);
+  ctx.imageSmoothingEnabled = true; ctx.drawImage(small, 0, 0, W, H);
+  const base = ctx.getImageData(0, 0, W, H);
+  for (let i = 0; i < base.data.length; i += 4) {
+    const n = (r() - 0.5) * 26;
+    base.data[i] = clamp(base.data[i] + n, 0, 255);
+    base.data[i + 1] = clamp(base.data[i + 1] + n, 0, 255);
+    base.data[i + 2] = clamp(base.data[i + 2] + n - 4, 0, 255);
+  }
+  ctx.putImageData(base, 0, 0);
+  const gr = ctx.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1250);
+  gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(120,100,80,0.35)');
+  ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(140,120,100,0.18)'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(0, 960); ctx.lineTo(W, 962); ctx.stroke();
+}
+function drawFx(frame) {
+  const cv = document.getElementById('fx'), ctx = cv.getContext('2d');
+  ctx.clearRect(0, 0, W, H);
+  const r = rng(1000 + Math.floor(frame / 2));
+  ctx.fillStyle = 'rgba(255,248,235,0.75)';
+  for (let i = 0; i < 520; i++) { ctx.beginPath(); ctx.arc(r() * W, r() * H, 0.6 + r() * 1.8, 0, 7); ctx.fill(); }
+  ctx.fillStyle = 'rgba(28,37,65,0.25)';
+  for (let i = 0; i < 90; i++) { ctx.beginPath(); ctx.arc(r() * W, r() * H, 0.6 + r() * 1.3, 0, 7); ctx.fill(); }
+}
+
+// ============================================================
+// render
+// ============================================================
+const SHAKES = [[HIT.steroid, 22, 0.35], [HIT.myth1, 16, 0.3], [HIT.myth2, 16, 0.3], [46.3, 8, 0.22], [HIT.safe, 26, 0.45]];
+const FLASHES = [[HIT.steroid, 0.5], [HIT.safe, 0.5]];
+const boilT = document.getElementById('boilT');
+function render(t) {
+  const frame = Math.round(t * FPS);
+  boilT.setAttribute('seed', 1 + (Math.floor(t * 10) % 40));
+  for (const s of scenes) {
+    const on = t >= s.t0 && t < s.t1;
+    show(s.g, on);
+    if (on) s.update(t);
+  }
+  let dx = 0, dy = 0;
+  for (const [t0, a, d] of SHAKES) {
+    if (t >= t0 && t < t0 + d) { const k = 1 - (t - t0) / d; dx += a * k * k * Math.sin(t * 91 + t0); dy += a * k * k * Math.cos(t * 77 + t0 * 3); }
+  }
+  // beat pulse at 100 BPM in the grooving sections (not under the stamps / verdict)
+  const inGroove = (t >= CUT.s2 && t < 30.6) || (t >= CUT.s6 && t < CUT.s7);
+  const pulse = inGroove ? 1 + 0.005 * Math.exp(-((t % 0.6) / 0.08)) : 1;
+  cam.setAttribute('transform', `translate(${(dx + W / 2 * (1 - pulse)).toFixed(2)} ${(dy + H / 2 * (1 - pulse)).toFixed(2)}) scale(${pulse.toFixed(4)})`);
+  let fl = 0;
+  for (const [f, a] of FLASHES) if (t >= f && t < f + 0.18) fl = Math.max(fl, a * (1 - (t - f) / 0.18));
+  op(flash, fl);
+  op(fade, seg(t, 57.35, 57.95));
+  capsUpdate(t);
+  hudUpdate(t);
+  wipeUpdate(t);
+  drawFx(frame);
+}
+
+// texts on screen for readcheck
+window.TEXTS = (t) => {
+  const out = [];
+  for (const x of TXT) {
+    if (t < x.t0 || t >= x.t1 || !x.c) continue;
+    const c = x.c;
+    out.push({ id: x.id, text: c.str, x0: c.x, y0: c.y - c.size, x1: c.x + c.total, y1: c.y + c.size * 0.3, pass: x.pass });
+  }
+  return out;
+};
+
+async function init() {
+  const fams = ['400 50px "Alfa Slab One"', '400 50px "Bagel Fat One"', '800 50px "JetBrains Mono"', '400 50px "Archivo Black"'];
+  const sample = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789:;.,!?"\'()+-=/%≈→…–·*';
+  await Promise.all(fams.map(f => document.fonts.load(f, sample)));
+  await document.fonts.ready;
+  buildPaper();
+  buildAll();
+  await Promise.all(fams.map(f => document.fonts.load(f, document.getElementById('stage').textContent)));
+  await document.fonts.ready;
+  EV.sort((a, b) => a.t - b.t);
+  window.EV = EV;
+  window.DUR = DUR;
+  const q = new URLSearchParams(location.search);
+  render(parseFloat(q.get('t') || '0'));
+  window.READY = true;
+}
+window.render = render;
+init();
+</script>
+</body>
+</html>

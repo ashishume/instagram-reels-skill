@@ -7,7 +7,7 @@ Use it to pick a style for a reel: say the name or folder, and the build follows
 - **Poster:** a still from the demo film.
 - **Library order:** the number before each name is the library's own numbering.
 - **Watch the whole gallery:** [lemomo-ai.github.io/lemo-opuscar](https://lemomo-ai.github.io/lemo-opuscar/).
-- **Demo shape:** the demo films are mostly 16:9. Every style can be built as a 9:16 reel, following this skill's safe-frame and 4K 60 fps rules.
+- **Demo shape:** the demo films are mostly 16:9. Every style can be built as a 9:16 reel, following this skill's safe-frame and HD 60 fps rules.
 - **Used so far:** Halftone Dossier (protein powder reel).
 
 ## Contents

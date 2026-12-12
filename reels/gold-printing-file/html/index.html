@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>html,body{margin:0;background:#F3EADB;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style>
+</head><body><canvas id="c"></canvas>
+<script src="timeline.js"></script>
+<script>
+// THE GOLD PRINTING FILE · v2 · Tablet Sketch Explainer (Lemo-Opuscar), vertical reel.
+// One cream canvas of 3 × 3 panels (each 1080 × 1920 world units = one phone frame). Pencil ribbons first, flat colour blocks
+// shifted off the line (multiply, ragged edge) after; paper grain is fixed to the canvas; the camera is two fingers on the glass.
+// Characters (Chintu, the sunar uncle, a Zimbabwe shopper) are rigged in code: blink, look, brows, mouth shapes, arm arcs, squash.
+const W = 1080, H = 1920;
+const CU = window.CUES, SEC = window.SEC, DUR = window.DUR;
+const c = i => CU[i].t0;
+const cv = document.getElementById('c'), X = cv.getContext('2d');
+const P = { paper:'#F3EADB', g:'#43362E', light:'#A8998A', coral:'#DC6A4C', mustard:'#F1C04F', gold:'#F0BE45', goldDk:'#CF9530', goldLt:'#F8DC8A',
+  green:'#9CCB86', greenDk:'#6FA067', skin:'#EDB98F', skinDk:'#C98B5E', skin3:'#9A6644', hair:'#4E3A2E', blue:'#86AEDD', blueDk:'#5B82B8',
+  maroon:'#C1655A', teal:'#76BBAE', wood:'#C99A68', woodDk:'#A87A4C', grey:'#B9B3AA', greyDk:'#8E877D', pink:'#F2A7A0', orange:'#EE9A4F',
+  bread:'#E2A55E', sky:'#A9CFE6', cream:'#FBF5EA', mouth:'#7A3B30', rupee:'#E89AB0' };
+
+// ───────── utilities ─────────
+const clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v;
+const lerp = (a, b, k) => a + (b - a) * k;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo = k => 1 - Math.pow(1 - clamp(k), 3);
+const eio = k => { k = clamp(k); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+const back = k => { k = clamp(k); const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+const TAU = Math.PI * 2;
+function h1(i, s) { let n = Math.imul((i | 0) + 1013 * (s | 0), 374761393) ^ 0x5bd1e995; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; }
+function vn(x, s) { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return lerp(h1(i, s), h1(i + 1, s), u); }
+function spline(Q, step = 4) {
+  if (Q.length < 3) return Q.slice(); const out = [];
+  for (let i = 0; i < Q.length - 1; i++) {
+    const p0 = Q[Math.max(0, i - 1)], p1 = Q[i], p2 = Q[i + 1], p3 = Q[Math.min(Q.length - 1, i + 2)];
+    const n = Math.max(1, Math.ceil(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / step));
+    for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t;
+      out.push([.5 * (2 * p1[0] + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3),
+                .5 * (2 * p1[1] + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)]); } }
+  out.push(Q[Q.length - 1]); return out;
+}
+function resample(Q, step) {
+  const out = [Q[0].slice()]; let acc = 0;
+  for (let i = 1; i < Q.length; i++) { let [x0, y0] = Q[i - 1]; const [x1, y1] = Q[i]; let d = Math.hypot(x1 - x0, y1 - y0);
+    while (acc + d >= step) { const u = (step - acc) / d; x0 += (x1 - x0) * u; y0 += (y1 - y0) * u; out.push([x0, y0]); d = Math.hypot(x1 - x0, y1 - y0); acc = 0; }
+    acc += d; }
+  if (out.length < 2) out.push(Q[Q.length - 1].slice()); return out;
+}
+const ellP = (cx, cy, rx, ry, a0 = 0, a1 = TAU, n = 40) => { const o = []; for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; o.push([cx + rx * Math.cos(a), cy + ry * Math.sin(a)]); } return o; };
+const rectP = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y]];
+const rrP = (x, y, w, h, r) => { const o = []; const cs = [[x + w - r, y + r, -Math.PI / 2], [x + w - r, y + h - r, 0], [x + r, y + h - r, Math.PI / 2], [x + r, y + r, Math.PI]];
+  for (const [cx, cy, a] of cs) for (let i = 0; i <= 6; i++) { const b = a + i / 6 * Math.PI / 2; o.push([cx + r * Math.cos(b), cy + r * Math.sin(b)]); } o.push(o[0].slice()); return o; };
+const rot = (Q, cx, cy, a) => { const C = Math.cos(a), S = Math.sin(a); return Q.map(([x, y]) => [cx + (x - cx) * C - (y - cy) * S, cy + (x - cx) * S + (y - cy) * C]); };
+const mv = (Q, dx, dy) => Q.map(([x, y]) => [x + dx, y + dy]);
+function roughen(Q, amp, seed) {
+  const D = resample(Q, 6), N = D.length, out = [];
+  for (let i = 0; i < N; i++) { const a = D[(i - 1 + N) % N], b = D[(i + 1) % N]; let tx = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx, ty) || 1; tx /= l; ty /= l;
+    const off = amp * ((vn(i * 6 / 40, seed) - .5) * 1.8 + (vn(i * 6 / 7, seed + 9) - .5) * .8); out.push([D[i][0] - ty * off, D[i][1] + tx * off]); }
+  return out;
+}
+
+// ───────── layers ─────────
+let CL, CX, PL, PXc, GPAT, GPAT2, SC = 1;
+function mk(w, h) { const k = document.createElement('canvas'); k.width = w; k.height = h; return k; }
+function buildGrain() {
+  const N = 512, g = mk(N, N), gx = g.getContext('2d'), d = gx.createImageData(N, N);
+  const g2 = mk(N, N), gx2 = g2.getContext('2d'), d2 = gx2.createImageData(N, N);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const i = (y * N + x) * 4, wn = h1(x * 7 + y * 131, 3), m = vn(x / 9 + vn(y / 13, 2) * 2, 5) * .6 + vn(y / 5, 8) * .4;
+    const v = clamp((wn * .7 + m * .5 - .62) * 3.2);
+    d.data[i] = d.data[i + 1] = d.data[i + 2] = 0; d.data[i + 3] = v * 255;
+    const pv = clamp(wn * .55 + vn(x / 40, 11) * .25 + vn(y / 23, 12) * .2);
+    d2.data[i] = 120; d2.data[i + 1] = 98; d2.data[i + 2] = 80; d2.data[i + 3] = (pv > .72 ? (pv - .72) * 260 : 0) + 6 * vn(x / 70 + y / 90, 4);
+  }
+  gx.putImageData(d, 0, 0); gx2.putImageData(d2, 0, 0); GPAT = X.createPattern(g, 'repeat'); GPAT2 = X.createPattern(g2, 'repeat');
+}
+
+// ───────── drawing primitives (local units; contexts carry the transform) ─────────
+let INTRO = 1;   // actors: 0..1 draw-on progress (lines first, then colour)
+const D = {
+  pen(Q, o = {}, prog = 1) {
+    prog = Math.min(prog, INTRO * 1.7); if (prog <= 0) return null;
+    const ctx = o.layer === 'c' ? CX : PXc;
+    const R = o._R || resample(o.raw ? Q : spline(Q, 4), 2.4); const n = R.length; if (n < 2) return null;
+    const m = prog >= 1 ? n : Math.max(2, Math.floor(prog * n));
+    const w = o.w ?? 4.2, seed = o.seed ?? 7, wob = o.wob ?? 1.1, Lp = [], Rp = [];
+    for (let i = 0; i < m; i++) {
+      const a = R[Math.max(0, i - 1)], b = R[Math.min(n - 1, i + 1)]; let tx = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx, ty) || 1; tx /= l; ty /= l;
+      const s = i / (n - 1), tap = Math.pow(clamp(s / .09), .5) * Math.pow(clamp((1 - s) / .12), .5);
+      const ww = w * (.42 + .58 * tap) * (.8 + .4 * vn(i * .06, seed)) / 2, off = wob * (vn(i * .025, seed + 3) - .5) * 2;
+      const cx = R[i][0] - ty * off, cy = R[i][1] + tx * off; Lp.push([cx - ty * ww, cy + tx * ww]); Rp.push([cx + ty * ww, cy - tx * ww]);
+    }
+    ctx.save(); ctx.globalAlpha *= o.a ?? 1; ctx.fillStyle = o.col || P.g; ctx.beginPath(); ctx.moveTo(Lp[0][0], Lp[0][1]);
+    for (const p of Lp) ctx.lineTo(p[0], p[1]); for (let i = Rp.length - 1; i >= 0; i--) ctx.lineTo(Rp[i][0], Rp[i][1]); ctx.closePath(); ctx.fill(); ctx.restore();
+    return R[m - 1];
+  },
+  block(Q, col, o = {}, prog = 1) {
+    prog = Math.min(prog, clamp(INTRO * 2.2 - 1.2)) * (o.stop ?? 1); if (prog <= 0) return;
+    const dx = o.dx ?? 7, dy = o.dy ?? 6, Rg = o._Q || roughen(mv(Q, dx, dy), o.amp ?? 2.2, o.seed ?? 3);
+    CX.save(); CX.globalAlpha *= o.a ?? .95;
+    if (prog < 1) {
+      const ang = o.ang ?? -.45, sp = o.sp ?? 26, ca = Math.cos(ang), sa = Math.sin(ang);
+      let u0 = 1e9, u1 = -1e9, v0 = 1e9, v1 = -1e9;
+      for (const [x, y] of Rg) { const u = x * ca + y * sa, v = -x * sa + y * ca; u0 = Math.min(u0, u); u1 = Math.max(u1, u); v0 = Math.min(v0, v); v1 = Math.max(v1, v); }
+      const rows = Math.max(1, Math.ceil((v1 - v0) / sp)), f = prog * rows, full = Math.floor(f), part = f - full;
+      const toW = (u, v) => [u * ca - v * sa, u * sa + v * ca], poly = q => { CX.moveTo(...toW(q[0][0], q[0][1])); for (const p of q.slice(1)) CX.lineTo(...toW(p[0], p[1])); CX.closePath(); };
+      CX.beginPath(); poly([[u0 - 9, v0 - 2], [u1 + 9, v0 - 2], [u1 + 9, v0 + full * sp], [u0 - 9, v0 + full * sp]]);
+      const va = v0 + full * sp, vb = va + sp, L = (u1 - u0 + 18) * part;
+      if (full % 2 === 0) poly([[u0 - 9, va], [u0 - 9 + L, va], [u0 - 9 + L - 6, vb], [u0 - 9, vb]]); else poly([[u1 + 9 - L, va], [u1 + 9, va], [u1 + 9, vb], [u1 + 9 - L + 6, vb]]);
+      CX.clip();
+    }
+    CX.fillStyle = col; CX.beginPath(); CX.moveTo(Rg[0][0], Rg[0][1]); for (const p of Rg) CX.lineTo(p[0], p[1]); CX.closePath();
+    for (const h of o.holes || []) { const hq = mv(h, dx, dy); CX.moveTo(hq[0][0], hq[0][1]); for (const p of hq) CX.lineTo(p[0], p[1]); CX.closePath(); }
+    CX.fill('evenodd'); CX.restore();
+  },
+  dot(x, y, r, col = P.g, layer = 'p') { if (INTRO < .5) return; const ctx = layer === 'c' ? CX : PXc; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fill(); },
+  text(s, x, y, size, o = {}, prog = 1) {
+    prog = Math.min(prog, INTRO * 1.5); if (prog <= 0) return null;
+    const ctx = PXc; ctx.save(); ctx.font = `${o.w || 700} ${size}px Caveat, "Noto Sans"`; ctx.letterSpacing = (o.ls ?? 0) + 'px';
+    const w = ctx.measureText(s).width, x0 = o.al === 'center' ? x - w / 2 : o.al === 'right' ? x - w : x;
+    if (o.rot) { ctx.translate(x, y); ctx.rotate(o.rot); ctx.translate(-x, -y); }
+    if (prog < 1) { ctx.beginPath(); ctx.rect(x0 - 12, y - size * 1.05, (w + 24) * prog, size * 1.5); ctx.clip(); }
+    ctx.globalAlpha *= o.a ?? 1; ctx.fillStyle = o.col || P.g; ctx.fillText(s, x0, y); ctx.restore();
+    return [x0 + w * prog, y - size * .3];
+  },
+  save() { CX.save(); PXc.save(); }, restore() { CX.restore(); PXc.restore(); },
+  tr(x, y, a = 0, sx = 1, sy = sx) { for (const k of [CX, PXc]) { k.translate(x, y); if (a) k.rotate(a); if (sx !== 1 || sy !== 1) k.scale(sx, sy); } },
+  clipRect(x, y, w, h) { for (const k of [CX, PXc]) { k.beginPath(); k.rect(x, y, w, h); k.clip(); } },
+  alpha(a) { CX.globalAlpha *= a; PXc.globalAlpha *= a; },
+  arrow(x0, y0, x1, y1, o = {}, prog = 1) {
+    const mx = (x0 + x1) / 2 + (o.bend || 0) * -(y1 - y0) * .15, my = (y0 + y1) / 2 + (o.bend || 0) * (x1 - x0) * .15;
+    const Q = spline([[x0, y0], [mx, my], [x1, y1]], 4), k = clamp(prog);
+    const nib = D.pen(Q, { w: o.w || 6, col: o.col || P.coral, seed: o.seed || 11 }, k / .8);
+    if (Math.hypot(x1 - x0, y1 - y0) < 8) return nib;
+    if (k > .82) { const n = Q.length, q0 = Q[Math.max(0, n - 4)], a = Math.atan2(Q[n - 1][1] - q0[1], Q[n - 1][0] - q0[0]), L = 26, kk = seg(k, .82, 1);
+      D.pen([[x1 - L * Math.cos(a - .5), y1 - L * Math.sin(a - .5)], [x1, y1]], { w: o.w || 6, col: o.col || P.coral, raw: true, seed: 3 }, kk * 2);
+      D.pen([[x1, y1], [x1 - L * Math.cos(a + .5), y1 - L * Math.sin(a + .5)]], { w: o.w || 6, col: o.col || P.coral, raw: true, seed: 4 }, kk * 2 - 1); }
+    return nib;
+  },
+};
+
+// ───────── page: cells, elements, marks ─────────
+const CELL = { hook: [0, 0], chart: [1, 0], chain: [2, 0], coins: [2, 1], zim: [1, 1], zim2: [0, 1], usd: [0, 2], scale: [1, 2], end: [2, 2] };
+const EL = [], MARKS = [], EV = [];
+let CUR = 'hook';
+const org = k => [CELL[k][0] * W, CELL[k][1] * H];
+function cell(k) { CUR = k; }
+function mark(t0, d, kind, nibF) { MARKS.push({ cell: CUR, t0, t1: t0 + d, kind, nib: nibF }); EV.push({ t: +t0.toFixed(3), type: kind, d: +d.toFixed(3) }); }
+// L: pencil stroke · B: colour block · T: handwriting · A: actor (drawn every frame) · AR: arrow
+function L(Q, t0, d, o = {}) { const R = resample(o.raw ? Q : spline(Q, 4), 2.4); const oo = { ...o, _R: R };
+  EL.push({ cell: CUR, t0, draw(t) { return D.pen(null, oo, seg(t, t0, t0 + d)); } }); mark(t0, d, o.col === P.light ? 'light' : 'pencil', t => R[Math.min(R.length - 1, Math.floor(seg(t, t0, t0 + d) * (R.length - 1)))]); }
+function B(Q, col, t0, d, o = {}) { const oo = { ...o }; oo._Q = roughen(mv(Q, o.dx ?? 7, o.dy ?? 6), o.amp ?? 2.2, o.seed ?? (EL.length * 7 + 3));
+  let cx = 0, cy = 0; for (const p of Q) { cx += p[0]; cy += p[1]; } cx /= Q.length; cy /= Q.length;
+  EL.push({ cell: CUR, t0, draw(t) { D.block(Q, col, oo, seg(t, t0, t0 + d)); } }); mark(t0, d, 'color', () => [cx, cy]); }
+function T(s, x, y, size, t0, d, o = {}) {
+  EL.push({ cell: CUR, t0, draw(t) {
+    if (o.hl) { PXc.save(); PXc.font = `${o.w || 700} ${size}px Caveat, "Noto Sans"`; const full = PXc.measureText(s).width, i = s.indexOf(o.hl), a = PXc.measureText(s.slice(0, i)).width, b = PXc.measureText(o.hl).width; PXc.restore();
+      const x0 = o.al === 'center' ? x - full / 2 : o.al === 'right' ? x - full : x;
+      D.block(rectP(x0 + a - 8, y - size * .42, b + 16, size * .5), P.mustard, { seed: 500 + (x | 0) }, seg(t, t0 + d + .05, t0 + d + .4)); }
+    D.text(s, x, y, size, o, seg(t, t0, t0 + d)); } });
+  const w0 = s.length * size * .42, x0 = o.al === 'center' ? x - w0 / 2 : o.al === 'right' ? x - w0 : x;
+  mark(t0, d, 'letter', t => [x0 + w0 * seg(t, t0, t0 + d), y - size * .3]); }
+function AR(x0, y0, x1, y1, t0, d, o = {}) { EL.push({ cell: CUR, t0, draw(t) { D.arrow(x0, y0, x1, y1, o, seg(t, t0, t0 + d)); } }); mark(t0, d, 'pencil', t => [lerp(x0, x1, seg(t, t0, t0 + d)), lerp(y0, y1, seg(t, t0, t0 + d))]); }
+function A(t0, fn, o = {}) { const dIn = o.din ?? .9; EL.push({ cell: CUR, t0, actor: true, draw(t) { INTRO = o.noIntro ? 1 : seg(t, t0, t0 + dIn); fn(t); INTRO = 1; } });
+  if (!o.noIntro) mark(t0, dIn * .7, 'pencil', () => o.at || [540, 900]); }
+const E = (t, type, v) => EV.push({ t: +t.toFixed(3), type, ...(v || {}) });
+
+// ───────── pose keys (characters) ─────────
+function pose(keys, t, def) {
+  const out = { ...def };
+  for (const p in def) {
+    let v0 = def[p], v1 = def[p], t1 = -1, d = .28, io = false;
+    for (const k of keys) { if (k.t > t) break; if (k[p] !== undefined) { v0 = typeof def[p] === 'number' ? (t1 < 0 ? def[p] : lerp(v0, v1, 1)) : v1; v1 = k[p]; t1 = k.t; d = k.d ?? .28; io = k.ease === 'io'; } }
+    if (typeof def[p] === 'number') out[p] = t1 < 0 ? def[p] : lerp(v0, v1, (io ? eio : back)((t - t1) / d));
+    else out[p] = v1;
+  }
+  return out;
+}
+const blink = (t, s) => { const q = (t + s * 1.7) % 3.4; return q < .13; };
+
+// ───────── Chintu (curious kid) ─────────
+const KID = { lx: 0, ly: 0, brow: 0, browA: 0, mouth: 'smile', eyes: 'n', tilt: 0, sq: 0, jy: 0, hlx: -60, hly: -200, hrx: 60, hry: -200, crown: 0, cfall: 0, sweat: 0, run: 0, sack: 0 };
+function kid(x, y, s, p, t, o = {}) {
+  D.save(); D.tr(x, y + p.jy * s, 0, s * (1 + p.sq * .5), s * (1 - p.sq));
+  const bob = Math.sin(t * 2.6 + (o.seed || 0)) * 3 * (1 - p.run), ph = t * 13;
+  const legs = p.run > .5 ? [[Math.sin(ph) * 38, -Math.max(0, Math.cos(ph)) * 22], [Math.sin(ph + Math.PI) * 38, -Math.max(0, Math.cos(ph + Math.PI)) * 22]] : [[0, 0], [0, 0]];
+  [[-17, -24], [17, 24]].forEach(([hx, fx], i) => { const [ox, oy] = legs[i];
+    D.pen([[hx, -150], [hx + ox * .4 + (i ? 3 : -3), -78 + oy * .5], [fx + ox, -14 + oy]], { w: 8, seed: 20 + i });
+    D.block(ellP(fx + ox + 6, -8 + oy, 22, 12), P.blueDk, { dx: 3, dy: 3, seed: 40 + i }); D.pen(ellP(fx + ox + 6, -10 + oy, 21, 11), { w: 3.4, seed: 44 + i }); });
+  const sh = [[-46, -206], [46, -206], [50, -142], [6, -142], [0, -160], [-6, -142], [-50, -142], [-46, -206]];
+  D.block(sh, P.blue, { seed: 51 }); D.pen(sh, { w: 4, seed: 52 });
+  const shirt = [[-40, -318 + bob], [40, -318 + bob], [54, -296 + bob], [52, -200], [-52, -200], [-54, -296 + bob], [-40, -318 + bob]];
+  D.block(shirt, o.shirt || P.mustard, { seed: 53 }); D.pen(shirt, { w: 4.4, seed: 54 });
+  const arm = (sx, hx, hy, i) => { const sy = -300 + bob, mx = (sx + hx) / 2, my = (sy + hy) / 2, l = Math.hypot(hx - sx, hy - sy), bend = Math.max(0, 140 - l) * .5 * (i ? 1 : -1) + (i ? 10 : -10);
+    const ex = mx - (hy - sy) / (l || 1) * bend, ey = my + (hx - sx) / (l || 1) * bend;
+    D.pen([[sx, sy], [ex, ey], [hx, hy]], { w: 8, seed: 60 + i }); D.block(ellP(hx, hy, 13, 13), P.skin, { dx: 3, dy: 3, seed: 62 + i }); D.pen(ellP(hx, hy, 12, 12), { w: 3.2, seed: 64 + i }); };
+  arm(-48, p.hlx, p.hly + bob, 0); arm(48, p.hrx, p.hry + bob, 1);
+  if (p.sack > 0) { const sx = p.hrx, sy = p.hry + bob - 10, sk = [[sx - 50, sy + 20], [sx - 30, sy - 40], [sx + 30, sy - 40], [sx + 50, sy + 20], [sx + 44, sy + 70], [sx - 44, sy + 70], [sx - 50, sy + 20]];
+    D.block(sk, P.orange, { seed: 66 }); D.pen(sk, { w: 4, seed: 67 }); D.text('₹', sx, sy + 48, 56, { al: 'center', col: P.g }); }
+  D.save(); D.tr(0, -322 + bob, p.tilt);
+  D.pen([[0, 6], [0, -8]], { w: 8, seed: 70 });
+  const hy = -66;
+  D.block(ellP(-66, hy + 6, 12, 16), P.skin, { dx: 3, dy: 3, seed: 71 }); D.block(ellP(66, hy + 6, 12, 16), P.skin, { dx: 3, dy: 3, seed: 72 });
+  D.block(ellP(0, hy, 66, 62), P.skin, { seed: 73 }); D.pen(ellP(0, hy, 66, 62), { w: 4.6, seed: 74 });
+  D.pen(ellP(-66, hy + 6, 11, 15, Math.PI * .5, Math.PI * 1.5, 16), { w: 3.4, seed: 75 }); D.pen(ellP(66, hy + 6, 11, 15, -Math.PI * .5, Math.PI * .5, 16), { w: 3.4, seed: 76 });
+  const hairP = [...ellP(0, hy, 70, 66, Math.PI * 1.03, Math.PI * 1.97, 24), [54, hy - 40], [30, hy - 52], [10, hy - 44], [-14, hy - 54], [-40, hy - 44], [-64, hy - 26]];
+  D.block(hairP, P.hair, { dx: 4, dy: 4, seed: 77 }); D.pen([[6, hy - 64], [22, hy - 96], [36, hy - 84]], { w: 4.4, seed: 78 });
+  D.block(ellP(-40, hy + 24, 13, 8), P.pink, { a: .6, dx: 0, dy: 0, seed: 79 }); D.block(ellP(40, hy + 24, 13, 8), P.pink, { a: .6, dx: 0, dy: 0, seed: 80 });
+  for (const sgn of [-1, 1]) D.pen(ellP(sgn * 27, hy - 6, 20, 19), { w: 3.6, seed: 81 + sgn });
+  D.pen([[-8, hy - 8], [8, hy - 8]], { w: 3, seed: 84 });
+  const bl = blink(t, o.seed || 0) && p.eyes !== 'happy';
+  for (const sgn of [-1, 1]) { const ex = sgn * 27 + p.lx * 6, ey = hy - 6 + p.ly * 6;
+    if (p.eyes === 'happy') D.pen([[ex - 9, ey + 3], [ex, ey - 6], [ex + 9, ey + 3]], { w: 4, seed: 85 });
+    else if (bl) D.pen([[ex - 8, ey], [ex + 8, ey]], { w: 4, seed: 86, raw: true });
+    else { const r = p.eyes === 'wide' ? 7.5 : 5.6; D.dot(ex, ey, r); D.dot(ex + 2.2, ey - 2.4, r * .3, P.cream); } }
+  for (const sgn of [-1, 1]) { const by = hy - 38 - p.brow * 10, a = p.browA * sgn * .35;
+    D.pen(rot([[sgn * 15, by + 2], [sgn * 27, by - 4], [sgn * 40, by]], sgn * 27, by, a), { w: 4.4, seed: 87 + sgn }); }
+  const my = hy + 38;
+  if (p.mouth === 'smile') D.pen([[-17, my - 4], [0, my + 7], [17, my - 4]], { w: 4, seed: 90 });
+  else if (p.mouth === 'frown') D.pen([[-15, my + 6], [0, my - 4], [15, my + 6]], { w: 4, seed: 91 });
+  else if (p.mouth === 'flat') D.pen([[-12, my + 2], [12, my]], { w: 4, seed: 92, raw: true });
+  else if (p.mouth === 'o') { D.block(ellP(0, my + 2, 9, 12), P.mouth, { dx: 1, dy: 1, seed: 93 }); D.pen(ellP(0, my + 2, 9, 12), { w: 3.6, seed: 94 }); }
+  else { const big = p.mouth === 'laugh' ? 1.35 : 1, q = [[-22 * big, my - 6], [22 * big, my - 6], [14 * big, my + 12 * big], [0, my + 17 * big], [-14 * big, my + 12 * big], [-22 * big, my - 6]];
+    D.block(q, P.mouth, { dx: 1, dy: 1, seed: 95 }); D.pen(q, { w: 4, seed: 96 }); D.block([[-12 * big, my + 9 * big], [12 * big, my + 9 * big], [6, my + 15 * big], [-6, my + 15 * big]], P.coral, { dx: 0, dy: 0, a: .8, seed: 97 }); }
+  if (p.sweat > .05) { D.save(); D.alpha(clamp(p.sweat)); const sq = [[78, hy - 40], [86, hy - 20], [80, hy - 10], [72, hy - 20], [78, hy - 40]]; D.block(sq, P.sky, { dx: 2, dy: 2, seed: 98 }); D.pen(sq, { w: 3, seed: 99 }); D.restore(); }
+  if (p.crown > .02) { D.save(); D.tr(p.cfall * 90, hy - 62 + p.cfall * p.cfall * 260, p.cfall * 1.6); D.alpha(clamp(p.crown));
+    const cr = [[-46, 0], [-46, -46], [-24, -20], [0, -56], [24, -20], [46, -46], [46, 0], [-46, 0]]; D.block(cr, P.gold, { seed: 100 }); D.pen(cr, { w: 4, seed: 101 }); D.restore(); }
+  D.restore(); D.restore();
+}
+// ───────── the sunar uncle (behind a counter; drawn above y = 0 only) ─────────
+const UNC = { lx: 0, ly: 0, brow: 0, mouth: 'smile', shake: 0, hlx: -70, hly: -8, hrx: 70, hry: -8, smug: 0 };
+function uncle(x, y, s, p, t, o = {}) {
+  D.save(); D.tr(x, y, 0, s); D.clipRect(-400, -600, 800, 600);
+  const bob = Math.sin(t * 2.1 + 1) * 2.5, kurta = [[-78, -160 + bob], [78, -160 + bob], [100, -100], [108, 30], [-108, 30], [-100, -100], [-78, -160 + bob]];
+  D.block(kurta, o.col || P.maroon, { seed: 120 }); D.pen(kurta, { w: 4.4, seed: 121 }); D.pen([[0, -150 + bob], [0, -60]], { w: 3, seed: 122 });
+  for (const yy of [-130, -105, -80]) D.dot(6, yy + bob, 4);
+  const arm = (sx, hx, hy, i) => { const sy = -140 + bob; D.pen([[sx, sy], [(sx + hx) / 2 + (i ? 26 : -26), (sy + hy) / 2 + 10], [hx, hy]], { w: 9, seed: 123 + i });
+    D.block(ellP(hx, hy, 15, 14), P.skinDk, { dx: 3, dy: 3, seed: 125 + i }); D.pen(ellP(hx, hy, 14, 13), { w: 3.2, seed: 127 + i }); };
+  arm(-80, p.hlx, p.hly, 0); arm(80, p.hrx, p.hry, 1);
+  D.save(); D.tr(0, -170 + bob, p.shake * Math.sin(t * 17) * .14);
+  const hy = -62; D.block(ellP(0, hy, 62, 64), P.skinDk, { seed: 130 }); D.pen(ellP(0, hy, 62, 64), { w: 4.6, seed: 131 });
+  D.block([...ellP(0, hy, 66, 68, Math.PI * .88, Math.PI * 1.12, 8), [-50, hy - 10], [-58, hy - 20]], P.grey, { dx: 2, dy: 2, seed: 132 });
+  D.block([...ellP(0, hy, 66, 68, -Math.PI * .12, Math.PI * .12, 8), [50, hy + 10], [58, hy - 20]], P.grey, { dx: 2, dy: 2, seed: 133 });
+  const bl = blink(t, 2.2);
+  for (const sgn of [-1, 1]) { const ex = sgn * 24 + p.lx * 5, ey = hy - 6 + p.ly * 5;
+    if (bl) D.pen([[ex - 8, ey], [ex + 8, ey]], { w: 4, raw: true, seed: 134 }); else { D.dot(ex, ey, 5.4); D.dot(ex + 2, ey - 2, 1.6, P.cream); }
+    D.pen([[sgn * 8, hy - 2], [sgn * 24, hy + 6], [sgn * 40, hy - 2]], { w: 3, seed: 135 });
+    const by = hy - 32 - p.brow * 9 + (sgn > 0 ? -8 * p.smug : 0); D.pen([[sgn * 10, by + 4], [sgn * 26, by - 3], [sgn * 44, by + 3]], { w: 8, seed: 136 + sgn }); }
+  D.pen([[0, hy - 2], [-6, hy + 18], [4, hy + 20]], { w: 3.4, seed: 138 });
+  const mus = [[-6, hy + 26], [-34, hy + 30], [-50, hy + 22], [-40, hy + 40], [-12, hy + 38], [0, hy + 34], [12, hy + 38], [40, hy + 40], [50, hy + 22], [34, hy + 30], [6, hy + 26]];
+  D.block(mus, P.greyDk, { dx: 2, dy: 2, seed: 139 }); D.pen(mus, { w: 3.6, seed: 140 });
+  if (p.mouth === 'o') D.pen(ellP(0, hy + 50, 7, 8), { w: 3.6, seed: 141 }); else if (p.mouth === 'frown') D.pen([[-12, hy + 54], [0, hy + 48], [12, hy + 54]], { w: 3.6, seed: 142 });
+  else D.pen([[-14, hy + 47], [0, hy + 54], [14, hy + 47]], { w: 3.6, seed: 143 });
+  D.restore(); D.restore();
+}
+// ───────── the Zimbabwe shopper with a wheelbarrow (side view, facing right) ─────────
+function shopper(x, y, s, p, t) {
+  D.save(); D.tr(x, y, 0, s); const ph = t * 5.2, wipe = clamp(p.wipe);
+  const wx = 330, wy = -44, sp = -t * 3;
+  D.block(ellP(wx, wy, 42, 42), P.greyDk, { seed: 150 }); D.pen(ellP(wx, wy, 42, 42), { w: 4.4, seed: 151 });
+  for (let k = 0; k < 3; k++) { const a = sp + k * Math.PI / 3; D.pen([[wx - 36 * Math.cos(a), wy - 36 * Math.sin(a)], [wx + 36 * Math.cos(a), wy + 36 * Math.sin(a)]], { w: 3, raw: true, seed: 152 + k }); }
+  const tray = [[150, -160], [380, -160], [350, -82], [190, -82], [150, -160]];
+  const ph2 = Math.max(0, p.pile), pile = [[156, -160], [190, -160 - ph2 * .7], [262, -160 - ph2], [330, -160 - ph2 * .75], [376, -160], [156, -160]];
+  if (ph2 > 2) { D.block(pile, P.green, { seed: 160 }); D.pen(pile, { w: 3.8, seed: 161 });
+    for (let k = 0; k < Math.min(14, ph2 / 18); k++) { const nx = 190 + (h1(k, 5) * 150), ny = -170 - h1(k, 6) * ph2 * .7, a = (h1(k, 7) - .5) * .8;
+      D.pen(rot(rectP(nx - 22, ny - 10, 44, 20), nx, ny, a), { w: 2.6, seed: 162 + k, raw: true }); } }
+  if (p.bread) { const by = -160 - ph2 - 26, bq = [[220, by + 24], [222, by - 4], [262, by - 22], [304, by - 4], [306, by + 24], [220, by + 24]];
+    D.block(bq, P.bread, { seed: 170 }); D.pen(bq, { w: 4, seed: 171 }); for (const k of [244, 262, 282]) D.pen([[k, by - 2], [k + 8, by + 8]], { w: 3, raw: true, seed: 172 }); }
+  D.block(tray, P.teal, { seed: 155 }); D.pen(tray, { w: 4.6, seed: 156 });
+  D.pen([[190, -82], [210, 0]], { w: 5, raw: true, seed: 157 }); D.pen([[150, -150], [70, -132]], { w: 6, raw: true, seed: 158 });
+  [[0, 0], [Math.PI, 1]].forEach(([o, i]) => { const fx = Math.sin(ph + o) * 34, fy = -Math.max(0, Math.cos(ph + o)) * 16;
+    D.pen([[-10, -170], [-6 + fx * .5, -88 + fy * .4], [fx - 8, fy - 8]], { w: 11, seed: 180 + i, col: P.g });
+    D.block(ellP(fx + 4, fy - 6, 22, 11), P.hair, { dx: 2, dy: 2, seed: 182 + i }); });
+  const tor = [[-36, -176], [26, -176], [64, -312], [6, -332], [-36, -176]];
+  D.block(tor, P.sky, { seed: 185 }); D.pen(tor, { w: 4.4, seed: 186 });
+  D.pen([[40, -310], [60, -230], [72, -142]], { w: 9, seed: 187 }); D.block(ellP(72, -140, 13, 13), P.skin3, { dx: 3, dy: 3, seed: 188 });
+  const hx = lerp(66, 76, wipe), hyy = lerp(-136, -380, wipe);
+  D.pen([[20, -314], [lerp(40, 100, wipe), lerp(-226, -340, wipe)], [hx, hyy]], { w: 9, seed: 189 }); D.block(ellP(hx, hyy, 13, 13), P.skin3, { dx: 3, dy: 3, seed: 190 });
+  D.pen([[36, -330], [44, -350]], { w: 8, seed: 191 });
+  const hc = [60, -394]; D.block(ellP(hc[0], hc[1], 46, 48), P.skin3, { seed: 192 }); D.pen(ellP(hc[0], hc[1], 46, 48), { w: 4.4, seed: 193 });
+  const cap = [[14, -404], [24, -446], [70, -452], [104, -420], [124, -416], [124, -408], [14, -404]]; D.block(cap, P.coral, { seed: 194 }); D.pen(cap, { w: 4, seed: 195 });
+  if (!blink(t, 4.1)) D.dot(84, -394, 5.4); else D.pen([[78, -394], [90, -394]], { w: 4, raw: true, seed: 196 });
+  D.pen([[90, -416], [100, -420]], { w: 4, raw: true, seed: 197 }); D.pen([[80, -368], [96, -364]], { w: 3.6, raw: true, seed: 198 });
+  if (p.sweat > .05) { D.save(); D.alpha(clamp(p.sweat)); D.block([[24, -420], [30, -402], [22, -396], [16, -404], [24, -420]], P.sky, { dx: 2, dy: 2, seed: 199 }); D.restore(); }
+  D.restore();
+}
+// ───────── props ─────────
+function note(x, y, w, h, a, col = P.green, label = '', lw = 3) {
+  const q = rot(rectP(x - w / 2, y - h / 2, w, h), x, y, a); D.block(q, col, { dx: 3, dy: 3, amp: 1, seed: (x * 7 + y) | 0 }); D.pen(q, { w: lw, raw: true, seed: (x + y * 3) | 0 });
+  const e = rot(ellP(x + w * .18, y, h * .26, h * .26, 0, TAU, 16), x, y, a); D.pen(e, { w: 2.4, seed: 5 });
+  if (label) { D.save(); D.tr(x, y, a); D.text(label, -w / 2 + 10, h * .2, h * .58, { col: P.g }); D.restore(); }
+}
+function coin(x, y, r = 34, ry = .32) { D.block(ellP(x, y + r * ry * .5, r, r * ry), P.goldDk, { dx: 3, dy: 3, seed: (x * 3) | 0 }); D.block(ellP(x, y, r, r * ry), P.gold, { dx: 3, dy: 2, seed: (x * 5 + y) | 0 });
+  D.pen(ellP(x, y, r, r * ry), { w: 3.4, seed: (x + 1) | 0 }); D.pen([[x - r, y], [x - r, y + r * ry * .5]], { w: 3.4, raw: true, seed: 2 }); D.pen([[x + r, y], [x + r, y + r * ry * .5]], { w: 3.4, raw: true, seed: 3 });
+  D.pen(ellP(x, y + r * ry * .5, r, r * ry, 0, Math.PI, 14), { w: 3.4, seed: (y + 2) | 0 }); }
+function bar(x, y, w = 150, h = 50) { const top = [[x - w / 2 + 20, y - h], [x + w / 2 - 20, y - h], [x + w / 2, y], [x - w / 2, y], [x - w / 2 + 20, y - h]];
+  D.block(top, P.gold, { seed: (x * 7) | 0 }); D.block([[x - w / 2 + 34, y - h + 10], [x - 10, y - h + 10], [x - 22, y - 10], [x - w / 2 + 24, y - 10]], P.goldLt, { dx: 0, dy: 0, a: .8, seed: 9 }); D.pen(top, { w: 4.2, seed: (x + y) | 0 }); }
+function printer(x, y, s, run, t, label) {
+  D.save(); D.tr(x, y, 0, s); const shake = run ? Math.sin(t * 40) * 2.5 : 0; D.tr(shake, 0);
+  const body = rrP(-130, -90, 260, 170, 18); D.block(body, P.blue, { seed: 210 }); D.pen(body, { w: 4.6, seed: 211 });
+  D.block(rectP(-110, -150, 220, 64), P.grey, { seed: 212 }); D.pen(rectP(-110, -150, 220, 64), { w: 4, raw: true, seed: 213 });
+  for (const [rx, i] of [[-60, 0], [60, 1]]) { D.pen(ellP(rx, -10, 30, 30), { w: 4, seed: 214 + i }); const a = (run ? t * 9 : 0) + i; D.pen([[rx - 26 * Math.cos(a), -10 - 26 * Math.sin(a)], [rx + 26 * Math.cos(a), -10 + 26 * Math.sin(a)]], { w: 3, raw: true, seed: 216 }); }
+  D.pen([[-90, 70], [90, 70]], { w: 5, raw: true, seed: 217 }); D.block(ellP(100, -60, 9, 9), run ? P.coral : P.grey, { dx: 1, dy: 1 }); D.pen(ellP(100, -60, 9, 9), { w: 3 });
+  if (label) D.text(label, 0, -104, 44, { al: 'center' });
+  D.restore();
+}
+function tagShape(x, y, w, h, a, txt, col, size) { D.save(); D.tr(x, y, a); const q = [[-w / 2 + 22, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2 + 22, h / 2], [-w / 2, 0], [-w / 2 + 22, -h / 2]];
+  D.block(q, col || P.cream, { dx: 4, dy: 4, seed: 230 }); D.pen(q, { w: 4, seed: 231 }); D.pen(ellP(-w / 2 + 22, 0, 6, 6), { w: 3, seed: 232 }); D.text(txt, 14, h * .2, size || h * .55, { al: 'center' }); D.restore(); }
+function cube(cx, by, a, col, colDk, colLt) { const h = a * .5, w = a * .866;
+  const top = [[cx, by - a - h * 2], [cx + w, by - a - h], [cx, by - a], [cx - w, by - a - h], [cx, by - a - h * 2]];
+  const lf = [[cx - w, by - a - h], [cx, by - a], [cx, by], [cx - w, by - h], [cx - w, by - a - h]], rt = [[cx, by - a], [cx + w, by - a - h], [cx + w, by - h], [cx, by], [cx, by - a]];
+  return { draw(prog, cprog) { D.pen(top, { w: 4.4, seed: 240, raw: true }, prog * 3); D.pen(lf, { w: 4.4, seed: 241, raw: true }, prog * 3 - 1); D.pen(rt, { w: 4.4, seed: 242, raw: true }, prog * 3 - 2);
+    D.block(top, colLt, { seed: 243 }, cprog * 3); D.block(lf, col, { seed: 244 }, cprog * 3 - 1); D.block(rt, colDk, { seed: 245 }, cprog * 3 - 2); } };
+}
+
+// ═════════ the page ═════════
+// ── 1 · HOOK ──
+cell('hook');
+const K1 = [{ t: 0, lx: 1, ly: .2 }, { t: 1.2, mouth: 'o', eyes: 'wide', brow: 1, sq: -.08, d: .3 }, { t: 1.7, sq: 0 },
+  { t: c(1), mouth: 'grin', eyes: 'n', hlx: -20, hly: -250, hrx: 20, hry: -250, brow: .4, tilt: -.06 },
+  { t: c(1) + 1.6, mouth: 'smile', tilt: .1, hrx: 40, hry: -330, hlx: -60, hly: -200, lx: -.3, ly: -1, brow: .8 },
+  { t: c(1) + 2.6, hrx: 90, hry: -470, mouth: 'grin', eyes: 'wide', sq: -.05 }, { t: c(1) + 2.9, sq: 0 }];
+A(.15, t => kid(290, 1380, 1.02, pose(K1, t, KID), t, { seed: 1 }), { at: [290, 1150] });
+A(.5, t => { bar(700, 1270, 170, 56); bar(880, 1270, 170, 56); bar(790, 1206, 170, 56); }, { at: [790, 1220] });
+A(c(0) + .8, t => { const tt = t - c(0) - .8, a = Math.sin(tt * 3.2) * .22 * Math.exp(-tt * .5); D.pen([[870, 1150], [870 + Math.sin(a) * 90, 1150 + Math.cos(a) * 90]], { w: 2.4, raw: true });
+  tagShape(870 + Math.sin(a) * 130, 1150 + Math.cos(a) * 130, 230, 74, -a, 'SALE −16%', P.cream, 40); }, { din: .5, at: [870, 1280] });
+T('Paise print karo,', 540, 520, 96, c(1) + .1, 1.0, { al: 'center' });
+T('saara gold khareedo?', 540, 630, 96, c(1) + 1.15, 1.1, { al: 'center', hl: 'gold' });
+L([[690, 650], [850, 646], [990, 652]], c(1) + 2.4, .35, { col: P.coral, w: 6 });
+T('?', 400, 900, 110, c(1) + 2.7, .25, { col: P.coral, rot: .2 });
+
+// ── 2 · CHART: gold in 2026 ──
+cell('chart');
+const gx = m => 130 + m / 11.3 * 830, gy = p => 1080 - (p - 3500) / 2100 * 440;
+T('Gold 2026', 90, 460, 110, SEC.chart + .05, .8, { hl: '2026' });
+L([[130, 1080], [970, 1080]], SEC.chart + .3, .35, { col: P.light, w: 3.4 }); L([[130, 1080], [130, 620]], SEC.chart + .55, .25, { col: P.light, w: 3.4 });
+'JFMAMJJASOND'.split('').forEach((m, i) => T(m, gx(i), 1130, 40, SEC.chart + .7 + i * .04, .04, { al: 'center', col: i === 2 ? P.coral : P.light }));
+const GP = [[gx(0), gy(4530)], [gx(1.95), gy(5300)], [gx(2.98), gy(4668)], [gx(11.3), gy(3833)]];
+B(rectP(gx(1.95) - 14, 640, gx(2.98) - gx(1.95) + 28, 440), P.mustard, c(3) + .1, .6, { a: .55, stop: .86 });
+L(GP, c(2) + .15, 2.1, { w: 7, raw: true });
+GP.forEach((q, i) => A(c(2) + .15 + i * .66, t => { D.block(ellP(q[0], q[1], 11, 11), i === 3 ? P.coral : P.cream, { dx: 2, dy: 2 }); D.pen(ellP(q[0], q[1], 10, 10), { w: 3.6 }); }, { din: .2, at: q }));
+T('−16%', 960, 760, 150, c(2) + 1.7, .5, { al: 'right', col: P.coral });
+AR(900, 790, 930, 960, c(2) + 2.2, .4);
+L(ellP((gx(1.95) + gx(2.98)) / 2, (gy(5300) + gy(4668)) / 2, 82, 140, -1.7, -1.7 + TAU * 1.05, 40), c(3) + .8, .5, { col: P.coral, w: 5 });
+T('−12% March!', 340, 600, 66, c(3) + 1.3, .6, { col: P.coral });
+T('2008 ke baad sabse badi', 340, 1250, 54, c(4) + .1, .8);
+const K2 = [{ t: 0, lx: -1, ly: -.6, hrx: 80, hry: -230 }, { t: c(2) + 1.8, mouth: 'o', eyes: 'wide', brow: 1 }, { t: c(3) + .7, jy: -60, sq: -.1, hlx: -150, hly: -380, d: .22, mouth: 'grin' },
+  { t: c(3) + 1.0, jy: 0, sq: .08, d: .25 }, { t: c(3) + 1.3, sq: 0 }, { t: c(4), mouth: 'smile', brow: .5, tilt: .08 }];
+A(SEC.chart + 1.1, t => kid(900, 1390, .52, pose(K2, t, KID), t, { seed: 2 }), { at: [900, 1250] });
+
+// ── 3 · CHAIN: Chintu's plan ──
+cell('chain');
+T('Chintu ka plan', 90, 460, 104, SEC.chain + .05, .8, { hl: 'plan' });
+A(SEC.chain + .6, t => printer(270, 680, .95, t > c(6), t), { at: [270, 680] });
+A(c(6) + .05, t => { const tt = t - c(6) - .05, n = Math.min(12, Math.floor(tt * 9));
+  for (let k = 0; k < n; k++) note(790 + (h1(k, 3) - .5) * 30, 740 - k * 13, 230, 64, (h1(k, 4) - .5) * .25, P.green, '₹');
+  const k = Math.floor(tt * 9), f = tt * 9 - k; if (k < 12) { const fx = lerp(410, 790, f), fy = lerp(600, 740 - k * 13, f) - Math.sin(f * Math.PI) * 120; note(fx, fy, 200, 56, f * 3, P.green, '₹'); } }, { noIntro: true });
+for (let k = 0; k < 12; k++) E(c(6) + .05 + k / 9, 'paper', { v: .25 });
+AR(430, 600, 650, 610, c(6) + .1, .4, { bend: -1 });
+A(c(6) + .7, t => { bar(720, 1000, 160, 54); bar(890, 1000, 160, 54); bar(805, 940, 160, 54); }, { din: .5, at: [805, 980] });
+AR(790, 790, 800, 880, c(6) + .7, .3);
+AR(680, 1030, 500, 1110, c(6) + 1.3, .35, { bend: 1 });
+T('print!', 120, 830, 60, c(6) + .1, .3, { col: P.coral }); T('khareedo!', 620, 1110, 56, c(6) + .8, .3, { col: P.coral });
+T('ameer!', 90, 1150, 64, c(6) + 1.5, .3, { col: P.coral });
+const K3 = [{ t: 0, mouth: 'smile', lx: 1, ly: -.5 }, { t: c(6) + 1.4, crown: 1, mouth: 'grin', eyes: 'happy', jy: -30, sq: -.06, hlx: -90, hly: -420, hrx: 90, hry: -420 }, { t: c(6) + 1.75, jy: 0, sq: 0 },
+  { t: c(7) + .2, eyes: 'wide', mouth: 'o', lx: 1, ly: -1, hlx: -60, hly: -200, hrx: 60, hry: -200 }, { t: c(7) + .4, cfall: 1, d: .7, ease: 'io' }, { t: c(7) + .8, mouth: 'frown', sweat: 1, brow: -.4, browA: 1 }];
+A(SEC.chain + 1.0, t => kid(310, 1385, .88, pose(K3, t, KID), t, { seed: 3 }), { at: [310, 1150] });
+T('?', 700, 830, 170, c(7) + .2, .25, { col: P.coral, rot: .15 });
+
+// ── 4 · COINS: a 10-coin country ──
+cell('coins');
+T('10-coin desh', 90, 460, 110, SEC.coins + .05, .8, { hl: '10' });
+const KU = [{ t: 0, lx: -1, ly: .4 }, { t: c(9), lx: -1, ly: 0 }, { t: c(12) + .1, hlx: -150, hly: -60, lx: -1, smug: 1, mouth: 'smile' },
+  { t: c(14), hrx: 150, hry: -250, lx: 1, ly: -.5, brow: 1, smug: 0 }, { t: c(14) + 1.6, hrx: 70, hry: -8, smug: 1, lx: -1, ly: .3 }];
+A(SEC.coins + .4, t => uncle(760, 1010, .95, pose(KU, t, UNC), t), { at: [760, 820] });
+B(rectP(470, 1010, 540, 150), P.wood, SEC.coins + .9, .45); L(rectP(470, 1010, 540, 150), SEC.coins + .7, .4, { raw: true });
+L([[470, 1050], [1010, 1050]], SEC.coins + 1.1, .2, { col: P.woodDk, w: 3, raw: true });
+A(c(8) + .8, t => { for (let i = 0; i < 10; i++) { const ti = c(8) + .8 + i * .13, k = seg(t, ti, ti + .3); if (k <= 0) continue;
+    coin(590, 996 - i * 17 - (1 - eo(k)) * 260, 56); } }, { noIntro: true });
+for (let i = 0; i < 10; i++) E(c(8) + 1.1 + i * .13, 'coin');
+A(SEC.coins + 1.3, t => { const flip = seg(t, c(14) + .15, c(14) + .5), up = seg(t, c(14) - .05, c(14) + .25), down = seg(t, c(14) + 1.6, c(14) + 1.9);
+  const hx = lerp(880, 860, up - down), hy = lerp(970, 760, eo(up) - eo(down)), sw = t > c(14) ? Math.sin((t - c(14)) * 6) * .25 * Math.exp(-Math.max(0, t - c(14) - .5) * 1.5) : 0;
+  D.save(); D.tr(hx, hy, sw, Math.max(.05, Math.abs(Math.cos(flip * Math.PI))), 1);
+  tagShape(0, 0, 190, 80, 0, flip < .5 ? '₹100' : '₹200', flip < .5 ? P.cream : P.pink, 50); D.restore();
+  D.text('1 coin =', hx - 10, hy - 58, 40, { al: 'center', col: P.g }); }, { din: .4, at: [930, 970] });
+A(c(9) + .05, t => { const n1 = Math.min(10, Math.floor((t - c(9) - .05) * 12) + 1), printed = Math.max(0, Math.floor((t - c(10) - .7) * 7)), tot = n1 + Math.min(10, printed);
+  for (let k = 0; k < tot; k++) note(250 + (h1(k, 8) - .5) * 24, 990 - k * 17, 280, 60, (h1(k, 9) - .5) * .12, k >= 10 && t < c(11) + 1 ? P.pink : P.green, '₹100', 3);
+  const k = Math.floor((t - c(10) - .7) * 7), f = (t - c(10) - .7) * 7 - k;
+  if (k >= 0 && k < 10) { const fy = lerp(660, 990 - (10 + k) * 17, eo(f)); note(250 + Math.sin(f * 6) * 40, fy, 240, 56, Math.sin(f * 5) * .5, P.pink, '₹100'); } }, { noIntro: true });
+for (let i = 0; i < 10; i++) E(c(9) + .05 + i / 12, 'paper', { v: .3 });
+for (let i = 0; i < 10; i++) E(c(10) + .7 + i / 7, 'paper', { v: .3 });
+A(c(10) - .4, t => printer(250, 600, .6, t > c(10) + .3 && t < c(10) + 2.3, t, 'RBI'), { din: .5, at: [250, 600] });
+T('₹1,000', 250, 1090, 64, c(9) + .9, .4, { al: 'center' });
+L([[180, 1070], [320, 1066]], c(11) + .05, .25, { col: P.coral, w: 6, raw: true });
+T('₹2,000', 250, 1160, 72, c(11) + .3, .45, { al: 'center', col: P.coral });
+L(ellP(590, 920, 110, 140, -1.6, -1.6 + TAU * 1.05), c(13) + .05, .45, { col: P.coral, w: 5 });
+T('still 10!', 470, 740, 60, c(13) + .5, .35, { col: P.coral, rot: -.08 });
+const K4 = [{ t: 0, lx: 1, ly: -.5, mouth: 'smile' }, { t: c(11), mouth: 'grin', eyes: 'happy', jy: -26, d: .2 }, { t: c(11) + .3, jy: 0 },
+  { t: c(12), eyes: 'n', mouth: 'flat', lx: 1, ly: -1, brow: .6 }, { t: c(14) + .4, mouth: 'o', eyes: 'wide', brow: 1 },
+  { t: c(15), mouth: 'frown', eyes: 'n', brow: -.3, browA: 1, sweat: 1, hrx: 40, hry: -360, tilt: -.08 }];
+A(SEC.coins + 1.6, t => kid(140, 1395, .6, pose(K4, t, KID), t, { seed: 4 }), { at: [140, 1250] });
+A(c(16) - .15, t => { const sp = seg(t, c(16) + .55, c(16) + 1.3);
+  D.save(); D.clipRect(300, 1100, 260, 300); note(560, 1270, 440, 160, 0, P.green, '', 4); D.restore();
+  D.save(); D.tr(lerp(0, 120, eo(sp)), lerp(0, 160, sp * sp), sp * .5); D.alpha(1 - sp * .7); D.clipRect(560, 1100, 280, 300); note(560, 1270, 440, 160, 0, P.green, '', 4); D.restore();
+  D.text('₹100', 380, 1300, 70); if (sp > 0) D.pen([[560, 1180], [548, 1220], [566, 1260], [550, 1300], [564, 1350]], { w: 4, raw: true, col: P.g }); }, { din: .3, at: [560, 1270] });
+T('½', 860, 1310, 150, c(16) + 1.0, .3, { col: P.coral });
+E(c(16) + .6, 'thump');
+
+// ── 5 · ZIMBABWE 2008 ──
+cell('zim');
+T('Zimbabwe, 2008', 90, 460, 104, SEC.zim + .05, .9, { hl: '2008' });
+A(c(18) - .1, t => printer(250, 680, 1.05, t > c(19), t, 'Z$'), { at: [250, 680] });
+A(c(19), t => { for (let k = 0; k < 40; k++) { const ts = c(19) + k * .14, f = (t - ts) / 1.1; if (f < 0 || f > 1) continue;
+  note(lerp(400, 1150, f), 640 - Math.sin(f * Math.PI) * 220 + f * 120, 150, 44, f * 5 + k, P.green, 'Z$', 2.4); } }, { noIntro: true });
+for (let k = 0; k < 14; k++) E(c(19) + k * .3, 'paper', { v: .16 });
+T('non-stop!', 470, 560, 64, c(19) + .3, .4, { col: P.coral, rot: -.06 });
+const KS = [{ t: 0, pile: 10, sweat: 0, wipe: 0 }, { t: c(20) + .5, pile: 60, d: .3 }, { t: c(20) + 1.0, pile: 110 }, { t: c(20) + 1.5, pile: 160 }, { t: c(20) + 2.0, pile: 210, sweat: 1 },
+  { t: c(20) + 2.5, pile: 270 }, { t: c(20) + 3.0, pile: 330, wipe: 1, d: .4, ease: 'io' }, { t: c(20) + 3.6, wipe: 0, d: .4, ease: 'io' }];
+A(c(20) - .1, t => shopper(140, 1200, .9, { ...pose(KS, t, { pile: 0, sweat: 0, wipe: 0 }), bread: 1 }, t), { at: [400, 1000] });
+A(c(20) + .3, t => { const n = Math.min(8, Math.max(0, Math.floor((t - c(20) - .3) / .5))); tagShape(830, 820, 260, 84, -.05, `Day ${n + 1}: Z$${Math.pow(2, n)}`, n > 3 ? P.pink : P.cream, 44); }, { din: .3, at: [830, 820] });
+for (let n = 1; n < 8; n++) E(c(20) + .3 + n * .5, 'tick');
+T('×2 har din', 720, 960, 64, c(20) + .8, .4, { col: P.coral });
+A(c(21) - .1, t => { const q = rectP(80, 1240, 920, 150); D.block(q, P.green, { seed: 260 }); D.pen(q, { w: 4.6, raw: true, seed: 261 }); D.pen(ellP(900, 1315, 46, 46), { w: 3.4, seed: 262 }); }, { din: .4, at: [540, 1315] });
+T('Z$', 110, 1340, 70, c(21) + .2, .2);
+T('100,000,000,000,000', 190, 1345, 82, c(21) + .4, 1.6);
+T('100 trillion!', 610, 1225, 52, c(21) + 2.1, .4, { col: P.coral });
+
+// ── 6 · ZIMBABWE 2015 ──
+cell('zim2');
+T('2015', 90, 460, 120, c(22) - .05, .5, { hl: '2015' });
+A(c(22) + .2, t => { note(260, 640, 300, 110, -.08, P.green, 'Z$', 4); }, { din: .3, at: [260, 640] });
+T('BAND', 160, 670, 96, c(22) + .7, .4, { col: P.coral, rot: -.18 });
+A(c(23) - .05, t => { note(800, 650, 280, 110, .06, P.green, 'US$1', 4); }, { din: .3, at: [800, 650] });
+T('=', 540, 880, 150, c(23) + .5, .2, { al: 'center' });
+T('Z$35,000,000,', 80, 1030, 110, c(24) + .05, .9);
+T('000,000,000,000', 80, 1150, 110, c(24) + .95, .9);
+L([[80, 1180], [980, 1176]], c(24) + 1.9, .35, { col: P.coral, w: 6, raw: true });
+T('35 quadrillion!', 90, 1270, 72, c(24) + 2.0, .5, { col: P.coral });
+E(c(24) + .2, 'thump');
+const K6 = [{ t: 0, lx: -1, ly: -.6 }, { t: c(23), mouth: 'flat', brow: .6 }, { t: c(24) + .3, mouth: 'o', eyes: 'wide', brow: 1.2, sq: -.1, jy: -20, d: .2 }, { t: c(24) + .6, sq: 0, jy: 0 },
+  { t: c(24) + 1.5, sweat: 1, hlx: -50, hly: -400, hrx: 50, hry: -400, tilt: .08 }];
+A(c(23) + .2, t => kid(880, 1395, .5, pose(K6, t, KID), t, { seed: 6 }), { at: [880, 1260] });
+
+// ── 7 · USD: the dollar counter ──
+cell('usd');
+T('Bahar se khareedo?', 90, 460, 96, SEC.usd + .05, .9, { hl: 'Bahar' });
+const KU2 = [{ t: 0, lx: -1 }, { t: c(26) + .1, hrx: 120, hry: -330, lx: 1, ly: -1, brow: .8 }, { t: c(27) + .4, shake: 1, hrx: 70, hry: -8, lx: -1, ly: 0, mouth: 'frown' }, { t: c(28) + .9, shake: 0, mouth: 'smile' }];
+A(SEC.usd + .2, t => uncle(780, 960, .85, pose(KU2, t, UNC), t, { col: P.teal }), { at: [780, 800] });
+B(rectP(540, 960, 470, 120), P.wood, SEC.usd + .7, .35); L(rectP(540, 960, 470, 120), SEC.usd + .5, .35, { raw: true });
+A(SEC.usd + .9, t => { bar(620, 955, 120, 44); bar(700, 955, 120, 44); }, { din: .3, at: [660, 940] });
+A(c(26) - .1, t => { D.pen([[930, 960], [930, 640]], { w: 6, raw: true }); const q = rrP(800, 560, 260, 110, 12); D.block(q, P.green, { seed: 270 }); D.pen(q, { w: 4.4, seed: 271 });
+  D.text('US$ only', 930, 632, 56, { al: 'center' }); }, { din: .45, at: [930, 610] });
+const K7 = [{ t: 0, run: 1, mouth: 'grin', sack: 1, hrx: 70, hry: -260, lx: 1 }, { t: SEC.usd + 1.3, run: 0, sq: .08, d: .15 }, { t: SEC.usd + 1.5, sq: 0 },
+  { t: c(25) + 1.6, hrx: 110, hry: -430, eyes: 'happy', mouth: 'grin' }, { t: c(26) + .4, eyes: 'n', lx: 1, ly: -1, mouth: 'flat', brow: .7 },
+  { t: c(28), mouth: 'frown', brow: -.4, browA: 1, hrx: 70, hry: -200, sweat: 1, sq: .05, tilt: -.1 }];
+A(SEC.usd - .1, t => { const k = eo(seg(t, SEC.usd, SEC.usd + 1.3)); kid(lerp(-180, 300, k), 1010, .78, pose(K7, t, KID), t, { seed: 7 }); }, { noIntro: true });
+for (let i = 0; i < 6; i++) E(SEC.usd + i * .21, 'step');
+L([[160, 640], [380, 860]], c(28) + .05, .2, { col: P.coral, w: 9, raw: true }); L([[380, 640], [160, 860]], c(28) + .25, .2, { col: P.coral, w: 9, raw: true });
+A(c(29) - .2, t => { const n = Math.min(14, 3 + Math.floor(Math.max(0, t - c(29)) * 5)), weak = seg(t, c(30), c(30) + .5);
+  const ang = lerp(0, -.16, seg(t, c(30) + .3, c(30) + 1.0)) + Math.sin(t * 3) * .01; const px = 540, py = 1150;
+  D.pen([[px, py], [px, 1395]], { w: 7, raw: true }); D.block([[px - 70, 1395], [px + 70, 1395], [px, 1350], [px - 70, 1395]], P.greyDk, { seed: 280 });
+  const bx = Math.cos(ang) * 300, by = Math.sin(ang) * 300; D.pen([[px - bx, py - by], [px + bx, py + by]], { w: 7, raw: true });
+  for (const [sx, sy, i] of [[px - bx, py - by, 0], [px + bx, py + by, 1]]) { D.pen([[sx, sy], [sx - 70, sy + 120]], { w: 2.4, raw: true }); D.pen([[sx, sy], [sx + 70, sy + 120]], { w: 2.4, raw: true });
+    const pan = [[sx - 100, sy + 120], [sx + 100, sy + 120], [sx + 70, sy + 150], [sx - 70, sy + 150], [sx - 100, sy + 120]]; D.block(pan, P.grey, { seed: 281 + i }); D.pen(pan, { w: 4, seed: 283 + i });
+    if (i === 0) note(sx, sy + 100, 150, 44, 0, P.green, '$1');
+    else for (let k = 0; k < n; k++) note(sx + (h1(k, 3) - .5) * 30, sy + 104 - k * 12, 140, 40, (h1(k, 2) - .5) * .3, weak > .5 ? '#F6D6DE' : P.rupee, '₹', 2.2); } }, { din: .5, at: [540, 1200] });
+T('₹ weak!', 760, 1220, 62, c(30) + .4, .4, { col: P.coral });
+A(c(31), t => { const k = eo(seg(t, c(31) + .1, c(31) + 1.0)); D.arrow(560, 900, 560, lerp(900, 700, k), {}, 1); }, { din: .2, at: [560, 800] });
+T('gold mehenga', 380, 680, 56, c(31) + .4, .5, { col: P.coral });
+
+// ── 8 · SCALE ──
+cell('scale');
+T('Kitna gold hai?', 90, 460, 100, SEC.scale + .05, .8, { hl: 'gold' });
+const GC = cube(340, 1010, 260, P.gold, P.goldDk, P.goldLt), IC = cube(820, 1010, 143, P.green, P.greenDk, '#C4E2B4');
+A(c(32) + .1, t => GC.draw(seg(t, c(32) + .1, c(32) + 1.0), seg(t, c(32) + 1.0, c(32) + 1.5)), { noIntro: true });
+for (let i = 0; i < 3; i++) E(c(32) + .1 + i * .3, 'pencil', { d: .3 });
+E(c(32) + 1.0, 'color', { d: .5 });
+A(c(32) + 1.6, t => { const K = [{ t: 0, mouth: 'o', eyes: 'wide', lx: -1, ly: -1, hrx: 90, hry: -420 }]; kid(560, 1012, .2, pose(K, t, KID), t, { seed: 8 }); }, { din: .4, at: [560, 950] });
+T('22 m!', 600, 880, 44, c(32) + 2.0, .3, { col: P.coral });
+T('saara gold ≈ 216,000 t', 90, 1090, 50, c(32) + 1.4, .7);
+T('≈ $26 trillion', 90, 560, 76, c(32) + 2.4, .6, { col: P.coral });
+A(c(33), t => IC.draw(seg(t, c(33), c(33) + .6), seg(t, c(33) + .6, c(33) + .9)), { noIntro: true });
+E(c(33), 'pencil', { d: .6 });
+T('India GDP ≈ $4T', 650, 1090, 46, c(33) + .7, .5);
+T('× 6', 830, 690, 120, c(33) + 1.1, .3, { col: P.coral });
+A(c(34) - .05, t => { const q = ellP(540, 1270, 105, 105); D.block(q, P.grey, { seed: 290 }); D.pen(q, { w: 5 }); D.pen(ellP(540, 1270, 70, 70), { w: 3.4 });
+  for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2 + t * .2; D.pen([[540, 1270], [540 + 70 * Math.cos(a), 1270 + 70 * Math.sin(a)]], { w: 3, raw: true }); }
+  D.text('RBI', 540, 1150, 50, { al: 'center' }); }, { din: .45, at: [540, 1270] });
+T('880 t gold', 660, 1250, 56, c(34) + .5, .45);
+A(c(35), t => { const sx = 200 + Math.sin(t * 2) * 4, sy = 1320 + Math.sin(t * 2.4) * 4;
+  const hull = [[sx - 120, sy - 30], [sx + 120, sy - 30], [sx + 90, sy + 20], [sx - 90, sy + 20], [sx - 120, sy - 30]]; D.block(hull, P.blueDk, { seed: 300 }); D.pen(hull, { w: 4.4 });
+  [[P.coral, -80], [P.mustard, -20], [P.teal, 40]].forEach(([cl, dx], i) => { const q = rectP(sx + dx, sy - 80, 52, 48); D.block(q, cl, { seed: 301 + i }); D.pen(q, { w: 3.4, raw: true }); });
+  D.text('exports', sx, sy + 70, 44, { al: 'center' }); }, { din: .5, at: [200, 1300] });
+AR(340, 1260, 430, 1260, c(35) + .7, .35);
+T('$ ✓', 330, 1215, 52, c(35) + 1.0, .3, { col: P.coral });
+A(c(36) - .05, t => printer(880, 1300, .42, false, t), { din: .35, at: [880, 1300] });
+L([[810, 1230], [950, 1370]], c(36) + .4, .2, { col: P.coral, w: 9, raw: true }); L([[950, 1230], [810, 1370]], c(36) + .6, .2, { col: P.coral, w: 9, raw: true });
+
+// ── 9 · END ──
+cell('end');
+T('Asli daulat', 90, 460, 110, SEC.end + .05, .8, { hl: 'daulat' });
+A(c(37) + .1, t => { const sun = ellP(150, 560, 34, 34); D.block(sun, P.mustard, { seed: 310 }); D.pen(sun, { w: 3.6 });
+  for (let k = 0; k < 5; k++) { const x0 = 120 + k * 34, sway = Math.sin(t * 2 + k) * 6; D.pen([[x0, 760], [x0 + sway, 650]], { w: 4, raw: true }); D.block(ellP(x0 + sway, 640, 10, 22), P.mustard, { dx: 2, dy: 2, seed: 311 + k }); D.pen(ellP(x0 + sway, 640, 10, 22), { w: 3 }); }
+  D.pen([[90, 762], [300, 762]], { w: 5, raw: true }); }, { din: .6, at: [190, 700] });
+A(c(37) + .9, t => { const f = [[390, 760], [390, 640], [450, 670], [450, 640], [510, 670], [510, 640], [570, 670], [570, 600], [610, 600], [610, 760], [390, 760]];
+  D.block(f, P.maroon, { seed: 320 }); D.pen(f, { w: 4.4, raw: true }); for (let k = 0; k < 3; k++) { const ph = ((t * .6 + k / 3) % 1); D.save(); D.alpha(1 - ph);
+    D.pen(ellP(590 + ph * 30, 580 - ph * 90, 14 + ph * 16, 10 + ph * 12), { w: 3, col: P.light }); D.restore(); } }, { din: .6, at: [500, 700] });
+A(c(37) + 1.7, t => { const s = rrP(700, 620, 240, 130, 10); D.block(s, P.sky, { seed: 330 }); D.pen(s, { w: 4.4 }); D.pen([[670, 770], [970, 770], [950, 750], [690, 750], [670, 770]], { w: 4.4, raw: true });
+  const k = Math.floor(t * 4) % 3; D.text('</>'.slice(0, 1 + k), 740, 700, 52, { col: P.blueDk }); }, { din: .6, at: [820, 690] });
+AR(200, 800, 430, 960, c(37) + 2.4, .3, { bend: 1 }); AR(500, 800, 520, 930, c(37) + 2.6, .25); AR(820, 800, 640, 960, c(37) + 2.8, .3, { bend: -1 });
+A(c(37) + 2.4, t => { const jar = [[440, 940], [440, 1120], [470, 1150], [640, 1150], [670, 1120], [670, 940]]; D.block(jar, '#E8EEF0', { seed: 340, a: .8 }); D.pen(jar, { w: 4.4 });
+  const tt = Math.max(0, t - c(37) - 3.0), n = Math.min(9, Math.floor(tt * 4)); for (let k = 0; k < n; k++) coin(480 + (k % 4) * 42, 1130 - Math.floor(k / 4) * 22, 26);
+  const k = Math.floor(tt * 4), f = (tt * 4) % 1; if (tt > 0 && k < 9) coin(480 + (k % 4) * 42, lerp(820, 1130 - Math.floor(k / 4) * 22, f * f), 26);
+  D.text('India', 555, 1060, 56, { al: 'center' }); }, { din: .4, at: [555, 1040] });
+for (let k = 0; k < 9; k++) E(c(37) + 3.0 + (k + 1) / 4, 'coin');
+A(c(38) - .1, t => printer(880, 1040, .45, false, t), { din: .35, at: [880, 1040] });
+L([[800, 970], [960, 1110]], c(38) + .35, .2, { col: P.coral, w: 9, raw: true }); L([[960, 970], [800, 1110]], c(38) + .55, .2, { col: P.coral, w: 9, raw: true });
+const K9 = [{ t: 0, mouth: 'smile', lx: 1, ly: -1 }, { t: c(37) + 3.2, mouth: 'grin', eyes: 'happy', hrx: 100, hry: -400, jy: -20, d: .2 }, { t: c(37) + 3.5, jy: 0 },
+  { t: c(39), eyes: 'n', mouth: 'flat', lx: 1, ly: -1, hrx: 30, hry: -330, tilt: .12, brow: .7 },
+  { t: c(40) + .5, mouth: 'laugh', eyes: 'happy', tilt: -.22, hrx: 60, hry: -220, hlx: -60, hly: -220, sq: .06, brow: .3 }];
+A(c(37) + .3, t => { const p = pose(K9, t, KID); if (t > c(40) + .5) p.jy = -Math.abs(Math.sin((t - c(40)) * 9)) * 12; kid(180, 1390, .58, p, t, { seed: 9 }); }, { at: [180, 1250] });
+T('Zimbabwe', 640, 1250, 72, c(39) + .3, .6);
+A(c(39) + .9, t => { const f = seg(t, c(40) + .6, c(40) + 1.2); D.save(); D.tr(780 + f * 80, 1150 + f * f * 90, f * 1.2, .55); const cr = [[-46, 0], [-46, -46], [-24, -20], [0, -56], [24, -20], [46, -46], [46, 0], [-46, 0]]; D.block(cr, P.gold); D.pen(cr, { w: 5 }); D.restore(); }, { din: .3, at: [780, 1130] });
+L([[620, 1232], [920, 1226]], c(40) + .5, .3, { col: P.coral, w: 8, raw: true });
+T('Paise chhapo ≠ ameer bano', 540, 1350, 70, c(40) + 1.0, 1.4, { al: 'center', hl: 'ameer' });
+L([[150, 1374], [940, 1370]], c(40) + 2.5, .4, { col: P.coral, w: 6, raw: true });
+
+// ───────── camera ─────────
+const ORD = ['hook', 'chart', 'chain', 'coins', 'zim', 'zim2', 'usd', 'scale', 'end'];
+const ARR = { hook: 0, chart: SEC.chart - .3, chain: SEC.chain - .3, coins: SEC.coins - .3, zim: SEC.zim - .3, zim2: c(22) - .35, usd: SEC.usd - .3, scale: SEC.scale - .3, end: SEC.end - .3 };
+const TILT = { hook: .016, chart: -.014, chain: .012, coins: -.016, zim: .014, zim2: -.012, usd: .016, scale: -.014, end: .01 };
+const PUNCH = [c(1) + 2.6, c(3) + .8, c(7) + .2, c(14) + .3, c(16) + .6, c(24) + .2, c(28), c(33) + 1.1, c(40) + .5];
+const WHOLE0 = c(40) + 2.9, WHOLE1 = WHOLE0 + 1.1;
+const cen = k => [CELL[k][0] * W + W / 2, CELL[k][1] * H + H / 2];
+function cam(t) {
+  let i = 0; for (let j = 0; j < ORD.length; j++) if (t >= ARR[ORD[j]]) i = j;
+  const k = ORD[i], prev = ORD[Math.max(0, i - 1)], g = i === 0 ? 1 : seg(t, ARR[k], ARR[k] + .9);
+  const ge = 1 - Math.pow(1 - g, 4) + Math.sin(g * Math.PI) * .03;
+  const [ax, ay] = cen(prev), [bx, by] = cen(k);
+  let x = lerp(ax, bx, ge), y = lerp(ay, by, ge), z = 1 - Math.sin(g * Math.PI) * .16, r = lerp(TILT[prev], TILT[k], ge) + Math.sin(g * Math.PI) * .035 * (i % 2 ? 1 : -1);
+  z *= 1 + .025 * clamp((t - ARR[k] - .9) / 8);
+  for (const p of PUNCH) { const d = t - p; if (d > 0 && d < .6) z *= 1 + .05 * Math.sin(Math.min(1, d / .12) * Math.PI / 2) * Math.exp(-Math.max(0, d - .12) * 7); }
+  const w = eio(seg(t, WHOLE0, WHOLE1));
+  if (w > 0) { x = lerp(x, W * 1.5, w); y = lerp(y, H * 1.5, w); z = lerp(z, 1 / 3 * .97, w); r = lerp(r, 0, w); }
+  return { x, y, z, r };
+}
+ORD.slice(1).forEach(k => E(ARR[k], 'slide')); E(WHOLE0, 'slide');
+
+// ───────── stylus ─────────
+MARKS.sort((a, b) => a.t0 - b.t0);
+const wp = m => tt => { const [ox, oy] = org(m.cell), q = m.nib(tt); return [q[0] + ox, q[1] + oy]; };
+function stylusAt(t) {
+  let act = null, prev = null, next = null;
+  for (const m of MARKS) { if (m.t0 <= t && t < m.t1) act = m; if (m.t1 <= t && (!prev || m.t1 > prev.t1)) prev = m; if (m.t0 > t && !next) next = m; }
+  if (act) return { p: wp(act)(t), lift: 0 };
+  if (prev && next && next.t0 - prev.t1 < .7) { const k = seg(t, prev.t1, next.t0), a = wp(prev)(prev.t1), b = wp(next)(next.t0); return { p: [lerp(a[0], b[0], eio(k)), lerp(a[1], b[1], eio(k))], lift: Math.sin(k * Math.PI) }; }
+  if (prev && t - prev.t1 < .35) { const k = (t - prev.t1) / .35, a = wp(prev)(prev.t1); return { p: [a[0] + k * 160, a[1] - k * 120], lift: k, fade: 1 - k }; }
+  return null;
+}
+function drawStylus(t, cm) {
+  const s = stylusAt(t); if (!s || t > WHOLE0) return;
+  const C0 = Math.cos(cm.r), S0 = Math.sin(cm.r), dx = (s.p[0] - cm.x) * cm.z, dy = (s.p[1] - cm.y) * cm.z, sx = 540 + dx * C0 - dy * S0, sy = 960 + dx * S0 + dy * C0;
+  const lx = sx + 10 * s.lift, ly = sy - 18 * s.lift, a = s.fade ?? 1;
+  X.save(); X.globalAlpha = a; X.lineCap = 'round';
+  X.save(); X.globalAlpha = a * .16; X.strokeStyle = '#3a2c22'; X.lineWidth = 24; X.beginPath(); X.moveTo(sx + 14 + 30 * s.lift, sy + 10 + 30 * s.lift); X.lineTo(sx + 194 + 30 * s.lift, sy - 320 + 30 * s.lift); X.stroke(); X.restore();
+  X.strokeStyle = '#d9d4cc'; X.lineWidth = 24; X.beginPath(); X.moveTo(lx + 16, ly - 30); X.lineTo(lx + 196, ly - 360); X.stroke();
+  X.strokeStyle = '#ffffff'; X.lineWidth = 19; X.beginPath(); X.moveTo(lx + 16, ly - 30); X.lineTo(lx + 196, ly - 360); X.stroke();
+  X.fillStyle = '#9a948b'; X.beginPath(); X.moveTo(lx, ly); X.lineTo(lx + 8, ly - 34); X.lineTo(lx + 26, ly - 25); X.closePath(); X.fill();
+  X.restore();
+}
+
+// ───────── subtitles: a paper chip, bottom left ─────────
+function chipParts(s) { const out = []; s.split(/(\*\*[^*]+\*\*)/).forEach(p => { if (!p) return; const hot = p.startsWith('**'); p.replace(/\*\*/g, '').split(/(?<= )/).forEach(w => out.push({ w, hot })); }); return out; }
+function subtitle(t) {
+  if (t > WHOLE0) return; const cue = CU.find(q => t >= q.t0 && t < q.t1); if (!cue) return;
+  X.font = `700 58px Caveat, "Noto Sans"`;
+  const words = chipParts(cue.text), lines = [[]]; let lw = 0;
+  for (const p of words) { const w = X.measureText(p.w).width; if (lw + w > 820 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(p); lw += w; }
+  const widths = lines.map(l => l.reduce((a, p) => a + X.measureText(p.w).width, 0)), cw = Math.max(...widths) + 56, ch = lines.length * 62 + 34;
+  const x0 = 64, y0 = 1528 - ch, k = eo(seg(t, cue.t0, cue.t0 + .2)), ta = seg(t, cue.t0 + .08, cue.t0 + .25);
+  X.save(); X.fillStyle = '#DCC9A8'; X.beginPath(); X.roundRect(x0 + 10, y0 + 9, cw * k, ch, 18); X.fill();
+  X.fillStyle = '#FBF6EC'; X.beginPath(); X.roundRect(x0, y0, cw * k, ch, 18); X.fill(); X.strokeStyle = 'rgba(67,54,46,.35)'; X.lineWidth = 2; X.stroke();
+  X.globalAlpha = ta; X.textBaseline = 'alphabetic';
+  lines.forEach((ln, i) => { let xx = x0 + 28; for (const p of ln) { X.fillStyle = p.hot ? P.coral : P.g; X.fillText(p.w, xx, y0 + 66 + i * 62); xx += X.measureText(p.w).width; } });
+  X.restore();
+}
+
+// ───────── render ─────────
+function cellsInView(cm) {
+  const hw = 540 / cm.z * 1.12 + 40, hh = 960 / cm.z * 1.12 + 40, out = new Set();
+  for (const k in CELL) { const [ox, oy] = org(k); if (ox < cm.x + hw && ox + W > cm.x - hw && oy < cm.y + hh && oy + H > cm.y - hh) out.add(k); }
+  return out;
+}
+window.render = (t) => {
+  const cm = cam(t), b = SC;
+  const world = ctx => { ctx.setTransform(b, 0, 0, b, 0, 0); ctx.translate(540, 960); ctx.rotate(cm.r); ctx.scale(cm.z, cm.z); ctx.translate(-cm.x, -cm.y); };
+  X.setTransform(1, 0, 0, 1, 0, 0); X.globalCompositeOperation = 'source-over'; X.globalAlpha = 1; X.fillStyle = P.paper; X.fillRect(0, 0, cv.width, cv.height);
+  world(X); X.fillStyle = GPAT2; X.fillRect(-400, -400, W * 3 + 800, H * 3 + 800);
+  for (const k of [CX, PXc]) { k.setTransform(1, 0, 0, 1, 0, 0); k.clearRect(0, 0, cv.width, cv.height); world(k); }
+  const vis = cellsInView(cm);
+  for (const e of EL) { if (t < e.t0 || !vis.has(e.cell)) continue; const [ox, oy] = org(e.cell); D.save(); D.tr(ox, oy); e.draw(t); D.restore(); }
+  for (const [k, a] of [[PXc, .5], [CX, .18]]) { k.save(); k.globalCompositeOperation = 'destination-out'; k.globalAlpha = a; k.fillStyle = GPAT; k.fillRect(-400, -400, W * 3 + 800, H * 3 + 800); k.restore(); }
+  X.setTransform(1, 0, 0, 1, 0, 0); X.globalCompositeOperation = 'multiply'; X.drawImage(CL, 0, 0); X.globalCompositeOperation = 'source-over'; X.drawImage(PL, 0, 0);
+  X.setTransform(b, 0, 0, b, 0, 0);
+  const vg = X.createRadialGradient(540, 960, 700, 540, 960, 1250); vg.addColorStop(0, 'rgba(90,70,50,0)'); vg.addColorStop(1, 'rgba(90,70,50,.10)'); X.fillStyle = vg; X.fillRect(0, 0, W, H);
+  drawStylus(t, cm); subtitle(t);
+};
+window.EV = EV.filter(e => e.t < DUR).sort((a, b) => a.t - b.t);
+(async () => {
+  cv.width = innerWidth; cv.height = innerHeight; SC = innerWidth / W;
+  CL = mk(cv.width, cv.height); CX = CL.getContext('2d'); PL = mk(cv.width, cv.height); PXc = PL.getContext('2d');
+  await Promise.all(['700 40px Caveat', '500 40px Caveat', '700 40px "Noto Sans"'].map(f => document.fonts.load(f, 'Ab₹1')));
+  buildGrain(); window.render(0); window.READY = true;
+})();
+</script></body></html>

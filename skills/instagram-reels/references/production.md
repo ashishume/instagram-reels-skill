@@ -17,10 +17,10 @@ Styles marked ✦ need an image generator. Say so before suggesting one.
 
 Use the `lemo-opuscar` skill: read its `STYLE.md`, write `script/TREATMENT.md` before opening the demo, and copy only techniques from the demo. Then:
 
-- **Canvas: design in 1080×1920 units, deliver 4K 60 fps (2160×3840).** All coordinates in this skill (safe frame, subtitle y, and so on) are in 1080×1920 units.
+- **Canvas: design in 1080×1920 units, deliver HD 60 fps (1080×1920). Not 4K.** All coordinates in this skill (safe frame, subtitle y, and so on) are in 1080×1920 units.
   - Make the page scale to the viewport. Put the SVG stage at `viewBox="0 0 1080 1920"` with `width: 100vw; height: 100vh`. Give canvases a backing size of `innerWidth × innerHeight`, and call `ctx.setTransform(innerWidth/1080, 0, 0, innerWidth/1080, 0, 0)` before drawing. Use `const FPS = 60`.
-  - Check stills and the contact sheet at `--size 1080x1920` (fast). Render the final video with `video.mjs … --fps 60 --size 2160x3840`, and pass `60` as the fps to `mux.sh`.
-  - 4K60 takes roughly 8× longer to render than 1080p30. Use as many `--workers` as the machine allows, and say up front how long it will take.
+  - Check stills and the contact sheet at `--size 1080x1920` (fast). Render the final video with `video.mjs … --fps 60 --size 1080x1920`, and pass `60` as the fps to `mux.sh`.
+  - 1080p60 takes roughly 2× longer to render than 1080p30. Use as many `--workers` as the machine allows, and say up front how long it will take.
 
 ### Safe frame: gap from the phone edges
 
@@ -42,7 +42,7 @@ A reel is 9:16, but Instagram doesn't always show all of it, so nothing that mat
 
 ### Export / upload format
 
-Upload the **4K (2160×3840), 60 fps**, H.264, **SDR** MP4 from `output/`. If the Edits app re-exports it, set its export first: `setExportSettings` with resolutionType 4K, aspectRatio nineBySixteen, quality High, **dynamicRange SDR**, frameRate 60. Don't use HDR: it is HLG and looks washed out or too bright on some phones.
+Upload the **HD (1080×1920), 60 fps**, H.264, **SDR** MP4 from `output/`. If the Edits app re-exports it, set its export first: `setExportSettings` with resolutionType 1080p, aspectRatio nineBySixteen, quality High, **dynamicRange SDR**, frameRate 60. Don't use HDR: it is HLG and looks washed out or too bright on some phones.
 - **Page:** `reels/<slug>/html/index.html` exposes `window.render(t)`, `window.DUR`, `window.EV` (sound events) and `window.READY`. Its scene times come from `audio/segments.json`.
 - **Fonts:** OFL Google Fonts, fetched into `html/fonts/` by `html/fetch_fonts.mjs` (ignored; re-fetched by `build.sh`).
 - **No background music by default.** Leave out any score, beat, pad or melody unless the user asks for music for this reel. This overrides the style's sound palette and the library's "sound is half the film" guidance. The default mix is the voice, dry foley and a very low room tone. When music is requested, add it under the rules below.

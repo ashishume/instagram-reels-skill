@@ -18,7 +18,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
   2. A "watch till the end" or "poori file dekho" line.
   3. Optionally, one teaser of what the reel covers, without the answer (e.g. "Concentrate vs isolate ka fark bhi").
   4. "Save karo aur us dost ko bhejo jo …": a save and share line.
-  5. **"Follow @<user's handle> for more …"**, always, to grow reach.
+  5. **"Follow @aaashishdev for more …"**, always, to grow reach (the user's account: instagram.com/aaashishdev).
   6. "Not medical advice." for health topics.
   7. 5 hashtags (topic, fitness, Indian audience). No brand names anywhere.
 - **Language:** Hinglish, natural, with no hype words (see [writing-style.md](writing-style.md)).
@@ -26,9 +26,13 @@ Never upload on your own. Uploading publishes content, so it happens only when t
 ## Flow
 
 1. Draft the caption and show it to the user together with the account handle. Get a clear yes before posting, every time.
-2. The Edits connector (`mcp__edits__*`) can open a project and import media from `~/Movies` or a file the user selected. It has **no publish tool**. To post through the Edits app:
-   - copy the MP4 to `~/Movies/`
-   - `newProject`, then `importMedia` with that path
-   - then use the app's own share or post button (computer use on the Edits app), with the trial reel option on and the caption pasted
+2. Post through the Edits Mac app. The Edits connector (`mcp__edits__*`) has **no publish tool**, so it takes both the connector and computer use on Edits (`com.burbn.basel.mac`):
+   - copy the MP4 to `~/Movies/` (the only folder the connector can import from)
+   - `newProject`, `importMedia` with that path, `setTitle`, `saveProject`
+   - in the app: **Export** (top right). It renders for about 1 minute, then shows **Share to Instagram**
+   - the Share to Instagram window: check **"Sharing as aaashishdev"**. Click the Caption box, then type with `target: "focused"`
+   - scroll down and turn on **Trial reel**. Trial settings stays on Manual; Audience greys out when trial is on
+   - **Add AI Label**: ask the user (the voiceover is AI-generated)
+   - **Share**, then wait for the upload to finish and screenshot the result
 3. If posting through the app isn't possible, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.
 4. After posting, report where it went and whether it was posted as a trial reel.

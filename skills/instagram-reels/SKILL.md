@@ -7,7 +7,7 @@ description: Write and produce Instagram Reels in this creator's own format, for
 
 Every reel goes through the same steps (the sixth only when the user asks to post). **Stop for the user's approval after step 2 and after step 3.** They decide the voice and the takes.
 
-1. **Brief**: topic, angle (explainer, myth-buster, comparison), and which Lemo-Opuscar style to use. The user can pick any style from the library. If they don't, suggest two or three that fit (see [references/production.md](references/production.md)).
+1. **Brief**: topic, angle (explainer, myth-buster, comparison), and which Lemo-Opuscar style to use. The user can pick any style from the library. If they don't, suggest two or three that fit (see [references/production.md](references/production.md)). All 99 styles, with samples, are in [references/lemo-styles.md](references/lemo-styles.md).
 2. **Script**: in the house format ([references/script-format.md](references/script-format.md)), following the writing rules ([references/writing-style.md](references/writing-style.md)). Save it to `reels/<slug>/script/SCRIPT.md`. Show the full script in chat and wait.
 3. **Voiceover**: ElevenLabs, two takes ([references/voiceover.md](references/voiceover.md)). The user listens and picks one.
 4. **Build**: the animation in the chosen style, with subtitles burned in ([references/subtitles.md](references/subtitles.md)) and a mix of voice and dry foley (music only if the user asks). Follow the `lemo-opuscar` skill for the style itself, and [references/production.md](references/production.md) for this repo's folders.

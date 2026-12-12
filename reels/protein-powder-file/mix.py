@@ -1,6 +1,6 @@
 # Score + foley + voice mix for "The Protein Powder File" (Halftone Dossier).
 # Palette: kick, snare, clap, snaps, hats, square-ish bass, pizzicato melody, triangle pad.
-# House rule: no whooshes, chimes, bells, dings, sparkles, plinks or clinks (see skills/instagram-reels).
+# House rules: no background music unless asked (REEL_MUSIC=1 turns the score on); no whooshes, chimes, bells, dings, sparkles, plinks or clinks (see skills/instagram-reels).
 # Reads output/events.json (from core/render/events.mjs) and audio/vo_final.wav; writes output/mix.wav (48 kHz stereo).
 import json, os, sys, wave
 import numpy as np
@@ -14,6 +14,7 @@ N = int(SR * DUR)
 L = np.zeros(N); R = np.zeros(N)
 FX_L = np.zeros(N); FX_R = np.zeros(N)
 rng = np.random.default_rng(11)
+MUSIC = os.environ.get('REEL_MUSIC') == '1'   # off by default: voice + foley only
 BPM = 100; BEAT = 60 / BPM; BAR = 4 * BEAT
 
 def mtof(m): return 440.0 * 2 ** ((m - 69) / 12)
@@ -125,21 +126,22 @@ def groove(t0, t1, layer):
             add(pad(ch, BAR), t, 0.10)
         t += BAR; b += 1
 
-S2, S3, S4, S5, S6, S7 = 4.9, 12.1, 19.2, 30.8, 43.3, 48.8
-groove(S2, S3, 'A')
-groove(S3, S5 - 0.2, 'B')
-# safety section: sparse pad + pizz, emptied before each stamp
-for (a, b) in [(S5, 34.15), (34.9, 40.05), (40.8, S6)]:
-    t = a
-    while t < b - 0.05:
-        add(pad([57, 60, 64], min(BAR, b - t)), t, 0.09)
-        for k in range(4):
-            if t + k * BEAT < b - 0.15: add(pizz([45, 52, 57, 52][k], 0.18), t + k * BEAT, 0.25)
-        t += BAR
-groove(S6, S7, 'D')
-# verdict: soft pad, silence before SAFE, low pad after (no bell tag)
-add(pad([60, 64, 67], 53.1 - S7), S7, 0.08)
-add(pad([48, 55, 64], 2.4), 55.3, 0.07)
+if MUSIC:
+    S2, S3, S4, S5, S6, S7 = 4.9, 12.1, 19.2, 30.8, 43.3, 48.8
+    groove(S2, S3, 'A')
+    groove(S3, S5 - 0.2, 'B')
+    # safety section: sparse pad + pizz, emptied before each stamp
+    for (a, b) in [(S5, 34.15), (34.9, 40.05), (40.8, S6)]:
+        t = a
+        while t < b - 0.05:
+            add(pad([57, 60, 64], min(BAR, b - t)), t, 0.09)
+            for k in range(4):
+                if t + k * BEAT < b - 0.15: add(pizz([45, 52, 57, 52][k], 0.18), t + k * BEAT, 0.25)
+            t += BAR
+    groove(S6, S7, 'D')
+    # verdict: soft pad, silence before SAFE, low pad after (no bell tag)
+    add(pad([60, 64, 67], 53.1 - S7), S7, 0.08)
+    add(pad([48, 55, 64], 2.4), 55.3, 0.07)
 
 # ---------- foley from page events ----------
 for e in ev['ev']:
@@ -158,8 +160,7 @@ for e in ev['ev']:
     elif ty == 'drawer': sfx(paper(0.35), t + 1.75, 0.35); sfx(plop(), t + 2.1, 0.3)
 
 # room tone bed
-bed = lp(rng.standard_normal(N), 300) * 0.012
-L += bed; R += bed
+bed = lp(rng.standard_normal(N), 300) * 0.012   # very low room tone, added after balancing
 
 # ---------- voice ----------
 def read_wav(p):
@@ -186,7 +187,9 @@ V = np.zeros(N); V[:min(N, len(vo))] = vo[:N]
 def rms(x): return np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2)) if np.any(np.abs(x) > 1e-4) else 1e-9
 mus = (L + R) / 2
 target_mus = rms(V) / (10 ** (10 / 20))
-k = target_mus / rms(mus); L *= k; R *= k
+if MUSIC:
+    k = target_mus / rms(mus); L *= k; R *= k
+L += bed * 0.5; R += bed * 0.5
 envv = np.abs(V); envv = lfilter([1 - 0.9995], [1, -0.9995], envv)
 duck = 1 - 0.45 * np.clip(envv / (envv.max() * 0.25 + 1e-9), 0, 1)
 L *= duck; R *= duck

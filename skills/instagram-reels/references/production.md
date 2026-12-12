@@ -20,7 +20,8 @@ Use the `lemo-opuscar` skill: read its `STYLE.md`, write `script/TREATMENT.md` b
 - **Canvas:** 1080×1920 at 30 fps. Pass `--size 1080x1920` to every render tool and lay the page out for that size.
 - **Page:** `reels/<slug>/html/index.html` exposes `window.render(t)`, `window.DUR`, `window.EV` (sound events) and `window.READY`. Its scene times come from `audio/segments.json`.
 - **Fonts:** OFL Google Fonts, fetched into `html/fonts/` by `html/fetch_fonts.mjs` (ignored; re-fetched by `build.sh`).
-- **Score and foley:** `mix.py` synthesises music in the style's sound palette, places foley from `output/events.json`, compresses the voice, keeps the voice about 10 dB over the music, and ducks the music under speech. It writes `output/mix.wav`.
+- **No background music by default.** Leave out any score, beat, pad or melody unless the user asks for music for this reel. This overrides the style's sound palette and the library's "sound is half the film" guidance. The default mix is the voice, dry foley and a very low room tone. When music is requested, add it under the rules below.
+- **Score and foley:** `mix.py` (only when music is requested) synthesises music in the style's sound palette. It always places foley from `output/events.json`, compresses the voice, keeps the voice about 10 dB over the music, and ducks the music under speech. It writes `output/mix.wav`.
 - **Sound rule: no whooshes, chimes or bells, ever.** This overrides any style's sound palette, including the `lemo-opuscar` styles that list whooshes, bells or music-box tags.
   - **Banned foley:** whoosh or swoosh (transitions, dot wipes, zooms, risers, drawer slides), dings, chimes, bells, sparkles, plinks, clinks, glass.
   - **Banned music:** bell, music-box, glockenspiel, celesta and bright mallet arpeggios or tags. Use plucked strings or pizzicato for melody instead of marimba.

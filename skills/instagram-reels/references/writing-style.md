@@ -40,5 +40,6 @@ Put `/` where a person naturally breathes, not after every two words.
 2. Read every line aloud in Hindi. Would a 30-year-old say it that way to their cousin? If not, rewrite it.
 3. Count lines under 5 words. More than three in the whole script means it's too choppy, so merge them.
 4. Is every claim in Fact notes, and does each health line carry the right hedge?
-5. Search the script for any brand, product name or "next video" mention, and remove it.
-6. Estimate the length: spoken words ÷ 2.3 + pauses. Flag it, and offer cuts, if it would cross 3 minutes (Instagram's reel limit).
+5. Has every claim been checked against web sources this time (not from memory), with `script/FACTCHECK.md` written or updated, no ❌ left and every ⚠️ softened or flagged?
+6. Search the script for any brand, product name or "next video" mention, and remove it.
+7. Estimate the length: spoken words ÷ 2.3 + pauses. Flag it, and offer cuts, if it would cross 3 minutes (Instagram's reel limit).

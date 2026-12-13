@@ -56,3 +56,5 @@ The tone in one line (e.g. "calm, a CBI officer reading a file, explaining to a 
 ## 6. Fact notes
 
 Each claim in the script with its basis (mechanism, guideline, typical value). Note which claims are deliberately hedged and why.
+
+The full check lives in `script/FACTCHECK.md`, written every time the script is written or rewritten: one row per claim with verdict (✅ / ⚠️ / ❌), a note, and a web source link. Fix ❌ and soften or flag ⚠️ before the script goes to the user for approval.

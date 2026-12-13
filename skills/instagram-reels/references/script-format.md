@@ -47,7 +47,7 @@ All VO lines grouped by scene in a code block, pause marks kept, nothing else. T
 
 ## 4. Delivery + length
 
-The tone in one line (e.g. "calm, a CBI officer reading a file, explaining to a friend"), the estimated length, and an ordered list of cuts that would bring it under target.
+The tone in one line (e.g. "calm, a CBI officer reading a file, explaining to a friend"), the estimated length (always under 3 min), and an ordered list of cuts in case the take runs long.
 
 ## 5. Instagram caption
 

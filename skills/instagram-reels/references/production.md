@@ -6,12 +6,12 @@ The user can pick **any** style from the Lemo-Opuscar library (gallery: https://
 
 | Reel type | Good fits |
 |---|---|
-| Myth-buster / "case" | Halftone Dossier (used for the protein powder reel), Visual Investigation (light variant), Pop Art |
+| Myth-buster / "case" | Halftone Dossier (used for the protein powder reel), Visual Investigation, Pop Art |
 | Process / how it's made | Line-Art Cutaway, Instruction Manual Art, Isometric Infographic, Under the Microscope |
 | Numbers / comparisons | Data Storytelling, Swiss Motion Graphics, Risograph Print |
 | Friendly everyday explainer | Tablet Sketch Explainer (used for the gold printing reel), Whiteboard Explainer, Sketchnote, Stick-figure Explainer |
 
-The style the user names always wins. Whatever it is, build it **light** (paper, cream, off-white, soft pastel grounds; never dark or black), with **smooth motion graphics** and **hand-crafted characters, never AI-slop or robot mascots**. A dark style gets a light variant: keep its idea, structure and type, swap the dark ground for a light one.
+The style the user names always wins. Build it with **smooth motion graphics** and **hand-crafted characters, never AI-slop or robot mascots**. Pick the theme for this reel (bright, muted or dark) to match the voice and topic, and write that choice in the treatment; each reel decides on its own.
 
 Styles marked ✦ need an image generator. Say so before suggesting one.
 
@@ -61,7 +61,7 @@ Upload the **HD (1080×1920), 60 fps**, H.264, **SDR** MP4 from `output/`. If th
 ## Review before delivering
 
 - Render stills every 3–5 s and tile them into a contact sheet. Check:
-  - the reel is light throughout: no dark or black frames, no dull black-and-white look
+  - the theme matches the one chosen in the treatment, and it fits the voice's mood; no dull black-and-white look
   - every scene has motion (watch a few seconds at speed), with no static slides
   - text in the safe zones
   - stamps not covering the questions

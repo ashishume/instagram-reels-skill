@@ -9,7 +9,7 @@ Use it to pick a style for a reel: say the name or folder, and the build follows
 - **Watch the whole gallery:** [lemomo-ai.github.io/lemo-opuscar](https://lemomo-ai.github.io/lemo-opuscar/).
 - **Demo shape:** the demo films are mostly 16:9. Every style can be built as a 9:16 reel, following this skill's safe-frame and HD 60 fps rules.
 - **Used so far:** Halftone Dossier (protein powder reel), Tablet Sketch Explainer (gold printing reel).
-- **Light theme:** whichever style is picked, build it on a light ground. Dark styles get a light variant (see production.md).
+- **Theme:** chosen per reel to fit the topic and voice (bright, muted or dark); see production.md.
 
 ## Contents
 

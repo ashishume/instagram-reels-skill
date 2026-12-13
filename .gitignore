@@ -21,3 +21,8 @@ node_modules/
 .venv/
 __pycache__/
 .DS_Store
+
+# Generated character sheets and cut parts (image-generator output)
+**/gen/
+**/parts/*.png
+**/parts/*_debug.jpg

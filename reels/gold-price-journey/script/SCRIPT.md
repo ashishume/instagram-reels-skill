@@ -1,5 +1,5 @@
 # THE GOLD PRICE JOURNEY — Reel script (draft 1)
-Style: not picked yet. Suggestions: Transit Map (Data & Maps), Isometric Infographic (Graphic & Type), or 3D Map Explainer (Data & Maps), each on a light cream-and-gold ground
+Style: Isometric Infographic (Lemo-Opuscar, Graphic & Type), on a light cream ground with gold kept for gold only. Voice: Akash (ElevenLabs), male storyteller.
 Format: 9:16 vertical · ~2:45 · no brand names
 Voiceover: Hindi (written in Hinglish so it's easy to read)
 Subtitles: Hinglish, keyword highlighted

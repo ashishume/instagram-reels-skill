@@ -97,6 +97,7 @@ function plinth(iso, cx, cy, w, d, o = {}) {      // a floating board with strat
   iso.box(x, y, -2.6, w, d, 1.3, C.soil, { layer: 0, bias: -30, cull: false });
   iso.box(x, y, -1.3, w, d, .55, C.mid, { layer: 0, bias: -20, cull: false });
   iso.box(x, y, -.75, w, d, .75, o.top || C.cream, { layer: 0, bias: -10, cull: false });
+  if (o.band) iso.box(x, y, -1.3, w, d, .55, o.band, { layer: 0, bias: -19, cull: false });
 }
 
 // ---------------------------------------------------------------- the boards (world coordinates)
@@ -127,11 +128,11 @@ key(T(57.8), at(ST.I, -3.4, -3.2, .8), 42);
 key(T(61.4), at(ST.I, -3.2, -.4, .8), 40);
 key(T(63.4), at(ST.I, 1.6, -1.8, 1.4), 47);
 key(T(66.6), at(ST.I, 1.4, -2.2, 1.8), 44);
-key(T(68.9), at(ST.M, -.8, -1.0, 3.2), 55, .45);
-key(T(73.2), at(ST.M, -.6, -1.0, 4.0), 55);
-key(T(76.2), at(ST.M, .6, -.4, 4.4), 50);
-key(T(80.4), at(ST.M, -.8, -1.0, 5.6), 52);
-key(T(88.0), at(ST.M, -.8, -1.0, 6.6), 50);
+key(T(68.9), at(ST.M, -.6, -.6, 5.4), 50, .45);
+key(T(73.2), at(ST.M, -.4, -.4, 5.6), 50);
+key(T(76.2), at(ST.M, .4, 0, 5.8), 48);
+key(T(80.4), at(ST.M, -.4, -.4, 5.8), 49);
+key(T(88.0), at(ST.M, -.4, -.4, 6.0), 48);
 key(T(92.0), at(ST.M, .4, -.6, 5.2), 42);
 key(T(97.6), at(ST.M, .6, -.4, 5.0), 40);
 key(T(100.0), at(ST.Z, 0, -.8, 1.6), 44, .5);
@@ -298,11 +299,11 @@ const ROUNDS = [[20.0, '$3,688'], [28.6, '$3,712'], [29.2, '$3,694'], [29.8, '$3
 function london(iso, t) {
   const L = ST.L, des = ss(seg(t, T(18.4), T(19.2))) * (1 - ss(seg(t, T(20.4), T(21.0)))) * .85;
   iso.desat = des;
-  island(iso, t, NY, 'NEW YORK', T(15.6), () => { plinth(iso, 0, 0, 8, 8); towers(iso, [[-2.8, -2.8, 1.7, 6.0], [-.2, -3.0, 1.9, 8.4, .8], [-2.6, .2, 1.6, 4.4], [.6, .4, 1.7, 5.4]], C.slate); });
-  island(iso, t, SH, 'SHANGHAI', T(16.4), () => { plinth(iso, 0, 0, 8, 8); towers(iso, [[-2.6, -2.4, 1.7, 7.4, .9], [.2, -2.9, 1.9, 9.2, 1.2], [-1.6, .6, 1.6, 5.0], [1.0, .4, 1.4, 3.6]], C.slate); });
+  island(iso, t, NY, 'NEW YORK', T(15.6), () => { plinth(iso, 0, 0, 8, 8, { band: C.slate }); towers(iso, [[-2.8, -2.8, 1.7, 6.0], [-.2, -3.0, 1.9, 8.4, .8], [-2.6, .2, 1.6, 4.4], [.6, .4, 1.7, 5.4]], C.slate); });
+  island(iso, t, SH, 'SHANGHAI', T(16.4), () => { plinth(iso, 0, 0, 8, 8, { band: C.slate }); towers(iso, [[-2.6, -2.4, 1.7, 7.4, .9], [.2, -2.9, 1.9, 9.2, 1.2], [-1.6, .6, 1.6, 5.0], [1.0, .4, 1.4, 3.6]], C.slate); });
   iso.keep = true;
   const grow = 1 + .18 * back(seg(t, T(18.5), T(19.3)), 1.8) * (1 - ss(seg(t, T(20.4), T(21.2))));
-  island(iso, t, L, 'LONDON', T(14.0), () => { plinth(iso, 0, 0, 12, 12); hall(iso, t); }, grow);
+  island(iso, t, L, 'LONDON', T(14.0), () => { plinth(iso, 0, 0, 12, 12, { band: C.slate }); hall(iso, t); }, grow);
   iso.keep = false;
 }
 function hall(iso, t) {
@@ -480,7 +481,7 @@ function plane(iso, pose, t) {
 }
 function india(iso, t) {
   iso.push(ST.I.x, ST.I.y, 0);
-  plinth(iso, 0, 0, 16, 15);
+  plinth(iso, 0, 0, 16, 15, { band: C.terra });
   // runway
   iso.flat([[4.3, -7.3], [6.9, -7.3], [6.9, 7.3], [4.3, 7.3]], .01, C.runway[0], { layer: .2 });
   for (let i = 0; i < 7; i++) iso.flat([[5.5, -6.6 + i * 2], [5.7, -6.6 + i * 2], [5.7, -5.6 + i * 2], [5.5, -5.6 + i * 2]], .02, '#F4EFE6', { layer: .21 });
@@ -533,7 +534,7 @@ function india(iso, t) {
 
 // ---------------------------------------------------------------- S5 · the maths
 const TAPE = [['$3,700 / oz', 68.9], ['× ₹92 per $', 73.9], ['÷ 31.1 g × 10', 76.4], ['= ₹1,10,000', 78.0], ['+ 15% DUTY', 80.8], ['= ₹1,26,000', 86.9]];
-const LH = 1.18, TZ0 = 1.35;
+const LH = .62, TZ0 = 1.35;
 function tapeN(t) { return TAPE.reduce((s, l) => s + eo(seg(t, T(l[1]), T(l[1]) + .4)), 0); }
 function lineZ(i, n) { return TZ0 + .42 + (n - 1 - i) * LH; }
 function maths(iso, t) {
@@ -550,16 +551,15 @@ function maths(iso, t) {
     iso.cyl(-5.6, -1.55, top, .32, 8.0, tri('#FFFDF7', .05, .14), { axis: 'x', n: 14, bias: .1 });
     TAPE.forEach(([s, v], i) => {
       const tp = T(v) + .3; if (t < tp) return;
-      const ch = Math.ceil(clamp(seg(t, tp, tp + .45)) * s.length);
-      txt(iso, s.slice(0, ch), -5.1, -1.22, lineZ(i, n), { size: .86, face: i === 5 ? '#9A3A24' : C.ink, bias: 2, weight: i === 5 ? 700 : 600 });
+      const f = clamp(seg(t, tp, tp + .45)), len = s.length * .42 * f, z = lineZ(i, n) + .1;
+      iso.line3([[-5.0, -1.22, z], [-5.0 + len, -1.22, z]], i === 5 ? '#9A3A24' : '#6B625C', i === 5 ? .2 : .13, { world: true, bias: 2, cap: 'butt' });
     });
     // the duty stamp: 6% → 15%
     if (t > T(83.2)) {
       const f = seg(t, T(83.2), T(83.45)), s = lerp(1.6, 1, eo(f)), z = lineZ(4, n) - .25;
-      iso.push(.5, -1.2, z + .45, 0, s * .85);
-      const rect = [[-.1, 0, -.55], [3.3, 0, -.55], [3.3, 0, .62], [-.1, 0, .62]];
-      iso.line3([...rect, rect[0]], '#6B4A9A', Math.max(3, iso.cam.k * .07), { bias: .6 });
-      txt(iso, '6% → 15%', .1, .01, -.25, { size: .62, face: '#6B4A9A', bias: .7, weight: 700 });
+      iso.push(.8, -1.2, z + .2, 0, s * .6);
+      const rect = [[-.1, 0, -.55], [2.6, 0, -.55], [2.6, 0, .62], [-.1, 0, .62]];
+      iso.line3([...rect, rect[0]], '#6B4A9A', Math.max(3, iso.cam.k * .07), { bias: 2.6 });
       iso.pop();
     }
   }
@@ -706,11 +706,6 @@ function pins(g, iso, t) {
   const L = ST.L, pinA = (t0, t1) => t > t0 && t < t1 ? Math.min(seg(t, t0, t0 + 1.0), 1 - ss(seg(t, t1 - .3, t1))) : 0;
   const pp = (wx, wy, wz, a, o) => { if (a <= 0) return; const p = iso.P(wx, wy, wz); if (p[0] < -200 || p[0] > W + 200 || p[1] < 0 || p[1] > H) return; pin(iso, wx, wy, wz, Object.assign({ a, ts: 34, ns: 52, up: 120, len: 50 }, o)); };
   // S2 markets
-  pp(L.x - 2, L.y - 2, 9.5, pinA(T(14.6), T(20.3)), { title: 'LONDON', dir: 1, up: 110 });
-  pp(NY.x - 1, NY.y - 1, 8.6, pinA(T(15.9), T(19.0)), { title: 'NEW YORK', dir: 1, up: 150, len: 30 });
-  pp(SH.x, SH.y - 2, 10.6, pinA(T(16.7), T(19.0)), { title: 'SHANGHAI', dir: -1, up: 70, len: 30 });
-  pp(L.x + 3.5, L.y - 2, 10, pinA(T(19.0), T(20.3)), { title: 'SABSE BADA', dir: 1, up: 60, len: 40 });
-  pp(L.x - 3.55, L.y - 4.2, 3.95, pinA(T(21.3), T(24.0)), { title: 'ROZ 2 BAAR', dir: -1, up: 90 });
   pp(L.x - 3, L.y - 1, 3.6, pinA(T(26.0), T(31.0)), { title: 'BUY', dir: -1, up: 140, dot: C.teal[1] });
   pp(L.x + 3, L.y - 1, 3.6, pinA(T(27.6), T(31.0)), { title: 'SELL', dir: 1, up: 140, dot: C.coral[1] });
   // S3
@@ -720,16 +715,94 @@ function pins(g, iso, t) {
   pp(I.x - 5, I.y - 4.4, .3, pinA(T(56.2), T(61.6)), { title: 'BAHAR SE', num: '99%+', dir: -1, up: 300, len: 40 });
   pp(I.x - 2.6, I.y - 2.4, .2, pinA(T(58.8), T(61.6)), { title: 'DESH KI KHAAN', dir: 1, up: 200, dot: C.terra[1] });
   pp(I.x - .6, I.y + 3.5, .9, pinA(T(60.1), T(62.0)), { title: 'SAAL MEIN', num: '1–2 t', dir: 1, up: 160 });
-  pp(I.x + 1, I.y - 5, 4.2, pinA(T(62.9), T(66.6)), { title: 'CHUNE HUE BANKS', dir: 1, up: 120 });
   // S5 maths
   const M = ST.M, n = tapeN(t);
-  pp(M.x + 2.4, M.y - 1.2, lineZ(5, n) + .3, pinA(T(89.8), T(92.0)), { title: '≈ 24K BAZAAR RATE', dir: 1, up: 70, len: 40 });
-  pp(M.x + 2.4, M.y + 1.8, 2.8, pinA(T(73.9), T(77.0)), { title: '1 $ = ₹92', dir: 1, up: 130, len: 30, dot: C.mint[1] });
   // S6 cities
   CITY.forEach((c, j) => pp(c.x + 1.5, c.y - .3, 1.7, pinA(T(106.4 + j * .3), T(114.4)), { title: ['SHEHAR A', 'SHEHAR B', 'SHEHAR C'][j], num: ['₹1,27,650', '₹1,27,400', '₹1,27,900'][j], dir: j === 0 ? -1 : 1, up: [150, 120, 90][j], len: 30, ns: 42 }));
   // S7 shop
   const S = ST.S;
   pp(S.x - 2.75, S.y - 2.65, 1.75, pinA(T(116.3), T(126.2)), { title: '22K = 91.6% SONA', dir: -1, up: 230, len: 30 });
+}
+// upright place labels: a map-label card on a leader, so every board and building is named in plain type
+function tag(g, iso, wx, wy, wz, title, a, color, o = {}) {
+  if (a <= 0) return;
+  const p = iso.P(wx, wy, wz); if (p[0] < -100 || p[0] > W + 100 || p[1] < 120 || p[1] > H) return;
+  const fs = o.size || 36, sub = o.sub;
+  g.save(); g.font = `700 ${fs}px ${FONT}`; g.letterSpacing = '3px'; const tw = g.measureText(title).width;
+  g.font = `600 ${Math.round(fs * .62)}px ${FONT}`; g.letterSpacing = '1px'; const sw = sub ? g.measureText(sub).width : 0; g.restore();
+  const w = Math.max(tw, sw) + 82, h = sub ? fs + 54 : fs + 30;
+  const up = o.up ?? 90, cx = clamp(p[0] + (o.dx || 0), 70 + w / 2, 1010 - w / 2), cy = Math.max(430 + h / 2, p[1] - up - h / 2);
+  const e = eo(a), s = back(clamp(a * 1.4), 1.8);
+  g.save(); g.globalAlpha = Math.min(1, a * 1.5);
+  g.strokeStyle = C.ink; g.lineWidth = 2.5; g.beginPath(); g.moveTo(p[0], p[1]); g.lineTo(lerp(p[0], cx, e), lerp(p[1], cy + h / 2, e)); g.stroke();
+  g.beginPath(); g.arc(p[0], p[1], 7, 0, TAU); g.fillStyle = '#FFF9EE'; g.fill(); g.stroke();
+  g.translate(cx, cy); g.scale(s, s); g.translate(-w / 2, -h / 2);
+  card(g, 0, 0, w, h, 1, { fill: '#FFF9EE' });
+  cubeChip(g, 30, (sub ? fs * .62 : h / 2) - 4, 13, color);
+  g.fillStyle = C.ink; g.textBaseline = 'middle'; g.font = `700 ${fs}px ${FONT}`; g.letterSpacing = '3px'; g.fillText(title, 58, sub ? fs * .66 + 4 : h / 2 + 2);
+  if (sub) { g.font = `600 ${Math.round(fs * .62)}px ${FONT}`; g.letterSpacing = '1px'; g.fillStyle = '#7A6B5E'; g.fillText(sub, 58, fs + 26); }
+  g.restore();
+}
+function tags(g, iso, t) {
+  const A = (v0, v1) => t > T(v0) && t < T(v1) ? Math.min(seg(t, T(v0), T(v0) + .5), 1 - ss(seg(t, T(v1) - .3, T(v1)))) : 0;
+  const S = ST.S, L = ST.L, I = ST.I, Z = ST.Z, CH = ST.C;
+  tag(g, iso, S.x - .4, S.y - .5, 2.8, "JEWELLER'S SHOP", A(0.3, 4.6), '#9E3B3B', { up: 40, dx: 300 });
+  tag(g, iso, L.x - .5, L.y - .5, 6.4, 'LONDON', A(14.4, 20.6), '#5B7FA6', { up: 120, size: 40, sub: 'sabse bada bazaar' });
+  tag(g, iso, NY.x - 1, NY.y - 1, 8.6, 'NEW YORK', A(15.8, 19.2), '#5B7FA6', { up: 70 });
+  tag(g, iso, SH.x - 1, SH.y - 2, 10.4, 'SHANGHAI', A(16.6, 19.2), '#5B7FA6', { up: 70 });
+  tag(g, iso, L.x, L.y - 4.4, 5.0, 'LONDON AUCTION HALL', A(21.0, 24.4), '#5B7FA6', { up: 70, dx: 60, sub: 'roz 2 baar auction: 10:30 · 3:00' });
+  tag(g, iso, L.x - 3.4, L.y + 1.3, 2.3, 'BANKS', A(24.4, 26.0), '#2E3F5C', { up: 120, sub: 'kharidne-bechne wale' });
+  tag(g, iso, CH.x, CH.y - 5, 8.4, 'WORLD GOLD PRICE', A(37.6, 44.4), '#E0A531', { up: 60, sub: '$ per ounce' });
+  tag(g, iso, I.x - 1, I.y - 1, 1.0, 'INDIA', A(55.4, 58.6), '#C8643C', { up: 330, size: 44, dx: 60 });
+  tag(g, iso, I.x + 5.6, I.y + 4, .1, 'AIRPORT', A(55.8, 58.4), '#9CA0A8', { up: 80 });
+  tag(g, iso, I.x - 5, I.y + 3.6, 2.4, 'GOLD MINE', A(58.8, 62.2), '#C8643C', { up: 110, sub: 'desh ki khaan' });
+  tag(g, iso, I.x + .7, I.y - 5.2, 4.2, 'BANK', A(61.8, 66.6), '#2E3F5C', { up: 110, sub: 'chune hue banks hi import karte' });
+  tag(g, iso, Z.x - 7.4, Z.y, 4.7, 'ZAVERI BAZAAR', A(98.8, 102.6), '#C8643C', { up: 60, sub: 'Mumbai ka sona bazaar' });
+  tag(g, iso, Z.x + .1, Z.y - 4.1, 4.8, "JEWELLERS' ASSOCIATION", A(100.8, 102.8), '#2E3F5C', { up: 60, size: 32 });
+  tag(g, iso, S.x - 2.5, S.y - 3.0, 3.0, "JEWELLER'S SHOP", A(114.6, 116.2), '#9E3B3B', { up: 90 });
+}
+// the maths as an upright card above the adding machine (the machine prints the same lines as ink on its tape)
+function calcCard(g, iso, t) {
+  const a = inOut(t, T(68.6), T(92.4), .4); if (a <= 0) return;
+  const M = ST.M, x = 150, y = 440, w = 780, rh = 70, top = 84;
+  const rows = [
+    ['London rate', '$3,700 / oz', 68.9], ['dollar rate', '× ₹92', 73.9], ['1 oz = 31.1 g → 10 g', '÷ 31.1 × 10', 76.4],
+    ['import se pehle', '= ₹1,10,000', 78.0, 'line'], ['import duty', '+ 15%', 80.8, 'duty'], ['10 g · 24K', '= ₹1,26,000', 86.9, 'total'],
+  ];
+  const n = rows.filter(r => t >= T(r[2])).length, h = top + Math.max(1, n) * rh + (t > T(89.7) ? 52 : 22);
+  const hh = lerp(h, h, 1);
+  // leader from the card to the paper tape
+  const an = iso.P(M.x - 1.6, M.y - 1.22, TZ0 + .55 + tapeN(t) * LH);
+  g.save(); g.globalAlpha = a; g.strokeStyle = C.ink; g.lineWidth = 2.5; g.beginPath(); g.moveTo(an[0], an[1]); g.lineTo(clamp(an[0], x + 40, x + w - 40), y + hh); g.stroke();
+  g.beginPath(); g.arc(an[0], an[1], 7, 0, TAU); g.fillStyle = '#FFF9EE'; g.fill(); g.stroke(); g.restore();
+  card(g, x, y, w, hh * eo(a), a, { fill: '#FFFDF6' });
+  g.save(); g.globalAlpha = a; g.beginPath(); g.rect(x, y, w, hh * eo(a)); g.clip();
+  g.save(); cubeChip(g, x + 34, y + 38, 14, '#E0A531'); g.restore();
+  g.fillStyle = C.ink; g.textBaseline = 'middle'; g.font = `700 32px ${FONT}`; g.letterSpacing = '4px'; g.fillText('HISAAB · 10 g SONA', x + 62, y + 44); g.letterSpacing = '0px';
+  g.strokeStyle = 'rgba(46,37,34,.25)'; g.setLineDash([6, 6]); g.beginPath(); g.moveTo(x + 26, y + 76); g.lineTo(x + w - 26, y + 76); g.stroke(); g.setLineDash([]);
+  rows.forEach(([lab, val, tv, kind], i) => {
+    if (t < T(tv)) return;
+    const f = eo(seg(t, T(tv), T(tv) + .35)), ry = y + top + i * rh + rh / 2, ch = Math.ceil(clamp(seg(t, T(tv) + .1, T(tv) + .55)) * val.length);
+    g.save(); g.globalAlpha = a * f;
+    if (kind === 'line' || kind === 'total') { g.strokeStyle = C.ink; g.lineWidth = 2; g.beginPath(); g.moveTo(x + w - 330, ry - rh / 2 + 4); g.lineTo(x + w - 30, ry - rh / 2 + 4); g.stroke(); }
+    g.font = `500 30px ${FONT}`; g.fillStyle = '#7A6B5E'; g.textAlign = 'left'; g.fillText(lab, x + 34 + (1 - f) * 16, ry);
+    const col = kind === 'duty' ? '#6B4A9A' : kind === 'total' ? '#9A3A24' : C.ink;
+    g.font = `${kind === 'total' ? 700 : 600} ${kind === 'total' ? 48 : 42}px ${FONT}`; g.fillStyle = col; g.textAlign = 'right'; g.fillText(val.slice(0, ch), x + w - 34, ry + 2);
+    if (kind === 'duty' && t > T(83.2)) { // the duty stamp: 6% → 15% from May 2026 (upright)
+      const sf = seg(t, T(83.2), T(83.45)), sc = lerp(1.5, 1, eo(sf));
+      g.save(); g.globalAlpha = a * Math.min(1, sf * 3); g.translate(x + 420, ry); g.scale(sc, sc);
+      g.font = `700 26px ${FONT}`; const sw = g.measureText('MAY 2026: 6% → 15%').width + 36;
+      g.strokeStyle = '#6B4A9A'; g.lineWidth = 3.5; roundRect(g, -sw / 2, -24, sw, 48, 8); g.stroke();
+      g.fillStyle = '#6B4A9A'; g.textAlign = 'center'; g.fillText('MAY 2026: 6% → 15%', 0, 2); g.restore();
+    }
+    if (kind === 'total' && t > T(88.2)) { // ring + note: about the 24K bazaar rate
+      const rf = eo(seg(t, T(88.2), T(88.8)));
+      g.strokeStyle = HI; g.lineWidth = 4; g.beginPath(); g.ellipse(x + w - 150, ry + 2, 150, 40, 0, -Math.PI / 2, -Math.PI / 2 + TAU * rf); g.stroke();
+      if (t > T(89.8)) { g.globalAlpha = a * eo(seg(t, T(89.8), T(90.2))); g.font = `700 28px ${FONT}`; g.fillStyle = HI; g.textAlign = 'left'; g.fillText('≈ 24K bazaar rate', x + 34, ry + 34); }
+    }
+    g.restore();
+  });
+  g.restore();
 }
 function receipt(g, iso, t) {   // S7: the bill as a callout card anchored on the bill paper
   const a = inOut(t, T(116.3), T(126.4), .35); if (a <= 0) return;
@@ -820,6 +893,8 @@ export function render(g, t) {
   iso.flush();
   // overlays (screen space)
   pins(g, iso, t);
+  tags(g, iso, t);
+  calcCard(g, iso, t);
   ounceInset(g, iso, t);
   receipt(g, iso, t);
   equation(g, iso, t);
@@ -832,7 +907,6 @@ export function render(g, t) {
   chip(g, t, T(45.6), T(48.6), 540, 520, 'DARR ↑  →  GOLD ↑', '#2F8F83');
   chip(g, t, T(49.4), T(52.6), 540, 520, 'US RATE ↑  →  GOLD ↓ (aksar)', '#D9604A', { size: 32 });
   // S5 chips
-  chip(g, t, T(83.0), T(85.3), 540, 520, 'MAY 2026: 6% → 15%', '#7A5CA6');
   chip(g, t, T(93.2), T(98.0), 540, 520, 'LONDON $: SAME', '#5B7FA6');
   chip(g, t, T(94.8), T(98.0), 540, 610, '₹ GIRA  →  ZYAADA ₹', '#B9C0C8');
   chip(g, t, T(96.8), T(98.0), 540, 700, 'SONA MEHENGA ↑', '#E0A531');

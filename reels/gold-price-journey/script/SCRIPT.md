@@ -148,12 +148,21 @@ Length: about 380 spoken words ÷ 2.3 ≈ 2:45, plus a 3 s end hold ≈ 2:48. Th
 
 ## Instagram caption
 
-Sunar ke board pe likha gold rate aakhir aata kahan se hai? 🤔
-Ek auction, ek currency aur ek sarkari faisla, teeno milke tay karte hain.
-Aapke 10 gram ki poori journey, London se aapki gali tak. 🪙
-Save karo, agli shopping se pehle kaam aayega.
-Not financial advice.
-#gold #goldrate #personalfinance #indiaexplained #moneyfacts
+Sunar ke board pe roz naya gold rate likha hota hai… par ye rate decide kaun karta hai? 🤔🪙
+
+Na sunar, na sarkar, na koi ek aadmi. 👀
+Aapke 10 gram sone ki journey bahut door se shuru hoti hai, aur raaste mein iska rate badalta rehta hai. ✈️
+
+End tak dekho, agli baar jewellery khareedte waqt bill alag nazar se padhoge. 🧾
+
+📌 Save karo, shopping se pehle kaam aayega.
+💛 Share karo us dost ke saath jo shaadi ki shopping plan kar raha hai.
+
+Follow @aaashishdev for more aisi informative reels 📂
+
+Rates December 2026 ke hain aur roz badalte hain. Not financial advice.
+
+#gold #goldrate #goldprice #personalfinance #moneytips #indiaexplained #financeinhindi #jewellery
 
 ---
 

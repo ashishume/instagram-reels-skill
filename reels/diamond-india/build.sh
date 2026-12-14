@@ -14,7 +14,7 @@ cd "$LIB"
 node core/render/events.mjs "$HERE/html" --size 1080x1920 --out "$OUT/events.json"
 "$PY" "$HERE/mix.py"
 node core/render/video.mjs "$HERE/html" --fps 60 --workers ${WORKERS:-8} --size 1080x1920 --out "$OUT/video.mp4"
-LEMO_COLOR=bt709 sh core/render/mux.sh "$OUT/video.mp4" "$OUT/mix.wav" "$OUT/diamond-india-file.mp4" 60 1
+LEMO_COLOR=bt709 sh core/render/mux.sh "$OUT/video.mp4" "$OUT/mix.wav" "$OUT/diamond-india.mp4" 60 1
 "$PY" core/render/srt.py "$HERE/script/cues.json" "$OUT/subtitles_hinglish.srt"
-ffmpeg -v error -y -ss 20.6 -i "$OUT/diamond-india-file.mp4" -frames:v 1 -q:v 2 "$OUT/poster.jpg"
-echo "done: $OUT/diamond-india-file.mp4"
+ffmpeg -v error -y -ss 20.6 -i "$OUT/diamond-india.mp4" -frames:v 1 -q:v 2 "$OUT/poster.jpg"
+echo "done: $OUT/diamond-india.mp4"

@@ -54,4 +54,4 @@ sh reels/protein-powder-file/build.sh
 | Reel | Style | Length |
 |---|---|---|
 | `protein-powder-file`: what protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | 58 s |
-| `gold-printing-file`: why India can't just print money and buy gold (inflation, Zimbabwe, the rupee) | Tablet Sketch Explainer | 99 s |
+| `gold-printing`: why India can't just print money and buy gold (inflation, Zimbabwe, the rupee) | Tablet Sketch Explainer | 99 s |

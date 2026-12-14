@@ -1,6 +1,6 @@
 # Script format (SCRIPT.md)
 
-Every script has the same sections, in this order. Finished examples: `reels/protein-powder-file/script/SCRIPT.md` and `reels/gold-printing-file/script/SCRIPT.md`. The examples in these files are only examples; the topic can be anything.
+Every script has the same sections, in this order. Finished examples: `reels/protein-powder-file/script/SCRIPT.md` and `reels/gold-printing/script/SCRIPT.md`. The examples in these files are only examples; the topic can be anything.
 
 ## 1. Header
 

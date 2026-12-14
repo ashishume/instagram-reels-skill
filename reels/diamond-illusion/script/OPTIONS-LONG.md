@@ -1,4 +1,4 @@
-# The Diamond Illusion File — longer script options
+# The Diamond Illusion — longer script options
 
 Style for the rebuild: **Art Deco** (black lacquer, engraved gold, sunbursts, deco characters).
 Voice: same as before, Guru (Hindi, deep, mysterious). Pause marks: / = short breath · // = clear pause.

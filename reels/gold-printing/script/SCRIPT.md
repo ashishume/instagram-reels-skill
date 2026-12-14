@@ -1,4 +1,4 @@
-# THE GOLD PRINTING FILE — Reel script (v2)
+# GOLD PRINTING — Reel script (v2)
 
 **Style:** Lemo-Opuscar · Tablet Sketch Explainer (Sketch & Board)
 **Format:** 9:16 vertical · 99.3 s final (incl. 2 s whole-page pinch-out) (take 1, pauses capped, 1.1×) · HD 60 fps (1080×1920) · no brand names

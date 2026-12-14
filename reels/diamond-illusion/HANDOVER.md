@@ -1,4 +1,4 @@
-# Handover: "The Diamond Illusion File" reel → Codex
+# Handover: "The Diamond Illusion" reel → Codex
 
 You're picking up an Instagram reel that's half done. The script and voiceover are finished and timed. What's left is the picture: generate the puppet part sheets (that's why this comes to you, since you can generate images), build the animation in the **Comic History Cartoon** style, mix and render.
 
@@ -11,19 +11,19 @@ Read this file end to end before starting. The **house rules** in section 2 over
 | What | Path |
 |---|---|
 | Repo (git, pushed to github.com/ashishume/instagram-reels-skill, branch `main`) | `~/Downloads/instagram-reels/instagram-reels-skill` |
-| This reel | `reels/diamond-illusion-file/` |
+| This reel | `reels/diamond-illusion/` |
 | House skill (rules for every reel) | `skills/instagram-reels/SKILL.md` and `skills/instagram-reels/references/*.md` (read `production.md`, `subtitles.md`) |
 | Animation library (Lemo-Opuscar) | `~/lemo-opuscar` (Python venv: `~/lemo-opuscar/.venv/bin/python`) |
 | The style guide | `~/lemo-opuscar/styles/comic-history/STYLE.md` (read fully) and `DEMO.md` (read after writing the treatment) |
 | Style demo source (copy techniques only, never its story, characters or timings) | `~/lemo-opuscar/styles/comic-history/demo/` (`index.html`, `tools/extract.py`, `tools/sheets.json`, `mix.py`, `build.sh`) |
 | Image generation helper | `~/lemo-opuscar/core/image/gen_image.py` (`--check` first) |
 | Render tools | `~/lemo-opuscar/core/render/` (`events.mjs`, `video.mjs`, `still.mjs`, `mux.sh`, `srt.py`) |
-| Previous reel to copy pipeline from | `reels/gold-printing-file/` (`build.sh`, `mix.py`, `html/fetch_fonts.mjs`) |
+| Previous reel to copy pipeline from | `reels/gold-printing/` (`build.sh`, `mix.py`, `html/fetch_fonts.mjs`) |
 
 ### State of this reel folder
 
 ```
-reels/diamond-illusion-file/
+reels/diamond-illusion/
   script/SCRIPT.md       ✅ final script (draft 3): scenes, visuals, VO, caption, fact notes
   script/cues.json       ✅ subtitle cues (final timings) → used for the .srt
   audio/take1.mp3        ✅ chosen ElevenLabs take (Hindi, voice "Guru – Wise & Intense Folklore Narrator"), 62.0 s raw — git-ignored
@@ -101,7 +101,7 @@ Per `STYLE.md` §10, the puppets must come from generated **part sheets on flat 
 
 1. `~/lemo-opuscar/.venv/bin/python ~/lemo-opuscar/core/image/gen_image.py --check`
 2. Read `~/lemo-opuscar/styles/comic-history/demo/tools/sheets.json` for the prompt **format** only; write new prompts for these characters.
-3. Tell the user how many images you'll generate (below: 7 sheets) before generating, then save them to `reels/diamond-illusion-file/gen/`.
+3. Tell the user how many images you'll generate (below: 7 sheets) before generating, then save them to `reels/diamond-illusion/gen/`.
 
 | # | Sheet | Character / contents | Heads (4) |
 |---|---|---|---|
@@ -127,21 +127,21 @@ Style notes for every prompt: flat cut-paper look, opaque card colours from the 
    - Page contract: `window.render(t)`, `window.DUR`, `window.EV` (sound events: `{t, type}` for slaps, stamps, snips, pops), `window.TEXTS` (for the read check), `window.READY`.
    - Canvas: `viewBox`/backing 1080×1920 units scaled to the viewport, `const FPS = 60`.
 4. Stills: `cd ~/lemo-opuscar && node core/render/still.mjs <reel>/html <t>`, every 3–5 s → a contact sheet with the safe frame drawn. Check: light throughout, motion in every scene, safe frame, stamps not over subtitles, nothing cut at edges, characters read well.
-5. `mix.py`: adapt from `reels/gold-printing-file/mix.py` with **no music**. Voice = `audio/vo_final.wav` (compressed); dry foley from `output/events.json`; very low room tone. Write `output/mix.wav`.
+5. `mix.py`: adapt from `reels/gold-printing/mix.py` with **no music**. Voice = `audio/vo_final.wav` (compressed); dry foley from `output/events.json`; very low room tone. Write `output/mix.wav`.
 6. `build.sh` (adapt from the gold reel; skip `prep_vo.py` and `make_timeline.py` if the audio is untouched):
    ```sh
    node core/render/events.mjs "$HERE/html" --size 1080x1920 --out "$OUT/events.json"
    "$PY" "$HERE/mix.py"
    node core/render/video.mjs "$HERE/html" --fps 60 --workers 8 --size 1080x1920 --out "$OUT/video.mp4"
-   sh core/render/mux.sh "$OUT/video.mp4" "$OUT/mix.wav" "$OUT/diamond-illusion-file.mp4" 60 0
+   sh core/render/mux.sh "$OUT/video.mp4" "$OUT/mix.wav" "$OUT/diamond-illusion.mp4" 60 0
    "$PY" core/render/srt.py "$HERE/script/cues.json" "$OUT/subtitles_hinglish.srt"
    ```
-7. QA: `ffmpeg -i output/diamond-illusion-file.mp4 -vf blackdetect=d=0.1 -f null -` (no hits), loudness ≈ −14 LUFS, length ≈ 59.6 s, the last seconds show the comment question and no "next reel" or library branding.
+7. QA: `ffmpeg -i output/diamond-illusion.mp4 -vf blackdetect=d=0.1 -f null -` (no hits), loudness ≈ −14 LUFS, length ≈ 59.6 s, the last seconds show the comment question and no "next reel" or library branding.
 8. `CREDITS`: voice (ElevenLabs eleven_v4, "Guru – Wise & Intense Folklore Narrator"), part sheets (your image generator), map (Natural Earth), fonts (OFL), style (Lemo-Opuscar Comic History Cartoon).
 
 ## 6. Deliver
 
-- `output/diamond-illusion-file.mp4` (1080×1920, 60 fps, SDR), `output/subtitles_hinglish.srt`, `output/poster.jpg`, contact sheet.
+- `output/diamond-illusion.mp4` (1080×1920, 60 fps, SDR), `output/subtitles_hinglish.srt`, `output/poster.jpg`, contact sheet.
 - Report the honest final length and anything unverified.
 - Don't upload anywhere. Posting is a separate step the user asks for (Edits app, as a trial reel; caption in `SCRIPT.md`, which ends "Follow @aaashishdev for more such stories").
 

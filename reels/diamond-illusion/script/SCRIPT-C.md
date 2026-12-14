@@ -1,4 +1,4 @@
-# THE DIAMOND ILLUSION FILE — Option C: "India Se Shuru, India Pe Khatam" (draft 1)
+# THE DIAMOND ILLUSION — Option C: "India Se Shuru, India Pe Khatam" (draft 1)
 
 Style: Lemo-Opuscar · Art Deco (`art-deco`) — black lacquer, engraved gold line, airbrushed geometry, sunbursts, bulbs switching on one by one; tall streamline deco characters
 Theme: dark lacquer and gold, chosen to match the mysterious narrator and the luxury of diamonds; Indian scenes add deco jali (lattice) and arch motifs in gold

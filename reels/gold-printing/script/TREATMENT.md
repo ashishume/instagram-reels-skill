@@ -1,4 +1,4 @@
-# THE GOLD PRINTING FILE — Treatment (v2: Tablet Sketch Explainer)
+# GOLD PRINTING — Treatment (v2: Tablet Sketch Explainer)
 Style: Tablet Sketch Explainer (Lemo-Opuscar · Sketch & Board) · one tall cream canvas, 1080×1920 frame, HD 60 fps delivery · 99.3 s (voice take 1, unchanged, plus a 2 s pinch-out)
 v1 (Visual Investigation) is kept in v1-investigation/ for reference: the user found it boring (static, black and white, no life).
 Characters: hand-drawn in the style's pencil + offset colour blocks, with real rigs (blink, brows, mouth shapes, head tilt, arm arcs, idle breathing, squash on reactions). No generic mascots, no robots.

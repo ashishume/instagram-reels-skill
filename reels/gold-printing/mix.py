@@ -1,4 +1,4 @@
-# Voice + subtle dry foley + very low room tone for "The Gold Printing File" (v2, Tablet Sketch Explainer).
+# Voice + subtle dry foley + very low room tone for "Gold Printing" (v2, Tablet Sketch Explainer).
 # Foley (pencil sounds removed on request): soft desk clicks, a paper rustle, a soft coin pop, a low thump, a paper slide when the page moves.
 # House rules: no music; no whoosh, chime, bell, ding, sparkle, plink or clink; no high-pitched hits; no drum rolls.
 # Every effect is low-passed and sits well under the voice.

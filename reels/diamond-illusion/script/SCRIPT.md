@@ -1,4 +1,4 @@
-# THE DIAMOND ILLUSION FILE — Reel script (draft 3)
+# THE DIAMOND ILLUSION — Reel script (draft 3)
 
 Style: Lemo-Opuscar · Comic History Cartoon (`comic-history`) — lively hand-drawn cartoon people, maps, year tags and props on a light paper ground
 Format: 9:16 vertical · ~60 s · HD 60 fps (1080×1920) · no brand names

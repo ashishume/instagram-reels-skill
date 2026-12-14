@@ -1,4 +1,4 @@
-# THE GOLD PRINTING FILE — Treatment
+# GOLD PRINTING — Treatment
 Style: Visual Investigation (Lemo-Opuscar · Edit & Documentary) · 1080×1920 layout, 4K60 delivery · 97.3 s (set by the voiceover)
 Voice: ElevenLabs eleven_v4, "Srishti J – Fun & Friendly Teacher", take 1, long pauses capped at 0.42 s, 1.1× tempo
 Sound: voice + subtle dry foley + very low room tone. No music, no whoosh/chime/bell, no high-pitched hits, no drum rolls.

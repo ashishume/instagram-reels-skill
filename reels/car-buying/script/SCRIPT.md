@@ -1,5 +1,5 @@
-# THE CAR BUYING FILE — Reel script (draft 1)
-Style: to be picked (suggested: Tablet Sketch Explainer, Data Storytelling, or Instruction Manual Art)
+# THE CAR BUYING MAP — Reel script (draft 1)
+Style: Lemo-Opuscar · Transit Map (`transit-map`) — seven coloured route lines from SHOWROOM to KAM BILL on light paper, cartoon cars draw each line, pop-up paper characters walk beside them; light desk (never dark)
 Format: 9:16 vertical · ~165–175 s · no brand names
 Voiceover: Hindi (written in Hinglish so it's easy to read)
 Subtitles: Hinglish, keyword highlighted

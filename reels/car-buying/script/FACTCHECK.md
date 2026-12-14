@@ -1,4 +1,4 @@
-# Fact check — The Car Buying File (draft 1)
+# Fact check — The Car Buying Map (draft 1)
 
 Checked 14 Dec 2026 against web sources.
 

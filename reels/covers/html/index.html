@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Instagram covers (1080×1920) for the posted reels. ?r=<reel> picks one. Each cover is a frame from that reel
+     (bg/<reel>.jpg, rendered from the reel's own html) with a hook line set in that reel's own fonts and colours.
+     The hook sits inside the profile-grid crop (3:4, y 240–1680) and over the frame's subtitle card. -->
+<link rel="stylesheet" href="f/car-buying/fonts.css"><link rel="stylesheet" href="f/gold-price-journey/fonts.css">
+<link rel="stylesheet" href="f/gold-printing/fonts.css"><link rel="stylesheet" href="f/protein-powder-file/fonts.css">
+<link rel="stylesheet" href="f/diamond-illusion/fonts.css"><link rel="stylesheet" href="f/fitness/fonts.css">
+<style>html,body{margin:0;background:#fff}canvas{display:block;width:100vw;height:100vh}</style>
+</head><body><canvas id="c"></canvas>
+<script>
+// lines: array of [text, highlight?]; **x** marks highlighted words inside a line
+const COVERS = {
+  'car-buying': { font: '900 92px Inter', small: '800 40px Inter', lines: ['Showroom price', '**FINAL** nahi hota'], kicker: '7 RAASTE · SASTI CAR',
+    card: '#FFFFFF', ink: '#1F1F24', hi: '#D7192F', border: '#1F1F24', y: 1230, radius: 18, shadow: 'rgba(0,0,0,.14)' },
+  'gold-price-journey': { font: '700 90px Jost', small: '600 38px Jost', lines: ['Gold ka rate', '**kaun** decide', 'karta hai?'], kicker: 'LONDON SE AAPKI GALI TAK',
+    card: '#FFF9EE', ink: '#2E2522', hi: '#B5651D', border: '#2E2522', y: 1150, radius: 18, chip: '#E0A531', shadow: 'rgba(46,37,34,.14)' },
+  'gold-printing': { font: '700 104px Caveat', small: '700 40px "Noto Sans"', lines: ['RBI paise chhaap ke', 'gold kyun nahi', '**khareedta?**'], kicker: 'INFLATION SAMJHO',
+    card: '#FBF6EC', ink: '#2B2622', hi: '#E25B3F', border: '#2B2622', y: 1130, radius: 22, mark: '#F2C14E', shadow: 'rgba(0,0,0,.12)' },
+  'protein-powder-file': { font: '400 96px "Archivo Black"', small: '800 36px "JetBrains Mono"', lines: ['PROTEIN POWDER', '= **STEROID?**'], kicker: 'CASE NO. PP-01',
+    card: '#1C2340', ink: '#F4EEDF', hi: '#F2B632', border: '#1C2340', y: 1220, radius: 10, offset: '#3D5BD9', shadow: 'rgba(0,0,0,.2)' },
+  'diamond-illusion': { font: '400 94px "Lilita One"', small: '400 40px "IM Fell English SC"', lines: ['Ring mein', '**DIAMOND** hi kyun?'], kicker: '150 saal purani kahaani',
+    card: '#F3EDDC', ink: '#2A2420', hi: '#9B2C2C', border: '#2A2420', y: 1240, radius: 6, shadow: 'rgba(0,0,0,.16)' },
+  // these two were made in Remotion (Claude Reels folder); frames come from their final MP4s
+  'creatine': { font: '800 96px "Baloo 2"', small: '700 36px Poppins', lines: ['Patle ho, par', 'pet **nikla** hai?'], kicker: 'PROTEIN NAHI, KUCH AUR',
+    card: '#FFFDF6', ink: '#2B2B2B', hi: '#E8452C', border: '#E9C46A', y: 1240, radius: 26, shift: 56, shadow: 'rgba(0,0,0,.10)' },
+  'multivitamin': { font: '800 92px "Baloo 2"', small: '700 36px Poppins', lines: ['Roz poora khaana,', 'phir bhi body', '**BHOOKHI?**'], kicker: 'THAALI MEIN KYA CHHOOT RAHA?',
+    card: '#FFFDF6', ink: '#2B2B2B', hi: '#E8452C', border: '#E9C46A', y: 1180, radius: 26, shift: 100, shadow: 'rgba(0,0,0,.10)' },
+};
+const q = new URLSearchParams(location.search), key = q.get('r') || 'car-buying', C = COVERS[key];
+window.DUR = 1; window.FPS = 1; window.EV = [];
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+function rr(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function parts(s) { return s.split('**').map((p, i) => [p, i % 2 === 1]); }
+function lineW(s) { g.font = C.font; return parts(s).reduce((w, [p]) => w + g.measureText(p).width, 0); }
+let img;
+window.render = function () {
+  const S = innerWidth / 1080; cv.width = innerWidth; cv.height = innerHeight; g.setTransform(S, 0, 0, S, 0, 0);
+  // shift: move the frame down so its top headline sits inside the grid crop; fill the gap with the frame's paper colour
+  const sh = C.shift || 0;
+  if (sh) { g.drawImage(img, 0, 0, 1080, 4, 0, 0, 1080, sh + 2); }
+  g.drawImage(img, 0, sh, 1080, 1920);
+  // size the hook to fit the safe width (x 60–1020)
+  let fs = parseInt(C.font.match(/(\d+)px/)[1]);
+  const fit = () => { C.font = C.font.replace(/\d+px/, fs + 'px'); return Math.max(...C.lines.map(lineW)); };
+  while (fit() > 820 && fs > 50) fs -= 2;
+  const lh = fs * 1.08, pad = 56, kick = 60, w = 960, h = kick + C.lines.length * lh + pad * 1.1;
+  // full safe width, bottom at y 1610: hides the frame's own subtitle card and stays inside the grid crop
+  const x = (1080 - w) / 2, y = 1610 - h;
+  g.fillStyle = C.shadow; rr(x + 10, y + 14, w, h, C.radius); g.fill();
+  if (C.offset) { g.fillStyle = C.offset; rr(x + 10, y + 10, w, h, C.radius); g.fill(); }
+  g.fillStyle = C.card; rr(x, y, w, h, C.radius); g.fill();
+  g.lineWidth = 4; g.strokeStyle = C.border; rr(x, y, w, h, C.radius); g.stroke();
+  // kicker line with a small chip
+  g.font = C.small; g.letterSpacing = '4px'; g.textBaseline = 'middle'; g.textAlign = 'left';
+  const kw = g.measureText(C.kicker).width, kx = (1080 - kw) / 2 + 18;
+  g.fillStyle = C.chip || C.hi; g.beginPath(); g.arc(kx - 30, y + 46, 10, 0, Math.PI * 2); g.fill();
+  g.fillStyle = C.hi; g.fillText(C.kicker, kx, y + 48); g.letterSpacing = '0px';
+  // hook lines, centred; highlighted words in the reel's accent colour (gold-printing: marker swipe behind)
+  C.lines.forEach((s, i) => {
+    const lw = lineW(s); let cx = (1080 - lw) / 2; const cy = y + kick + pad * .35 + lh * (i + .5);
+    for (const [p, hi] of parts(s)) {
+      g.font = C.font; const pw = g.measureText(p).width;
+      if (hi && C.mark) { g.fillStyle = C.mark; g.globalAlpha = .75; g.fillRect(cx - 6, cy + fs * .02, pw + 12, fs * .38); g.globalAlpha = 1; }
+      g.fillStyle = hi && !C.mark ? C.hi : C.ink; g.fillText(p, cx, cy); cx += pw;
+    }
+  });
+  if (q.has('safe')) { g.strokeStyle = 'rgba(0,120,255,.8)'; g.lineWidth = 3; g.strokeRect(60, 240, 960, 1440); }
+};
+img = new Image(); img.src = 'bg/' + key + '.jpg';
+Promise.all([new Promise(r => img.onload = r), document.fonts.ready,
+  ...['900 40px Inter', '700 40px Jost', '600 40px Jost', '700 40px Caveat', '700 40px "Noto Sans"', '40px "Archivo Black"', '800 40px "JetBrains Mono"', '40px "Lilita One"', '40px "IM Fell English SC"', '800 40px "Baloo 2"', '700 40px Poppins'].map(f => document.fonts.load(f, 'Aa₹?'))])
+  .then(() => { window.render(0); window.READY = true; });
+</script></body></html>

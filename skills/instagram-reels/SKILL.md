@@ -11,7 +11,7 @@ Every reel goes through the same steps (the sixth only when the user asks to pos
 2. **Script**: in the house format ([references/script-format.md](references/script-format.md)), following the writing rules ([references/writing-style.md](references/writing-style.md)). Save it to `reels/<slug>/script/SCRIPT.md`. Show the full script in chat and wait.
 3. **Voiceover**: ElevenLabs, **one take** to save credits ([references/voiceover.md](references/voiceover.md)). The user listens and approves it, or asks for another.
 4. **Build**: the animation in the chosen style, with subtitles burned in ([references/subtitles.md](references/subtitles.md)) and a mix of voice and dry foley (music only if the user asks). Follow the `lemo-opuscar` skill for the style itself, and [references/production.md](references/production.md) for this repo's folders.
-5. **Deliver**: the MP4 in `reels/<slug>/output/`. Report its length honestly; if it would cross 3 minutes, say by how much and offer specific cuts.
+5. **Deliver**: the MP4 in `reels/<slug>/output/` **and its Instagram cover** (see *Cover* below). Report its length honestly; if it would cross 3 minutes, say by how much and offer specific cuts.
 6. **Upload, only when asked**: as an Instagram **trial reel**, with a caption that teases but never gives the answer, and a "Follow @<handle>" line. Get the user's yes on the caption first. See [references/instagram-upload.md](references/instagram-upload.md).
 
 ## The non-negotiables
@@ -34,6 +34,11 @@ Every reel goes through the same steps (the sixth only when the user asks to pos
 - **Never a black or dark theme.** No reel is ever made with a black, near-black or dark background or overall dark look, whatever the topic or the style's own default. If a chosen style is dark by nature (Dark Tech Keynote, Radar Sweep Documentary, Neon Tubes, a dark table around a sheet, and the like), restyle its ground to a light one (paper, cream, pastel, light colour) or suggest a light style instead. Dark ink, lines and small dark accents on a light ground are fine.
 - **Theme and mood are chosen per reel, always on a light ground.** Each reel picks the look that fits its topic and its voice (a bright, friendly palette for a cheerful explainer; muted, aged paper for a mysterious history). Decide it in the treatment, say why in one line, and keep it consistent for the whole reel. Don't carry one reel's palette over to the next by habit. Never a dull, flat black-and-white reel.
 - **Format**: export at **HD (1080×1920), 60 fps**, 9:16, H.264, SDR, about −14 LUFS, subtitles burned in plus a `.srt`. Lay out in 1080×1920 units and render at 1× (not 4K) (see [references/production.md](references/production.md)).
+- **Every reel gets a cover.** Make it with the reel, not later: add the reel to `reels/covers/` (a frame in `html/bg/<slug>.jpg`, its fonts in `html/f/<slug>/`, an entry in `COVERS` in `html/index.html`, its slug in `build.sh`) and run `covers/build.sh`, which writes `covers/output/cover-<slug>.jpg`.
+  - **1080×1920 JPG.** The background is a real frame from this reel (rendered with `still.mjs`, or taken from the final MP4), on a light ground. Pick a lively frame that shows the topic, never a blank, a transition or the follow end card.
+  - **One hook line on top**, 2–3 short lines in big type (about 90 px), set in the reel's own fonts and accent colour, with a small kicker above it. Like the caption, it teases the question and **never gives the answer**. No brand names.
+  - **Keep it in the profile-grid crop (3:4, y 240–1680)** and inside x 60–1020. The hook card sits at the bottom of that area and covers the frame's own subtitle card; if the frame's top headline falls above y 240, shift the frame down.
+  - Show the cover to the user with the finished reel.
 - **Keep a gap from the phone edges.** Background art can fill the whole frame. Text, headlines, labels and key visuals stay inside the **safe frame: x 60–1020, y 300–1540**. That way nothing is cut by Instagram's feed crop (4:5), grid crop (3:4) or the app's top bar, caption and buttons. Details are in [references/production.md](references/production.md#safe-frame-gap-from-the-phone-edges).
 
 ## Repo layout (where things go)
@@ -45,6 +50,9 @@ reels/<slug>/
   audio/     segments.json                             ← committed; *.wav / *.mp3 ignored
   mix.py, build.sh, CREDITS                            ← committed
   output/    MP4, poster, stills, mix, events, .srt    ← ignored, never pushed
+reels/covers/
+  html/index.html, build.sh                            ← committed (html/bg, html/f and output/ are ignored)
+  output/cover-<slug>.jpg                              ← the Instagram covers
 ```
 
 Never commit video or audio files. `.gitignore` already excludes `output/` and media extensions; check `git status` before every commit.

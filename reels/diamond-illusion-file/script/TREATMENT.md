@@ -1,5 +1,0 @@
-# The Diamond Illusion File
-On a light cream paper page, a coral album follows one ice-blue stone through three gifts. Push into the ring and draw a question mark. Slide over a gutter to the 1870 tag, drop a pin at Kimberley and let the paper stones spill over the printed coast.
-At 18 seconds the weight tips a brass scale. A worried teal trader sees the price stamp fall and changes expression. At 23.55 scissors follow a dotted cut. The lifted pile casts a broad shadow then disappears behind a vault door. A small slip dates the production share separately.
-At 28.44 stack newspaper clippings under the 1947 tag. Let the proposal step out of the print and recover its colour. At 38.99 whip to a split mine and lab, inspect the stones and trace the fall from 2022. At 46.70 return to the ring. Tear the price tag apart and give STORY the larger piece. At 53.14 open two ring boxes and hold the comment question.
-Use IM Fell English SC labels, Old Standard TT numbers, Lilita One stamps and pale caption cards with red Hinglish emphasis. Keep the existing voice and cues. Dry paper impacts, snips, pin taps and low room tone only. No score. Portrait 1080 by 1920 at 60 fps.

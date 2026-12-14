@@ -11,7 +11,7 @@ The user can pick **any** style from the Lemo-Opuscar library (gallery: https://
 | Numbers / comparisons | Data Storytelling, Swiss Motion Graphics, Risograph Print |
 | Friendly everyday explainer | Tablet Sketch Explainer (used for the gold printing reel), Whiteboard Explainer, Sketchnote, Stick-figure Explainer |
 
-The style the user names always wins. Build it with **smooth motion graphics** and **hand-crafted characters, never AI-slop or robot mascots**. Pick the theme for this reel (bright, muted or dark) to match the voice and topic, and write that choice in the treatment; each reel decides on its own.
+The style the user names always wins. Build it with **smooth motion graphics** and **hand-crafted characters, never AI-slop or robot mascots**. Pick the theme for this reel (bright or muted, **never black or dark**) to match the voice and topic, and write that choice in the treatment; each reel decides on its own. A style with a dark ground gets a light ground instead.
 
 Styles marked ✦ need an image generator. Say so before suggesting one.
 
@@ -76,5 +76,7 @@ Upload the **HD (1080×1920), 60 fps**, H.264, **SDR** MP4 from `output/`. If th
 ```sh
 mkdir -p reels/<slug>/{script,html,audio,output}
 ```
+
+The slug is the topic in a few words (`car-buying`, `gold-printing`), never ending in `-file`.
 
 Copy `build.sh`, `mix.py` and `html/fetch_fonts.mjs` from the latest reel as a starting point, then write a new page for the chosen style.

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>html,body{margin:0;background:#0B0C0E;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style>
+</head><body><canvas id="c"></canvas>
+<script src="timeline.js"></script>
+<script>
+// GOLD PRINTING · Visual Investigation (Lemo-Opuscar) · Instagram reel, laid out in 1080×1920 units.
+// Evidence only: charts, typeset documents, coins, notes, numbers. No characters.
+const W = 1080, H = 1920, FPS = 60;
+const cv = document.getElementById('c'), x = cv.getContext('2d');
+const C = { bg:'#0B0C0E', panel:'#141619', line:'#2E3238', text:'#ECEAE4', dim:'#8B9097', faint:'#4A4F57', acc:'#FF4A2E', paper:'#E4E0D4', ink:'#1D1D1B' };
+const F = { sans:'"Noto Sans"', mono:'"IBM Plex Mono"', it:'"Source Serif 4"' };
+const CU = window.CUES, S = window.SEC;
+const c = i => CU[i].t0;                      // cue start
+const ORDER = ['hook','chart','chain','coins','zim','usd','scale','end'];
+const secStart = k => k === 'hook' ? 0 : S[k];
+const secEnd = k => { const i = ORDER.indexOf(k); return i + 1 < ORDER.length ? S[ORDER[i + 1]] : window.DUR; };
+
+// ── utilities ──
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo = k => 1 - Math.pow(1 - k, 3);
+const lerp = (a, b, k) => a + (b - a) * k;
+const ap = (t, at, d = .1) => seg(t, at, at + d);           // cut in (≤ 0.1 s)
+function rnd(s) { return () => { s |= 0; s = s + 0x6D2B79F5 | 0; let q = Math.imul(s ^ s >>> 15, 1 | s); q = q + Math.imul(q ^ q >>> 7, 61 | q) ^ q; return ((q ^ q >>> 14) >>> 0) / 4294967296; }; }
+
+// ── primitives ──
+function font(o) { return `${o.it ? 'italic ' : ''}${o.w || 400} ${o.s || 28}px ${o.f || F.sans}`; }
+function txt(s, X, Y, o = {}) {
+  x.save(); x.font = font(o); x.fillStyle = o.c || C.text; x.globalAlpha *= (o.a ?? 1);
+  x.textAlign = o.al || 'left'; x.textBaseline = 'alphabetic'; x.letterSpacing = (o.ls || 0) + 'px';
+  if (x.globalAlpha > .001) x.fillText(s, X, Y); const w = x.measureText(s).width; x.restore(); return w;
+}
+function tw(s, o = {}) { x.save(); x.font = font(o); x.letterSpacing = (o.ls || 0) + 'px'; const w = x.measureText(s).width; x.restore(); return w; }
+function hair(x0, y0, x1, y1, col = C.line, w = 1, dash) { x.save(); x.strokeStyle = col; x.lineWidth = w; if (dash) x.setLineDash(dash); x.beginPath(); x.moveTo(x0, y0); x.lineTo(x1, y1); x.stroke(); x.restore(); }
+function rect(X, Y, w, h, col = C.line, lw = 1, dash) { x.save(); x.strokeStyle = col; x.lineWidth = lw; if (dash) x.setLineDash(dash); x.strokeRect(X + .5, Y + .5, w - 1, h - 1); x.restore(); }
+function fill(X, Y, w, h, col) { x.fillStyle = col; x.fillRect(X, Y, w, h); }
+function alpha(a, fn) { if (a <= 0) return; x.save(); x.globalAlpha *= a; fn(); x.restore(); }
+function flash(t, at, X, Y, w, h, d = .06) { const k = 1 - seg(t, at, at + d); if (t < at || k <= 0) return; x.save(); x.globalAlpha = k * .9; fill(X, Y, w, h, '#fff'); x.restore(); }
+function panel(X, Y, w, h) { fill(X, Y, w, h, C.panel); rect(X, Y, w, h); }
+function tag(s, X, Y, o = {}) { alpha(o.a ?? 1, () => { fill(X, Y - 13, 7, 15, o.chip || C.text); txt(s, X + 18, Y, { s: o.s || 21, f: F.mono, w: 600, ls: 1, c: o.c || C.text }); }); }
+function ring(cx, cy, r, k, col = C.acc, lw = 3) { if (k <= 0) return; x.save(); x.strokeStyle = col; x.lineWidth = lw; x.beginPath(); x.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * eo(k)); x.stroke(); x.restore(); }
+function ellipseRing(cx, cy, rx, ry, k) { if (k <= 0) return; x.save(); x.strokeStyle = C.acc; x.lineWidth = 3; x.beginPath(); x.ellipse(cx, cy, rx, ry, 0, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * eo(k)); x.stroke(); x.restore(); }
+function arrow(x0, y0, x1, y1, col = C.dim, w = 2, k = 1, dash) {
+  if (k <= 0) return; const ex = lerp(x0, x1, k), ey = lerp(y0, y1, k); hair(x0, y0, ex, ey, col, w, dash);
+  if (k > .95) { const a = Math.atan2(y1 - y0, x1 - x0); x.save(); x.fillStyle = col; x.beginPath(); x.moveTo(x1, y1); x.lineTo(x1 - 16 * Math.cos(a - .45), y1 - 16 * Math.sin(a - .45)); x.lineTo(x1 - 16 * Math.cos(a + .45), y1 - 16 * Math.sin(a + .45)); x.fill(); x.restore(); }
+}
+function badge(X, Y, t, at, ok = true) { // red box + drawn tick (or cross), no words
+  const k = ap(t, at, .06); if (k <= 0) return; x.save(); x.globalAlpha *= k; x.translate(X, Y);
+  x.fillStyle = 'rgba(11,12,14,.9)'; x.fillRect(-20, -20, 40, 40); x.strokeStyle = C.acc; x.lineWidth = 2.5; x.strokeRect(-20, -20, 40, 40); x.lineWidth = 4; x.beginPath();
+  if (ok) { x.moveTo(-10, 0); x.lineTo(-2, 9); x.lineTo(12, -9); } else { x.moveTo(-9, -9); x.lineTo(9, 9); x.moveTo(9, -9); x.lineTo(-9, 9); }
+  x.stroke(); x.restore(); }
+function strike(x0, y, x1, k, w = 5) { if (k <= 0) return; hair(x0, y, lerp(x0, x1, eo(k)), y, C.acc, w); }
+function highlight(X, Y, w, h, k) { if (k <= 0) return; x.save(); x.globalCompositeOperation = 'multiply'; x.globalAlpha = .6; fill(X, Y, w * eo(k), h, C.acc); x.restore(); }
+// typed text: n characters visible
+function typed(s, k) { return s.slice(0, Math.round(s.length * clamp(k))); }
+
+// ── frame furniture: case line (top-left), clock readout (top-right), heading ──
+function hud(t, sec) {
+  txt('FACT-CHECK · GOLD', 60, 336, { s: 22, f: F.mono, w: 600, ls: 2, c: C.dim });
+  const clock = { hook: '2026', chart: '2026', chain: 'IDEA', coins: 'MODEL', zim: t < c(22) ? 'NOV 2008' : 'JUN 2015', usd: 'TODAY', scale: 'TODAY', end: 'VERDICT' }[sec];
+  txt(clock, 1020, 340, { s: 34, f: F.mono, w: 600, al: 'right', c: sec === 'zim' || sec === 'end' ? C.acc : C.text });
+}
+function heading(s, t, at, y = 440) { alpha(ap(t, at), () => txt(s, 60, y, { s: 68, w: 800, ls: -1 })); }
+
+// ── subtitles: Hinglish, keyword in red, ≤ 2 lines, centred at y ≈ 1440–1500 ──
+function subParts(s) { const out = []; s.split(/(\*\*[^*]+\*\*)/).forEach(p => { if (!p) return; const hot = p.startsWith('**'); p.replace(/\*\*/g, '').split(/(?<= )/).forEach(w => out.push({ w, hot })); }); return out; }
+function subtitle(t) {
+  const cue = CU.find(q => t >= q.t0 && t < q.t1); if (!cue) return;
+  const o = { s: 46, w: 700 }, words = subParts(cue.text), lines = [[]]; let lw = 0;
+  for (const p of words) { const w = tw(p.w, o); if (lw + w > 900 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(p); lw += w; }
+  const lh = 60, y0 = lines.length > 1 ? 1440 : 1478;
+  lines.forEach((ln, i) => {
+    const total = ln.reduce((a, p) => a + tw(p.w, o), 0); let X = 540 - total / 2;
+    for (const p of ln) { x.save(); x.shadowColor = 'rgba(0,0,0,.95)'; x.shadowBlur = 14; X += txt(p.w, X, y0 + i * lh, { ...o, c: p.hot ? C.acc : C.text }); x.restore(); }
+  });
+}
+
+// ═════════ sections ═════════
+// 1 · HOOK: the claim card
+function claimCard(t, Y, typeK, strikeK, small) {
+  const X = 80, w = 920, h = small ? 300 : 400; fill(X, Y, w, h, C.paper);
+  const o = { s: small ? 44 : 54, w: 500, it: true, f: F.it, c: C.ink };
+  const L1 = 'Gold sasta ho raha hai.', L2 = 'India paise print karke', L3 = 'saara gold khareed le!';
+  const n = L1.length + L2.length + L3.length, k = typeK * n;
+  const ys = small ? [Y + 90, Y + 160, Y + 230] : [Y + 120, Y + 205, Y + 290];
+  txt(L1.slice(0, clamp(k, 0, L1.length)), X + 50, ys[0], o);
+  txt(L2.slice(0, clamp(k - L1.length, 0, L2.length)), X + 50, ys[1], o);
+  txt(L3.slice(0, clamp(k - L1.length - L2.length, 0, L3.length)), X + 50, ys[2], o);
+  if (!small) txt('— viral question, 2026', X + 50, Y + 360, { s: 24, f: F.mono, c: '#6b675e', a: seg(typeK, .95, 1) });
+  if (strikeK > 0) { [1, 2].forEach((i, j) => { const L = [L1, L2, L3][i]; strike(X + 44, ys[i] - o.s * .32, X + 56 + tw(L, o), seg(strikeK, j * .4, j * .4 + .6), 6); }); }
+  return ys;
+}
+function hook(t) {
+  heading('THE CLAIM', t, 0.15);
+  tag('CLAIM · viral', 80, 560, { a: ap(t, .2) });
+  const ys = claimCard(t, 590, seg(t, .45, c(1) + 1.3), 0, false);
+  flash(t, .2, 80, 590, 920, 400);
+  // red highlight on the key line when the question lands
+  alpha(ap(t, c(1) + 1.5, .05), () => highlight(126, ys[1] - 46, tw('India paise print karke', { s: 54, w: 500, it: true, f: F.it }) + 8, 60, seg(t, c(1) + 1.5, c(1) + 2.3)));
+  alpha(ap(t, c(1) + 2.9), () => tag('STATUS · under check', 80, 1080, { c: C.dim, chip: C.acc }));
+}
+
+// 2 · CHART: gold in 2026 (known points solid, gaps dashed and marked ≈)
+const GX0 = 150, GX1 = 960, GY0 = 640, GY1 = 1130, PMIN = 3500, PMAX = 5600;
+const gx = m => lerp(GX0, GX1, m / 11.3), gy = p => lerp(GY1, GY0, (p - PMIN) / (PMAX - PMIN));
+const PTS = [[0, 4530, '≈'], [1.95, 5300, '≈'], [2.98, 4668, ''], [11.3, 3833, '']];   // month index (Jan 1 = 0), $/oz
+function chart(t) {
+  const t0 = S.chart; heading('GOLD IN 2026', t, t0);
+  alpha(ap(t, t0), () => { panel(80, 560, 920, 680); tag('PRICE · US$ / oz', 100, 600, { c: C.dim, chip: C.dim }); });
+  flash(t, t0, 80, 560, 920, 680);
+  if (t < t0) return;
+  for (const p of [4000, 5000]) { hair(GX0, gy(p), GX1, gy(p), '#1f2227'); txt(`$${p / 1000},000`, GX0 - 10, gy(p) + 8, { s: 20, f: F.mono, c: C.faint, al: 'right' }); }
+  'JFMAMJJASOND'.split('').forEach((m, i) => txt(m, gx(i), GY1 + 40, { s: 22, f: F.mono, c: i === 2 && t >= c(3) ? C.acc : C.faint, al: 'center' }));
+  hair(GX0, GY1, GX1, GY1, C.line);
+  // March band
+  alpha(ap(t, c(3)), () => { x.save(); x.globalAlpha *= .16; fill(gx(2), GY0 - 10, gx(3) - gx(2), GY1 - GY0 + 10, C.acc); x.restore(); });
+  // line drawn with the playhead
+  const ph = seg(t, t0 + .3, c(3) - .4) * 11.3;
+  for (let i = 0; i < PTS.length - 1; i++) {
+    const [m0, p0] = PTS[i], [m1, p1] = PTS[i + 1]; if (ph <= m0) continue;
+    const k = clamp((ph - m0) / (m1 - m0)), known = i === 1;
+    hair(gx(m0), gy(p0), lerp(gx(m0), gx(m1), k), lerp(gy(p0), gy(p1), k), known ? C.text : C.dim, known ? 4 : 2, known ? null : [10, 9]);
+  }
+  for (const [m, p] of PTS) if (ph >= m) { x.save(); x.fillStyle = C.text; x.beginPath(); x.arc(gx(m), gy(p), 7, 0, 7); x.fill(); x.restore(); }
+  // playhead
+  if (ph < 11.3) { hair(gx(ph), GY0 - 10, gx(ph), GY1, C.acc, 2); }
+  alpha(ap(t, t0 + 1.2), () => txt('≈ between dots', GX1, GY0 - 18, { s: 20, f: F.mono, c: C.faint, al: 'right' }));
+  // readouts
+  alpha(ap(t, c(2) + 1.0), () => { txt('−16%', GX1 - 10, GY0 + 90, { s: 92, w: 800, al: 'right', c: C.acc }); txt('2026 so far', GX1 - 10, GY0 + 128, { s: 24, f: F.mono, c: C.dim, al: 'right' }); });
+  const mx = (gx(1.95) + gx(2.98)) / 2, my = (gy(5300) + gy(4668)) / 2;
+  ellipseRing(mx, my, 90, 150, seg(t, c(3) + .6, c(3) + 1.1));
+  alpha(ap(t, c(3) + 1.0), () => { hair(mx + 70, my - 110, 470, 700, C.acc, 2); txt('−12%  MARCH', 480, 712, { s: 44, w: 800 }); });
+  alpha(ap(t, c(4)), () => txt('worst month since 2008', 480, 752, { s: 24, f: F.mono, c: C.dim }));
+  alpha(ap(t, t0 + .4), () => tag('DATA · Bloomberg · WGC', 100, 1215, { c: C.dim, chip: C.dim, s: 19 }));
+}
+
+// 3 · CHAIN: print → buy → rich?
+function chain(t) {
+  const t0 = S.chain; heading('THE IDEA', t, t0); flash(t, t0, 0, 380, 1080, 80);
+  const items = ['PRINT ₹', 'BUY ALL GOLD', 'RICH?'], at = [c(5) + .3, c(6) + .1, c(6) + .9];
+  items.forEach((s, i) => {
+    const Y = 590 + i * 230;
+    alpha(ap(t, at[i]), () => { panel(220, Y, 640, 140); txt(s, 540, Y + 92, { s: 58, w: 800, al: 'center', c: i === 2 ? C.acc : C.text }); });
+    flash(t, at[i], 220, Y, 640, 140);
+    if (i < 2) arrow(540, Y + 150, 540, Y + 220, C.dim, 3, seg(t, at[i] + .15, at[i] + .55));
+  });
+  // the problem: a red cut across the first link
+  const k = seg(t, c(7) + .2, c(7) + .6);
+  if (k > 0) { hair(lerp(430, 650, 0), 735, lerp(430, 650, eo(k)), 805, C.acc, 6); txt('?', 690, 800, { s: 70, w: 800, c: C.acc, a: seg(k, .8, 1) }); }
+}
+
+// 4 · COINS: a ten-coin country
+function coinAt(cx, cy, r, a) { alpha(a, () => { x.save(); x.strokeStyle = C.text; x.lineWidth = 3; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.stroke(); x.lineWidth = 1.5; x.strokeStyle = C.dim; x.beginPath(); x.arc(cx, cy, r - 9, 0, 7); x.stroke(); x.restore(); txt('Au', cx, cy + 9, { s: 24, f: F.mono, w: 600, al: 'center', c: C.dim }); }); }
+function noteAt(X, Y, w, h, a, fresh) { alpha(a, () => { fill(X, Y, w, h, fresh ? '#2a1612' : '#1d2024'); rect(X, Y, w, h, fresh ? C.acc : C.dim, 2); txt('₹100', X + w / 2, Y + h / 2 + 9, { s: 24, f: F.mono, w: 600, al: 'center', c: fresh ? C.acc : C.text }); }); }
+function coins(t) {
+  const t0 = S.coins; heading('A 10-COIN COUNTRY', t, t0);
+  alpha(ap(t, t0), () => { panel(80, 540, 440, 620); panel(560, 540, 440, 620); tag('GOLD', 100, 590, { c: C.dim, chip: C.dim }); tag('RUPEES', 580, 590, { c: C.dim, chip: C.dim }); txt('schematic', 1000, 1190, { s: 20, f: F.mono, c: C.faint, al: 'right' }); });
+  flash(t, t0, 80, 540, 920, 620);
+  // 10 coins, 2 × 5
+  for (let i = 0; i < 10; i++) coinAt(215 + (i % 2) * 170, 680 + Math.floor(i / 2) * 100, 40, ap(t, c(8) + .9 + i * .1, .05));
+  // notes: 10 at first (2 × 5), then 20 after printing (4 × 5)
+  const printed = t >= c(10) + .6;
+  for (let i = 0; i < 20; i++) {
+    const fresh = i >= 10; if (fresh && !printed) continue;
+    const cols = printed ? 4 : 2, w = printed ? 92 : 170, gap = printed ? 8 : 20, x0 = 600 + (printed ? 0 : 20);
+    const col = i % cols, row = Math.floor(i / cols); const at = fresh ? c(10) + .6 + (i - 10) * .07 : c(9) + .1 + i * .07;
+    noteAt(x0 + col * (w + gap), 645 + row * 100, w, 70, ap(t, at, .05), fresh && t < c(11) + 1.2);
+  }
+  alpha(ap(t, c(10) + .3), () => txt('RBI prints +₹1,000', 780, 1140, { s: 26, f: F.mono, w: 600, al: 'center', c: C.acc }));
+  // totals
+  alpha(ap(t, c(8) + 1.9), () => txt('10 coins', 300, 1210, { s: 30, f: F.mono, w: 600, al: 'center' }));
+  alpha(ap(t, c(9) + .8), () => txt(t >= c(11) ? '₹2,000' : '₹1,000', 780, 1210, { s: 30, f: F.mono, w: 600, al: 'center', c: t >= c(11) ? C.acc : C.text }));
+  // still ten
+  ellipseRing(300, 880, 200, 300, seg(t, c(13), c(13) + .5));
+  // price per coin
+  if (t >= c(14)) {
+    alpha(ap(t, c(14)), () => { panel(80, 1250, 920, 130); txt('1 COIN =', 110, 1330, { s: 30, f: F.mono, w: 600, c: C.dim }); txt('₹100', 360, 1335, { s: 56, w: 800, c: C.dim }); strike(352, 1316, 500, seg(t, c(14) + .5, c(14) + .9)); txt('→', 530, 1333, { s: 50, c: C.dim }); });
+    alpha(ap(t, c(14) + .9), () => txt('₹200', 610, 1335, { s: 56, w: 800, c: C.acc }));
+    alpha(ap(t, c(16) + .3), () => { fill(790, 1270, 190, 90, C.acc); txt('₹ = ½', 885, 1334, { s: 48, w: 800, al: 'center', c: '#0B0C0E' }); });
+  }
+}
+
+// 5 · ZIMBABWE: doubling, the note, the 2015 rate
+function zim(t) {
+  const t0 = S.zim; heading('ZIMBABWE', t, t0);
+  if (t < c(22)) {
+    alpha(ap(t, t0), () => panel(80, 540, 920, 560)); alpha(ap(t, c(20)), () => tag('PRICES · Nov 2008', 100, 830, { c: C.dim, chip: C.dim }));
+    flash(t, t0, 80, 540, 920, 560);
+    alpha(ap(t, c(18)), () => tag('COUNTRY · Zimbabwe', 100, 600, { c: C.text, chip: C.acc }));
+    // printing counter
+    alpha(ap(t, c(18) + .2), () => { txt('PRINTING', 110, 700, { s: 26, f: F.mono, w: 600, c: C.dim }); const n = Math.floor(Math.pow(seg(t, c(18) + .2, c(20)), 2) * 9e6 + 1e5); txt('Z$ ' + n.toLocaleString('en-US') + ',000,000', 110, 755, { s: 40, f: F.mono, w: 600, c: C.text }); });
+    // doubling bars: ×2 per day (schematic)
+    if (t >= c(20)) {
+      const days = 8, bw = 80, base = 1060;
+      for (let d = 0; d < days; d++) {
+        const h = 230 * Math.pow(2, d) / 128 + 4, k = ap(t, c(20) + .3 + d * .35, .08);
+        alpha(k, () => { fill(150 + d * 105, base - h, bw, h, d === days - 1 ? C.acc : '#3a3f46'); txt(`×${Math.pow(2, d)}`, 150 + d * 105 + bw / 2, base - h - 12, { s: 20, f: F.mono, c: C.dim, al: 'center' }); txt(`D${d + 1}`, 150 + d * 105 + bw / 2, base + 30, { s: 18, f: F.mono, c: C.faint, al: 'center' }); });
+      }
+      alpha(ap(t, c(20) + .2), () => { txt('24 h → ×2', 960, 690, { s: 44, w: 800, al: 'right', c: C.acc }); txt('≈ doubling time, peak', 960, 726, { s: 20, f: F.mono, c: C.faint, al: 'right' }); });
+    }
+    // the note
+    if (t >= c(21)) {
+      alpha(ap(t, c(21)), () => { panel(80, 1130, 920, 200); tag('NOTE · 2008', 100, 1172, { c: C.dim, chip: C.dim }); txt('Z$100,000,000,000,000', 540, 1270, { s: 64, f: F.mono, w: 600, al: 'center' }); txt('one hundred trillion', 980, 1310, { s: 20, f: F.mono, c: C.faint, al: 'right' }); });
+      flash(t, c(21), 80, 1130, 920, 200);
+    }
+  } else {
+    // the 2015 demonetisation rate, typeset as a transcription
+    alpha(ap(t, c(22)), () => { tag('RBZ · 11 JUN 2015 · transcription', 80, 560); fill(80, 590, 920, 560, C.paper); });
+    flash(t, c(22), 80, 590, 920, 560);
+    const o = { s: 30, f: F.mono, c: C.ink };
+    alpha(ap(t, c(22) + .1), () => { txt('Reserve Bank of Zimbabwe', 120, 660, { ...o, w: 600 }); txt('demonetisation of the Z$', 120, 705, o); hair(120, 735, 960, 735, '#b9b4a6'); txt('bank balances converted at', 120, 790, { ...o, c: '#6b675e', s: 26 }); });
+    alpha(ap(t, c(23)), () => txt('US$1', 540, 900, { s: 84, w: 800, al: 'center', c: C.ink }));
+    alpha(ap(t, c(23) + .5), () => txt('=', 540, 975, { s: 60, w: 800, al: 'center', c: C.ink }));
+    const lineW = tw('Z$35,000,000,000,000,000', { s: 56, f: F.mono, w: 600 });
+    highlight(540 - lineW / 2 - 8, 1030, lineW + 16, 74, seg(t, c(24) + .1, c(24) + .9));
+    alpha(ap(t, c(24)), () => txt('Z$35,000,000,000,000,000', 540, 1085, { s: 56, f: F.mono, w: 600, al: 'center', c: C.ink }));
+    alpha(ap(t, c(24) + 1.0), () => txt('35 quadrillion', 540, 1250, { s: 64, w: 800, al: 'center', c: C.acc }));
+  }
+}
+
+// 6 · USD: the dollar wall
+function usd(t) {
+  const t0 = S.usd; heading('THE DOLLAR WALL', t, t0);
+  const box = (Y, s, sub, at, col) => { alpha(ap(t, at), () => { panel(200, Y, 680, 150); txt(s, 540, Y + 75, { s: 50, w: 800, al: 'center', c: col || C.text }); if (sub) txt(sub, 540, Y + 120, { s: 24, f: F.mono, al: 'center', c: C.dim }); }); flash(t, at, 200, Y, 680, 150); };
+  box(540, 'INDIA', 'prints ₹', t0);
+  box(1000, 'GOLD', 'world market', t0 + .5);
+  if (t < c(26)) arrow(540, 700, 540, 990, C.dim, 3, seg(t, t0 + .6, t0 + 1.2), [10, 8]);
+  if (t >= c(26)) {
+    box(770, 'PAY IN US$', null, c(26), C.acc);
+    arrow(540, 700, 540, 762, C.dim, 3, 1); arrow(540, 928, 540, 992, C.dim, 3, seg(t, c(26) + .3, c(26) + .6));
+    // ₹ refused, $ accepted
+    alpha(ap(t, c(27) + .4), () => { txt('₹', 150, 870, { s: 64, w: 800, al: 'center', c: C.dim }); }); badge(150, 925, t, c(28), false);
+    alpha(ap(t, c(28) + .2), () => { txt('$', 930, 870, { s: 64, w: 800, al: 'center' }); }); badge(930, 925, t, c(28) + .3, true);
+  }
+  if (t >= c(29)) {
+    alpha(ap(t, c(29)), () => panel(80, 1190, 920, 190));
+    const rows = [['₹ printed', c(29) + .2], ['₹ per US$', c(30) + .1], ['gold in ₹', c(31) + .1]];
+    rows.forEach(([s, at], i) => alpha(ap(t, at), () => { const X = 120 + i * 300; txt(s, X, 1250, { s: 26, f: F.mono, c: C.dim }); txt('↑', X + 10, 1345, { s: 70, w: 800, c: i === 2 ? C.acc : C.text }); }));
+    alpha(ap(t, c(29) + .2), () => txt('schematic', 990, 1370, { s: 18, f: F.mono, c: C.faint, al: 'right' }));
+  }
+}
+
+// 7 · SCALE: all the gold vs India's GDP; what RBI pays with
+function scale(t) {
+  const t0 = S.scale; heading('THE SCALE', t, t0);
+  alpha(ap(t, t0), () => panel(80, 540, 920, 420)); flash(t, t0, 80, 540, 920, 420);
+  const BW = 840, k1 = seg(t, c(32) + .3, c(32) + 1.3), k2 = seg(t, c(33), c(33) + .4);
+  alpha(ap(t, c(32)), () => { txt('ALL GOLD EVER MINED  ≈ 216,000 t', 120, 610, { s: 24, f: F.mono, w: 600, c: C.dim }); fill(120, 630, BW * eo(k1), 80, '#3a3f46'); });
+  alpha(ap(t, c(32) + 1.2), () => txt('≈ $26 T', 940, 685, { s: 44, w: 800, al: 'right' }));
+  alpha(ap(t, c(33)), () => { txt('INDIA GDP  ≈ $4 T', 120, 780, { s: 24, f: F.mono, w: 600, c: C.dim }); fill(120, 800, BW * 4.2 / 26 * eo(k2), 80, C.text); });
+  alpha(ap(t, c(33) + .6), () => { txt('× 6', 940, 870, { s: 70, w: 800, al: 'right', c: C.acc }); });
+  if (t >= c(34)) {
+    alpha(ap(t, c(34)), () => { panel(80, 1000, 920, 380); txt('RBI GOLD  ≈ 880 t', 120, 1060, { s: 30, f: F.mono, w: 600 }); txt('bought with…', 120, 1110, { s: 24, f: F.mono, c: C.dim }); });
+    flash(t, c(34), 80, 1000, 920, 380);
+    alpha(ap(t, c(35)), () => { panel(120, 1150, 400, 190); txt('EARNED US$', 320, 1225, { s: 36, w: 800, al: 'center' }); txt('exports', 320, 1270, { s: 22, f: F.mono, c: C.dim, al: 'center' }); }); badge(320, 1310, t, c(35) + .4, true);
+    alpha(ap(t, c(36)), () => { rect(560, 1150, 400, 190, C.acc, 2, [10, 8]); txt('PRINTED ₹', 760, 1225, { s: 36, w: 800, al: 'center', c: C.dim }); }); badge(760, 1310, t, c(36) + .3, false);
+  }
+}
+
+// 8 · END: the claim, against the evidence
+function end(t) {
+  const t0 = S.end; heading('VERDICT', t, t0);
+  alpha(ap(t, t0), () => tag('CLAIM · viral', 80, 560)); flash(t, t0, 80, 590, 920, 300);
+  claimCard(t, 590, 1, seg(t, c(38) + .1, c(38) + 1.1), true);
+  // evidence row
+  const ev = ['2026 CHART', '10-COIN MODEL', 'Z$ 2008–2015', 'US$ WALL'];
+  ev.forEach((s, i) => { const X = 80 + i * 235, at = t0 + .5 + i * .12; alpha(ap(t, at), () => { panel(X, 940, 215, 110); txt(s, X + 107, 1002, { s: 20, f: F.mono, w: 600, al: 'center', c: C.dim }); }); badge(X + 195, 940, t, at + .1, true); });
+  alpha(ap(t, c(37) + .8), () => { txt('Wealth = what', 540, 1170, { s: 66, w: 800, al: 'center' }); txt('a country makes', 540, 1250, { s: 66, w: 800, al: 'center' }); });
+  alpha(ap(t, c(38) + .4), () => txt('not what it prints', 540, 1330, { s: 40, f: F.mono, w: 600, al: 'center', c: C.acc }));
+}
+
+// ═════════ render ═════════
+const SECT = { hook, chart, chain, coins, zim, usd, scale, end };
+function secAt(t) { let s = 'hook'; for (const k of ORDER) if (t >= secStart(k)) s = k; return s; }
+window.render = (t) => {
+  const s = innerWidth / W; x.setTransform(s, 0, 0, s, 0, 0);
+  fill(0, 0, W, H, C.bg);
+  const sec = secAt(t);
+  hud(t, sec); SECT[sec](t);
+  subtitle(t);
+};
+// sound events for the mix (soft, dry foley only)
+const EV = [];
+const e = (t, type, v) => EV.push({ t: +t.toFixed(3), type, ...(v || {}) });
+ORDER.slice(1).forEach(k => e(S[k], 'click'));
+e(.2, 'paper'); e(S.end, 'paper');
+for (let i = 0; i < 10; i++) e(c(8) + .9 + i * .1, 'pop', { v: .6 });
+for (let i = 0; i < 10; i++) e(c(9) + .1 + i * .07, 'paper', { v: .25 });
+for (let i = 0; i < 10; i++) e(c(10) + .6 + i * .07, 'paper', { v: .25 });
+e(c(16) + .3, 'thump');
+e(c(21), 'click'); e(c(22), 'paper'); e(c(24) + .1, 'thump');
+e(c(26), 'click'); e(c(28), 'click', { v: .7 }); e(c(34), 'click');
+e(c(38) + .1, 'pencil'); e(c(38) + .6, 'pencil'); e(c(40), 'thump', { v: .7 });
+window.EV = EV;
+(async () => {
+  cv.width = innerWidth; cv.height = innerHeight;
+  await Promise.all(['400 30px "Noto Sans"', '700 30px "Noto Sans"', '800 30px "Noto Sans"', '400 30px "IBM Plex Mono"', '600 30px "IBM Plex Mono"', 'italic 500 30px "Source Serif 4"', '700 30px "Noto Sans"'].map(f => document.fonts.load(f, 'Ab₹1')));
+  window.render(0); window.READY = true;
+})();
+</script></body></html>

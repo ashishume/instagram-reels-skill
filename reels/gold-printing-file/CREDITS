@@ -1,7 +1,0 @@
-The Gold Printing File — credits
-
-Voice: ElevenLabs, model eleven_v4, voice "Srishti J – Fun & Friendly Teacher" (ElevenLabs voice library), take 1, generated on the user's ElevenLabs account; long pauses shortened, sped up 1.1x.
-Sound effects: synthesized in code (mix.py); no samples, no music.
-Fonts (SIL Open Font License, via Google Fonts): Caveat — Impallari Type; Noto Sans — Google.
-Picture: drawn in code (html/index.html), characters (Chintu, the sunar, the Zimbabwe shopper) rigged in code, Tablet Sketch Explainer style from the Lemo-Opuscar library. No third-party images or footage.
-Data shown: gold price points (Bloomberg, World Gold Council, MeltValue), Zimbabwe 2015 demonetisation rate (Reserve Bank of Zimbabwe, via BusinessTech), Z$100 trillion note (Smithsonian NMAH); see script/SCRIPT.md fact notes.

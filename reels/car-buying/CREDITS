@@ -1,0 +1,10 @@
+The Car Buying Map — credits
+
+Voice: the user's own voiceover file (content.mp3), used unchanged, delayed 0.4 s.
+Sound effects: synthesized in code (mix.py); no samples, no music.
+Font (SIL Open Font License, via Google Fonts): Inter — Rasmus Andersson.
+Picture: drawn in code (html/film.js, html/gl.js). Transit Map style from the Lemo-Opuscar library; gl.js, the fillet
+geometry, the camera basis and the paper texture are adapted from that style's demo engine. Characters, cars and props
+are drawn in code. No third-party images or footage. The map is an invented metaphor network ("ek kaalpanik naksha"),
+not a real transit system; no real geography or borders are drawn.
+Facts: see script/SCRIPT.md (Fact notes) and script/FACTCHECK.md.

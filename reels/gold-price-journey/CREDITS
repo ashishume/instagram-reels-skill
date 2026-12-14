@@ -1,0 +1,10 @@
+The Gold Price Journey — credits
+
+Voice: Akash, ElevenLabs (eleven_v4), generated for this reel from audio/tts_prompt.txt; delayed 0.5 s in the mix.
+Sound effects: synthesized in code (mix.py); no samples, no music.
+Fonts (SIL Open Font License, via Google Fonts): Jost — Indestructible Type; Inter — Rasmus Andersson.
+Picture: drawn in code (html/film.js, html/chars.js). Isometric Infographic style from the Lemo-Opuscar library;
+html/engine.js is that style's demo engine (MIT, see tools/LEMO-MIT.txt), with the font set to Jost.
+Characters, buildings and props are drawn in code. No third-party images or footage. City boards A/B/C and the
+HUID code shown are illustrative examples, not real quotes.
+Facts: see script/SCRIPT.md and script/FACTCHECK.md.

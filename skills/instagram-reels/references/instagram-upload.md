@@ -6,7 +6,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
 
 - **Post as a trial reel**, Instagram's option that first shows the reel to non-followers only. Turn the trial option on in the share flow, every time, unless the user says otherwise.
 - **The file** is `reels/<slug>/output/<slug>.mp4` (HD 1080×1920, 60 fps, SDR). Burned-in subtitles stay as they are. Upload `output/subtitles_hinglish.srt` too if the flow allows captions files.
-- **Cover:** `output/poster.jpg`, or the frame the user picks.
+- **Cover:** `reels/covers/output/cover-<slug>.jpg` (made with the reel; see *Every reel gets a cover* in SKILL.md), or the frame the user picks.
 
 ## Caption rules
 

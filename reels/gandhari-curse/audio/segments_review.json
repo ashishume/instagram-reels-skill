@@ -1,0 +1,92 @@
+[
+ {
+  "start": 0.5,
+  "end": 12.42,
+  "role": "Narrator"
+ },
+ {
+  "start": 13.02,
+  "end": 17.87,
+  "role": "Narrator"
+ },
+ {
+  "start": 18.27,
+  "end": 33.63,
+  "role": "Gandhari"
+ },
+ {
+  "start": 34.13,
+  "end": 38.36,
+  "role": "Narrator"
+ },
+ {
+  "start": 38.76,
+  "end": 45.91,
+  "role": "Krishna"
+ },
+ {
+  "start": 46.81,
+  "end": 58.22,
+  "role": "Narrator"
+ },
+ {
+  "start": 58.57,
+  "end": 63.17,
+  "role": "Yadav yuvak"
+ },
+ {
+  "start": 63.57,
+  "end": 70.52,
+  "role": "Muni"
+ },
+ {
+  "start": 71.02,
+  "end": 85.34,
+  "role": "Narrator"
+ },
+ {
+  "start": 86.14,
+  "end": 99.18,
+  "role": "Narrator"
+ },
+ {
+  "start": 99.53,
+  "end": 104.68,
+  "role": "Satyaki"
+ },
+ {
+  "start": 105.08,
+  "end": 120.99,
+  "role": "Narrator"
+ },
+ {
+  "start": 121.79,
+  "end": 134.4,
+  "role": "Narrator"
+ },
+ {
+  "start": 134.75,
+  "end": 137.36,
+  "role": "Jara"
+ },
+ {
+  "start": 137.76,
+  "end": 142.44,
+  "role": "Krishna"
+ },
+ {
+  "start": 142.94,
+  "end": 145.44,
+  "role": "Narrator"
+ },
+ {
+  "start": 146.34,
+  "end": 158.7,
+  "role": "Narrator"
+ },
+ {
+  "start": 159.2,
+  "end": 166.92,
+  "role": "Vyas"
+ }
+]

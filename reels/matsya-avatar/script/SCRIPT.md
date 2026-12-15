@@ -1,6 +1,6 @@
-# The Fish That Asked for Help — Reel script (draft 6)
+# The Fish That Asked for Help — Reel script (draft 7)
 
-**Style (approved)** [Shadow Puppetry](https://lemomo-ai.github.io/lemo-opuscar/styles/shadow-puppet/) (Traditional Crafts), redesigned as Indian Tholu Bommalata leather puppetry. Use the library style for the medium only: the lit cotton screen, the oil lamp and translucent coloured leather. Design every figure and prop from the Indian tradition and follow the brief below. The fish grows by moving towards the lamp, so its shadow swells while the king stays the same size. The lamp flares gold when Raja joins his hands and when the golden fish appears.
+**Style (approved)** The Indian leather-puppet look of the v1 render: Tholu Bommalata–style figures with warm vegetable-dye colours, pierced jewellery and a hand-made feel, built as a 2.5D multiplane scene with real locations, camera motion and depth. The [Shadow Puppetry](https://lemomo-ai.github.io/lemo-opuscar/styles/shadow-puppet/) library style is a reference for materials and lamp light only. Follow the Puppet and prop design brief, the Visual upgrade section and the shot list in every scene.
 
 **Format** 9:16 vertical · about 2:29 · no brands
 **Voiceover** Hindi written in Roman Hinglish
@@ -63,9 +63,57 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 - Render at 30 fps or more. Every move uses easing, with no stepped or choppy motion.
 - Water layers move all the time but slowly. Figures stay still unless they are acting, so the screen feels calm and readable.
 
+## Visual upgrade over the v1 render
+
+The v1 render (`output/contact.jpg`) is too basic. Keep its good parts: the Indian puppet look of Raja and the fish, the warm palette, the blinking eye and the lip-sync. Fix these problems:
+
+| Problem in v1 | Fix in this draft |
+|---|---|
+| Every frame uses the same backdrop: a strip of waves, the sun and temple silhouettes. | Each scene has its own location, time of day and palette (see the table below and the shot list in each scene). |
+| Raja stands waist-deep in water in every scene, even when he is “at home”. | Raja changes place and pose: standing on the ghat, kneeling, walking, carrying the ghada, peering into the pot and the well, kneeling on sand, standing in the boat. |
+| Raja is always on the left in the same pose, and the fish is always mid-right at a similar size. | Vary the shot size and angle: extreme close-ups, top-down, low angle, over-the-shoulder, wides. The fish grows clearly from palm-size to horizon-size. |
+| The camera never moves. | Every shot has camera motion: pan, dolly in or out, crane or tilt. |
+| The thick red arch frame and garland appear on every frame, so the reel looks like one fixed image. | Show the arch frame only on the opening and the last frame, or make it a thin border. Give the scene the full 9:16 frame. |
+| The seven rishis are one repeated figure. | Seven distinct rishis with different beards, heights, poses and props. |
+| The last frame is empty. | The wordless ending in Scene 6. |
+
+### Locations
+
+| Scene | Location | Time and light | Palette |
+|---|---|---|---|
+| 1 | Open sea and rocky shore | Sunset | Orange, violet, deep teal |
+| 2 | Kritamala river ghat with shrine and banyan | Dawn mist | Pale gold, soft green, silver water |
+| 3 | Palace chamber, courtyard well, lotus lake, road to the sea | Night with diyas, then bright morning | Warm amber and wood, then sunny green and blue |
+| 4 | Seashore | Golden hour turning to a divine glow | Gold, rose, turquoise |
+| 5 | Palace and village time-lapse, waterfront | Seven days, darker each day | Fading to grey-blue |
+| 6 | Flood at sea, then calm dawn | Storm night, then sunrise | Indigo and lightning white with Matsya’s gold, then soft peach |
+
+### Depth, motion and a 3D feel
+
+True 3D models would break the hand-made puppet look. Build a 2.5D multiplane scene instead, which gives a strong 3D feel in the existing canvas renderer.
+
+- **Five depth layers in every shot:** far sky, distant scenery, midground, the characters, and a foreground layer (reeds, pillars, rain, spray) that passes in front of the camera.
+- **Parallax camera:** each layer moves at a different speed when the camera pans, dollies or cranes. Near layers move fast and far layers move slowly.
+- **Depth of field:** blur the far sky and the nearest foreground slightly so the characters stay sharp.
+- **Lighting per location:** gradient sky, light rays (sunbeams through the jaali, god rays under water), rim light on the characters, flicker from diyas and flashes from lightning. Use soft drop shadows to ground figures on the floor and the sand.
+- **Turning puppets:** suggest a 3D turn by squashing the figure’s width to near zero and swapping it for the other-side view.
+- **Secondary motion everywhere:** cloth and angavastram sway, crown tassels swing, fish fins and tail ripple, bubbles rise, lotus leaves bob, the peacock walks, birds fly, the boat rocks and flags flutter.
+- **Particles:** mist, dust in sunbeams, water drops and spray, petals, rain, sparks of divine light.
+- **Expressions:** eyebrows, eyes and mouth change with the line: fear, surprise, laughter, wonder, tears, calm. Blinks and lip-sync continue.
+- **Transitions between scenes:** match cuts and wipes, never a hard jump to the same backdrop. Scene 1 to 2: a wave rolls over the camera. Scene 2 to 3: a crane up the ghat to the palace. Scene 3 to 4: the side-scrolling journey reaches the sea. Scene 4 to 5: the gold flare fades to a time-lapse. Scene 5 to 6: the fish dips under and the water darkens into the storm.
+
 ## SCENE 1 — THE OCEAN · 0–10 s
 
-**Visual** Open close on a blinking eye. Pull back on the king’s reply until the scale of the fish becomes clear. Let the sea move behind him.
+**Location** Open sea at sunset. Wide horizon, rocky shore with palm trees on the left, orange and violet sky.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 0.0–2.6 | Extreme close-up | The fish’s eye fills the frame, wet and shining, reflecting a tiny silhouette of Raja. It blinks once. Water drips across the scales. |
+| 2.6–5.0 | Pull back (dolly out) | The camera pulls back through three depth layers: the eye, the giant fish head rising out of the waves, then Raja tiny on the rocks below. Spray particles drift past the lens. |
+| 5.0–6.9 | Low angle on Raja | Raja on the wet rocks, robe and angavastram blowing in the wind, hands spread in disbelief. Waves crash behind him. |
+| 6.9–9.7 | Wide two-shot | The fish towers over him. Its tail slaps the water and a wave rolls towards the camera, wiping to Scene 2. |
 
 **Headline** `DON’T LET GO`
 
@@ -86,7 +134,18 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 
 ## SCENE 2 — THE RIVER · 10–34 s
 
-**Visual** Match a ripple to a drop in Satyavrat’s cupped palms. He tips his hands to release the tiny fish, then bends down as it calls out. The fish swims towards his hand.
+**Location** Bank of the Kritamala river at dawn. A stone ghat with steps going into the water, a small shrine with a bell and flag, a banyan tree, lotus leaves, reeds, mist on the water and birds crossing the pale sky.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 9.7–11.8 | Establishing wide, slow pan right | Mist drifts over the river. Birds fly across. The shrine bell sways. The headline “EARLIER” appears over the scene. |
+| 11.8–15.6 | Medium | Raja stands ankle-deep on the bottom step, bare-chested with angavastram, eyes closed. He scoops water in cupped palms and raises it towards the rising sun. Light glints off the falling water. |
+| 15.6–19.9 | Top-down close-up of his palms | Water in his cupped hands, with ripples. A tiny silver-gold fish appears in the water and turns its big eye up to him. |
+| 19.9–24.2 | Over-the-shoulder | Raja opens his eyes, surprised, then smiles and lowers his hands to the river to let it go. Reeds sway in the foreground. |
+| 24.2–29.1 | Underwater cutaway | Below the surface, big dark fish shadows glide towards the tiny fish. Bubbles rise. The tiny fish darts back up to Raja’s hands. |
+| 29.1–34.3 | Medium close-up, then crane up | Raja kneels on the step and gently lifts it again, smiling. He lowers it into the terracotta ghada he brought for the offering and lifts the ghada onto his hip. Camera cranes up as he climbs the ghat towards the palace roofs on the hill. |
 
 **Headline** `EARLIER`
 
@@ -118,7 +177,24 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 
 ## SCENE 3 — THE POT · 34–57 s
 
-**Visual** A sliver of morning light slides across a clay pot. The fish tries to turn and its tail brushes its own nose. The king peers over the rim. The pot rim widens into a well and then a lake as the fish grows.
+**Location** Three new places inside Raja’s palace (mahal), then the journey to the sea.
+
+- **Palace chamber (night to morning):** carved wooden pillars, hanging brass bells, oil diyas, a rangoli on the floor, a jaali window. The ghada sits on a low carved stand.
+- **Courtyard well:** a round stone well with a wooden pulley and rope, a tulsi planter and a peacock walking past.
+- **Palace lotus lake:** a stepped garden tank with a stone pavilion, lotus flowers and swans.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 34.3–37.4 | Wide, palace chamber at night | Raja walks in carrying the ghada on his hip and sets it on the carved stand. Diya flames flicker, moonlight comes through the jaali and he leaves. Time-lapse: the moon slides away and the room fills with morning light. |
+| 37.4–40.6 | Slow push-in on the ghada | Sunbeams with floating dust. The ghada wobbles. Water sloshes over the rim and a voice comes from inside. |
+| 40.6–44.3 | Top-down into the ghada | The fish is now squeezed in tight, curled, unable to turn. Its tail pokes out of the water and it looks up, annoyed. |
+| 44.3–47.2 | Close-up on Raja | Raja leans over the rim, eyes wide, then laughs in disbelief and holds his palm up to compare. |
+| 47.2–49.5 | Courtyard well, wide | Raja and two servants lower the fish in a bucket into the well. The peacock looks on. The pulley turns. |
+| 49.5–51.5 | Down the well shaft | The fish grows and fills the well. Water bursts up over the stone rim and splashes the courtyard. |
+| 51.5–53.7 | Palace lotus lake, high angle | The fish fills the whole lake. Lotus leaves ride up on its back and swans paddle away in alarm. |
+| 53.7–57.4 | Travelling montage, side scroll | Raja walks ahead along a road through fields and palm groves to the sea. A ribbon of shining water flows beside him, carrying the fish and getting bigger. Map-like parallax: fields, then villages, then palms, then the sea. |
 
 **Headline** `OVERNIGHT`
 
@@ -149,7 +225,20 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 
 ## SCENE 4 — THE QUESTION · 57–90 s
 
-**Visual** Continue at the shore without replaying the opening. Follow the king’s gaze up the immense flank. On “param bhakt”, a faint double exposure of him offering water at the river. On “meethi baatein”, the fish’s eye softens. On “ye koi saadharan machhli nahi”, he steps back and the shadow of the fish fills the screen. His hands come together on the narrator’s last line. The fish leans closer, keeping its familiar expression.
+**Location** The same seashore, now at golden hour turning to a divine glow. Wet sand, tide pools, shells, foam lines.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 57.4–61.9 | Wide, low angle from the sand | Raja stands at the waterline and looks up and up. The camera tilts up the fish’s endless flank to its head against the sky. |
+| 61.9–63.8 | Close-up on Raja | Puzzled. “Kaun ho tum?” Wind moves his hair and the crown tassels. |
+| 63.8–68.7 | Memory inset | A soft-edged circle opens beside Raja’s head, showing him praying at the river shrine in Scene 2. It fades out. |
+| 68.7–73.1 | Over-the-shoulder on the fish | The fish’s face is calm. Its scales begin to shimmer with faint gold. |
+| 73.1–77.8 | Extreme close-up of the fish’s eye | It softens and the pupil glows. Inside the reflection, faint golden shapes of a conch and a chakra appear and fade. This hints at Vishnu without showing him. |
+| 77.8–81.9 | Close-up on Raja | Realisation. His eyes widen, then fill with tears. He steps back and the fish’s shadow falls over him. |
+| 81.9–84.3 | Medium, slow dolly in | Raja kneels on the wet sand and joins his hands. The sky flares gold and the wave foam turns to light. |
+| 84.3–90.3 | Two-shot, Raja kneeling and the fish leaning down | Lotus petals drift in the wind. The fish lowers its head close to him, gentle. |
 
 **Headline** `WHO ARE YOU?`
 
@@ -179,7 +268,21 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 
 ## SCENE 5 — THE WARNING · 90–116 s
 
-**Visual** On the first line, the fish’s shadow spreads gently over tiny figures of animals and people on the shore. Then seven arcs of sunlight mark the days. Water rises up a painted riverbank. A boat approaches as the seven sages and the king gather beside herbs and seed sacks.
+**Location** The shore and the palace, as a seven-day time-lapse, then preparations at the waterfront.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 90.3–93.9 | Fish close-up, calm | The fish speaks softly. Behind it, small figures of deer, birds, cows and villagers along the shore, all in its protective shadow. |
+| 93.9–97.0 | Time-lapse over the palace and village | The sun and moon arc across the sky seven times. Each passing is marked by a glowing sun disc that settles in a row. The clouds grow darker each day. |
+| 97.0–99.5 | Wide | Dark clouds swallow the three worlds: earth, sky and the heavens drawn as three stacked bands, each slowly filling with water. |
+| 99.5–101.8 | Close-up on Raja | Kneeling, looking up, worried. |
+| 101.8–104.0 | Wide, the waterfront | A large wooden boat glides in out of the mist, with a carved curved prow and a small canopy. |
+| 104.0–106.2 | Medium, loading | Raja and villagers carry seed sacks, clay jars and baskets of herbs up a plank. |
+| 106.2–108.9 | Wide | The seven rishis arrive one by one along the shore with staffs and kamandals. Each has a different pose and beard. They step aboard. Pairs of animals follow. |
+| 108.9–113.2 | Wide, then close-up | Raja looks out at an endless grey horizon and worries. |
+| 113.2–116.1 | Fish close-up | Calm and certain. It dips beneath the waves and the water closes over it. |
 
 **Headline** `SEVEN DAYS`
 
@@ -215,7 +318,21 @@ Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata 
 
 ## SCENE 6 — THE RETURN · 116–149 s
 
-**Visual** Rain stripes the pale blue waves. A single golden horn rises beside the boat. Vasuki extends from the bow to the horn. As the boat steadies, the fish looks back at the king. Stay on their shared glance for two seconds. “Main hoon na” is the last spoken line. Then a wordless ending of about 3 seconds, with only water sounds and music: the king slowly rests his open palms on the boat rail, echoing the cupped palms at the river. Ease back to show Matsya guiding the boat. The waves settle into calm water, the boat grows smaller and the lamp behind the screen slowly dims to dark. No text on screen during the hold.
+**Location** The flood at night. Indigo storm sky, lightning, towering waves, rain, the roofs of the palace and temple spires sinking. Then dawn on a calm sea.
+
+**Shots**
+
+| Time | Shot | Action and motion |
+|---|---|---|
+| 116.1–118.7 | Wide, storm | Rain lashes down. Lightning lights up the sinking palace towers. The boat rises and falls on huge waves. The rishis hold on. |
+| 118.7–122.7 | Low angle from the water | A golden glow spreads beneath the surface. A single golden horn breaks through, then the huge golden fish rises, water pouring off it. |
+| 122.7–126.5 | Hero shot | The golden Matsya in full, lit from within, against the storm. The rain seems to slow around it. The headline “MATSYA AVATAR” appears. |
+| 126.5–131.3 | Medium | Vasuki the serpent rises out of the sea, coiling. Its hood turns to Raja. |
+| 131.3–133.6 | Close-up on Raja’s hands | He ties Vasuki from the prow to the golden horn and pulls the knot tight. |
+| 133.6–136.6 | Wide, tracking alongside | The fish tows the boat through the storm, a wake of light behind it. The rishis chant with hands joined. |
+| 136.6–140.3 | Close-up on Raja in the boat | Wet, smiling with tears. |
+| 140.3–143.6 | Close-up on the fish’s eye looking back | Warm and gentle, the same eye as the opening. “Main hoon na.” |
+| 143.6–149.0 | Wordless ending | The storm thins and dawn breaks gold. Raja rests his open palms on the boat rail, echoing his cupped palms at the river. The camera eases back and up: the boat grows smaller, guided by Matsya across a calm, shining sea. Fade to warm dark. No text. |
 
 **Headline** `MATSYA AVATAR`
 
@@ -354,6 +471,8 @@ The story follows the [Bhagavata Purana, Canto 8, Chapter 24](https://vedabase.i
 
 The wordless closing image, the king’s open palms on the rail, recalls the fish in his palms at the river while Matsya carries the boat (8.24.12, 36–37).
 
+Visual inventions that the text does not describe: the shrine and banyan at the ghat, the palace rooms, the servants at the well, the shining water ribbon that carries the fish to the sea, the conch and chakra glimpsed in the fish’s eye, and the sinking palace in the storm. The animals boarding follow 8.24.34 (“all kinds of living entities”).
+
 See [FACTCHECK.md](FACTCHECK.md) for the source review.
 
 ## Handover status
@@ -365,5 +484,6 @@ Still to do:
 - Write the treatment and cue sheet (`TREATMENT.md`, `cues.json`), following the gold-price-journey reel.
 - Record the VO, confirm the real timing and re-time scenes and subtitles.
 - Write the cover headline and thumbnail text.
+- Rebuild the visuals to the Visual upgrade section and the per-scene shot lists: a new location for each scene, camera motion, 2.5D depth and secondary motion. Keep the V2 audio and the cue timings.
 - Design puppets and props to the Puppet and prop design brief: Indian Tholu Bommalata look, close framing, no dangling limbs and smooth water and props.
 - Read the Shadow Puppetry STYLE.md pitfalls (github.com/lemomo-ai/lemo-opuscar, styles/shadow-puppet) before designing water and close-ups.

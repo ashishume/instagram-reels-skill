@@ -12,6 +12,7 @@
 <script>
 // lines: array of [text, highlight?]; **x** marks highlighted words inside a line
 const COVERS = {
+  'gandhari-curse': {font:'700 92px "Avenir Next"',small:'700 36px "Avenir Next"',lines:['Krishna ko','**shraap** kisne diya?'], kicker:'MAHABHARAT · STRI PARVA',card:'#FBF3E1',ink:'#3B2414',hi:'#A8321C',border:'#B8862B',radius:22,shadow:'rgba(90,52,20,.22)' },
   'matsya-avatar': {font:'700 94px Jost',small:'600 37px Jost',lines:['Is machhli ko','**kis se darr** tha?'], kicker:'BHAGAVAT PURAN',card:'#FFF0C9',ink:'#421C19',hi:'#AC291A',border:'#632616',radius:24,shadow:'rgba(51,12,8,.24)' },
   'car-buying': { font: '900 92px Inter', small: '800 40px Inter', lines: ['Showroom price', '**FINAL** nahi hota'], kicker: '7 RAASTE · SASTI CAR',
     card: '#FFFFFF', ink: '#1F1F24', hi: '#D7192F', border: '#1F1F24', y: 1230, radius: 18, shadow: 'rgba(0,0,0,.14)' },
@@ -71,6 +72,6 @@ window.render = function () {
 };
 img = new Image(); img.src = 'bg/' + key + '.jpg';
 Promise.all([new Promise(r => img.onload = r), document.fonts.ready,
-  ...['900 40px Inter', '700 40px Jost', '600 40px Jost', '700 40px Caveat', '700 40px "Noto Sans"', '40px "Archivo Black"', '800 40px "JetBrains Mono"', '40px "Lilita One"', '40px "IM Fell English SC"', '800 40px "Baloo 2"', '700 40px Poppins'].map(f => document.fonts.load(f, 'Aa₹?'))])
+  ...['900 40px Inter', '700 40px Jost', '600 40px Jost', '700 40px Caveat', '700 40px "Noto Sans"', '40px "Archivo Black"', '800 40px "JetBrains Mono"', '40px "Lilita One"', '40px "IM Fell English SC"', '800 40px "Baloo 2"', '700 40px Poppins', '700 40px "Avenir Next"'].map(f => document.fonts.load(f, 'Aa₹?'))])
   .then(() => { window.render(0); window.READY = true; });
 </script></body></html>

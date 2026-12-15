@@ -1,8 +1,8 @@
-# The Fish That Asked for Help — Reel script (draft 4)
+# The Fish That Asked for Help — Reel script (draft 6)
 
-**Style (approved)** [Shadow Puppetry](https://lemomo-ai.github.io/lemo-opuscar/styles/shadow-puppet/) (Traditional Crafts). Coloured, translucent leather puppets pressed against a warm ivory cotton screen and lit from behind by an oil lamp. The library demo is Chinese shadow theatre. Design the puppets after Indian leather shadow puppetry instead (Tholu Bommalata from Andhra, Tholpavakoothu from Kerala): Indian crown and jewellery for the king, dhoti and angavastram, rishis with jata and beards, an Indian wooden boat and a Puranic fish with one golden horn. Keep the medium’s logic. The fish grows by moving towards the lamp, so its shadow swells while the king stays the same size. Water, rain and waves are cut-out layers sliding across the screen. The lamp flares gold when Raja joins his hands and when the golden fish appears.
+**Style (approved)** [Shadow Puppetry](https://lemomo-ai.github.io/lemo-opuscar/styles/shadow-puppet/) (Traditional Crafts), redesigned as Indian Tholu Bommalata leather puppetry. Use the library style for the medium only: the lit cotton screen, the oil lamp and translucent coloured leather. Design every figure and prop from the Indian tradition and follow the brief below. The fish grows by moving towards the lamp, so its shadow swells while the king stays the same size. The lamp flares gold when Raja joins his hands and when the golden fish appears.
 
-**Format** 9:16 vertical · about 2:43 · no brands
+**Format** 9:16 vertical · about 2:29 · no brands
 **Voiceover** Hindi written in Roman Hinglish
 **Subtitles** Hinglish with one highlighted keyword per card
 **Headlines** Short English phrases
@@ -10,7 +10,60 @@
 
 **Speaking roles** Three voices: Raja Satyavrat, Matsya and one narrator. The fish and Vishnu share a single male voice throughout and its pitch changes as the fish grows (see Delivery). The fish speaks of itself in the masculine (“paa raha hoon”, “bhejunga”). Raja and the narrator call it “machhli” with feminine grammar, because the noun is feminine. Role labels are silent.
 
-## SCENE 1 — THE OCEAN · 0–11 s
+## Puppet and prop design brief
+
+### Indian, not Chinese
+
+Model the figures on Tholu Bommalata from Andhra Pradesh, with Togalu Gombeyata from Karnataka as a second reference.
+
+| Use this (Indian) | Avoid this (Chinese pi ying) |
+|---|---|
+| Large, full-bodied figures with broad shoulders and chest | Tall, slim, delicate figures |
+| Face in profile with a large almond eye drawn frontally, bold eyebrow, tilak on the forehead | Narrow faces with small fine features |
+| Torso turned slightly towards the viewer | Strict side profile for the whole body |
+| Warm vegetable-dye colours: deep red, turmeric yellow, leaf green, black outlines | Cool blues and pale lace colours |
+| Perforations as dotted borders and jewellery patterns | Fine lace carving all over the body |
+| Tall temple-style crown (kireetam), earrings, necklaces, armlets, waist belt | Chinese headdresses, robes and wide sleeves |
+
+**Characters**
+
+- **Raja Satyavrat** wears a gold kireetam, a red and yellow dhoti, an angavastram across one shoulder, armlets and bangles. He has a moustache, a tilak and a calm face.
+- **Matsya (small)** is a simple, rounded river fish in warm silver-gold with a big gentle eye. It keeps that same eye at every size.
+- **Matsya (golden)** is a huge golden fish with one curved horn, temple-style scale patterns and a soft glow from the lamp behind it.
+- **The seven rishis** have jata (piled hair), long beards, saffron cloth and rudraksha. Make them simple and readable, not seven different designs.
+- **Vasuki** is a long, smooth serpent with a hooded head and a clean, continuous body.
+
+### Close framing
+
+- Frame the puppets large. In dialogue, the speaking figure fills about 60–70% of the frame height.
+- Use medium shots and close-ups as the default. Use a wide shot of the whole screen only to establish a place (river, ocean, flood).
+- In Scene 4, use close-ups on Raja’s face and the fish’s eye, then cut to his hands joining.
+- Keep the vertical 9:16 frame filled. No small figures floating in empty space.
+
+### Clean, smooth figures
+
+- **No broken or dangling limbs.** Every arm and leg stays visibly attached. No gaps at the joints, no limbs swinging loose and no hands hanging off the body.
+- Hide the joints under ornaments: shoulder joints under armlets, elbow joints under bangles, waist joints under the belt.
+- Limbs move only when the action needs it, for example offering water, joining hands or tying the boat. Each move is a slow, eased arc that settles cleanly. No wobble, jitter or bounce at rest.
+- Keep the control rods hidden, or as very faint thin lines. They must never cross a face.
+- Body outlines are clean and solid. Keep the perforated detail inside the shapes, not on ragged edges.
+
+### Smooth props and water
+
+- **Water in his palms (Scene 2):** a small, clear blue pool cupped cleanly in both hands, with a soft ripple when the fish appears.
+- **Ghada (Scene 3):** a round terracotta pot with a smooth curved body, a clean rim and a simple painted border. No jagged edges.
+- **Well and lake:** smooth round and oval shapes in layered translucent blue, growing out of the pot rim in one continuous move.
+- **River:** two or three long, flowing ribbons of translucent blue that slide gently across the screen.
+- **Sea:** large, rounded wave shapes in two or three blue layers, rolling slowly at different speeds. Smooth curves, no sharp zigzags.
+- **Flood and rain (Scenes 5–6):** taller waves that rise and fall smoothly, and rain as soft diagonal streaks. It should feel strong but never messy.
+- **Boat:** a traditional Indian wooden boat with a curved, raised prow, a solid hull, a small canopy and simple painted bands. It rocks gently on the waves.
+
+### Motion
+
+- Render at 30 fps or more. Every move uses easing, with no stepped or choppy motion.
+- Water layers move all the time but slowly. Figures stay still unless they are acting, so the screen feels calm and readable.
+
+## SCENE 1 — THE OCEAN · 0–10 s
 
 **Visual** Open close on a blinking eye. Pull back on the king’s reply until the scale of the fish becomes clear. Let the sea move behind him.
 
@@ -31,7 +84,7 @@
 3. `**Tumhein** kaun khaayega?`
 4. `Tumhare liye toh **jheel** bhi chhoti thi!`
 
-## SCENE 2 — THE RIVER · 11–39 s
+## SCENE 2 — THE RIVER · 10–34 s
 
 **Visual** Match a ripple to a drop in Satyavrat’s cupped palms. He tips his hands to release the tiny fish, then bends down as it calls out. The fish swims towards his hand.
 
@@ -63,7 +116,7 @@
 8. `Ghabrao mat, **main hoon na**`
 9. `Tumhein apne **saath** le chalta hoon`
 
-## SCENE 3 — THE POT · 39–68 s
+## SCENE 3 — THE POT · 34–57 s
 
 **Visual** A sliver of morning light slides across a clay pot. The fish tries to turn and its tail brushes its own nose. The king peers over the rim. The pot rim widens into a well and then a lake as the fish grows.
 
@@ -94,7 +147,7 @@
 7. `**Jheel** bhi chhoti pad gayi`
 8. `Raja use **samundar** tak le aaye`
 
-## SCENE 4 — THE QUESTION · 68–100 s
+## SCENE 4 — THE QUESTION · 57–90 s
 
 **Visual** Continue at the shore without replaying the opening. Follow the king’s gaze up the immense flank. On “param bhakt”, a faint double exposure of him offering water at the river. On “meethi baatein”, the fish’s eye softens. On “ye koi saadharan machhli nahi”, he steps back and the shadow of the fish fills the screen. His hands come together on the narrator’s last line. The fish leans closer, keeping its familiar expression.
 
@@ -124,7 +177,7 @@
 9. `Aap toh **Bhagwan Vishnu** hain!`
 10. `Aapne **machhli** ka roop kyun liya?`
 
-## SCENE 5 — THE WARNING · 100–131 s
+## SCENE 5 — THE WARNING · 90–116 s
 
 **Visual** On the first line, the fish’s shadow spreads gently over tiny figures of animals and people on the shore. Then seven arcs of sunlight mark the days. Water rises up a painted riverbank. A boat approaches as the seven sages and the king gather beside herbs and seed sacks.
 
@@ -160,9 +213,9 @@
 9. `Naav le kar **kahaan** jaaun?`
 10. `Main **khud** tumhare paas aaunga`
 
-## SCENE 6 — THE RETURN · 131–163 s
+## SCENE 6 — THE RETURN · 116–149 s
 
-**Visual** Rain stripes the pale blue waves. A single golden horn rises beside the boat. Vasuki extends from the bow to the horn. As the boat steadies, the fish looks back at the king. Stay on their shared glance for two seconds. End on “Main hoon na” as the boat sails into calm water and the lamp behind the screen slowly dims.
+**Visual** Rain stripes the pale blue waves. A single golden horn rises beside the boat. Vasuki extends from the bow to the horn. As the boat steadies, the fish looks back at the king. Stay on their shared glance for two seconds. “Main hoon na” is the last spoken line. Then a wordless ending of about 3 seconds, with only water sounds and music: the king slowly rests his open palms on the boat rail, echoing the cupped palms at the river. Ease back to show Matsya guiding the boat. The waves settle into calm water, the boat grows smaller and the lamp behind the screen slowly dims to dark. No text on screen during the hold.
 
 **Headline** `MATSYA AVATAR`
 
@@ -262,7 +315,7 @@ The rubberband filter needs an ffmpeg built with librubberband.
 
 ### Length
 
-Estimated 2:43 for 341 spoken words at 2.3 words per second, including additional time for pauses, speaker changes and a two-second hold. Timing is provisional until the VO is recorded.
+V2 runs 2:24. Allow about 5 seconds for the breath after “Main hoon na” and the wordless ending. Draft 6 estimate is 2:29.
 
 If the take runs long, trim in this order.
 
@@ -299,15 +352,18 @@ The story follows the [Bhagavata Purana, Canto 8, Chapter 24](https://vedabase.i
 - Matsya will pull the boat carrying the king and sages. (8.24.36–37)
 - Satyavrat fastens the boat to the horn using Vasuki. (8.24.45)
 
+The wordless closing image, the king’s open palms on the rail, recalls the fish in his palms at the river while Matsya carries the boat (8.24.12, 36–37).
+
 See [FACTCHECK.md](FACTCHECK.md) for the source review.
 
 ## Handover status
 
-Locked in draft 3: story, dialogue, subtitles, three voices, Matsya pitch arc and style (Shadow Puppetry with Indian puppet design).
+Locked: story, dialogue, subtitles, three voices, Matsya pitch arc and style (Shadow Puppetry with Indian puppet design).
 
 Still to do:
 
 - Write the treatment and cue sheet (`TREATMENT.md`, `cues.json`), following the gold-price-journey reel.
 - Record the VO, confirm the real timing and re-time scenes and subtitles.
 - Write the cover headline and thumbnail text.
+- Design puppets and props to the Puppet and prop design brief: Indian Tholu Bommalata look, close framing, no dangling limbs and smooth water and props.
 - Read the Shadow Puppetry STYLE.md pitfalls (github.com/lemomo-ai/lemo-opuscar, styles/shadow-puppet) before designing water and close-ups.

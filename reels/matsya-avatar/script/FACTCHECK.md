@@ -1,4 +1,4 @@
-# Matsya Avatar — source check (draft 4)
+# Matsya Avatar — source check (draft 5)
 
 The verdicts refer to the story as told in the [Bhagavata Purana, 8.24](https://vedabase.io/en/library/sb/8/24/). Dialogue is dramatized in Hindi. No historical dating is implied. The ocean scene opens the reel before the story returns to the river.
 
@@ -22,6 +22,7 @@ The verdicts refer to the story as told in the [Bhagavata Purana, 8.24](https://
 | Matsya says he took the fish form to protect living beings. | ✅ Supported | In the text the king says this himself, calling the form mercy for living entities. Matsya’s reply paraphrases it. | [8.24.27](https://vedabase.io/en/library/sb/8/24/) |
 | The fish grows enormously in one day. | ✅ Supported | The king comments on its rapid growth. | [8.24.26](https://vedabase.io/en/library/sb/8/24/26/) |
 | Matsya tells the king how to use Vasuki during the rescue. | ⚠️ Timing adapted | The instruction originally comes before the flood. The retelling places it beside the action. | [8.24.36](https://vedabase.io/en/library/sb/8/24/36/) and [8.24.45](https://vedabase.io/en/library/sb/8/24/45/) |
+| The small fish from the king’s palms later guides the boat. | ✅ Supported | The narrator’s close paraphrases the two scenes. | [8.24.12](https://vedabase.io/en/library/sb/8/24/12/) and [8.24.37](https://vedabase.io/en/library/sb/8/24/37/) |
 
 ### Dialogue choices
 

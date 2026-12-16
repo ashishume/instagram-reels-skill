@@ -1,6 +1,6 @@
-# Kurma Avatar — The Mountain That Sank (draft 3)
+# Kurma Avatar — The Mountain That Sank (draft 4)
 
-**Format** 9:16 vertical · about 2:42 · Hindi in Roman script · Hinglish subtitles with one highlight per card
+**Format** 9:16 vertical · about 2:30 · Hindi in Roman script · Hinglish subtitles with one highlight per card
 
 **Performance** Four voices. Character names are silent. A slash marks a short breath and a double slash a longer pause. Dialogue is dramatized.
 
@@ -11,7 +11,7 @@
 
 **Visual direction** Indian leather puppetry in a layered 2.5D world. Use warm ivory light through dyed leather, milk-white water with faint green in the shadows and a gold ridge on Mandar that lets us follow its movement. Hold on the listener when a line changes what they understand. Use water, leather tension and the low scrape of stone under the voices. No score.
 
-## Scene 1 — The warning · 0–13 s
+## Scene 1 — The warning · 0–11 s
 
 **Location** Ksheer Sagar, at the waterline
 
@@ -34,7 +34,7 @@
 3. Abhi woh **baadalon** ke beech thi.
 4. Arre, **Mandar parvat** toh doob raha hai!
 
-## Scene 2 — The offer · 13–65 s
+## Scene 2 — The offer · 11–54 s
 
 **Location** Bali’s court, earlier
 
@@ -85,7 +85,7 @@
 16. Toh phir **der** kis baat ki hai, Devraj?
 17. Hum **tumhaare saath** hain.
 
-## Scene 3 — The last ridge · 65–96 s
+## Scene 3 — The last ridge · 54–81 s
 
 **Location** Opposite sides of Mandar
 
@@ -117,7 +117,7 @@
 10. **Dekhte hi dekhte**
 11. uski **choti** bhi paani mein gaayab ho gayi.
 
-## Scene 4 — The reply · 96–111 s
+## Scene 4 — The reply · 81–94 s
 
 **Location** The quiet water above the submerged peak
 
@@ -142,7 +142,7 @@
 4. Indra, woh **dekho**!
 5. Wahi **choti** phir se dikh rahi hai!
 
-## Scene 5 — The lift · 111–134 s
+## Scene 5 — The lift · 94–115 s
 
 **Location** Under the mountain, then the surface
 
@@ -173,11 +173,11 @@
 7. Bali, zara **dheere**!
 8. Ab kya **hua**, Indra?
 
-## Scene 6 — A little harder · 134–162 s
+## Scene 6 — Who holds it up · 115–148 s
 
 **Location** The turning mountain and the water below
 
-**Shots** Stay with Indra as he looks down. Let the underwater current move past Kurma’s cheek. On the last line return to the opening framing of Bali’s hands. He and Indra exchange a smile and pull. Hold the moving water for two seconds without text.
+**Shots** Stay with Indra as he looks down. Let the underwater current move past Kurma’s cheek. On “Zara aur zor lagao” return to the opening framing of Bali’s hands. He and Indra exchange a smile and pull. Hold the moving water for two seconds without text. Then sink below the surface to Kurma, still holding the mountain, and stay there while the narrator closes.
 
 **Headline** `A LITTLE HARDER`
 
@@ -185,22 +185,24 @@
 
 > **Indra** Prabhu, aapki peeth par itna bada pahaad ghoom raha hai. / Aapko dard toh nahi ho raha?
 
-> **Kurma** Dard? / Indra, mujhe toh aisa lag raha hai jaise koi bade aaraam se meri peeth khuja raha ho.
+> **Kurma** Dard? / Indra, mujhe toh aisa lag raha hai jaise koi bade aaraam se meri peeth khuja raha ho. // Zara aur zor lagao.
 
-> **Indra** Toh phir, Prabhu, / hum aise hi manthan karte rahein?
+> **Narrator** Upar se sirf ghoomta hua parvat dikhta hai, / neeche ka sahaara nahi. // Hum sabki zindagi mein bhi koi Kurma hota hai, / jo saamne nahi aata, par humein doobne nahi deta. // Aapka Kurma kaun hai?
 
-> **Kurma** Indra, / ek baat kahoon? // Zara aur zor lagao.
-
-**Subtitles** (8 cards)
+**Subtitles** (12 cards)
 
 1. Prabhu, aapki **peeth** par
 2. itna bada **pahaad** ghoom raha hai.
 3. Aapko **dard** toh nahi ho raha?
 4. **Dard**? Indra, mujhe toh aisa lag raha hai
 5. jaise koi bade aaraam se meri **peeth khuja raha ho**.
-6. Toh phir, Prabhu, hum aise hi **manthan** karte rahein?
-7. Indra, ek baat **kahoon**?
-8. Zara **aur zor** lagao.
+6. Zara **aur zor** lagao.
+7. Upar se sirf ghoomta hua **parvat** dikhta hai,
+8. neeche ka **sahaara** nahi.
+9. Hum sabki zindagi mein bhi koi **Kurma** hota hai,
+10. jo saamne nahi aata,
+11. par humein **doobne** nahi deta.
+12. Aapka **Kurma** kaun hai?
 
 ## VO only
 
@@ -236,18 +238,17 @@ Indra: Bali, zara dheere!
 Bali: Ab kya hua, Indra?
 
 Indra: Prabhu, aapki peeth par itna bada pahaad ghoom raha hai. / Aapko dard toh nahi ho raha?
-Kurma: Dard? / Indra, mujhe toh aisa lag raha hai jaise koi bade aaraam se meri peeth khuja raha ho.
-Indra: Toh phir, Prabhu, / hum aise hi manthan karte rahein?
-Kurma: Indra, / ek baat kahoon? // Zara aur zor lagao.
+Kurma: Dard? / Indra, mujhe toh aisa lag raha hai jaise koi bade aaraam se meri peeth khuja raha ho. // Zara aur zor lagao.
+Narrator: Upar se sirf ghoomta hua parvat dikhta hai, / neeche ka sahaara nahi. // Hum sabki zindagi mein bhi koi Kurma hota hai, / jo saamne nahi aata, par humein doobne nahi deta. // Aapka Kurma kaun hai?
 ```
 
 ## Delivery and length
 
-324 spoken words. Budget 2.3 words per second, the marked pauses, roughly a third of a second per turn and two seconds for the closing image. The estimate is 162 seconds. Time the cuts to the recorded voices.
+About 347 spoken words. Budget 2.3 words per second, the marked pauses, roughly a third of a second per turn and two seconds of water before the narrator closes. The recorded voice track (audio/review-d4) runs 148 seconds. Time the cuts to the recorded voices.
 
-Bali shouts the opening over the water. Kurma echoes the same words softly, smiling, as an invitation rather than a command. Leave the last two seconds to the characters.
+Bali shouts the opening over the water. Kurma echoes the same words softly, smiling, as an invitation rather than a command. The narrator closes quietly and asks the last question directly to the viewer.
 
-If the recording runs long, first trim Bali’s greeting in court, then remove the two lines about the rope and introduce Vasuki at the water. Preserve Indra’s question about pain and Kurma’s reply.
+If the recording runs long, first trim Bali’s greeting in court, then remove the two lines about the rope and introduce Vasuki at the water. Preserve Indra’s question about pain, Kurma’s reply and the narrator’s closing lines.
 
 ## Instagram caption
 
@@ -264,6 +265,6 @@ Follow @aaashishdev for more stories from the Puranas.
 - [Bhagavata Purana 8.6.21–23, 27–32](https://vedabase.io/en/library/sb/8/6/) gives Vishnu’s plan, Indra’s visit and Bali’s agreement. The truce was Vishnu’s advice to the devas, which the narration now says. The court exchange condenses these events.
 - [8.7.1–7](https://vedabase.io/en/library/sb/8/7/) describes the coiling of Vasuki, the positions of the two sides and the unsupported mountain sinking. The opening previews this moment. The peak among the clouds is visual shorthand for its height.
 - [8.7.8–10](https://vedabase.io/en/library/sb/8/7/) describes the lift, the renewed churning and the pleasant scratching sensation. The comparison appears in narration in the source. Here Kurma describes it himself.
-- All spoken exchanges are original dramatizations. In the text Vishnu sees the trouble and acts unasked (8.7.8). Indra’s prayer to Vishnu, Indra’s concern about pain, the exchanged smile and the request to pull harder are creative choices.
+- All spoken exchanges are original dramatizations. In the text Vishnu sees the trouble and acts unasked (8.7.8). Indra’s prayer to Vishnu, Indra’s concern about pain, the exchanged smile, the request to pull harder and the narrator’s closing reflection about everyone having a Kurma are creative choices.
 
 [Full source check](FACTCHECK.md)

@@ -1,0 +1,142 @@
+[
+ {
+  "start": 0.5,
+  "end": 2.72,
+  "role": "Bali"
+ },
+ {
+  "start": 3.05,
+  "end": 7.28,
+  "role": "Indra"
+ },
+ {
+  "start": 7.61,
+  "end": 10.13,
+  "role": "Bali"
+ },
+ {
+  "start": 11.03,
+  "end": 20.19,
+  "role": "Narrator"
+ },
+ {
+  "start": 20.52,
+  "end": 24.0,
+  "role": "Bali"
+ },
+ {
+  "start": 24.33,
+  "end": 30.82,
+  "role": "Indra"
+ },
+ {
+  "start": 31.15,
+  "end": 32.79,
+  "role": "Bali"
+ },
+ {
+  "start": 33.12,
+  "end": 37.87,
+  "role": "Indra"
+ },
+ {
+  "start": 38.2,
+  "end": 41.66,
+  "role": "Bali"
+ },
+ {
+  "start": 41.99,
+  "end": 44.31,
+  "role": "Indra"
+ },
+ {
+  "start": 44.64,
+  "end": 46.08,
+  "role": "Bali"
+ },
+ {
+  "start": 46.41,
+  "end": 49.44,
+  "role": "Indra"
+ },
+ {
+  "start": 49.77,
+  "end": 53.32,
+  "role": "Bali"
+ },
+ {
+  "start": 54.12,
+  "end": 65.45,
+  "role": "Narrator"
+ },
+ {
+  "start": 65.78,
+  "end": 69.0,
+  "role": "Bali"
+ },
+ {
+  "start": 69.33,
+  "end": 73.28,
+  "role": "Indra"
+ },
+ {
+  "start": 73.61,
+  "end": 80.2,
+  "role": "Narrator"
+ },
+ {
+  "start": 81.2,
+  "end": 84.36,
+  "role": "Indra"
+ },
+ {
+  "start": 85.26,
+  "end": 90.13,
+  "role": "Kurma"
+ },
+ {
+  "start": 90.46,
+  "end": 93.6,
+  "role": "Bali"
+ },
+ {
+  "start": 94.2,
+  "end": 102.85,
+  "role": "Narrator"
+ },
+ {
+  "start": 103.18,
+  "end": 105.26,
+  "role": "Bali"
+ },
+ {
+  "start": 105.59,
+  "end": 111.09,
+  "role": "Narrator"
+ },
+ {
+  "start": 111.42,
+  "end": 113.01,
+  "role": "Indra"
+ },
+ {
+  "start": 113.34,
+  "end": 114.29,
+  "role": "Bali"
+ },
+ {
+  "start": 114.89,
+  "end": 120.47,
+  "role": "Indra"
+ },
+ {
+  "start": 120.8,
+  "end": 130.14,
+  "role": "Kurma"
+ },
+ {
+  "start": 132.14,
+  "end": 146.88,
+  "role": "Narrator"
+ }
+]

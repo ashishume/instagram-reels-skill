@@ -1,4 +1,4 @@
-# Kurma Avatar • Source check for draft 3
+# Kurma Avatar • Source check for draft 4
 
 ✅ marks events supported by the Bhagavata Purana. The conversational Hindi is an original dramatization. The scripture describes the events in narration, including the sensation Kurma describes here.
 
@@ -18,4 +18,4 @@
 
 ## Dramatic choices
 
-The exact dialogue, the cloud and ridge as markers of height, Indra’s prayer to Vishnu (in the text Vishnu acts without being asked), Kurma’s audible reply, the exchange about pain and the closing request to pull harder are written for the reel. Keep these distinct from direct scriptural quotations. The cut from the court to the ocean skips the transport of Mandar described in 8.6.33–39.
+The exact dialogue, the cloud and ridge as markers of height, Indra’s prayer to Vishnu (in the text Vishnu acts without being asked), Kurma’s audible reply, the exchange about pain, the request to pull harder and the narrator’s closing reflection are written for the reel. The reflection is a modern takeaway, not a claim about the text: it adds no new event, name or number, so no new source row is needed. Keep these distinct from direct scriptural quotations. The cut from the court to the ocean skips the transport of Mandar described in 8.6.33–39.

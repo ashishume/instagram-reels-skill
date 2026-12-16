@@ -1,0 +1,184 @@
+[
+ {
+  "start": 0.4,
+  "end": 4.04,
+  "text": "Prabhu, mere haathon aapko **baan** lag gaya",
+  "role": "Jara",
+  "scene": 1
+ },
+ {
+  "start": 4.09,
+  "end": 8.03,
+  "text": "Aap mujhe **saza** kyun nahi de rahe?",
+  "role": "Jara",
+  "scene": 1
+ },
+ {
+  "start": 8.08,
+  "end": 10.04,
+  "text": "Jara, pehle **utho**",
+  "role": "Krishna",
+  "scene": 1
+ },
+ {
+  "start": 10.09,
+  "end": 14.38,
+  "text": "Tumhein **darne** ki koi zaroorat nahi hai",
+  "role": "Krishna",
+  "scene": 1
+ },
+ {
+  "start": 14.43,
+  "end": 16.81,
+  "text": "**Bhagavat Puran** ke mutabik",
+  "role": "Narrator",
+  "scene": 2
+ },
+ {
+  "start": 16.86,
+  "end": 20.08,
+  "text": "**Balram ji** ke prasthaan ke baad",
+  "role": "Narrator",
+  "scene": 2
+ },
+ {
+  "start": 20.13,
+  "end": 24.61,
+  "text": "Shri Krishna ek **peepal** ke neeche baith gaye",
+  "role": "Narrator",
+  "scene": 2
+ },
+ {
+  "start": 24.66,
+  "end": 28.72,
+  "text": "Unka **baaya paanv** daahini jaangh par tha",
+  "role": "Narrator",
+  "scene": 2
+ },
+ {
+  "start": 28.77,
+  "end": 33.48,
+  "text": "Paanv ka talwa **kamal** ki tarah laal tha",
+  "role": "Narrator",
+  "scene": 2
+ },
+ {
+  "start": 33.53,
+  "end": 37.17,
+  "text": "Wahin **Jara** naam ka ek shikaari tha",
+  "role": "Narrator",
+  "scene": 3
+ },
+ {
+  "start": 37.22,
+  "end": 42.96,
+  "text": "Door se use laga ki woh **hiran** ka chehra hai",
+  "role": "Narrator",
+  "scene": 3
+ },
+ {
+  "start": 43.01,
+  "end": 48.14,
+  "text": "Uska **baan** seedha Krishna ke paanv mein laga",
+  "role": "Narrator",
+  "scene": 3
+ },
+ {
+  "start": 48.19,
+  "end": 53.09,
+  "text": "Paas aakar Jara ne dekha, saamne toh **Bhagwan** hain",
+  "role": "Narrator",
+  "scene": 4
+ },
+ {
+  "start": 53.14,
+  "end": 56.78,
+  "text": "Apne **chaar bhujaaon** waale roop mein",
+  "role": "Narrator",
+  "scene": 4
+ },
+ {
+  "start": 56.83,
+  "end": 61.19,
+  "text": "Woh kaanpte hue **charnon** mein gir pada",
+  "role": "Narrator",
+  "scene": 4
+ },
+ {
+  "start": 61.24,
+  "end": 64.04,
+  "text": "**Madhusudan**, mujhe maaf kar dijiye",
+  "role": "Jara",
+  "scene": 4
+ },
+ {
+  "start": 64.09,
+  "end": 68.38,
+  "text": "Mujhse itni badi **bhool** kaise ho gayi?",
+  "role": "Jara",
+  "scene": 4
+ },
+ {
+  "start": 68.43,
+  "end": 70.81,
+  "text": "Jara, utho. **Daro mat**",
+  "role": "Krishna",
+  "scene": 5
+ },
+ {
+  "start": 70.86,
+  "end": 75.34,
+  "text": "Jo hua, woh meri hi **ichchha** se hua",
+  "role": "Krishna",
+  "scene": 5
+ },
+ {
+  "start": 75.39,
+  "end": 79.68,
+  "text": "Ab tum meri aagya se **Vaikunth** jaao",
+  "role": "Krishna",
+  "scene": 5
+ },
+ {
+  "start": 79.73,
+  "end": 83.79,
+  "text": "Jara ne **teen baar** parikrama ki",
+  "role": "Narrator",
+  "scene": 6
+ },
+ {
+  "start": 83.84,
+  "end": 87.48,
+  "text": "Unhein **pranaam** kiya aur Vaikunth chala gaya",
+  "role": "Narrator",
+  "scene": 6
+ },
+ {
+  "start": 87.53,
+  "end": 92.43,
+  "text": "Kuch samay baad Krishna ne **aankhein** band ki",
+  "role": "Narrator",
+  "scene": 6
+ },
+ {
+  "start": 92.48,
+  "end": 95.28,
+  "text": "Aur apne **dhaam** laut gaye",
+  "role": "Narrator",
+  "scene": 6
+ },
+ {
+  "start": 95.33,
+  "end": 98.13,
+  "text": "Jara **saza** maangne aaya tha",
+  "role": "Narrator",
+  "scene": 6
+ },
+ {
+  "start": 98.18,
+  "end": 105.46,
+  "text": "Krishna ne use apne hi **dhaam** mein jagah di",
+  "role": "Narrator",
+  "scene": 6
+ }
+]

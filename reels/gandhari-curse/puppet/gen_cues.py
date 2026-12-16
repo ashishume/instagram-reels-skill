@@ -3,7 +3,7 @@
 Uses the same card timings (../script/cues.json), the same line timings
 (../audio/segments_review.json) and the same voiceover take
 (../audio/review-d2/Full-dialogue.mp3) as the painted version.
-Writes html/cues.js.
+Writes html/cues.js and output/subtitles_hinglish.srt.
 """
 import json, pathlib, subprocess
 import numpy as np
@@ -20,3 +20,8 @@ speech = np.minimum(1, env * 11).round(3).tolist()
 (P / 'html/cues.js').write_text('const cues=' + json.dumps(cues, ensure_ascii=False) + ',turns=' + json.dumps(turns)
                                 + ',DURATION=' + str(DUR) + ',speech=' + json.dumps(speech) + ';')
 print(len(cues), 'cards,', len(turns), 'turns,', DUR, 's')
+def ts(t):
+    n = round(t * 1000); return f'00:{n // 60000:02}:{n // 1000 % 60:02},{n % 1000:03}'
+(P / 'output').mkdir(exist_ok=True)
+(P / 'output/subtitles_hinglish.srt').write_text(''.join(
+    f"{j + 1}\n{ts(c['start'])} --> {ts(c['end'])}\n{c['text'].replace('**', '')}\n\n" for j, c in enumerate(cues)))

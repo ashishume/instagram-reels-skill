@@ -8,7 +8,7 @@ One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https:/
 |---|---|---|---|
 | 01 | Matsya | Uploaded | See the three original ideas below |
 | 02 | Kurma | Dialogue draft 2 | [The Mountain That Sank](kurma-avatar/script/SCRIPT.md) · [Source check](kurma-avatar/script/FACTCHECK.md) |
-| 03 | Varaha | Planned | The Day Earth Disappeared |
+| 03 | Varaha | Video built | [The Day Earth Disappeared](varaha-avatar/script/SCRIPT.md) · [Source check](varaha-avatar/script/FACTCHECK.md) |
 | 04 | Narasimha | Planned | Is Your God Inside This Pillar? |
 | 05 | Vamana | Planned | When God Became a King’s Doorkeeper |
 | 06 | Parashurama | Planned | The Son Who Brought His Mother Back |

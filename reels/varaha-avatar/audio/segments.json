@@ -1,0 +1,147 @@
+[
+ {
+  "start": 0.5,
+  "end": 4.51,
+  "role": "Manu"
+ },
+ {
+  "start": 4.84,
+  "end": 11.87,
+  "role": "Brahma"
+ },
+ {
+  "start": 13.37,
+  "end": 20.72,
+  "role": "Narrator"
+ },
+ {
+  "start": 21.05,
+  "end": 26.43,
+  "role": "Manu"
+ },
+ {
+  "start": 26.76,
+  "end": 32.54,
+  "role": "Brahma"
+ },
+ {
+  "start": 33.34,
+  "end": 38.87,
+  "role": "Brahma"
+ },
+ {
+  "start": 39.2,
+  "end": 45.78,
+  "role": "Narrator"
+ },
+ {
+  "start": 46.11,
+  "end": 49.56,
+  "role": "Manu"
+ },
+ {
+  "start": 49.89,
+  "end": 55.19,
+  "role": "Brahma"
+ },
+ {
+  "start": 55.52,
+  "end": 60.34,
+  "role": "Narrator"
+ },
+ {
+  "start": 61.24,
+  "end": 66.74,
+  "role": "Narrator"
+ },
+ {
+  "start": 67.07,
+  "end": 72.32,
+  "role": "Hiranyaksh"
+ },
+ {
+  "start": 72.65,
+  "end": 80.01,
+  "role": "Varun"
+ },
+ {
+  "start": 80.34,
+  "end": 81.52,
+  "role": "Hiranyaksh"
+ },
+ {
+  "start": 81.85,
+  "end": 88.9,
+  "role": "Narrator"
+ },
+ {
+  "start": 89.8,
+  "end": 94.35,
+  "role": "Narrator"
+ },
+ {
+  "start": 94.68,
+  "end": 100.65,
+  "role": "Hiranyaksh"
+ },
+ {
+  "start": 100.98,
+  "end": 105.97,
+  "role": "Narrator"
+ },
+ {
+  "start": 106.3,
+  "end": 108.39,
+  "role": "Hiranyaksh"
+ },
+ {
+  "start": 109.39,
+  "end": 114.08,
+  "role": "Narrator"
+ },
+ {
+  "start": 114.41,
+  "end": 120.29,
+  "role": "Varaha"
+ },
+ {
+  "start": 121.19,
+  "end": 126.68,
+  "role": "Brahma"
+ },
+ {
+  "start": 127.01,
+  "end": 129.81,
+  "role": "Narrator"
+ },
+ {
+  "start": 130.14,
+  "end": 133.59,
+  "role": "Hiranyaksh"
+ },
+ {
+  "start": 133.92,
+  "end": 138.56,
+  "role": "Varaha"
+ },
+ {
+  "start": 138.89,
+  "end": 145.64,
+  "role": "Narrator"
+ },
+ {
+  "start": 146.84,
+  "end": 152.51,
+  "role": "Brahma"
+ },
+ {
+  "start": 153.11,
+  "end": 156.63,
+  "role": "Manu"
+ },
+ {
+  "start": 156.96,
+  "end": 163.68,
+  "role": "Brahma"
+ }
+]

@@ -1,0 +1,180 @@
+{
+  "model_id": "eleven_v4",
+  "generations_count": 1,
+  "lines": [
+    {
+      "role": "Manu",
+      "voice": "Rahul- Young confidnet & charming voice",
+      "voice_id": "vrwLSxlq7fqqBymfmxA6",
+      "prompt": "[astonished] पिताश्री, आपकी नाक से ये छोटा सा सूअर कैसे निकल आया?"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[amazed] मैं खुद हैरान हूँ, मनु। [pause] अभी तो ये अंगूठे जितना था, और देखो, अब हाथी जितना हो गया!"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "[calmly] भागवत पुराण के मुताबिक, ब्रह्मा जी ने मनु को प्रजा बढ़ाने और धरती पर राज करने का आदेश दिया।"
+    },
+    {
+      "role": "Manu",
+      "voice": "Rahul- Young confidnet & charming voice",
+      "voice_id": "vrwLSxlq7fqqBymfmxA6",
+      "prompt": "[worried] पर पिताश्री, मेरी प्रजा रहेगी कहाँ? धरती तो पानी में डूबी पड़ी है।"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[thoughtful] मैं सृष्टि बनाने में लगा रहा, और धरती डूब गई। [pause] अब उसे कौन निकालेगा?"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[curious] ये कोई साधारण जानवर नहीं लगता। कहीं ये स्वयं भगवान विष्णु तो नहीं?"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "हाँ, ये विष्णु ही थे, वराह अवतार में। [pause] वो गरजे, और सीधा पानी में कूद गए।"
+    },
+    {
+      "role": "Manu",
+      "voice": "Rahul- Young confidnet & charming voice",
+      "voice_id": "vrwLSxlq7fqqBymfmxA6",
+      "prompt": "[curious] इतने गहरे पानी में वो धरती को ढूँढेंगे कैसे?"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[smiling] इसीलिए तो उन्होंने सूअर का रूप लिया है, मनु। वो सूँघ कर ढूँढ लेंगे।"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "[quietly] पर उसी समुंदर में, एक असुर लड़ने के लिए किसी को ढूँढ रहा था।"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "दिति का बेटा हिरण्याक्ष, कंधे पर गदा लिए, लड़ाई ढूँढता फिर रहा था।"
+    },
+    {
+      "role": "Hiranyaksh",
+      "voice": "Vijender Baritone Voice",
+      "voice_id": "w9lEoDAJMCGYDhrejhxo",
+      "prompt": "[mocking] वरुण देव, उठाइए शस्त्र और मुझसे युद्ध कीजिए!"
+    },
+    {
+      "role": "Varun",
+      "voice": "Nazir Qureshi Senior Matured voice",
+      "voice_id": "iLpGCYkFnnGoa4bBSlqm",
+      "prompt": "[amused] मैंने अब लड़ना छोड़ दिया है, बेटा। [pause] तुम्हारी टक्कर के बस विष्णु हैं। उनसे मिलो, घमंड उतर जाएगा।"
+    },
+    {
+      "role": "Hiranyaksh",
+      "voice": "Vijender Baritone Voice",
+      "voice_id": "w9lEoDAJMCGYDhrejhxo",
+      "prompt": "[impatient] कहाँ मिलेगा वो विष्णु?"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "नारद मुनि ने उसे रास्ता बता दिया। [pause] [quietly] पर उसे नहीं पता था, कि उसका अंत एक थप्पड़ से होगा।"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "तल पर भगवान ने धरती को ढूँढा, और अपने दाँतों पर उठा लिया।"
+    },
+    {
+      "role": "Hiranyaksh",
+      "voice": "Vijender Baritone Voice",
+      "voice_id": "w9lEoDAJMCGYDhrejhxo",
+      "prompt": "[commanding] रुक जा, जानवर! [pause] ये धरती हम रसातल वालों की अमानत है। तू इसे ले नहीं जा सकता!"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "धरती डरी हुई थी। इसलिए भगवान बिना कुछ कहे ऊपर उठते गए।"
+    },
+    {
+      "role": "Hiranyaksh",
+      "voice": "Vijender Baritone Voice",
+      "voice_id": "w9lEoDAJMCGYDhrejhxo",
+      "prompt": "[mocking] भाग रहा है, डरपोक?"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "ऊपर आकर उन्होंने पहले धरती को पानी पर टिका दिया। [pause] फिर वो मुड़े।"
+    },
+    {
+      "role": "Varaha",
+      "voice": "Balram - Deep & Divine Hindi Narrator",
+      "voice_id": "zS1HlEe7HLgkypw4Sjbn",
+      "prompt": "[dryly] हाँ, हम जंगल के जानवर हैं। [pause] और हम तुम जैसे शिकारी कुत्तों को ही ढूँढते हैं।"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[urgent] प्रभु, इसे और मत खिलाइए। संध्या से पहले इसका अंत कीजिए, अँधेरा इसके काम आएगा।"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "तभी भगवान की गदा हाथ से छूट गई।"
+    },
+    {
+      "role": "Hiranyaksh",
+      "voice": "Vijender Baritone Voice",
+      "voice_id": "w9lEoDAJMCGYDhrejhxo",
+      "prompt": "[serious] उठा ले अपनी गदा। निहत्थे पर मैं वार नहीं करता।"
+    },
+    {
+      "role": "Varaha",
+      "voice": "Balram - Deep & Divine Hindi Narrator",
+      "voice_id": "zS1HlEe7HLgkypw4Sjbn",
+      "prompt": "[solemn] असुर होकर भी तुम धर्म जानते हो। [pause] पर तुम्हारा समय पूरा हुआ।"
+    },
+    {
+      "role": "Narrator",
+      "voice": "Pavan M - Calm Devotional Storyteller",
+      "voice_id": "KjgIzPu1qtSxbFTYXC90",
+      "prompt": "सुदर्शन ने उसकी सारी माया काट दी, और भगवान ने कान के नीचे, बस एक थप्पड़ मारा।"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[softly] ऐसी मौत किसे मिलती है? भगवान का चेहरा देखते हुए उसने प्राण छोड़े।"
+    },
+    {
+      "role": "Manu",
+      "voice": "Rahul- Young confidnet & charming voice",
+      "voice_id": "vrwLSxlq7fqqBymfmxA6",
+      "prompt": "[relieved] पिताश्री, अब मेरी प्रजा को रहने की जगह मिल गई।"
+    },
+    {
+      "role": "Brahma",
+      "voice": "Sanjay - Mature Hindi Storyteller",
+      "voice_id": "PboFIQ6kckfADmG3UQYF",
+      "prompt": "[warmly] हाँ, मनु। [pause] जो मेरी नाक से अंगूठे जितना निकला था, वही आज पूरी धरती उठा लाया।"
+    }
+  ]
+}

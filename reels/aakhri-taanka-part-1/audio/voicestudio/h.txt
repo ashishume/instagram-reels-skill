@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+date: Sat, 19 Dec 2026 10:42:52 GMT
+server: uvicorn
+x-audio-id: 74ee514d
+x-gen-time: 53.1
+x-audio-path: 74ee514d.wav
+x-seed: 7
+x-audio-duration: 45.1
+content-length: 2164652
+content-type: audio/wav
+x-omnivoice-backend: 0.6.1
+x-voicestudio-request-id: 243270d91f9e47b8afad7587c4b2f053
+

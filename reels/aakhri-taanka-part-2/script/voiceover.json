@@ -1,0 +1,32 @@
+{
+  "model_id": "eleven_v4",
+  "lines": [
+    {
+      "role": "Narrator",
+      "name": "Purni – Spine-Chilling Horror",
+      "voice_id": "LuqP7aL2xycOjWn1nlOK",
+      "prompt": "[hushed] दीदी ने अपना हाथ छुड़ाना चाहा। [pause] मैंने और कस के पकड़ लिया।\n\n[long pause] [storytelling] तीसरा टाँका लगते ही तारा ने आँखें खोल दी थीं। [pause] आँखें उसकी थीं। [quietly] पर उनसे देख मैं रही थी।\n\n[long pause] [tense] मैं माँ का गला दबाने के लिए झपटी। मेरे हाथ उनकी गर्दन के आर-पार निकल गए। [pause] पिछली बार... [whispering] माँ ज़िंदा थी।\n\n[long pause] [shaken] दीदी ने आख़िरी टाँका काट दिया। [pause] अब दीदी की एक आँख, मेरे पूरे चेहरे से बड़ी थी।\n\n[long pause] [frightened] माँ ने मुझे दो उँगलियों से उठाया... [pause] [trembling] और लालटेन का शीशा ऊपर कर दिया।"
+    },
+    {
+      "role": "Didi",
+      "name": "Chandni - Warm, Innocent Kids Stories",
+      "voice_id": "UjyXWA6lD39dFijK4hDa",
+      "prompt": "[terrified] माँ, अगर तारा उस गुड़िया में है... तो ये कौन है?\n\n[long pause] [softly] आ जा, तारा। [relieved] मेरे पास सो जा।"
+    },
+    {
+      "role": "Maa",
+      "name": "Swara",
+      "voice_id": "hi-IN-SwaraNeural",
+      "model_id": "edge-tts",
+      "rate": "-7%",
+      "pitch": "-15Hz",
+      "prompt": "तारा की साँस उखड़ रही थी बेटा... मैंने उसे बचाने के लिए... काला जादू किया। इस गुड़िया पे तीन टांके लगाए थे मैंने।\n\nये साया तारा के अंदर घुस गया... और तेरी बहन इस गुड़िया में फँस गई। बेटा... ये दिल वाला टांका काट दे, दोनों की जगह फिर से बदल जाएगी।"
+    }
+  ],
+  "edit": {
+    "name": "Tara",
+    "pickups": "hi-IN-SwaraNeural",
+    "source": "audio/tara",
+    "notes": "The scripts reflect the final wording. The original performances were edited at the name cues."
+  }
+}

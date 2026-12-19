@@ -114,7 +114,7 @@ Tender, unhurried. About 104 seconds. Trim the repeated request for forgiveness 
 Jara ne Krishna se saza kyun maangi? 🌿
 Unka jawaab aakhir tak sunna.
 Save karo aur kisi dost ko bhejo.
-Follow @aaashishdev for more stories.
+Follow @daily_new_stories9 for more stories.
 #Krishna #Jara #BhagavatPuran #HindiKahani #ShriKrishna
 
 ## Fact notes

@@ -158,7 +158,7 @@ End tak dekho, agli baar jewellery khareedte waqt bill alag nazar se padhoge. �
 📌 Save karo, shopping se pehle kaam aayega.
 💛 Share karo us dost ke saath jo shaadi ki shopping plan kar raha hai.
 
-Follow @aaashishdev for more aisi informative reels 📂
+Follow @daily_new_stories9 for more aisi informative reels 📂
 
 Rates December 2026 ke hain aur roz badalte hain. Not financial advice.
 

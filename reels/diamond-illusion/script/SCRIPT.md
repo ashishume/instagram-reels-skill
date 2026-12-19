@@ -123,7 +123,7 @@ Iska jawab ek mine mein nahi, 1947 ke ek ad mein chhupa hai.
 Ring lene se pehle yeh zaroor dekho.
 💎📉
 Natural ya lab-grown, tum kya loge? Comment karo 👇
-Follow @aaashishdev for more such stories
+Follow @daily_new_stories9 for more such stories
 #diamond #history #marketing #jewellery #moneyfacts
 
 ## Fact notes

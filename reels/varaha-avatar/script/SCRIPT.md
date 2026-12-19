@@ -330,7 +330,7 @@ Brahma ji ki naak se ek chhota sa suar nikla, aur dekhte hi dekhte haathi jitna 
 Woh kaun tha, aur samundar ke neeche use rokne kaun aaya?
 Kahani aakhir tak dekhna.
 Save karo aur us dost ko bhejo jise Puranon ki kahaniyaan pasand hain.
-Follow @aaashishdev for more stories from the Puranas.
+Follow @daily_new_stories9 for more stories from the Puranas.
 
 #VarahaAvatar #BhagavatPuran #Hiranyaksh #Vishnu #HindiKahani
 

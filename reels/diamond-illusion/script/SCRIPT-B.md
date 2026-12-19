@@ -118,7 +118,7 @@ Ek line, ek ad agency, aur poori duniya ki soch badal gayi.
 Ring lene se pehle yeh zaroor dekho.
 💎🎩
 Ghar mein diamond ring hai? Kabhi bechoge? Comment karo 👇
-Follow @aaashishdev for more such stories
+Follow @daily_new_stories9 for more such stories
 #diamond #history #marketing #jewellery #moneyfacts
 
 ## Fact notes

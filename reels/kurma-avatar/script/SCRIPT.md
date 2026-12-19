@@ -256,7 +256,7 @@ Devta aur asur, dono ne poora zor laga diya.
 Par neeche koi sahaara nahi tha, aur Mandar parvat samudra mein doob gaya.
 Toh uski choti phir se kaise dikhne lagi? 🌊
 Kahani dobara sunne ke liye save karo.
-Follow @aaashishdev for more stories from the Puranas.
+Follow @daily_new_stories9 for more stories from the Puranas.
 
 #KurmaAvatar #SamudraManthan #BhagavatPuran #Vishnu #HindiKahani
 

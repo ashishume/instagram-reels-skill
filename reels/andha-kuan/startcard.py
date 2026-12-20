@@ -34,10 +34,11 @@ def stamp(y, s, size, rot):
 text(360, 'ANDHA KUAN', 140, CREAM)
 stamp(530, f'PART {part}', 96, -3)
 text(800, 'PEHLE', 110, CREAM)
-text(930, f'PART {part-1} DEKHIYE', 132, YEL)
+prev = 'PART 1' if part == 2 else ('PART 1 AUR 2' if part == 3 else f'PART 1 SE {part-1}')
+text(930, f'{prev} DEKHIYE', 132, YEL)
 text(1100, 'warna kahani samajh nahi aayegi', 62, CREAM, stroke=6)
 # "where to find it" pill
-f = ImageFont.truetype(F, 58); s = f'Part {part-1} profile par hai'; w = d.textlength(s, font=f)
+f = ImageFont.truetype(F, 58); s = 'Part 1 profile par hai' if part == 2 else ('Part 1 aur 2 profile par hain' if part == 3 else 'Pichhle parts profile par hain'); w = d.textlength(s, font=f)
 bx0, by0 = (1080-w-100)/2, 1290; d.rounded_rectangle((bx0, by0, bx0+w+100, by0+100), 50, outline=CREAM, width=5)
 d.text((bx0+50, by0+14), s, font=f, fill=CREAM)
 text(1430, '@daily_new_stories9', 92, YEL, stroke=6)

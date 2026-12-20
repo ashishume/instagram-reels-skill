@@ -358,7 +358,7 @@ Gandhari ke shraap ke chhattees saal baad kya hua? Ye Puranic katha aakhir tak d
 
 Save karo aur us dost ko bhejo jise Mahabharat ki kahaniyaan pasand hain.
 Comments mein batao: Gandhari sahi thi ya galat? 👇
-Follow @aaashishdev for more stories from the Puranas.
+Follow @daily_new_stories9 for more stories from the Puranas.
 
 #Mahabharat #ShriKrishna #Gandhari #MausalaParva #Dwarka
 ```

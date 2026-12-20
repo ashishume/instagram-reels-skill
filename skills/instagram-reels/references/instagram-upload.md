@@ -18,7 +18,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
   2. A "watch till the end" or "poori file dekho" line.
   3. Optionally, one teaser of what the reel covers, without the answer (e.g. "Concentrate vs isolate ka fark bhi").
   4. "Save karo aur us dost ko bhejo jo …": a save and share line.
-  5. **"Follow @aaashishdev for more …"**, always, to grow reach (the user's account: instagram.com/aaashishdev).
+  5. **"Follow @daily_new_stories9 for more …"** in every Instagram caption unless the user specifies another handle.
   6. "Not medical advice." for health topics.
   7. 5 hashtags (topic, the topic's broad field, Indian audience). No brand names anywhere.
 - **Language:** Hinglish, natural, with no hype words (see [writing-style.md](writing-style.md)).

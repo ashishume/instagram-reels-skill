@@ -101,7 +101,7 @@ Diamond ki kahaani India se shuru hoti hai… aur India pe hi khatam. 💎🇮�
 Golconda se Surat tak, beech mein ek ad ne poori duniya ki soch badal di.
 Ring lene se pehle yeh zaroor dekho.
 Natural ya lab-grown, tum kya loge? Comment karo 👇
-Follow @aaashishdev for more such stories
+Follow @daily_new_stories9 for more such stories
 #diamond #history #india #marketing #jewellery
 
 ## Fact notes

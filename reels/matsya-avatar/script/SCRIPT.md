@@ -445,7 +445,7 @@ If the take runs long, trim in this order.
 Jiske liye poori jheel chhoti pad gayi, use samundar mein kis baat ka darr tha? 🐟
 Raja Satyavrat ki ye kahani aakhir tak sunna.
 Save karo aur us dost ko bhejo jise Puranon ki kahaniyaan pasand hain.
-Follow @aaashishdev for more stories from the Puranas.
+Follow @daily_new_stories9 for more stories from the Puranas.
 
 #BhagavatPuran #RajaSatyavrat #PauranikKathayein #IndianMythology #HindiKahani
 

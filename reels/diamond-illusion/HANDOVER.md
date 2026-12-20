@@ -143,7 +143,7 @@ Style notes for every prompt: flat cut-paper look, opaque card colours from the 
 
 - `output/diamond-illusion.mp4` (1080×1920, 60 fps, SDR), `output/subtitles_hinglish.srt`, `output/poster.jpg`, contact sheet.
 - Report the honest final length and anything unverified.
-- Don't upload anywhere. Posting is a separate step the user asks for (Edits app, as a trial reel; caption in `SCRIPT.md`, which ends "Follow @aaashishdev for more such stories").
+- Don't upload anywhere. Posting is a separate step the user asks for (Edits app, as a trial reel; caption in `SCRIPT.md`, which ends "Follow @daily_new_stories9 for more such stories").
 
 ## 7. Facts (already checked; don't add new claims on screen)
 

@@ -9,6 +9,11 @@ Each shot is a still from frames/ brought to life in code:
   lights   flickering diya / window glow
   flashes  lightning; shakes on sound hits
   look     cold grade, vignette, film grain, bold white subtitles that pop in
+  keys     multi-step camera moves: [[t, {zoom, x, y, roll}], ...] (t from the shot start)
+  handheld nervous hand-held drift; blur [from, to] for focus pulls; ripple for dreamy memory flashes
+  drops    small objects falling or rolling in screen space (a pebble down the well, a marble)
+  motes    floating dust / falling grit; lights can travel along a path (a diya carried down a lane)
+  pulses   heartbeat zoom punches; shakes add a colour split; 'whip' transition; 'clean' shots skip the grade (end card)
 
 Usage: python animate.py scenes/part1.json --from 0 --to 17.6 --out output/scene1-test.mp4
 Needs numpy, opencv-python-headless, pillow and ffmpeg.
@@ -90,6 +95,39 @@ def paste(frame, rgb, al, y, scale=1.0, alpha=1.0):
     r = rgb[ya-y:yb-y, xa-x0:xb-x0]; a = al[ya-y:yb-y, xa-x0:xb-x0]*alpha
     frame[ya:yb, xa:xb] = frame[ya:yb, xa:xb]*(1-a) + r*a
 
+class Motes:
+    """Dust or grit in screen space: speed > 0 falls, < 0 rises; drift sways sideways."""
+    def __init__(s, seed, m):
+        r = np.random.default_rng(seed); n = m.get('count', 80); s.m = m
+        s.x, s.y = r.uniform(0, W, n), r.uniform(0, H, n)
+        s.sp = r.uniform(.5, 1.5, n)*m.get('speed', 40); s.ph = r.uniform(0, 6.3, n)
+        s.sz = r.uniform(1, m.get('size', 3), n); s.b = r.uniform(.3, 1, n)
+    def draw(s, img, t):
+        lay = np.zeros((H, W), np.float32); dr = s.m.get('drift', 20)
+        y = (s.y + s.sp*t) % H; x = (s.x + dr*np.sin(t*.7 + s.ph)) % W
+        for xi, yi, zi, bi in zip(x, y, s.sz, s.b): cv2.circle(lay, (int(xi), int(yi)), int(zi), float(bi), -1, cv2.LINE_AA)
+        lay = cv2.GaussianBlur(lay, (0, 0), 1.2)[..., None]*s.m.get('amount', .5)
+        return img + lay*np.array(s.m.get('color', [.8, .85, .9]), np.float32)
+
+def draw_drop(img, dr, t):
+    """A small round object moving from 'from' to 'to' (screen fractions) between t[0] and t[1], shrinking r0 -> r1.
+    accel: falling (eases in); otherwise eases out (rolling to a stop). Drawn with a short motion trail."""
+    a, b = dr['t']
+    if not (a <= t <= b + .05): return img
+    def pos(tt):
+        q = np.clip((tt-a)/(b-a), 0, 1); q = q*q if dr.get('accel', True) else 1-(1-q)**2
+        return (lerp(dr['from'][0], dr['to'][0], q)*W, lerp(dr['from'][1], dr['to'][1], q)*H, lerp(dr['r'][0], dr['r'][1], q))
+    col = np.array(dr.get('color', [.55, .55, .58]), np.float32)
+    lay = np.zeros((H, W), np.float32)
+    for k in range(6):
+        x, y, r = pos(t - k*.012)
+        cv2.circle(lay, (int(x), int(y)), max(int(r), 1), 1.0 - k*.15, -1, cv2.LINE_AA)
+    lay = cv2.GaussianBlur(lay, (0, 0), 1.0)[..., None]
+    x, y, r = pos(t); hl = np.zeros((H, W), np.float32)
+    cv2.circle(hl, (int(x - r*.3), int(y - r*.35)), max(int(r*.3), 1), 1.0, -1, cv2.LINE_AA)
+    out = img*(1 - lay) + lay*col
+    return out + cv2.GaussianBlur(hl, (0, 0), 1.0)[..., None]*.6
+
 class Shot:
     def __init__(s, d, idx):
         s.d = d; s.t0, s.t1 = d['start'], d['end']
@@ -99,14 +137,33 @@ class Shot:
         s.D = depth_map(d.get('depth', 'ground'))
         rn = d.get('rain'); s.rain = Rain(100+idx, rn.get('mode', 'fall'), rn.get('density', 1), rn.get('angle', 8)) if rn else None
         s.fog = fog_tex(200+idx) if d.get('fog') else None
+        s.motes = Motes(300+idx, d['motes']) if d.get('motes') else None
     def cam(s, t):
-        c = s.d.get('camera', {}); a, b = c.get('from', {}), c.get('to', {})
+        c = s.d.get('camera', {})
+        if 'keys' in c:
+            ks, lt = c['keys'], t - s.t0; full = {'zoom': 1.0, 'x': .5, 'y': .5, 'roll': 0.0}; vals = []
+            for kt, kv in ks: full = {**full, **kv}; vals.append((kt, dict(full)))
+            p_all = ease(np.clip(lt/max(s.t1-s.t0, 1e-3), 0, 1))
+            if lt <= vals[0][0]: v = vals[0][1]
+            elif lt >= vals[-1][0]: v = vals[-1][1]
+            else:
+                for (ta, va), (tb, vb) in zip(vals, vals[1:]):
+                    if ta <= lt <= tb:
+                        q = ease((lt-ta)/max(tb-ta, 1e-3)); v = {k: lerp(va[k], vb[k], q) for k in va}; break
+            return v['zoom'], v['x'], v['y'], v['roll'], p_all
+        a, b = c.get('from', {}), c.get('to', {})
         p = ease(np.clip((t-s.t0)/max(c.get('dur', s.t1-s.t0), 1e-3), 0, 1))
         g = lambda k, dv: lerp(a.get(k, dv), b.get(k, a.get(k, dv)), p)
         return g('zoom', 1.0), g('x', .5), g('y', .5), g('roll', 0.0), p
     def frame(s, t, shake=(0, 0)):
         z, cx, cy, roll, p = s.cam(t); d = s.d; lt = t - s.t0
-        z = max(z, 1.04)                           # small margin so drift/shake never shows an edge
+        hh_ = d.get('handheld', 0)
+        if hh_:
+            roll += hh_*.035*(math.sin(lt*.9+.5) + .5*math.sin(lt*2.3))
+            shake = (shake[0] + hh_*(math.sin(lt*1.3) + .6*math.sin(lt*2.9+1) + .3*math.sin(lt*6.1+2)),
+                     shake[1] + hh_*(math.sin(lt*1.1+2) + .6*math.sin(lt*3.3) + .3*math.sin(lt*5.3+1)))
+            z = max(z, 1.04 + hh_*.004)
+        z = max(z, 1.0 if d.get('clean') else 1.04)   # small margin so drift/shake never shows an edge
         rr = abs(math.sin(math.radians(roll)))     # rotated view needs a bigger safe box
         hw = (W/2*(1-rr) + H/2*rr)*s.base/z + 12; hh = (H/2 + W/2*rr)*s.base/z + 12
         cx = min(max(cx*s.sw, hw), s.sw-hw)/s.sw if s.sw > 2*hw else .5
@@ -123,13 +180,20 @@ class Shot:
             amp, fr = sw.get('amp', 6), sw.get('freq', .35)
             sx += amp*wgt*(np.sin(2*math.pi*fr*t + V*.012) + .4*np.sin(2*math.pi*fr*2.3*t + U*.02))
             sy += amp*.35*wgt*np.sin(2*math.pi*fr*1.7*t + U*.015)
+        rp = d.get('ripple')
+        if rp:
+            sx += rp*np.sin(V*.018 + lt*2.1) + rp*.5*np.sin(V*.05 - lt*3.3)
+            sy += rp*.6*np.sin(U*.02 + lt*1.7)
         br = d.get('breathe')
         if br:
             wgt = np.clip((V/H - br.get('from', .55))/.2, 0, 1)
             sy -= br.get('amp', 5)*wgt*math.sin(2*math.pi*lt/br.get('period', 3.4))
         img = cv2.remap(s.src, sx.astype(np.float32), sy.astype(np.float32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         for L in d.get('lights', []):              # flickering diya/window, follows the camera
-            lx = W/2 + (L['x']*s.sw - cx*s.sw)*z/s.base; ly = H/2 + (L['y']*s.sh - cy*s.sh)*z/s.base
+            Lx, Ly = L.get('x', .5), L.get('y', .5)
+            if 'path' in L:                        # [[t, x, y], ...] the light travels (a carried diya)
+                pt = np.array(L['path'], np.float32); Lx = float(np.interp(lt, pt[:, 0], pt[:, 1])); Ly = float(np.interp(lt, pt[:, 0], pt[:, 2]))
+            lx = W/2 + (Lx*s.sw - cx*s.sw)*z/s.base; ly = H/2 + (Ly*s.sh - cy*s.sh)*z/s.base
             fl = .7 + .18*math.sin(lt*13.1) + .12*math.sin(lt*29.7+1) + .1*math.sin(lt*7.3+2)
             rad = L.get('radius', 120)*z
             g = np.exp(-((U-lx)**2 + (V-ly)**2)/(2*rad*rad))[..., None]
@@ -144,6 +208,12 @@ class Shot:
             mx = d['rain'].get('mask_x')            # e.g. [0.75, 1]: rain only behind a window
             if mx: r *= np.clip((U/W - mx[0])/.03, 0, 1)[..., None]*(U/W <= mx[1])[..., None]
             img += r
+        bl = d.get('blur')
+        if bl:
+            sg = lerp(bl[0], bl[1], ease(np.clip(lt/max(bl[2] if len(bl) > 2 else s.t1-s.t0, 1e-3), 0, 1)))
+            if sg > .3: img = cv2.GaussianBlur(img, (0, 0), sg)
+        if s.motes is not None: img = s.motes.draw(img, lt)
+        for dr in d.get('drops', []): img = draw_drop(img, dr, t)
         if 'tint' in d: img = img*np.array(d['tint'], np.float32)
         if d.get('firelight'):                     # whole frame breathing with fire/lamp light
             img = img*(1 + d['firelight']*(math.sin(lt*9.3) + .6*math.sin(lt*23.1+1) + .4*math.sin(lt*4.1+2))/2)
@@ -181,6 +251,11 @@ def render(spec, t0, t1, out, audio):
             a, b = cur[0], cur[1]; w_ = np.clip((t - (b.t0 - xf/2))/xf, 0, 1)
             if b.d.get('transition') == 'cut':
                 img = (a if t < b.t0 else b).frame(t, sh)
+            elif b.d.get('transition') == 'whip':     # fast sideways whip pan with motion blur
+                A, B = a.frame(t, sh), b.frame(t, sh); off = int(ease(w_)*W)
+                img = np.concatenate([A[:, off:], B[:, :off]], 1) if off else A
+                k = int(90*math.sin(math.pi*w_))
+                if k > 2: img = cv2.blur(img, (k, 1))
             elif b.d.get('transition') == 'dip':
                 img = (a.frame(t, sh) if w_ < .5 else b.frame(t, sh))*abs(1 - 2*w_)
             else: img = a.frame(t, sh)*(1-w_) + b.frame(t, sh)*w_
@@ -189,7 +264,16 @@ def render(spec, t0, t1, out, audio):
             if 0 <= dt < .7:
                 e = math.exp(-((dt-.03)/.04)**2) + .7*math.exp(-((dt-.2)/.06)**2) + .25*math.exp(-dt*5)*(dt > .2)
                 e *= L.get('strength', .8); img = img*(1 + .9*e) + e*.18*np.array([1, .9, .75], np.float32)
-        img = img*grade; img = img*vig + grain[(i//2) % 8]
+        for pz in spec.get('pulses', []):       # heartbeat / hit zoom punch
+            dt = t - pz['t']
+            if 0 <= dt < pz.get('dur', .5):
+                zz = 1 + pz.get('amt', .03)*math.exp(-dt*9)
+                img = cv2.warpAffine(img, cv2.getRotationMatrix2D((W/2, H/2), 0, zz), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        ce = math.hypot(*sh)
+        if ce > 3:                               # colour split on hard hits
+            k = int(min(ce*.5, 12)); img = img.copy(); img[..., 2] = np.roll(img[..., 2], k, 1); img[..., 0] = np.roll(img[..., 0], -k, 1)
+        clean = all(s_.d.get('clean') for s_ in cur)
+        if not clean: img = img*grade; img = img*vig + grain[(i//2) % 8]
         fz = spec.get('fade_out')
         if fz: img = img*min(1, max(spec['end']-t, 0)/fz)
         for st, en, rgb, al in heads:
@@ -203,7 +287,7 @@ def render(spec, t0, t1, out, audio):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('spec'); ap.add_argument('--from', dest='t0', type=float, default=0)
     ap.add_argument('--to', dest='t1', type=float); ap.add_argument('--out', required=True)
-    ap.add_argument('--audio', default=str(P/'output/andha-kuan-part1-v2.wav'))
+    ap.add_argument('--audio', default=None)
     a = ap.parse_args(); spec = json.load(open(P/a.spec))
     t1 = a.t1 if a.t1 is not None else spec.get('end', max(s['end'] for s in spec['shots']))
-    render(spec, a.t0, t1, P/a.out, a.audio); print('wrote', a.out)
+    render(spec, a.t0, t1, P/a.out, a.audio or str(P/spec.get('audio', 'output/andha-kuan-part1-v2.wav'))); print('wrote', a.out)

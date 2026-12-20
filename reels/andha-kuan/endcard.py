@@ -1,6 +1,7 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 src, out = sys.argv[1], sys.argv[2]
+part = int(sys.argv[3]) if len(sys.argv) > 3 else 1   # usage: endcard.py <frame.png> <out.jpg> <part number>
 F='/System/Library/Fonts/Supplemental/Impact.ttf'
 im=Image.open(src).convert('RGB').resize((1280,1920),Image.LANCZOS).crop((100,0,1180,1920))
 im=ImageEnhance.Brightness(im).enhance(0.55)
@@ -19,7 +20,7 @@ def text(y,s,size,fill,stroke=8,spacing=0):
 CREAM=(244,238,230); YEL=(255,222,150); RED=(200,50,42)
 text(420,'ANDHA KUAN',130,CREAM)
 # red PART 1 khatam stamp
-f=ImageFont.truetype(F,64); s='PART 1 KHATAM'; w=d.textlength(s,font=f)
+f=ImageFont.truetype(F,64); s=f'PART {part} KHATAM'; w=d.textlength(s,font=f)
 st=Image.new('RGBA',(int(w)+80,110),(0,0,0,0)); sd=ImageDraw.Draw(st)
 sd.rounded_rectangle((0,0,st.width-1,109),8,fill=RED); sd.text((40,18),s,font=f,fill=(255,255,255))
 st=st.rotate(3,expand=True,resample=Image.BICUBIC); im.paste(st,((1080-st.width)//2,580),st)
@@ -31,5 +32,5 @@ f=ImageFont.truetype(F,92); s='FOLLOW'; w=d.textlength(s,font=f)
 bx0,by0=(1080-w-120)/2,1150; d.rounded_rectangle((bx0,by0,bx0+w+120,by0+140),70,fill=RED)
 d.text((bx0+60,by0+18),s,font=f,fill=(255,255,255))
 text(1340,'@daily_new_stories9',96,YEL,stroke=6)
-text(1470,'Part 2 jald aa raha hai...',58,CREAM,stroke=5)
+text(1470,f'Part {part+1} jald aa raha hai...',58,CREAM,stroke=5)
 im.save(out,quality=93)

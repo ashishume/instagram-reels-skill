@@ -1,0 +1,42 @@
+{
+ "_style": "Vertical 9:16 portrait (1024x1536). Match the style of frames/p1/s01_well.png and frames/p1/s06a_siblings.png exactly (look at them first): painted Indian 2D horror illustration, dark outlines, soft cel shading, cold blue-grey palette, warm amber or red only where a diya, lamp or fire is. Village is Kaalipur, north India: mud houses, tiled roofs, a huge peepal tree, an old round stone well. NO moon anywhere. Keep the main subject in the middle third of the width (the sides get cropped). No text, no letters, no numbers, no watermark.",
+ "_cast": {
+  "GAURI": "Gauri (match her look in frames/p1/s06a_siblings.png: 15-year-old slim village girl, wheatish skin, big dark eyes, one long black braid, faded mustard-yellow kurta and a maroon chunni)",
+  "PANDIT": "Pandit ji (match frames/p1/s05b_pandit.png: thin calm man about 60, short grey beard, white ash lines on forehead, white dhoti, cream shawl, rudraksha mala, soft kind eyes)",
+  "FIGURE": "a tall figure completely wrapped head to toe in a dark charcoal-grey shawl, the face fully hidden in deep shadow, no face, no hands, no skin visible",
+  "GIRL": "a 6-year-old village girl in a faded green frock, barefoot, eyes open but blank and glassy as if sleepwalking"
+ },
+ "shots": {
+  "p2_01_dawnwell": "Grey misty dawn, wide high view: the whole village standing in a loose ring around the old stone well under the peepal tree, heads bowed, women crying into their dupattas, GAURI standing at the front of the ring, still and dry-eyed. Cold, grieving.",
+  "p2_02_elder": "Grey dawn, medium close-up: a tired old village elder with a white stubble beard, turban and wrinkled hopeless face, looking down at the well, other grieving villagers soft behind him.",
+  "p2_03_pandit": "Grey dawn, side view medium shot: PANDIT gently resting his palm on GAURI's head as she stares ahead at the well, his face calm and kind in profile, then turning away with the villagers. Soft, sad, not menacing.",
+  "p2_04_gauri_still": "Grey dawn, close-up of GAURI's face, dry-eyed, jaw set, staring hard at the dark well beyond, villagers behind her walking away blurred.",
+  "p2_05_rim_alone": "Grey morning, wide: everyone has left, GAURI sits alone on the mossy stone rim of the old well under the huge peepal, the last villagers tiny far away walking home.",
+  "p2_06_marble": "Grey morning, extreme close-up on the dusty mossy stone rim of the well: one small blue glass marble lying in the dust, GAURI's fingers reaching for it from the top of the frame. Shallow depth of field.",
+  "p2_07_drop": "Looking straight down into the old stone well from above: the round mossy stone rim fills the frame edge, the inside is pitch black and endless, GAURI's hand at the top edge has just let go of a small pebble. Dizzying depth.",
+  "p2_08_listen": "GAURI leaning far over the well rim, ear turned down towards the black opening, listening, eyes wide, grey light from above, total darkness below her.",
+  "p2_09_think": "Dusk, GAURI sitting alone on the well rim with the blue marble clenched in her fist, eyes narrowed, thinking hard, peepal leaves and long shadows around her.",
+  "p2_11_dog": "Night, a thin village street dog lying flat in a dark lane with its head down on its paws, eyes open, completely silent and calm, a closed hut door behind it.",
+  "p2_12_eyes": "Extreme close-up of GAURI's eyes in cold light, narrowing with sudden suspicion, a single strand of hair across her face.",
+  "p2_13_chunni": "Night inside the small mud hut, a low lamp: GAURI holding Bittu's small faded blue shirt and her maroon chunni he used to hold, pressing the cloth to her face, faint glowing violet curls of perfumed smoke lifting off the fabric.",
+  "p2_14_memory": "GAURI in the dark hut with wide searching eyes, and behind her a faint dreamy blurred memory of a bright sunny daytime village lane, out of focus, washed out, no people's faces.",
+  "p2_15_sleepless": "Late night in the hut: GAURI sitting awake against the mud wall, tired dark circles under her eyes, the chunni in her lap, the lamp burning low, Bittu's empty mat beside her.",
+  "p2_16_month": "The huge peepal tree and the old stone well, wide shot, dry yellow peepal leaves blowing off in the wind, an empty village lane, overcast grey evening, time has passed.",
+  "p2_17_drummer": "Dusk in the village lane, deep orange-red sky fading to dark: a village crier walking and beating a small dhol drum, shouting an announcement, villagers peeking from doorways with worried faces.",
+  "p2_18_shutters": "Dusk, a row of mud houses along the lane with wooden window shutters, frightened hands pulling them shut one after another, dark windows, empty lane.",
+  "p2_19_wetcloth": "Night inside the hut by a lamp: GAURI tying a wet white cloth tightly over her nose and mouth, a brass lota of water beside her, sitting at the crack of a closed wooden window shutter, eyes wide open and alert.",
+  "p2_20_stilllane": "Dead still midnight in the empty village lane, no wind, every door and shutter shut, thin glowing violet perfumed smoke drifting low along the ground between the houses. Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind.",
+  "p2_21_diya": "Midnight village lane, seen from behind: FIGURE walking slowly away down the lane carrying a single small burning clay diya, the only warm light in a cold blue night, violet smoke around its feet. Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind.",
+  "p2_22_girl": "Midnight lane, low angle from the front: GIRL walking slowly forward with arms limp at her sides, eyes open and glassy, violet smoke curling around her bare feet, a warm diya glow ahead of her (out of frame). Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind. IMPORTANT: her eyes are WIDE OPEN with visible pupils, staring blankly ahead, unfocused and glassy, like a sleepwalker. Eyes must not be closed.",
+  "p2_23_follow": "Midnight: GAURI with a wet white cloth tied over her nose and mouth hiding behind the thick trunk of the peepal tree, peeking out, terrified but determined, the faint warm diya light moving ahead towards the well. Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind.",
+  "p2_24_stone": "Midnight, close-up on the old stone well rim lit by a single diya: one stone of the rim being pressed down by a hand completely wrapped in the dark charcoal shawl cloth (no skin visible), dust trickling. Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind.",
+  "p2_25_steps": "Inside the old well, looking down along its curved stone wall: hidden stone steps have slid out of the wall forming a narrow spiral staircase going down into blackness, dust falling, a warm faint red glow far below.",
+  "p2_26_descent": "Deep inside the well, GAURI with the wet cloth over her mouth stepping down the narrow spiral stone stairs, one hand on the damp curved wall, the walls getting warmer and redder below, seen from above.",
+  "p2_27_lullaby": "Close-up of GAURI on the dark spiral stairs in red light from below, tears in her eyes above the cloth over her mouth, listening to a lullaby coming from below.",
+  "p2_28_chamber": "A round underground stone chamber lit by many small red-glowing diyas, old carved stone walls, FIGURE standing in the centre with its back to the camera, very still, dark shadows.",
+  "p2_29_turn": "Same underground stone chamber in red diya light: FIGURE slowly turning its shoulder towards the camera, the hood and face completely in black shadow so nothing of the face can be seen. Ominous. Completely dry, dead-still night: absolutely NO rain, no rain streaks, no falling drops, no puddle ripples, no wind.",
+  "p2_30_gauri_face": "Extreme close-up of GAURI's face in red light, the wet cloth slipped down off her mouth, eyes wide with absolute horror, mouth opening to scream.",
+  "p2_31_marble": "Close-up: a small blue glass marble slipping out of GAURI's trembling open fingers, falling towards a dark stone floor in red light.",
+  "p2_32_aerial": "Midnight, high aerial view looking down on the whole sleeping village of Kaalipur: tiled roofs, every lamp dark, the huge peepal tree and the old round stone well in the centre, cold blue darkness, utterly silent."
+ }
+}

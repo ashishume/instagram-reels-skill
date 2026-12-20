@@ -19,3 +19,11 @@ Narrator Purni · Dadi Savitri · Pandit Balram (Deep & Divine Hindi Narrator) �
 Full Part 1 v2 mix: output/andha-kuan-part1-v2.mp3 (2:23.5, -14 LUFS), built by mix.py.
 Part 1 frames (25 stills in frames/p1/): generated with OpenAI Codex CLI image generation; prompts in frames/p1/prompts.json (gen_frames.sh). Animated in code by animate.py from scenes/part1.json.
 Part 1 video: output/andha-kuan-part1-final.mp4 (1080x1920, 60fps, 2:23, -14 LUFS).
+
+Part 2 audio (2026-12-20)
+- Voices: ElevenLabs eleven_v4. Narrator Purni (one take, 1956 credits), Buzurg "Grandpa Danish" (68), Pandit Balram (39), Gauri Chandni scream (55). Files in audio/p2.
+- New sound effects: ElevenLabs eleven_text_to_sound_v3. pebble, stonedoor, stairs (50 each); marble (17, second workspace; the first try failed and was not charged again).
+- Score: "Unseen Horrors" by Kevin MacLeod (incompetech.com), CC BY 4.0.
+- Mix: mix_p2.py -> output/andha-kuan-part2.wav/.mp3 (2:52, -14.2 LUFS, true peak -1.5 dBFS). Line timings in audio/p2/segments.json.
+- Part 2 frames: 31 paintings by Codex CLI (frames/p2/prompts.json; six midnight shots repainted dry, the girl repainted with open eyes) plus two Part 1 frames reused as memory flashes.
+- Part 2 video: animate.py + scenes/build_part2.py -> output/andha-kuan-part2-final.mp4 (1080x1920, 60fps, 2:52, -14 LUFS), ends on the follow card output/andha-kuan-part2-endcard.jpg. Cover: reels/covers/output/cover-andha-kuan-2.jpg. Caption: script/CAPTION-part2.md.

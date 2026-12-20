@@ -34,3 +34,5 @@ Part 3 audio (2026-12-20, script draft 2)
 - Reused effects from audio/raw, audio/p1v2 and audio/p2: fire, hum, witch (only at "woh chudail hai"), rain, heart, sting, boom, shutter, breath, hammer, scream.
 - Score: "Unseen Horrors" (present) and "The Dread" (the 40-years-ago flashback), both by Kevin MacLeod (incompetech.com), CC BY 4.0.
 - Mix: mix_p3.py -> output/andha-kuan-part3.wav/.mp3 (4:54, -14.0 LUFS, peak -2.5 dBFS). Line timings and the narrator time map are in audio/p3/segments.json.
+- Part 3 frames: 56 paintings by Codex CLI image generation (gpt-6.2-sol, low effort; prompts in frames/p3/prompts.json, about 1.16M Codex tokens). Three were repainted (the doll scene, Gauri's wet cloth, the village lane). Reused: frames/p2/p2_29_turn, p2_32_aerial, frames/p1/s01_well, s05a_puja.
+- Part 3 video: animate.py + scenes/build_part3.py -> output/andha-kuan-part3-final.mp4 (1080x1920, 60fps, 4:54). The paintings are not warped: the motion is camera moves and parallax, with fire, smoke, embers, dust, fog, lamp flicker and an old-film look for the flashback drawn over them. Subtitles: scenes/part3_subs.txt.

@@ -14,6 +14,9 @@ Each shot is a still from frames/ brought to life in code:
   drops    small objects falling or rolling in screen space (a pebble down the well, a marble)
   motes    floating dust / falling grit; lights can travel along a path (a diya carried down a lane)
   pulses   heartbeat zoom punches; shakes add a colour split; 'whip' transition; 'clean' shots skip the grade (end card)
+  smoke    smoke / incense rising in a column (drawn over the painting, nothing in it is warped)
+  flames   live flickering fire tongues anchored to a spot in the painting (a havan, a torch)
+  oldfilm  faded sepia memory: brightness flicker, scratches and dust specks
 
 Usage: python animate.py scenes/part1.json --from 0 --to 17.6 --out output/scene1-test.mp4
 Needs numpy, opencv-python-headless, pillow and ffmpeg.
@@ -69,6 +72,11 @@ def fog_tex(seed):
     n = cv2.resize(r.random((24, 30)).astype(np.float32), (W*2, H), interpolation=cv2.INTER_CUBIC)
     n = cv2.GaussianBlur(n, (0, 0), 60); n = (n-n.min())/(n.max()-n.min())
     return n
+
+def smoke_tex(seed, blur=38):
+    r = np.random.default_rng(seed)
+    n = cv2.resize(r.random((60, 24)).astype(np.float32), (W, H*2), interpolation=cv2.INTER_CUBIC)
+    n = cv2.GaussianBlur(n, (0, 0), blur); return (n-n.min())/(n.max()-n.min())
 
 def text_img(txt, size=84, color=(255, 255, 255), maxw=940):
     f = ImageFont.truetype(FONT, size); words, lines, cur = txt.split(), [], ''
@@ -138,6 +146,8 @@ class Shot:
         rn = d.get('rain'); s.rain = Rain(100+idx, rn.get('mode', 'fall'), rn.get('density', 1), rn.get('angle', 8)) if rn else None
         s.fog = fog_tex(200+idx) if d.get('fog') else None
         s.motes = Motes(300+idx, d['motes']) if d.get('motes') else None
+        s.smoke = smoke_tex(400+idx) if d.get('smoke') else None
+        s.fl = smoke_tex(500+idx, 9) if d.get('flames') else None
     def cam(s, t):
         c = s.d.get('camera', {})
         if 'keys' in c:
@@ -203,6 +213,23 @@ class Shot:
             f = s.fog[:, off:off+W]; wgt = np.clip((V/H - fo.get('from', .45))/.3, 0, 1)
             m = (f*wgt*fo.get('amount', .22))[..., None]
             img = img + m*(np.array(fo.get('color', [.75, .7, .62]), np.float32) - img*.5)
+        if s.smoke is not None:                    # rising smoke column, scrolls upward
+            sm = d['smoke']; off = int(lt*sm.get('speed', 70)) % H
+            f = s.smoke[H-off:2*H-off] if off else s.smoke[H:]
+            wgt = np.exp(-((U/W - sm.get('x', .5))/sm.get('width', .35))**2)*np.clip((sm.get('base', 1.0) - V/H)/.25, 0, 1)
+            m = (f*f*wgt*sm.get('amount', .3))[..., None]
+            img = img + m*(np.array(sm.get('color', [.95, .55, .85]), np.float32) - img*.5)
+        for F in d.get('flames', []):              # fire tongues: base at (x, y) in the painting, follows the camera
+            bx = W/2 + (F['x']*s.sw - cx*s.sw)*z/s.base; by = H/2 + (F['y']*s.sh - cy*s.sh)*z/s.base
+            fw = F.get('w', .3)*s.sw*z/s.base; fh = F.get('h', .25)*s.sh*z/s.base
+            dy = (by - V)/fh; half = np.clip(1 - dy, 0, 1)**.6
+            ins = np.clip(1 - np.abs(U - bx)/np.maximum(half*fw/2, 1), 0, 1)*(dy >= -.05)
+            n = np.roll(s.fl, -int(lt*F.get('speed', 420)) % H, axis=0)[:H]
+            fl = np.clip(ins*1.7 - np.clip(dy, 0, 1)*1.1 - (1 - n)*1.1, 0, 1)
+            k = F.get('amount', .9)*(.85 + .15*math.sin(lt*17 + F['x']*9))
+            img = img + k*(fl[..., None]*np.array([.12, .42, 1.0], np.float32) + (fl**2)[..., None]*np.array([.35, .55, .25], np.float32))
+            g = np.exp(-((U-bx)**2 + (V-by+fh*.3)**2)/(2*(fw*1.2)**2))[..., None]   # glow on the surroundings
+            img = img + g*k*.25*np.array([.2, .5, 1.0], np.float32)
         if s.rain is not None:
             r = s.rain.draw(t)[..., None]*np.array([1, .97, .9], np.float32)
             mx = d['rain'].get('mask_x')            # e.g. [0.75, 1]: rain only behind a window
@@ -215,6 +242,14 @@ class Shot:
         if s.motes is not None: img = s.motes.draw(img, lt)
         for dr in d.get('drops', []): img = draw_drop(img, dr, t)
         if 'tint' in d: img = img*np.array(d['tint'], np.float32)
+        if d.get('oldfilm'):                       # faded sepia memory with flicker, scratches and dust
+            gray = img.mean(2, keepdims=True); img = img*.3 + gray*np.array([.6, .82, 1.06], np.float32)*.78
+            fr = int(lt*24); r = np.random.default_rng(fr + 10**6)
+            img = img*(1 + .035*math.sin(lt*31) + .025*r.standard_normal())
+            for _ in range(r.integers(0, 3)):
+                x = int(r.uniform(.05, .95)*W); cv2.line(img, (x, 0), (x + int(r.uniform(-20, 20)), H), (.9, .9, .85), 1, cv2.LINE_AA)
+            for _ in range(r.integers(2, 9)):
+                cv2.circle(img, (int(r.uniform(0, W)), int(r.uniform(0, H))), int(r.uniform(1, 4)), (.08, .08, .07), -1, cv2.LINE_AA)
         if d.get('firelight'):                     # whole frame breathing with fire/lamp light
             img = img*(1 + d['firelight']*(math.sin(lt*9.3) + .6*math.sin(lt*23.1+1) + .4*math.sin(lt*4.1+2))/2)
         fi, fo_ = d.get('fade', [0, 0])

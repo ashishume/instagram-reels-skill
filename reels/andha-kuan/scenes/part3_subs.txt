@@ -1,0 +1,108 @@
+0.35	1.65	Woh chehra...
+1.65	3.95	Pandit Bhairavnath ka tha.
+5.55	7.60	Itna mat cheekh, beti.	Y
+8.25	9.90	Upar koi nahi jaagega.	Y
+10.05	11.70	Yeh gaon jaag ke bhi...	Y
+11.75	13.20	sota hai.	Y
+15.75	18.50	Deewar par teen tasveerein lagi thin.
+18.85	21.80	Unke saamne bees chhoti chappalein
+21.85	23.70	ek kataar mein rakhi thin.
+24.05	25.95	Aur kataar ke aakhir mein
+26.10	27.60	Bittu leta tha.
+27.85	31.20	Woh neend mein wahi lori gaa raha tha.
+31.75	33.25	Yeh Kamla hai.	Y
+33.35	34.60	Yeh Shiv hai.	Y
+34.65	37.20	Aur yeh... meri Uma hai.	Y
+40.05	41.80	Chaalees saal pehle,
+41.85	43.60	Pandit ji ki patni Kamla
+43.65	45.30	gaon ki vaidya thi.
+45.45	48.80	Woh jadi-booti se bachchon ka bukhaar utaarti thi.
+48.85	52.40	Uske aangan mein raat-ki-rani khilti thi.
+52.45	56.30	Aur bimaar bachchon ko woh ek lori sunaati thi.
+56.45	58.10	Yeh wahi lori thi,
+58.15	61.40	jo baad mein Gauri ki maa gaane lagi thi.
+63.05	65.90	Ek baar Pandit ji Kashi gaye hue the.
+65.95	67.90	Tab gaon mein bukhaar phaila,
+67.95	70.90	aur sardar ka chhota beta mar gaya.
+71.15	74.40	Gaon ne saara dosh Kamla par daal diya.
+74.55	75.95	Kisi ne kaha...
+76.10	78.00	woh chudail hai.
+78.25	80.60	Grahan ki Amavasya thi.
+80.75	83.60	Sardar ke saath bees aadmi mashaalein lekar
+84.35	86.30	Kamla ke darwaze par aaye the.
+86.45	88.60	Woh haath jod kar kehti rahi,
+88.95	90.70	mere bachchon ko chhod do.
+90.75	92.70	Par kisi ne unhe nahi chhoda.
+93.05	94.80	Teeno ko zinda,
+94.95	97.80	us kuan mein phenk diya gaya tha.
+99.95	103.90	Teen raat tak kuan se rone ki aawaaz aati rahi,
+104.25	107.60	par gaon ne apne kaan band kar liye the.
+109.70	113.30	Gaon ne raat-ki-rani ka har paudha ukhaad diya,
+113.35	115.25	aur us kuan ka naam rakh diya...
+115.30	116.75	Andha Kuan.	Y110
+116.85	118.20	Jab Pandit ji laute,
+118.25	120.10	toh gaon walon ne kaha,
+120.15	122.90	unke parivaar ko bukhaar le gaya hai.
+123.15	124.60	Unhone maan liya,
+124.75	126.40	aur tees saal tak
+126.45	128.90	unhi logon ke liye puja karte rahe.
+130.70	133.00	Phir aath saal pehle,
+133.00	135.20	ek boodhi aurat ne marte waqt
+135.25	137.30	unka haath pakad liya tha.
+138.25	141.40	Woh bukhaar se nahi mare the, Pandit ji...	Y
+143.35	146.60	humne unhe zinda kuan mein daala tha.	Y
+147.35	150.60	Us raat Pandit ji roye nahi the.
+150.95	153.40	Woh bas muskuraaye the.
+154.95	157.80	Unhone kuan ke neeche surang khod kar
+157.85	159.90	apne parivaar ko dhoondh nikaala.
+160.45	162.70	Phir Kamla ki hi jadi-bootiyon se,
+162.75	164.90	unhone dhatura ke dhuen ko
+164.95	167.60	raat-ki-rani ke itr mein chhupa diya.
+167.75	169.60	Tab Gauri ko yaad aaya,
+169.65	172.60	yahi khushboo Pandit ji ke haathon se aati thi.
+172.75	174.50	Aur apne kapde aur shawl
+174.55	177.20	woh kapoor aur neem mein bhigo kar rakhte the,
+177.25	179.70	taaki dhuaan unpar asar na kare.
+180.65	184.20	Us raat bees aadmi sardar ke saath aaye the, beti.	Y
+184.25	186.00	Maine un bees gharon se...	Y
+186.05	188.10	sirf ek-ek bachcha liya hai.	Y
+190.10	192.60	Toh phir Bittu ko kyun liya?	Y
+193.00	194.90	Humne kya kiya tha?	Y
+196.15	198.10	Tera dada sardar tha, beti.	Y
+198.25	200.30	Usne mere do bachche liye the...	Y
+200.45	202.25	toh uske ghar se bhi do jaayenge.	Y
+202.55	203.30	Bittu...	Y
+203.35	205.60	aur tere chacha ki beti, Chhutki.	Y
+205.85	207.90	Aaj usi raat ki barsi hai.	Y
+210.30	212.60	Upar grahan shuru ho gaya tha.
+212.85	215.20	Pandit ji ne havan kund mein aag jalaayi,
+215.35	217.30	aur usmein dhatura daal diya.
+217.65	219.90	Gauri ne apna geela kapda kas liya,
+220.05	222.10	aur unke munh se shawl kheench li.
+223.40	225.20	Dhuaan unki saans mein gaya,
+225.35	226.20	woh ladkhadaaye,
+226.25	229.20	aur Gauri ne poori taakat se unhe dhakka de diya.
+233.00	235.20	Pandit ji usi havan kund mein gire,
+235.25	237.10	jo unhone khud jalaaya tha.
+237.55	239.70	Kapoor mein bheege unke kapde
+239.75	241.25	ek pal mein jal uthe.
+241.45	243.30	Aur lapton ke beech
+243.35	245.10	unhe teen chehre dikhe...
+245.25	246.80	Kamla,
+246.95	247.60	Shiv,
+247.65	248.90	aur Uma.
+249.50	251.80	Main aa gaya hoon...	Y
+255.30	257.90	Gauri Bittu aur Chhutki ko lekar upar bhaagi,
+257.95	259.70	aur peeche surang dhans gayi.
+259.95	261.60	Subah raakh mein
+261.65	263.40	sirf Pandit ji ki
+263.45	265.00	jali hui rudraksh ki maala mili.
+265.05	268.00	Gauri ne apne bhai ko bacha liya tha.
+268.25	270.90	Aur Kaalipur ab surakshit tha.
+272.90	274.90	Kuan andha nahi tha.
+275.35	276.80	Andhe woh the,
+276.85	279.50	jinhone ek maa ki cheekh sun ke bhi
+279.60	281.95	kaan band kar liye the.
+283.45	284.40	Didi...	Y
+284.45	286.50	Kamla maasi keh rahi thi...	Y
+286.65	289.30	ab woh bhi chain se so payengi.	Y

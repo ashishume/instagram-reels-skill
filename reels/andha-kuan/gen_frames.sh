@@ -14,9 +14,9 @@ while IFS=$'\t' read -r name prompt; do
   [ -f "$DIR/$name.png" ] && continue
   print -r -- "$name"$'\t'"$prompt"
 done < /tmp/andha_jobs.$$ | while IFS=$'\t' read -r name prompt; do
-  ( codex exec -m gpt-6.3-astra -c model_reasoning_effort="low" --skip-git-repo-check --sandbox workspace-write -C "$PWD" \
+  ( codex exec -m ${MODEL:-gpt-6.3-astra} -c model_reasoning_effort="${EFFORT:-low}" --skip-git-repo-check --sandbox workspace-write -C "$PWD" \
       "Use your image generation tool to create ONE image and save it unchanged (copy it, do not edit or redraw) as $DIR/$name.png. Do nothing else. Image: $prompt" \
-      > "$DIR/.log_$name.txt" 2>&1; [ -f "$DIR/$name.png" ] && echo "ok $name" || echo "FAILED $name" ) &
+      < /dev/null > "$DIR/.log_$name.txt" 2>&1; [ -f "$DIR/$name.png" ] && echo "ok $name" || echo "FAILED $name" ) &
   while [ $(jobs -r | wc -l) -ge 3 ]; do sleep 2; done
 done
 wait; rm -f /tmp/andha_jobs.$$

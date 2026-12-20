@@ -27,3 +27,10 @@ Part 2 audio (2026-12-20)
 - Mix: mix_p2.py -> output/andha-kuan-part2.wav/.mp3 (2:52, -14.2 LUFS, true peak -1.5 dBFS). Line timings in audio/p2/segments.json.
 - Part 2 frames: 31 paintings by Codex CLI (frames/p2/prompts.json; six midnight shots repainted dry, the girl repainted with open eyes) plus two Part 1 frames reused as memory flashes.
 - Part 2 video: animate.py + scenes/build_part2.py -> output/andha-kuan-part2-final.mp4 (1080x1920, 60fps, 2:52, -14 LUFS), ends on the follow card output/andha-kuan-part2-endcard.jpg. Cover: reels/covers/output/cover-andha-kuan-2.jpg. Caption: script/CAPTION-part2.md.
+
+Part 3 audio (2026-12-20, script draft 2)
+- Voices: ElevenLabs eleven_v4, flow "Andha Kuan Part 3 audio", 1 take each. Narrator Purni (2952 credits), Pandit Balram (606), Gauri Chandni question + push shout (159), old woman "Dulari Didi – Gentle Old Aunty" (143), Bittu "Riya" child-like voice (116). Files in audio/p3.
+- New sound effects: ElevenLabs eleven_text_to_sound_v3, 17 credits each (170): mob with torches, door smashed, crying from the well, Kamla's humming lullaby, mortar and pestle, shovel in a tunnel, bullock cart, conch, havan fire lit, tunnel collapse. Three planned effects (shawl yanked off, body falling into the fire, dawn birds) were refused because the free tier was busy, and nothing was charged; the shawl rip and the camphor whoosh are synthesized in mix_p3.py, and the dawn uses soft air.
+- Reused effects from audio/raw, audio/p1v2 and audio/p2: fire, hum, witch (only at "woh chudail hai"), rain, heart, sting, boom, shutter, breath, hammer, scream.
+- Score: "Unseen Horrors" (present) and "The Dread" (the 40-years-ago flashback), both by Kevin MacLeod (incompetech.com), CC BY 4.0.
+- Mix: mix_p3.py -> output/andha-kuan-part3.wav/.mp3 (4:54, -14.0 LUFS, peak -2.5 dBFS). Line timings and the narrator time map are in audio/p3/segments.json.

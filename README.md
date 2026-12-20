@@ -1,6 +1,6 @@
 # instagram-reels-skill
 
-A Claude Code skill for making Instagram Reels in one house format: explainers and myth-busters on any topic for a general Indian audience, with a Hindi voiceover, Hinglish subtitles, natural non-AI-sounding scripts and coded animation in any [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) style.
+A Claude Code skill for making Instagram Reels in one house format: explainers, myth-busters, mythology and horror stories for a general Indian audience, with a Hindi voiceover, Hinglish subtitles, natural non-AI-sounding scripts and coded animation in any [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) style.
 
 ## Install the skill
 
@@ -21,6 +21,8 @@ The skill covers:
 | `references/voiceover.md` | ElevenLabs settings, Devanagari TTS text, timing |
 | `references/subtitles.md` | Hinglish captions and Instagram safe zones |
 | `references/production.md` | Picking a style, building, review, folder layout |
+| `references/lemo-styles.md` | All 99 Lemo-Opuscar styles, with demo films and posters, for picking a look |
+| `references/instagram-upload.md` | Uploading to Instagram, only when the user asks |
 
 ## Repo layout
 
@@ -34,6 +36,10 @@ reels/<slug>/
   build.sh   one command: renders everything into output/
   CREDITS
   output/    video, poster, stills, .srt (git-ignored)
+reels/andha-kuan/              horror series, built a different way (see below)
+reels/covers/                  Instagram covers for every posted reel (build.sh → output/)
+reels/DASHAVATARA-PLAN.md      plan and progress for the ten-avatar series
+voiceovers/                    voice files supplied for some reels (local only, not committed)
 ```
 
 Videos and audio are never committed: `output/` and all media extensions are in `.gitignore`.
@@ -49,9 +55,40 @@ You need:
 sh reels/protein-powder-file/build.sh
 ```
 
+Covers for all posted reels, or just one:
+
+```sh
+sh reels/covers/build.sh
+sh reels/covers/build.sh andha-kuan-3
+```
+
+### Andha Kuan (painted frames)
+
+Andha Kuan doesn't use an HTML animation. Each shot is a painted still, and the motion comes from the camera and overlays only (push-ins, parallax, shakes, fog, rain, firelight, flames, smoke, an old-film look for flashbacks). The stills are never warped.
+
+1. `frames/<part>/prompts.json` → `gen_frames.sh` paints the stills with Codex CLI image generation (`MODEL` and `EFFORT` can be set; keep `MODEL` at gpt-6.2 or above).
+2. `mix.py`, `mix_p2.py`, `mix_p3.py` mix voice, music and sound effects into `output/andha-kuan-part<N>.wav`.
+3. `scenes/build_part<N>.py` writes the shot list (`scenes/part<N>.json`) from the voice timings and the subtitle file `scenes/part<N>_subs.txt`.
+4. `animate.py` renders the shot list to 1080×1920 at 60 fps with the subtitles burned in.
+5. `endcard.py` and `startcard.py` make the closing follow card and the "watch the earlier parts first" opening card.
+
+Needs Python with numpy, scipy, soundfile, opencv and Pillow, plus ffmpeg.
+
 ## Reels
 
-| Reel | Style | Length |
-|---|---|---|
-| `protein-powder-file`: what protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | 58 s |
-| `gold-printing`: why India can't just print money and buy gold (inflation, Zimbabwe, the rupee) | Tablet Sketch Explainer | 99 s |
+| Reel | What it is | Style | State |
+|---|---|---|---|
+| `andha-kuan` | Andha Kuan, a 3-part Hinglish horror story about a village well that takes children | Painted 2D cartoon horror, animated with camera and overlays | All 3 parts built, with covers, captions and cards |
+| `matsya-avatar` | Dashavatara 01: The Fish That Asked for Help | Leather puppet (Tholu Bommalata), 2.5D | Posted |
+| `kurma-avatar` | Dashavatara 02: The Mountain That Sank | Leather puppet | Built, cover made |
+| `varaha-avatar` | Dashavatara 03: The Day Earth Disappeared | Leather puppet | Built, cover made |
+| `gandhari-curse` | Gandhari's curse on Krishna | Leather puppet | Script and puppets, cover made |
+| `krishna-and-jara` | Krishna forgives the hunter Jara | Leather puppet (proposed) | Script only on main; build code on branch `claude/project-thread-s5w58i`, never rendered |
+| `protein-powder-file` | What protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | Built, cover made |
+| `gold-printing` | Why India can't just print money and buy gold | Tablet Sketch Explainer | Built, cover made |
+| `gold-price-journey` | How the price of gold got where it is | Isometric Infographic | Built, cover made |
+| `car-buying` | The Car Buying Map: every cost between showroom and the final bill | Transit Map | Built, cover made |
+| `diamond-illusion` | Why engagement rings have diamonds | Comic History Cartoon | Built, cover made |
+| `diamond-india` | India Se Shuru, India Pe Khatam: the diamond's story from India and back | Art Deco | Built |
+
+Music and voices are credited in each reel's `CREDITS` file.

@@ -1,0 +1,1097 @@
+{
+ "crossfade": 0.5,
+ "headlines": [
+  {
+   "start": 0.2,
+   "end": 3.0,
+   "text": "Part 1"
+  },
+  {
+   "start": 33.86,
+   "end": 36.5,
+   "text": "20",
+   "size": 150
+  },
+  {
+   "start": 68.2,
+   "end": 71.0,
+   "text": "Puja"
+  }
+ ],
+ "shots": [
+  {
+   "image": "frames/p1/s01_well.png",
+   "start": 0.0,
+   "end": 6.6,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.42,
+     "y": 0.36
+    },
+    "to": {
+     "zoom": 1.32,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "parallax": {
+    "dolly": 0.35,
+    "pan": [
+     60,
+     0
+    ]
+   },
+   "sway": [
+    {
+     "from": 0.0,
+     "to": 0.42,
+     "amp": 7,
+     "freq": 0.3
+    }
+   ],
+   "rain": {
+    "density": 1.0,
+    "angle": 8
+   },
+   "fog": {
+    "from": 0.5,
+    "amount": 0.2,
+    "speed": 45
+   },
+   "lights": [
+    {
+     "x": 0.883,
+     "y": 0.411,
+     "radius": 70,
+     "strength": 0.4
+    }
+   ]
+  },
+  {
+   "image": "frames/p1/s01b_rim.png",
+   "start": 6.6,
+   "end": 11.85,
+   "depth": "radial",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "roll": 0
+    },
+    "to": {
+     "zoom": 1.28,
+     "roll": 6
+    }
+   },
+   "parallax": {
+    "dolly": 0.12
+   },
+   "rain": {
+    "mode": "inward",
+    "density": 0.8
+   }
+  },
+  {
+   "image": "frames/p1/s01c_dadi.png",
+   "start": 11.85,
+   "end": 17.6,
+   "depth": "flat",
+   "transition": "dip",
+   "camera": {
+    "from": {
+     "zoom": 1.08,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.42
+    }
+   },
+   "breathe": {
+    "from": 0.55,
+    "amp": 5,
+    "period": 3.6
+   },
+   "lights": [
+    {
+     "x": 0.117,
+     "y": 0.3,
+     "radius": 80,
+     "strength": 0.5
+    },
+    {
+     "x": 0.62,
+     "y": 0.42,
+     "radius": 320,
+     "strength": 0.1
+    }
+   ],
+   "rain": {
+    "density": 0.6,
+    "angle": 4,
+    "mask_x": [
+     0.8,
+     1.0
+    ]
+   }
+  },
+  {
+   "image": "frames/p1/s02a_scent.png",
+   "start": 17.6,
+   "end": 26.4,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.62
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "parallax": {
+    "dolly": 0.3,
+    "pan": [
+     -40,
+     0
+    ]
+   },
+   "fog": {
+    "from": 0.25,
+    "amount": 0.32,
+    "speed": 30,
+    "color": [
+     0.85,
+     0.4,
+     0.75
+    ]
+   },
+   "rain": {
+    "density": 0.5,
+    "angle": 6
+   }
+  },
+  {
+   "image": "frames/p1/s02b_child.png",
+   "start": 26.4,
+   "end": 31.4,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.45
+    }
+   },
+   "breathe": {
+    "from": 0.5,
+    "amp": 4,
+    "period": 3.0
+   },
+   "fog": {
+    "from": 0.7,
+    "amount": 0.25,
+    "speed": 20,
+    "color": [
+     0.85,
+     0.4,
+     0.75
+    ]
+   }
+  },
+  {
+   "image": "frames/p1/s03a_twenty.png",
+   "start": 31.4,
+   "end": 34.8,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.35,
+     "x": 0.3,
+     "y": 0.45
+    },
+    "to": {
+     "zoom": 1.35,
+     "x": 0.7,
+     "y": 0.5
+    }
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ]
+  },
+  {
+   "image": "frames/p1/s03b_chappal.png",
+   "start": 34.8,
+   "end": 38.7,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "fog": {
+    "from": 0.35,
+    "amount": 0.3,
+    "speed": 25
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ]
+  },
+  {
+   "image": "frames/p1/s03c_footprints.png",
+   "start": 38.7,
+   "end": 46.4,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.7
+    },
+    "to": {
+     "zoom": 1.45,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "parallax": {
+    "dolly": 0.4
+   },
+   "fog": {
+    "from": 0.3,
+    "amount": 0.3,
+    "speed": 30
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ]
+  },
+  {
+   "image": "frames/p1/s04a_planks.png",
+   "start": 46.4,
+   "end": 50.2,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.45,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "rain": {
+    "density": 0.9,
+    "angle": 10
+   },
+   "firelight": 0.06
+  },
+  {
+   "image": "frames/p1/s04b_broken.png",
+   "start": 50.2,
+   "end": 54.3,
+   "depth": "radial",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5,
+     "roll": -4
+    }
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ]
+  },
+  {
+   "image": "frames/p1/s04c_rope.png",
+   "start": 54.3,
+   "end": 61.6,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "to": {
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ],
+   "fade": [
+    0,
+    0
+   ]
+  },
+  {
+   "image": "frames/p1/s04d_crowd.png",
+   "start": 61.6,
+   "end": 68.0,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.15,
+     "x": 0.35,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.15,
+     "x": 0.65,
+     "y": 0.5
+    }
+   },
+   "parallax": {
+    "dolly": 0.2,
+    "pan": [
+     50,
+     0
+    ]
+   },
+   "rain": {
+    "density": 0.5,
+    "angle": 8
+   },
+   "firelight": 0.07,
+   "sway": [
+    {
+     "from": 0,
+     "to": 0.3,
+     "amp": 5,
+     "freq": 0.3
+    }
+   ]
+  },
+  {
+   "image": "frames/p1/s05a_puja.png",
+   "start": 68.0,
+   "end": 75.0,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.55
+    },
+    "to": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "tint": [
+    0.8,
+    0.97,
+    1.22
+   ],
+   "firelight": 0.1
+  },
+  {
+   "image": "frames/p1/s05b_pandit.png",
+   "start": 75.0,
+   "end": 80.2,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.42
+    }
+   },
+   "tint": [
+    0.8,
+    0.97,
+    1.22
+   ],
+   "firelight": 0.08,
+   "breathe": {
+    "from": 0.6,
+    "amp": 3,
+    "period": 4.2
+   }
+  },
+  {
+   "image": "frames/p1/s06a_siblings.png",
+   "start": 80.2,
+   "end": 88.0,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "tint": [
+    0.9,
+    0.98,
+    1.1
+   ],
+   "firelight": 0.06
+  },
+  {
+   "image": "frames/p1/s06b_sleep.png",
+   "start": 88.0,
+   "end": 94.6,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "tint": [
+    0.95,
+    0.98,
+    1.06
+   ],
+   "firelight": 0.08,
+   "breathe": {
+    "from": 0.55,
+    "amp": 4,
+    "period": 3.4
+   }
+  },
+  {
+   "image": "frames/p1/s06c_shutter.png",
+   "start": 94.6,
+   "end": 99.3,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "rain": {
+    "density": 0.35,
+    "angle": 4
+   }
+  },
+  {
+   "image": "frames/p1/s07a_awake.png",
+   "start": 99.3,
+   "end": 108.1,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "breathe": {
+    "from": 0.5,
+    "amp": 3,
+    "period": 2.6
+   }
+  },
+  {
+   "image": "frames/p1/s07b_mist.png",
+   "start": 108.1,
+   "end": 117.5,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.45
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "fog": {
+    "from": 0.15,
+    "amount": 0.35,
+    "speed": 18,
+    "color": [
+     0.85,
+     0.4,
+     0.75
+    ]
+   }
+  },
+  {
+   "image": "frames/p1/s07c_eyes.png",
+   "start": 117.5,
+   "end": 121.0,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.48
+    }
+   },
+   "fog": {
+    "from": 0,
+    "amount": 0.3,
+    "speed": 12,
+    "color": [
+     0.85,
+     0.4,
+     0.75
+    ]
+   },
+   "fade": [
+    0,
+    2.2
+   ]
+  },
+  {
+   "image": "frames/p1/s07d_fist.png",
+   "start": 121.0,
+   "end": 127.4,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    }
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ],
+   "fade": [
+    1.2,
+    0
+   ],
+   "transition": "cut"
+  },
+  {
+   "image": "frames/p1/s07e_empty.png",
+   "start": 127.4,
+   "end": 129.0,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.3
+    },
+    "to": {
+     "zoom": 1.12
+    },
+    "dur": 0.4
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ],
+   "transition": "cut"
+  },
+  {
+   "image": "frames/p1/s07f_bed.png",
+   "start": 129.0,
+   "end": 131.6,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    "to": {
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ],
+   "transition": "cut"
+  },
+  {
+   "image": "frames/p1/s07g_footprints.png",
+   "start": 131.6,
+   "end": 137.5,
+   "depth": "ground",
+   "camera": {
+    "from": {
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.65
+    },
+    "to": {
+     "zoom": 1.45,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "parallax": {
+    "dolly": 0.4
+   },
+   "fog": {
+    "from": 0.3,
+    "amount": 0.3,
+    "speed": 30
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ]
+  },
+  {
+   "image": "frames/p1/s07h_scream.png",
+   "start": 137.5,
+   "end": 143.5,
+   "depth": "flat",
+   "camera": {
+    "from": {
+     "zoom": 1.05
+    },
+    "to": {
+     "zoom": 1.3
+    },
+    "dur": 1.2
+   },
+   "tint": [
+    1.0,
+    1.02,
+    1.04
+   ],
+   "transition": "cut"
+  }
+ ],
+ "lightning": [
+  {
+   "t": 2.3,
+   "strength": 0.7
+  },
+  {
+   "t": 100.2,
+   "strength": 0.35
+  },
+  {
+   "t": 129.9,
+   "strength": 0.6
+  }
+ ],
+ "shakes": [
+  {
+   "t": 6.6,
+   "amp": 6,
+   "dur": 0.8
+  },
+  {
+   "t": 33.75,
+   "amp": 14
+  },
+  {
+   "t": 53.5,
+   "amp": 10
+  },
+  {
+   "t": 127.4,
+   "amp": 16
+  },
+  {
+   "t": 137.6,
+   "amp": 22,
+   "dur": 0.9
+  },
+  {
+   "t": 138.95,
+   "amp": 18
+  }
+ ],
+ "subs": [
+  {
+   "start": 0.5,
+   "end": 1.8,
+   "text": "Kaalipur ke kinaare,"
+  },
+  {
+   "start": 1.86,
+   "end": 3.25,
+   "text": "peepal ke neeche,"
+  },
+  {
+   "start": 3.3,
+   "end": 5.8,
+   "text": "ek purana, andhera kuan hai."
+  },
+  {
+   "start": 5.88,
+   "end": 8.15,
+   "text": "Itna gehra aur kaala,"
+  },
+  {
+   "start": 8.2,
+   "end": 9.45,
+   "text": "ki din mein bhi"
+  },
+  {
+   "start": 9.48,
+   "end": 11.8,
+   "text": "uske andar kuch dikhaai nahi deta."
+  },
+  {
+   "start": 12.4,
+   "end": 13.85,
+   "text": "Amavasya ki raat...",
+   "color": [
+    255,
+    222,
+    150
+   ]
+  },
+  {
+   "start": 13.9,
+   "end": 16.5,
+   "text": "kuan jaagta hai.",
+   "color": [
+    255,
+    222,
+    150
+   ]
+  },
+  {
+   "start": 17.04,
+   "end": 19.5,
+   "text": "Us raat kuan se"
+  },
+  {
+   "start": 19.56,
+   "end": 21.75,
+   "text": "raat-ki-rani ki meethi khushboo uthti hai,"
+  },
+  {
+   "start": 21.86,
+   "end": 23.3,
+   "text": "jabki gaon mein"
+  },
+  {
+   "start": 23.6,
+   "end": 26.05,
+   "text": "raat-ki-rani ka ek bhi paudha nahi hai."
+  },
+  {
+   "start": 26.8,
+   "end": 27.95,
+   "text": "Aur us raat,"
+  },
+  {
+   "start": 28.46,
+   "end": 31.0,
+   "text": "ek bachcha gaayab ho jaata hai."
+  },
+  {
+   "start": 31.76,
+   "end": 33.8,
+   "text": "Saat saal mein,"
+  },
+  {
+   "start": 33.86,
+   "end": 34.75,
+   "text": "bees bachche."
+  },
+  {
+   "start": 34.8,
+   "end": 38.65,
+   "text": "Subah munder par bas ek chappal milti."
+  },
+  {
+   "start": 38.7,
+   "end": 42.6,
+   "text": "Ek baar dhool mein chhote pairon ke nishaan mile,"
+  },
+  {
+   "start": 42.64,
+   "end": 44.4,
+   "text": "jo kuan tak jaate the..."
+  },
+  {
+   "start": 44.42,
+   "end": 46.4,
+   "text": "wapas nahi."
+  },
+  {
+   "start": 46.64,
+   "end": 50.15,
+   "text": "Gaon walon ne kuan ko patron se dhak diya."
+  },
+  {
+   "start": 50.18,
+   "end": 51.9,
+   "text": "Agli Amavasya,"
+  },
+  {
+   "start": 51.94,
+   "end": 54.25,
+   "text": "patre kuan ke andar gire mile."
+  },
+  {
+   "start": 54.3,
+   "end": 56.85,
+   "text": "Bachchon ko charpai se baandha,"
+  },
+  {
+   "start": 56.9,
+   "end": 58.95,
+   "text": "toh subah gaanth khuli mili,"
+  },
+  {
+   "start": 59.0,
+   "end": 61.65,
+   "text": "jaise kisi ne pyaar se kholi ho."
+  },
+  {
+   "start": 61.7,
+   "end": 64.4,
+   "text": "Koi kehta chudail,"
+  },
+  {
+   "start": 64.42,
+   "end": 65.05,
+   "text": "koi shraap."
+  },
+  {
+   "start": 65.08,
+   "end": 67.8,
+   "text": "Sach kisi ko nahi pata."
+  },
+  {
+   "start": 68.18,
+   "end": 70.35,
+   "text": "Har Amavasya se pehle,"
+  },
+  {
+   "start": 70.4,
+   "end": 74.6,
+   "text": "mandir ke Pandit ji gaon ke bachchon ke liye puja-paath karte hain."
+  },
+  {
+   "start": 75.3,
+   "end": 76.85,
+   "text": "Ghabraiye mat.",
+   "color": [
+    255,
+    222,
+    150
+   ]
+  },
+  {
+   "start": 76.94,
+   "end": 79.7,
+   "text": "Bhagwan sab bachchon ki raksha karenge.",
+   "color": [
+    255,
+    222,
+    150
+   ]
+  },
+  {
+   "start": 80.36,
+   "end": 82.35,
+   "text": "Isi gaon mein rehti hai"
+  },
+  {
+   "start": 82.4,
+   "end": 84.2,
+   "text": "pandrah saal ki Gauri,"
+  },
+  {
+   "start": 84.26,
+   "end": 85.5,
+   "text": "aur uska chhota bhai,"
+  },
+  {
+   "start": 85.58,
+   "end": 86.05,
+   "text": "Bittu."
+  },
+  {
+   "start": 86.08,
+   "end": 87.95,
+   "text": "Maa nahi rahi,"
+  },
+  {
+   "start": 88.16,
+   "end": 91.5,
+   "text": "toh Bittu har raat Didi ki chunni pakad ke sota hai."
+  },
+  {
+   "start": 92.44,
+   "end": 94.8,
+   "text": "Gauri ko kuan se darr nahi lagta."
+  },
+  {
+   "start": 95.5,
+   "end": 96.85,
+   "text": "Use darr lagta hai..."
+  },
+  {
+   "start": 96.86,
+   "end": 98.6,
+   "text": "Bittu ko khone se."
+  },
+  {
+   "start": 99.42,
+   "end": 101.7,
+   "text": "Phir aayi agli Amavasya."
+  },
+  {
+   "start": 101.78,
+   "end": 105.5,
+   "text": "Us raat Gauri ne Bittu ka haath kas ke pakda,"
+  },
+  {
+   "start": 106.0,
+   "end": 108.0,
+   "text": "aur tay kiya ki woh soyegi nahi."
+  },
+  {
+   "start": 108.12,
+   "end": 110.6,
+   "text": "Aadhi raat ko hawa ruk gayi."
+  },
+  {
+   "start": 110.68,
+   "end": 112.85,
+   "text": "Kutte chup ho gaye."
+  },
+  {
+   "start": 112.88,
+   "end": 116.8,
+   "text": "Aur khidki se woh meethi khushboo andar aayi."
+  },
+  {
+   "start": 117.75,
+   "end": 120.0,
+   "text": "Gauri ki aankhein band ho gayin."
+  },
+  {
+   "start": 121.16,
+   "end": 123.74,
+   "text": "Subah uski mutthi ab bhi band thi."
+  },
+  {
+   "start": 124.36,
+   "end": 126.56,
+   "text": "Usne dheere se kholi..."
+  },
+  {
+   "start": 127.46,
+   "end": 128.95,
+   "text": "Khaali.",
+   "size": 130
+  },
+  {
+   "start": 129.05,
+   "end": 130.97,
+   "text": "Bittu ka bistar khaali tha."
+  },
+  {
+   "start": 131.68,
+   "end": 133.55,
+   "text": "Aur darwaze se kuan tak,"
+  },
+  {
+   "start": 133.94,
+   "end": 136.26,
+   "text": "dhool mein chhote pairon ke nishaan."
+  },
+  {
+   "start": 137.58,
+   "end": 140.0,
+   "text": "BITTU!",
+   "size": 150,
+   "color": [
+    255,
+    222,
+    150
+   ]
+  }
+ ],
+ "end": 143.5,
+ "fade_out": 2.5
+}

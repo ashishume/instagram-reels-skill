@@ -1,0 +1,32 @@
+{
+  "_style": "Vertical 9:16 portrait (1024x1536). Match the style of frames/p1/s01_well.png and frames/p1/s01c_dadi.png exactly (look at them first): painted Indian 2D horror illustration, dark outlines, soft cel shading, cold blue-grey night palette with warm amber only where a diya or lamp is. Village is Kaalipur, north India: mud houses, tiled roofs, a huge peepal tree, an old round stone well. Amavasya: NO moon anywhere. No text, no letters, no numbers, no watermark.",
+  "_cast": {
+    "GAURI": "Gauri, a 15-year-old slim village girl, wheatish skin, big dark eyes, one long black braid, faded mustard-yellow kurta and a maroon chunni",
+    "BITTU": "Bittu, her 7-year-old little brother, short messy hair, gap-toothed smile, oversized faded blue half-sleeve shirt and shorts",
+    "PANDIT": "Pandit ji, a thin calm man about 60, short grey beard, three lines of white ash on his forehead with a small red dot, white dhoti and a cream shawl, rudraksha mala, soft kind eyes"
+  },
+  "shots": {
+    "s02a_scent": "Night in the village: thin glowing violet curls of perfumed mist rising out of the dark mouth of the old stone well and drifting slowly between the mud houses, light rain, eerie and beautiful.",
+    "s02b_child": "Inside a dark mud hut at night: a small boy asleep on a charpai, his nose twitching, his mother lying beside him hugging him tightly with worried open eyes; a faint violet mist creeping under the closed wooden door.",
+    "s03a_twenty": "A dim mud wall inside the village panchayat room lit by grey morning light, covered with many small old faded framed photographs of different village children's faces, garlands of dried marigold on some frames, deeply sad.",
+    "s03b_chappal": "Grey misty early morning: a single small child's rubber chappal lying on the mossy stone rim of the old well, wet dust, the peepal roots behind, cold and silent.",
+    "s03c_footprints": "Grey misty early morning, low camera on the dusty ground: a trail of tiny bare child footprints in the dust leading straight to the old stone well, no footprints coming back.",
+    "s04a_planks": "Night, lanterns: several village men hammering thick wooden planks over the mouth of the old stone well under the peepal tree, faces tense, rain.",
+    "s04b_broken": "Grey morning, looking over the well rim: the thick wooden planks lie broken and fallen inside the dark well, nails bent, as if something pushed them in from above.",
+    "s04c_rope": "Dawn light through a hut door: an empty child's charpai, a thick jute rope that had tied a child to it now lying loose on the floor, the knot neatly and gently undone, the child gone.",
+    "s04d_crowd": "Night under the peepal tree, a ring of frightened village elders and women with lanterns arguing in whispers, eyes darting sideways, the dark well in the background.",
+    "s05a_puja": "Dusk at a small old village temple, warm golden diya light: a row of village children sitting cross-legged with folded hands before a small havan fire, worried mothers at the back. Warm and safe, not scary.",
+    "s05b_pandit": "PANDIT gently placing his palm on a small child's head in blessing, warm golden diya and havan light, calm comforting smile, trustworthy and kind, not menacing. Medium close-up.",
+    "s06a_siblings": "Inside a small mud hut, evening, warm lamp light: GAURI sitting braiding her hair and smiling, BITTU on the mud floor rolling glass marbles and laughing with his gap-toothed grin. Cosy and loving.",
+    "s06b_sleep": "Night inside the hut, a low lantern: BITTU asleep on a mat holding the edge of GAURI's maroon chunni in his small fist, GAURI sitting beside him softly humming, looking down at him tenderly.",
+    "s06c_shutter": "Night: GAURI peeking through the crack of a wooden window shutter, one eye visible, looking out towards the dark peepal tree and the old well far away, worried.",
+    "s07a_awake": "Night inside the dark hut: GAURI lying awake on a mat, eyes wide open, gripping BITTU's small hand tightly, BITTU asleep beside her, cold blue darkness.",
+    "s07b_mist": "Dead still night inside the hut: glowing violet perfumed mist slipping in through the crack of the closed wooden window shutter and curling across the floor towards the sleeping children.",
+    "s07c_eyes": "Extreme close-up of GAURI's face in violet haze, her eyelids heavy and half closed, fighting sleep and losing.",
+    "s07d_fist": "Early morning light on the hut floor: close-up of GAURI's hand still clenched tightly into a fist on the mat, as if holding someone's hand.",
+    "s07e_empty": "Close-up of GAURI's hand slowly opened palm-up on the mat in pale morning light: the palm is completely empty.",
+    "s07f_bed": "Pale morning inside the hut: BITTU's empty sleeping mat, rumpled blanket, one blue glass marble left on it, door open.",
+    "s07g_footprints": "Morning mist, looking out from the open hut door: a trail of tiny bare footprints in the dust leading away towards the peepal tree and the old well in the distance.",
+    "s07h_scream": "GAURI standing in the doorway of the hut in pale morning light, screaming her brother's name with all her strength, mouth wide, tears, hands at her head, despair. Medium shot."
+  }
+}

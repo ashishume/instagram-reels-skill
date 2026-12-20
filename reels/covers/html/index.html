@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="f/matsya-avatar/fonts.css">
 <link rel="stylesheet" href="f/kurma-avatar/fonts.css">
 <link rel="stylesheet" href="f/varaha-avatar/fonts.css">
+<link rel="stylesheet" href="f/andha-kuan/fonts.css">
 <style>html,body{margin:0;background:#fff}canvas{display:block;width:100vw;height:100vh}</style>
 </head><body><canvas id="c"></canvas>
 <script>
@@ -28,6 +29,10 @@ const COVERS = {
     card: '#1C2340', ink: '#F4EEDF', hi: '#F2B632', border: '#1C2340', y: 1220, radius: 10, offset: '#3D5BD9', shadow: 'rgba(0,0,0,.2)' },
   'diamond-illusion': { font: '400 94px "Lilita One"', small: '400 40px "IM Fell English SC"', lines: ['Ring mein', '**DIAMOND** hi kyun?'], kicker: '150 saal purani kahaani',
     card: '#F3EDDC', ink: '#2A2420', hi: '#9B2C2C', border: '#2A2420', y: 1240, radius: 6, shadow: 'rgba(0,0,0,.16)' },
+  // horror series: dark card, plus a title and part stamp at the top of the grid crop (top: {title, part})
+  'andha-kuan': { font: '400 100px "AK Impact"', small: '400 40px "AK Impact"', lines: ['Raat ko kuan', '**kisko bulata hai?**'], kicker: '20 BACHCHE · EK KUAN',
+    card: 'rgba(10,12,22,.92)', ink: '#F4EEE6', hi: '#FFDE96', chip: '#C8322A', border: '#C8322A', radius: 8, shadow: 'rgba(0,0,0,.55)',
+    top: { title: 'ANDHA KUAN', part: 'PART 1', ink: '#F4EEE6', stamp: '#C8322A' } },
   // these two were made in Remotion (Claude Reels folder); frames come from their final MP4s
   'creatine': { font: '800 96px "Baloo 2"', small: '700 36px Poppins', lines: ['Patle ho, par', 'pet **nikla** hai?'], kicker: 'PROTEIN NAHI, KUCH AUR',
     card: '#FFFDF6', ink: '#2B2B2B', hi: '#E8452C', border: '#E9C46A', y: 1240, radius: 26, shift: 56, shadow: 'rgba(0,0,0,.10)' },
@@ -72,10 +77,23 @@ window.render = function () {
       g.fillStyle = hi && !C.mark ? C.hi : C.ink; g.fillText(p, cx, cy); cx += pw;
     }
   });
+  if (C.top) {  // big title + red part stamp, inside the safe frame (y 300+)
+    const T = C.top; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+    g.font = '400 150px "AK Impact"'; g.letterSpacing = '6px';
+    g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 30; g.lineWidth = 10; g.strokeStyle = '#05060c';
+    g.strokeText(T.title, 540, 450); g.fillStyle = T.ink; g.fillText(T.title, 540, 450); g.shadowBlur = 0;
+    g.font = '400 78px "AK Impact"'; g.letterSpacing = '8px';
+    const pw = g.measureText(T.part).width + 70, ph = 104, px = 540 - pw / 2, py = 490;
+    g.save(); g.translate(540, py + ph / 2); g.rotate(-0.035); g.translate(-540, -(py + ph / 2));
+    g.fillStyle = 'rgba(0,0,0,.5)'; rr(px + 8, py + 10, pw, ph, 6); g.fill();
+    g.fillStyle = T.stamp; rr(px, py, pw, ph, 6); g.fill();
+    g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(T.part, 540 + 4, py + ph / 2 + 4); g.restore();
+    g.letterSpacing = '0px'; g.textAlign = 'left';
+  }
   if (q.has('safe')) { g.strokeStyle = 'rgba(0,120,255,.8)'; g.lineWidth = 3; g.strokeRect(60, 240, 960, 1440); }
 };
 img = new Image(); img.src = 'bg/' + key + '.jpg';
 Promise.all([new Promise(r => img.onload = r), document.fonts.ready,
-  ...['900 40px Inter', '700 40px Jost', '600 40px Jost', '700 40px Caveat', '700 40px "Noto Sans"', '40px "Archivo Black"', '800 40px "JetBrains Mono"', '40px "Lilita One"', '40px "IM Fell English SC"', '800 40px "Baloo 2"', '700 40px Poppins', '700 40px "Avenir Next"'].map(f => document.fonts.load(f, 'Aa₹?'))])
+  ...['900 40px Inter', '700 40px Jost', '600 40px Jost', '700 40px Caveat', '700 40px "Noto Sans"', '40px "Archivo Black"', '800 40px "JetBrains Mono"', '40px "Lilita One"', '40px "IM Fell English SC"', '800 40px "Baloo 2"', '700 40px Poppins', '700 40px "Avenir Next"', '40px "AK Impact"'].map(f => document.fonts.load(f, 'Aa₹?'))])
   .then(() => { window.render(0); window.READY = true; });
 </script></body></html>

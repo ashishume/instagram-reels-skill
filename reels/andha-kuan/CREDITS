@@ -12,3 +12,10 @@ Generated 2026-12-20 on the ElevenLabs free workspace (flow "Andha Kuan Part 1 a
 Narrator Purni · Gauri Chandni · Bhairavnath Sanjay · Ramdeen Grandpa Danish · Maa Savitri · Buzurg Danish Khan (2,250 credits)
 16 sound effects, eleven_text_to_sound_v3 (800 credits). Six planned effects hit the free plan's per-minute limit and were covered by stand-ins:
 shutter creak (door creak tail), well drips and rope (skipped), close witch whisper (witch laugh, closer), suspense drone (the score), sung note (skipped).
+
+Part 1 voiceover v2 (3-part story, draft 4 script), generated 2026-12-20, ElevenLabs free workspace, flow "Andha Kuan Part 1 VO v2", eleven_v4, 1 take each (1,894 credits):
+Narrator Purni · Dadi Savitri · Pandit Balram (Deep & Divine Hindi Narrator) · Gauri Chandni. Files in audio/p1v2/, voice-only preview output/andha-kuan-part1-vo-v2.mp3.
+6 new sound effects for Part 1 v2, eleven_text_to_sound_v3 (300 credits): hammering on planks, planks falling down the well, rope on a charpai, marbles, a boy's giggle, a dog bark cut off. Files in audio/p1v2/.
+Full Part 1 v2 mix: output/andha-kuan-part1-v2.mp3 (2:23.5, -14 LUFS), built by mix.py.
+Part 1 frames (25 stills in frames/p1/): generated with OpenAI Codex CLI image generation; prompts in frames/p1/prompts.json (gen_frames.sh). Animated in code by animate.py from scenes/part1.json.
+Part 1 video: output/andha-kuan-part1-final.mp4 (1080x1920, 60fps, 2:23, -14 LUFS).

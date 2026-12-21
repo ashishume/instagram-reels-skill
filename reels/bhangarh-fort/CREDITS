@@ -1,0 +1,22 @@
+Bhangarh: Be Gone by Sunset
+
+Hinglish voiceover (2026-12-21)
+ElevenLabs eleven_v4, voice "Shardul K - Deep Horror Storyteller" (Aano0MRpH01ekWzUtv60), 1 take, 1,159 credits, free plan. File: audio/hi/shardul_take1.mp3 (not committed).
+
+Sound effects (2026-12-21)
+Mixkit (mixkit.co), Mixkit Sound Effects Free License: free for commercial and social media videos, no redistribution of the files on their own. Not committed.
+To fetch one again: https://assets.mixkit.co/active_storage/sfx/<id>/<id>-preview.mp3 into audio/fx/<id>.mp3
+Used in mix.py: 1162 wind, 2749 drone, 565 horror hit, 559 deep drum, 494 heartbeat, 1163 and 190 doors, 201 gate slam, 469 people moaning, 368 and 353 old market,
+302 whispers, 2240 demon breath, 759 glass, 403 and 1703 falling rock, 2937 bone, 2175 and 391 man screaming, 2201 woman's cry, 1960 dying growl, 351 and 349 crowd screaming,
+376 riot, 461 marching army, 2785 war horn, 2780 war drums, 2776 2765 2763 2797 swords, 76 horse. The rolling-rock rumble is synthesised in mix.py.
+No music.
+
+Mix: mix.py hi -> output/bhangarh-hi.wav/.mp3 (88.9 s, -14 LUFS), plus voice-only and effects-only stems. Card times in audio/hi/timeline.json.
+
+Pictures (2026-12-21)
+Painted with the Codex CLI image tool (gen_frames.py, driving model gpt-6.2-sol, low effort): 20 stills, 1 attempt each, about 216,000 Codex tokens in total. Fictional characters; the fort is an artist's impression.
+
+Animation (2026-12-21)
+LTX-2.3 image-to-video on the local ComfyUI (gen_clips.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.
+
+Video: build_video.py hi -> output/bhangarh-hi.mp4 (1080x1920, 24 fps, 88.9 s) + .srt. Cover: cover.py.

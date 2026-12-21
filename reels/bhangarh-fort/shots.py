@@ -1,0 +1,98 @@
+"""Bhangarh shot list: one set of visuals for both voiceovers. Subtitle cards run in parallel (card N means the same in both languages)
+and each shot starts at a card, plus an offset in seconds, so the pictures time themselves to either voice."""
+
+STYLE = ('Dark cinematic horror painting, richly detailed painterly realism, set in haunted Rajasthan, India. Night or the last blood-orange minute of dusk, deep blue-black shadows, '
+         'thin cold moonlight, drifting ground fog, one small warm or sickly green light source, strong rim light so the subject still reads clearly on a phone. Terrifying, still, oppressive mood. '
+         'Vertical portrait 1024x1536, main subject in the middle 60% of the width and the upper two thirds. No text, letters, watermark or border. Natural undistorted faces and hands. No blood or gore.')
+CAST = {
+ 'RATNAVATI': 'Princess Ratnavati (about 25, Rajasthani, long black braid, deep crimson and gold lehenga with full blouse, crimson dupatta over her head, gold maang tikka, sharp fearless eyes)',
+ 'SINGHIA': 'Singhia the sorcerer (gaunt Indian man about 50, sunken eyes, long matted grey-black hair, thin beard, white ash lines on the forehead, torn black shawl, bone and bead necklaces)',
+}
+
+EN = ['There is a fort in India where a **government board**', 'tells you to be gone by **sunset**.', "It doesn't say **why**.",
+ 'This is **Bhangarh**, and people call it', 'one of the **most haunted** places in the world.', 'The villagers say it began', 'with a bottle of **perfume**.',
+ '**Four hundred years** ago, this was a busy town,', 'and a sorcerer named **Singhia**', 'wanted its princess, **Ratnavati**.', 'He knew she would **never** choose him.',
+ 'So when her maid went to buy perfume,', 'he put a **spell** on the bottle.', '**One drop**, and she would have to come to him.',
+ 'But Ratnavati saw the **trick**,', 'and threw the bottle at a huge **rock**.', 'The **spell** went into the rock,', 'and it was **the rock** that came to him.',
+ 'Dying under it, he **cursed** the town.', 'Nobody who died there would ever be **born again**.', 'A year later, they say,', 'Ratnavati was **killed** in a war.',
+ 'Old records blame a **famine** in 1783', 'for **emptying** the town.', 'But today its temples still have **roofs**,', 'and its houses **do not**.', 'Build one, the villagers say, and it **falls in**.',
+ 'So every evening, visitors **walk out** before dark.', 'And if the villagers are right about the **curse**,', 'the people who died here **never could**.']
+
+
+HI = [
+ 'India ke ek kile par **sarkari board** laga hai:',
+ '**suraj dhalne** ke baad andar jaana mana hai.',
+ 'Par **wajah** nahi likhi hai.',
+ 'Yeh **Bhangarh** hai,',
+ 'jise duniya ki **sabse haunted** jagahon mein gina jaata hai.',
+ 'Gaon waale kehte hain ki sab',
+ '**itr** ki ek sheeshi se shuru hua tha.',
+ '**Chaar sau saal** pehle yeh ek basa hua shehar tha,',
+ 'aur **Singhia** naam ka tantrik',
+ 'rajkumari **Ratnavati** ko paana chahta tha.',
+ 'Use pata tha ki woh **kabhi nahi** maanegi.',
+ 'Isliye jab daasi itr kharidne gayi,',
+ 'toh usne sheeshi par **jaadu** kar diya.',
+ '**Ek boond** lagti, aur rajkumari uske paas chali aati.',
+ 'Lekin Ratnavati **chaal** samajh gayi,',
+ 'aur usne sheeshi ek badi **chattaan** par de maari.',
+ '**Jaadu** chattaan par ho gaya,',
+ 'aur Singhia ke paas rajkumari nahi, **chattaan** chali aayi.',
+ 'Uske neeche marte-marte usne shehar ko **shraap** de diya,',
+ 'ki yahan marne waale ka **dobara janm** nahi hoga.',
+ 'Kehte hain, ek saal baad',
+ 'Ratnavati ek yuddh mein **maari gayi**.',
+ 'Purane record ke mutabik, 1783 ke **akaal** ne',
+ 'shehar **khaali** kar diya tha.',
+ 'Par aaj bhi mandiron ki **chhat** hai,',
+ 'aur gharon ki **nahi** hai.',
+ 'Gaon waale kehte hain, nayi chhat banao toh **gir jaati** hai.',
+ 'Isliye har shaam log andhere se pehle **nikal jaate** hain.',
+ 'Aur agar **shraap** sach hai,',
+ 'toh jo yahan mare the, woh aaj tak **nahi nikal** paaye hain.',
+]
+
+# name, (card, offset s), headline, look-at reference frames, picture, motion
+SHOTS = [
+ ('s01_board', (1, -1), 'BE GONE BY SUNSET', [], 'A leaning, weathered blank stone slab beside a colossal ruined sandstone fort archway at the last blood-orange minute of dusk. Beyond the arch an empty street swallowed by fog and darkness. A single dying lantern hangs from the arch. Bare twisted trees, crows.',
+  'Fog pours out through the archway toward the camera, the hanging lantern swings and flickers, crows burst off the wall and fly across the sky, branches sway hard in the wind. The camera moves steadily forward past the slab toward the dark arch.'),
+ ('s02_gate', (3, -.2), 'BE GONE BY SUNSET', [], 'View through the black rusted bars of a tall iron gate into an empty ruined stone street at night, roofless houses on both sides, thick ground fog, cold moonlight, a broken palace far at the end.',
+  'The rusted iron gate slowly swings inward by itself, fog rolls along the street toward the camera, moonlight flickers as clouds pass. The camera pushes forward through the opening gate.'),
+ ('s03_town', (4, -.1), 'BHANGARH, RAJASTHAN', [], 'High aerial view at night over a dead medieval stone town, rows of roofless stone houses like open graves, fog filling the streets, a huge broken palace looming at the foot of black hills, full moon behind torn clouds, one window in the palace glowing.',
+  'The camera flies fast and low over the roofless houses toward the ruined palace, fog streams through the streets, bats swarm across the moon, clouds race.'),
+ ('s04_bottle', (6, -.1), 'BHANGARH, RAJASTHAN', [], 'Close-up of a small antique amber glass perfume bottle with a brass stopper on a dusty cracked stone ledge inside a dark ruin, lit from within by a sickly green glow, cobwebs, a faint screaming face formed by the green smoke inside the glass.',
+  'The green smoke inside the bottle swirls violently and forms a face that opens its mouth, the glow pulses, the bottle trembles on the ledge, a spider runs away. The camera pushes in on the bottle.'),
+ ('s05_market', (8, -.1), '400 YEARS AGO', [], 'The same town four hundred years ago, alive at night: a crowded torch-lit bazaar street of whole stone houses with balconies, awnings, brass pots, men in turbans and women in veils, smoke and embers in the air, the intact palace with lit windows above, uneasy dark sky.',
+  'The camera travels steadily forward down the busy bazaar street at walking speed, passing the man with the torch and the veiled woman, who turn their heads to follow it. Everyone in the crowd is walking, the torch flame whips, embers and smoke blow across the street.'),
+ ('s06_singhia', (9, -.1), '400 YEARS AGO', ['s09_trick', 's07_spell'], 'SINGHIA in the dark foreground, half his face lit by a torch, staring up with hungry obsession. High behind him on a lit palace balcony stands RATNAVATI, small, looking away, unaware.',
+  'The sorcerer slowly turns his head toward the camera, his eyes widen and a thin smile spreads, torchlight flickers over his face, his hair and shawl blow. On the balcony the princess turns and walks away.'),
+ ('s07_spell', (12, -.1), 'THE SPELL', [], 'SINGHIA bends over a small amber glass perfume bottle on a dark market counter, glowing green smoke pouring from his ash-smeared fingers into the bottle, his face lit from below in green, rows of coloured bottles behind him in shadow.',
+  'He moves his fingers in a slow circle and whispers, lips moving, green smoke streams from his fingertips and spirals down into the bottle, the glow grows brighter and flickers on his face. Slow push in.'),
+ ('s08_drop', (14, -.1), 'THE SPELL', [], 'Extreme close-up in darkness: a henna-patterned woman\'s hand with gold bangles tilts an amber glass perfume bottle, one glowing green drop hanging from its lip above her other wrist, faint ghostly fingers of green smoke reaching for the skin.',
+  'The glowing green drop swells and stretches from the lip of the bottle, trembling, smoke fingers curl toward the wrist, the hand suddenly pulls back. Slow push in.'),
+ ('s09_trick', (15, -.6), 'SHE KNEW', [], 'RATNAVATI on a dark palace terrace at night holds up a small amber glass bottle glowing sickly green, the light on her face, her eyes narrowed in fury as she understands. Torches and storm clouds behind.',
+  'She turns the glowing bottle in her fingers, her eyes narrow, her expression hardens into anger, she looks up sharply. Her dupatta whips in the wind, torch flames bend, lightning flashes behind her.'),
+ ('s10_throw', (16, -.1), 'SHE KNEW', ['s09_trick'], 'Dynamic night scene on a rocky hillside: RATNAVATI on the left has just hurled the glowing green amber bottle, arm outstretched, the bottle in mid-air streaking green light toward an enormous dark boulder on the right.',
+  'The camera whips to the right, following the glowing green bottle as it spins through the air, away from the woman, and it strikes the giant boulder and bursts into a bright green explosion of glass and sparks. Her arm drops and her dupatta whips in the wind.'),
+ ('s11_rock', (17, -.4), 'SHE KNEW', [], 'An enormous round boulder on a dark hillside at night, glowing green cracks spreading across it like veins and forming the hint of a skull, broken glass on the ground, dust and fog around its base.',
+  'Green light races through the cracks, the boulder shudders, dust falls and pebbles jump, then it tears loose and starts to roll forward.'),
+ ('s12_roll', (18, -.1), 'SHE KNEW', ['s07_spell'], 'Low angle on a dark hillside path at night: SINGHIA in the foreground spins round in terror, mouth open, one hand raised, as a colossal boulder with glowing green cracks thunders down the slope behind him in a wall of dust.',
+  'The colossal boulder rolls down fast toward him, spinning and growing until it fills the frame, dust and stones fly. He stumbles back and screams. The camera shakes.'),
+ ('s13_curse', (19, -1.4), 'THE CURSE', ['s11_rock'], 'Night, settling dust: the colossal boulder with dim green cracks lies in a dark town street. From underneath its edge one thin ash-smeared hand with bead bracelets reaches out, fingers clawed into the sand, green smoke streaming from the fingertips down the street. No blood.',
+  'Dust billows out and settles, the hand claws at the sand and its fingers curl, green smoke bursts from the fingertips and races down the street past the camera.'),
+ ('s14_spirits', (20, -.1), 'THE CURSE', [], 'A fog-filled ruined street at night. Dozens of translucent pale spirits in old Rajasthani clothes and turbans rise from the ground, hollow black eyes, mouths open in silent screams, arms reaching, wrapped in green smoke.',
+  'The pale spirits rise out of the ground, their mouths open wide screaming, arms reaching out, they rush toward the camera through swirling green smoke and fog. The camera shakes and pulls back.'),
+ ('s15_war', (21, -.1), 'THE CURSE', ['s09_trick'], 'Night battle before a burning stone town: RATNAVATI stands alone on dark palace steps seen from behind, sword in hand, facing a charging army with torches, war elephants, banners and spears, sky red with fire and smoke.',
+  'She walks down the steps toward the battle and raises her sword high above her head. Below, the whole army runs forward, elephants charge, torches wave, burning arrows fly across the red sky and explode in flames. Her dupatta and dress stream in the wind. The camera follows behind her.'),
+ ('s16_famine', (23, -.1), '1783', [], 'A cracked dead field under a dim blood-red dusk, thin exhausted villagers wrapped in cloth walking away in a line with one bullock cart, vultures on a leafless tree, a dark silent town behind them.',
+  'The line of villagers trudges slowly away, the cart wheels turn, dust blows hard across the cracked ground, the vultures spread their wings and take off.'),
+ ('s17_temple', (25, -.1), 'NO ROOFS', [], 'An intact ancient stone Hindu temple with a tall carved shikhara and full roof at night, one oil lamp burning inside its dark doorway, surrounded by fog and ruined roofless walls, moonlight.',
+  'The oil lamp inside flickers and its light crawls over the carvings, fog flows around the plinth, bats pour out of the spire. The camera circles slowly around the temple.'),
+ ('s18_roof', (26, -.1), 'NO ROOFS', [], 'Inside a ruined roofless stone house at night looking up past broken walls at the moon, freshly laid stone roof slabs and wooden beams across one corner cracking apart, dust falling in the moonlight, a pale face watching from a dark window hole.',
+  'The roof beams crack and the stone slabs break loose and crash down toward the camera in a cloud of dust and splinters, moonlight cuts through the dust. The camera shakes.'),
+ ('s19_exit', (28, -.1), 'SUNSET', ['s01_board'], 'The last visitors, a few modern-day adults with backpacks, hurry out through a colossal ruined sandstone archway toward the viewer at the last red minute of dusk, looking back over their shoulders, fog and darkness closing in behind them.',
+  'All of the visitors run toward the camera with fast steps, arms swinging, backpacks bouncing, getting closer and larger, the woman looks back over her shoulder in fear. The camera moves backward in front of them. Thick fog rolls out of the arch behind them.'),
+ ('s02_gate', (29, -.1), 'SUNSET', [], '', 'Fog thickens and swirls, faint pale human shapes slowly form inside the fog far down the street and walk toward the gate. The camera holds still behind the bars.'),
+ ('s20_trapped', (30, -.1), 'SUNSET', ['s02_gate'], 'The same black rusted iron gate at night, now closed and seen from outside: a crowd of pale translucent spirits in old Rajasthani clothes presses against the bars from inside, hollow black eyes, mouths open, dozens of thin hands reaching through the bars toward the viewer, cold green light behind them.',
+  'The crowd of spirits sways and pushes against the gate, arms swing and claw through the bars toward the camera, fingers grasping, heads tilting, mouths opening and closing as they wail, fog drifts between them. The gate rattles. The lighting stays dark and steady. The camera moves slowly closer to the hands.'),
+]

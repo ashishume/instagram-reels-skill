@@ -1,0 +1,12 @@
+Narasimha Avatar · one-minute version
+
+Voiceover (2026-12-21), generated locally, no credits spent
+Maya 2 Native (maya-research/maya2-native, checkpoint 1.0), Apache-2.0, run on an RTX 4070 Ti through narrate.py.
+Voices: Vasant (mature, steady narrator) and Anirban (adult, steady narrator). 3 takes per paragraph in audio/raw/<voice>/, seeds 1-3.
+Preview mixes: audio/narration_vasant.wav (47.3 s), audio/narration_anirban.wav (46.3 s), built by assemble.py. Not committed (audio).
+Setup: E:/AI/maya2 (own venv). Triton is Linux-only, so narrate.py swaps in plain PyTorch for the fast path.
+Text is the Devanagari version of script/SCRIPT-1min.md, held in narrate.py.
+Check: a speech-to-text pass heard Vasant's words correctly; Anirban misheard the boon line. Not yet confirmed by ear.
+
+Video style tests (2026-12-21), LTX-2.3 text-to-video through local ComfyUI
+Six styles in output/style-samples (not committed), then four cartoon-style tests modelled on the user's reference recording.

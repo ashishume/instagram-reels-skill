@@ -2,14 +2,14 @@
 
 One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https://vedabase.io/en/library/sb/11/3/47/). This telling includes Balarama and Buddha. Krishna’s own stories are bonus options outside the ten.
 
-**Progress • 1 of 10 uploaded.** Matsya is live according to the creator. Kurma is the current dialogue draft. Picks for 03–10 are suggestions and can change.
+**Progress • 3 of 10 uploaded.** Matsya, Kurma and Varaha are live according to the creator. Picks for 04–10 are suggestions and can change.
 
 | Reel | Avatar | Status | Story to lead with |
 |---|---|---|---|
 | 01 | Matsya | Uploaded | See the three original ideas below |
-| 02 | Kurma | Dialogue draft 2 | [The Mountain That Sank](kurma-avatar/script/SCRIPT.md) · [Source check](kurma-avatar/script/FACTCHECK.md) |
-| 03 | Varaha | Video built | [The Day Earth Disappeared](varaha-avatar/script/SCRIPT.md) · [Source check](varaha-avatar/script/FACTCHECK.md) |
-| 04 | Narasimha | Planned | Is Your God Inside This Pillar? |
+| 02 | Kurma | Uploaded | [The Mountain That Sank](kurma-avatar/script/SCRIPT.md) · [Source check](kurma-avatar/script/FACTCHECK.md) |
+| 03 | Varaha | Uploaded | [The Day Earth Disappeared](varaha-avatar/script/SCRIPT.md) · [Source check](varaha-avatar/script/FACTCHECK.md) |
+| 04 | Narasimha | Script draft 1 | [The One Place He Never Looked](narasimha-avatar/script/SCRIPT.md) · [One-minute version](narasimha-avatar/script/SCRIPT-1min.md) · [Source check](narasimha-avatar/script/FACTCHECK.md) |
 | 05 | Vamana | Planned | When God Became a King’s Doorkeeper |
 | 06 | Parashurama | Planned | The Son Who Brought His Mother Back |
 | 07 | Rama | Planned | The Bird Who Fought Ravana |

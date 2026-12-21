@@ -49,9 +49,9 @@ All VO lines grouped by scene in a code block, pause marks kept, nothing else. T
 
 The tone in one line (e.g. "calm, a CBI officer reading a file, explaining to a friend"), the estimated length (always under 3 min), and an ordered list of cuts in case the take runs long.
 
-## 5. Instagram caption
+## 5. Instagram caption, YouTube title and description
 
-3–4 short lines in Hinglish, then emojis, a "Save karo" line, a "Not medical advice" line where relevant, and 5 hashtags. No brand names.
+All three in **English**, whatever the voiceover language, following the rules in [instagram-upload.md](instagram-upload.md). The caption is 3–4 short lines, then emojis, a "Save this" line, a "Not medical advice" line where relevant, and 5 popular English hashtags for the story's category. No brand names.
 
 ## 6. Fact notes
 

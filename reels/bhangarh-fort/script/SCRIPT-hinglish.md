@@ -125,14 +125,9 @@ If the take runs past 90 seconds, cut in this order:
 1. "Use pata tha ki woh kabhi nahi maanegi." (matches the first cut in the English script)
 2. Speed the take up by up to 1.1×.
 
-## Instagram caption
+## Caption and YouTube text
 
-India ke is kile mein suraj dhalne ke baad jaana mana hai. 🌅
-Gaon waale kehte hain ki sab itr ki ek sheeshi se shuru hua tha.
-Aap wahan paanch minute zyada rukoge? Comment mein batao.
-Follow @daily_new_stories9
-
-#Bhangarh #HauntedIndia #Rajasthan #HorrorStory #HindiKahani
+In [CAPTION.md](CAPTION.md), in English, shared by both versions.
 
 ## Fact notes
 

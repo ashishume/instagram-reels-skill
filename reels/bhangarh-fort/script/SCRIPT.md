@@ -141,14 +141,9 @@ If the take runs long, cut in this order:
 1. "He knew she would never choose him."
 2. No second cut: speed the take up by up to 1.05× instead, because that line carries the "villagers say" attribution.
 
-## Instagram caption
+## Caption and YouTube text
 
-A fort in India tells every visitor to be gone by sunset. 🌅
-The villagers say it started with a bottle of perfume.
-Would you stay five minutes longer? Tell me in the comments.
-Follow @daily_new_stories9
-
-#Bhangarh #HauntedIndia #Rajasthan #HorrorStory #IndianFolklore
+In [CAPTION.md](CAPTION.md), shared by both versions.
 
 ## Fact notes
 

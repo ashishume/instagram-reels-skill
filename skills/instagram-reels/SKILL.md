@@ -11,7 +11,7 @@ Every reel goes through the same steps (the sixth only when the user asks to pos
 2. **Script**: in the house format ([references/script-format.md](references/script-format.md)), following the writing rules ([references/writing-style.md](references/writing-style.md)). Save it to `reels/<slug>/script/SCRIPT.md`. Show the full script in chat and wait.
 3. **Voiceover**: ElevenLabs, **one take** to save credits ([references/voiceover.md](references/voiceover.md)). The user listens and approves it, or asks for another.
 4. **Build**: the animation in the chosen style, with subtitles burned in ([references/subtitles.md](references/subtitles.md)) and a mix of voice and dry foley (music only if the user asks). Follow the `lemo-opuscar` skill for the style itself, and [references/production.md](references/production.md) for this repo's folders.
-5. **Deliver**: the MP4 in `reels/<slug>/output/` **and its Instagram cover** (see *Cover* below). Report its length honestly; if it would cross 3 minutes, say by how much and offer specific cuts.
+5. **Deliver**: the MP4 in `reels/<slug>/output/` **and its Instagram cover** (see *Cover* below), plus an English Instagram caption with English category hashtags and a YouTube title and description ([references/instagram-upload.md](references/instagram-upload.md)). Report its length honestly; if it would cross 3 minutes, say by how much and offer specific cuts.
 6. **Upload, only when asked**: as an Instagram **trial reel**, with a caption that teases but never gives the answer, and a "Follow @daily_new_stories9" line. Get the user's yes on the caption first. See [references/instagram-upload.md](references/instagram-upload.md).
 
 ## The non-negotiables

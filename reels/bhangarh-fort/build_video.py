@@ -13,6 +13,9 @@ FB, FH = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 56), ImageFont.truet
 EDIT = {'s04_bottle': (0, .8), 's08_drop': (0, .75), 's11_rock': (.85, 1), 's05_market': (.95, 1), 's10_throw': (0, .95), 's14_spirits': (1, 1), 's15_war': (0, .8), 's19_exit': (1.35, 1)}
 PUSH = {'s13_curse': .12}   # extra camera push over the shot
 glass, crash, vend = T0[16] - .85, T0[18] - 1.45, TL['cards'][29][1]
+if L == 'en':   # same clips, moved so the action (clip second) lands on its sound
+    st = {q['id']: q['start'] for q in SH}
+    for k, sec, hit in (('s10_throw', 2.8, glass), ('s12_roll', 3.3, crash), ('s18_roof', 4.9, T0[27] - .85)): w = hit - st[k]; EDIT[k] = (max(0, sec - w), min(1, sec / w))
 HITS = [(glass, .5, 10, (120, 255, 140)), (crash, 1.1, 26, None), (T0[20] - 1., .9, 9, None), (T0[27] - .85, .8, 16, None), (vend + 1.4, .5, 14, None)]   # time, length, shake px, flash colour
 def words(card):
     o, hl = [], False

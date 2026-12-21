@@ -20,3 +20,7 @@ Animation (2026-12-21)
 LTX-2.3 image-to-video on the local ComfyUI (gen_clips.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.
 
 Video: build_video.py hi -> output/bhangarh-hi.mp4 (1080x1920, 24 fps, 88.9 s) + .srt. Cover: cover.py.
+
+English version (2026-12-21)
+Voice: Maya 2 Native (Apache-2.0) on this PC, named voice "Akshat", no credits. narrate_en.py records, assemble_en.py lowers it to about 102 Hz and times the subtitles. Mimi codec CC-BY-4.0 (Kyutai).
+Same clips and sound effects as the Hindi version. mix.py en, build_video.py en -> output/bhangarh-en.mp4 (1080x1920, 24 fps, 88.7 s) + .srt. Cover: cover.py en. Phone previews: phone.py.

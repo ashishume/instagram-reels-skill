@@ -1,5 +1,6 @@
 """Reel cover from the last painting. Text stays inside the 3:4 profile-grid crop."""
 
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 P = Path(__file__).resolve().parent; W, H = 1080, 1920
@@ -8,5 +9,6 @@ g = Image.new('L', (1, H)); g.putdata([int(215 * max(0, min(1, (900 - y) / 420))
 d = ImageDraw.Draw(im)
 def line(t, y, size, col, font='C:/Windows/Fonts/georgiab.ttf'):
     f = ImageFont.truetype(font, size); d.text(((W - f.getlength(t)) / 2, y), t, font=f, fill=col, stroke_width=4, stroke_fill=(0, 0, 0))
-line('BHANGARH', 345, 140, (240, 232, 215)); line('SURAJ DHALTE HI', 530, 66, (240, 232, 215)); line('NIKAL JAO', 615, 96, (225, 45, 40))
-im.save(P / 'output/cover-hi.jpg', quality=93)
+line('BHANGARH', 345, 140, (240, 232, 215)); EN = 'en' in sys.argv
+line('BE GONE' if EN else 'SURAJ DHALTE HI', 530, 66, (240, 232, 215)); line('BY SUNSET' if EN else 'NIKAL JAO', 615, 96, (225, 45, 40))
+im.save(P / f"output/cover-{'en' if EN else 'hi'}.jpg", quality=93)

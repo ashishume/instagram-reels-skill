@@ -1,0 +1,41 @@
+{
+  "_use": "Build every picture prompt as: scene + face + build + bike (if seen) + signature + one outfit + style. Paste face, build, bike, signature and style word for word. Only the outfit and the scene change. Take the face and bike from the attached pictures, but the body shape from build.",
+  "face": "the same old man as in the attached pictures, with exactly the same face: about sixty years old, lean face with a straight strong nose, warm light-brown skin, short thick messy grey hair, thick dark-grey eyebrows, calm brown eyes with crow's-feet, soft lines on forehead and cheeks, short neat grey beard and moustache",
+  "build": "normal, healthy build, lightly fit for his age from years of riding: average height, flat stomach, natural shoulders, straight relaxed back and an easy upright posture; not muscular, not thin, not heavy, no belly, not hunched; clothes fit him neatly without being tight or baggy",
+  "bike": "the same old 1960s vintage motorcycle as in the attached pictures, with exactly the same design: chipped dark green teardrop tank and mudguards, one round headlamp, two round mirrors, spoked wheels, chrome exhaust on the right side, dark brown seat, round red tail light, a rolled canvas bag and two canvas saddlebags on the back, no badge and no number plate",
+  "signature": "a red wool scarf and a scuffed cream open-face vintage helmet with brown leather trim",
+  "outfits": {
+    "chai": "dark olive field jacket, khaki trousers, brown lace-up boots",
+    "snow": "thick dark brown sheepskin-collared coat, cream cable-knit sweater, charcoal wool trousers, brown lace-up boots, brown leather gloves",
+    "christmas": "deep forest-green wool overcoat, cream sweater, dark brown corduroy trousers, brown lace-up boots",
+    "rain": "long mustard-yellow waxed raincoat, dark grey trousers rolled at the ankle, brown lace-up boots",
+    "river": "light cream cotton kurta with rolled sleeves, faded blue sleeveless waistcoat, khaki trousers, brown leather sandals",
+    "tweed": "grey tweed jacket with elbow patches, white shirt, khaki trousers, brown lace-up boots"
+  },
+  "style": "Style: hand-painted 1980s Japanese cel-anime film still. Gouache-painted background with visible brushwork, clean thin ink outlines and flat cel colours on the person and objects, soft bloom around lights, fine film grain. Calm, nostalgic, cinematic, lots of open space, with the red scarf as the strongest accent. Very tall, narrow 9:16 phone-screen portrait, exactly 1080 by 1920 pixels, the height 1.78 times the width. No text, no letters, no signs, no logos, no brand names, no watermark, no border.",
+  "family": {
+    "him_young": "the same man as in the attached sheet, about twenty-six: same nose, thick eyebrows and brown eyes, smooth skin, thick messy black hair, short neat black moustache, clean-shaven chin, normal lightly fit build; brown leather jacket, cream shirt, dark blue jeans, brown boots, NO red scarf",
+    "wife_young": "the same young woman as in the attached sheet, about twenty-four: soft oval face, large dark-brown eyes, dimples, small round gold nose stud on her right nostril, long black hair in one thick loose braid; mustard-yellow salwar kameez with small white flowers, small gold earrings, the red wool scarf",
+    "wife_old": "the same woman as in the attached sheet, about fifty-seven: same oval face, eyes, dimples and gold nose stud on her right nostril, gentle wrinkles, long grey-and-silver hair in one loose braid; maroon cotton saree with a thin gold border, cream cable-knit cardigan, the red wool scarf",
+    "son": "as in the attached sheet. As a child, eight years old: messy black hair, thick eyebrows, navy-blue cable-knit sweater, grey trousers. Grown up, about thirty-four: short messy black hair, light stubble, charcoal overcoat, navy sweater, wedding ring",
+    "daughter": "as in the attached sheet. As a child, six years old and shorter than her brother: dimples, two short black braids with red ribbons, mustard-yellow cable-knit sweater, cream dress. Grown up, about thirty-one: dimples, shoulder-length wavy black hair, camel coat, cream sweater, wedding ring"
+  },
+  "bike_new": "the same motorcycle as in the attached sheet when it was new: glossy dark green paint without a chip or scratch, gleaming chrome, clean brown seat for two, no bags, no badge and no number plate",
+  "refs": {
+    "him_now": "front, three-quarter, side and full body: use in every shot where he is seen today",
+    "face_side": "close-up of his face from the side, in warm light",
+    "face_smile": "eyes closed, smiling",
+    "face_helmet": "three-quarter view with the helmet; the eye looks blue-green here, but his eyes are brown",
+    "back_seated": "hair and shoulders from behind",
+    "bike_side": "best bike match: use in every shot where the bike is seen",
+    "bike_front": "bike from the front",
+    "bike_rear": "bike and bags from behind",
+    "him_young": "him at about 26",
+    "wife_young": "his wife at about 24",
+    "wife_old": "his wife at about 57",
+    "kids": "son 8 and daughter 6",
+    "kids_grown": "son 34 and daughter 31, living abroad",
+    "bike_new": "the bike when it was new, four views",
+    "couple_young": "the two of them on the new bike: mood picture for memory scenes"
+  }
+}

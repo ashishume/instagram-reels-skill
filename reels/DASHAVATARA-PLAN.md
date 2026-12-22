@@ -2,15 +2,17 @@
 
 One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https://vedabase.io/en/library/sb/11/3/47/). This telling includes Balarama and Buddha. Krishna’s own stories are bonus options outside the ten.
 
-**Progress • 3 of 10 uploaded.** Matsya, Kurma and Varaha are live according to the creator. Picks for 04–10 are suggestions and can change.
+**Progress • 4 of 10 uploaded.** Matsya, Kurma, Varaha and Narasimha are live according to the creator. Vamana is the current script draft. Picks for 06–10 are suggestions and can change.
+
+**Keep this file current.** Update the progress line and the table every time a video is generated for this series, and again when it is uploaded. Statuses in order: Planned, Script draft, Video built, Uploaded.
 
 | Reel | Avatar | Status | Story to lead with |
 |---|---|---|---|
 | 01 | Matsya | Uploaded | See the three original ideas below |
 | 02 | Kurma | Uploaded | [The Mountain That Sank](kurma-avatar/script/SCRIPT.md) · [Source check](kurma-avatar/script/FACTCHECK.md) |
 | 03 | Varaha | Uploaded | [The Day Earth Disappeared](varaha-avatar/script/SCRIPT.md) · [Source check](varaha-avatar/script/FACTCHECK.md) |
-| 04 | Narasimha | Script draft 1 | [The One Place He Never Looked](narasimha-avatar/script/SCRIPT.md) · [One-minute version](narasimha-avatar/script/SCRIPT-1min.md) · [Source check](narasimha-avatar/script/FACTCHECK.md) |
-| 05 | Vamana | Planned | When God Became a King’s Doorkeeper |
+| 04 | Narasimha | Uploaded | [The One Place He Never Looked](narasimha-avatar/script/SCRIPT.md) · [One-minute version](narasimha-avatar/script/SCRIPT-1min.md) · [Source check](narasimha-avatar/script/FACTCHECK.md) |
+| 05 | Vamana | Script draft 1 | [The Guard at Bali’s Door](vamana-avatar/script/SCRIPT.md) · [Source check](vamana-avatar/script/FACTCHECK.md) |
 | 06 | Parashurama | Planned | The Son Who Brought His Mother Back |
 | 07 | Rama | Planned | The Bird Who Fought Ravana |
 | 08 | Balarama | Planned | The Princess Who Travelled Through Time |

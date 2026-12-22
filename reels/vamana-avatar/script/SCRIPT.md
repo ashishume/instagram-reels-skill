@@ -2,7 +2,7 @@
 
 **Format** 9:16 vertical · about 1:20 · one narrator, no character voices · no brand names · Hindi in Roman script · Hinglish subtitles with one highlight per card · short English headlines
 **Pauses** / short breath (~0.3 s) · // clear pause (~0.6 s)
-**Visuals (proposed)** The comic-book look of the Narasimha reel: bold ink lines, flat warm colours, halftone shading. Nobody speaks on screen, so no lip-sync is needed. Keep the grounds light: morning gold at the sacrifice, pale sky for the giant form, warm lamplight at the door.
+**Visuals** Daylight 2D cartoon: dark ink outlines, flat cel colours, big expressive eyes, painted backgrounds. Chosen by the creator from a 5-second sample. Nobody speaks on screen, so no lip-sync is needed. The final 24 shots are in [shots.py](../shots.py).
 **Voice** Calm and close, a little amused at first. He slows down when the boy starts to grow and is quietest on the last line.
 
 **The idea** A doorkeeper flicks Ravana away with one toe. Who is he? The answer is the god who once came to the same king as a small boy, asked for three steps of land and took everything the king had. The feet tie the reel together: the toe, the small footprints, the giant steps, the bowed head, and the feet that no longer move.
@@ -146,7 +146,7 @@ Jinhone do kadam mein poora brahmand naap liya tha, / woh us darwaze se / ek kad
 
 ## Delivery and length
 
-207 spoken words. The one-minute Narasimha take ran 55.9 s for 151 words, so expect about 1:17, or 1:19 with the two-second closing hold. Both trims below together bring it to about 1:10.
+207 spoken words. The approved ElevenLabs take (Aman, take 1) runs 76.5 s. With a short lead-in and the two-second closing hold, the finished reel is 1:19.
 
 If it needs to be shorter, trim in this order:
 

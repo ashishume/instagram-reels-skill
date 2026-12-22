@@ -1,0 +1,18 @@
+Vamana Avatar: The Guard at Bali's Door
+
+Voiceover (2026-12-22)
+ElevenLabs eleven_v4, voice "Aman - Warm Hindi Storyteller" (ewgIFToFjCgl4XVMdJ4h), 1 take, 1,173 credits, free plan. Text: audio/tts_prompt.txt. File: audio/aman_take1.mp3 (76.5 s, not committed).
+Word timings: faster-whisper medium on this PC (align_vo.py -> timing.json).
+
+Pictures (2026-12-22)
+Z-Image-Turbo (Apache-2.0) on the local ComfyUI, 24 keyframes in frames/, kept on the PC and not committed (gen_stills.py, prompts in shots.py). Chosen from 3 or 4 options each.
+Ravana's ten heads are layered from his own painted heads (ravana.py). The guard shots and Vishnu's close-up are crops repainted with image-to-image (repaint.py).
+
+Animation (2026-12-22)
+LTX-2.3 image-to-video on the local ComfyUI (gen_clips.py), no credits. The toe kick (s03) is animated by hand in toe_flick.py over an LTX background, and the glowing Vishnu close-up comes from cutaway.py.
+LTX-2.3 has its own community licence: read it before posting a monetised video.
+
+Sound
+Foley synthesised in mix.py: steps, sand, fire, river, pouring water, low rumbles and thuds. No music, no whooshes, no bells. Mix at -14 LUFS.
+
+Build: gen_stills.py, ravana.py, cutaway.py, gen_clips.py, toe_flick.py, align_vo.py, mix.py, build_video.py, cover.py (each file says which python to use).

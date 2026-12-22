@@ -3,34 +3,45 @@
 Run on the PC with ComfyUI open on 127.0.0.1:8188. The clips need only the standard library;
 joining needs av, numpy and pillow, which ComfyUI's own Python already has.
   python gen_ltx.py --check           is ComfyUI ready? (makes nothing)
-  python gen_ltx.py                   both clips, then output/pahadi-chai.mp4
-  python gen_ltx.py --only c1_ride --redo --seed 7     try another take
+  python gen_ltx.py                   all six clips, then output/pahadi-chai-silent.mp4 (mix.py adds the sound)
+  python gen_ltx.py --only n1_track --redo --seed 7    try another take
   python gen_ltx.py --join            only join the newest clips
-Set COMFY_DIR if ComfyUI is not in E:/AI/ComfyUI. The graph follows reels/andha-kuan/gen_ltx.py,
-plus an end picture (LTXVAddGuide), so the bike rides from the first painting to the second.
+Set COMFY_DIR if ComfyUI is not in E:/AI/ComfyUI. The graph follows reels/andha-kuan/gen_ltx.py.
+Each clip starts from one painting and the model moves everything after it. An end picture (LTXVAddGuide)
+is possible but unused: a pinned end tends to freeze and then snap.
 """
 import argparse, json, os, shutil, time, urllib.request, urllib.error
+from itertools import islice
 from pathlib import Path
 
 P = Path(__file__).resolve().parent
 COMFY = Path(os.environ.get('COMFY_DIR', 'E:/AI/ComfyUI'))
 URL = os.environ.get('COMFY_URL', 'http://127.0.0.1:8188')
 W, H, FPS, PREFIX = 768, 1344, 24, 'pahadi_chai'
-FADE = 24                       # frames of dissolve between the clips
 CK = 'ltx-2.3-22b-dev-fp8.safetensors'
 TE = 'gemma_3_12B_it_fp4_mixed.safetensors'
 LORA = 'ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors'
 UPS = 'ltx-2.3-spatial-upscaler-x2-1.1.safetensors'
 
-STYLE = ('Hand-painted 1980s cel anime film; keep exactly the same painting style, characters and colours as the first frame. '
-         'Smooth, slow, natural motion. One continuous shot, no cuts, no text.')
-CLIPS = {   # name: (first picture, end picture or None, frames = 8n+1, prompt)
- 'c1_ride': ('k1_start.png', 'k2_arrive.png', 241,
-   'Sunrise over a vast Himalayan valley. A lone rider on an old green motorcycle with a glowing headlamp rides steadily along the hill road from behind the pine trees, following the road towards the small tea stall, growing larger as he comes near. He slows down, turns onto the grass, stops beside the wooden bench and puts one boot down. The camera flies slowly and smoothly forward the whole time, from the wide view to the tea stall. Clouds drift through the valley and a little dust trails behind the wheels.'),
- 'c2_sip': ('k3_sip.png', None, 169,
-   'An old rider with grey hair and a red scarf sits by the mountains at sunrise with a small glass of hot chai. He slowly raises the glass, takes one small sip, lowers it, breathes out and smiles softly with his eyes closed. Thin steam curls up from the chai, his scarf moves gently in the breeze, clouds drift slowly behind him and the golden light grows warmer. The camera pushes in very slowly.'),
+STYLE = ('Hand-painted 1980s cel anime film with full, fluid animation. Keep exactly the same painting style, character, motorcycle and colours as the first frame. '
+         'One continuous shot, no cuts, no text.')
+CLIPS = {   # name: (first picture, end picture or None, frames = 8n+1, (first, last) frame used, dissolve into the next clip in frames, prompt)
+ 'n1_track': ('n1_track.png', None, 105, (6, 96), 0,
+   'Side tracking shot. The camera drives right beside the motorcycle at the same speed, keeping the rider the same size in the picture. The old man rides fast from left to right, both wheels spin quickly, the motorcycle bobs gently on its suspension, his red scarf flaps hard in the wind behind him. The road surface, grass, flowers, roadside stones and pine trunks rush past from right to left in the foreground and just behind him, while the far snow mountains slide by only very slowly.'),
+ 'n2_back': ('n2_back.png', None, 89, (4, 78), 0,
+   'The camera follows close behind the motorcycle at the same speed. Seen from behind, the old man rides away along the road towards the small tea stall with the glowing bulb. The road rushes towards and under the camera, flowers and pine trees sweep past on both sides, the tea stall ahead grows steadily larger, he leans gently into the curve, his red scarf flutters and the rear wheel spins.'),
+ 'n3_roll': ('n3_roll.png', None, 97, (2, 76), 0,
+   'The old man with the grey beard rides the motorcycle slowly across the grass from left to right, both wheels turning, slows down smoothly and comes to a complete stop. He puts one boot down on the grass, the front suspension dips and settles, and the round headlamp switches off. He keeps looking to the right at the mountains, his face in profile. The camera glides gently to the right along with him. The grass bends in the breeze, clouds drift through the valley.'),
+ 'n5_glass': ('n5_glass.png', None, 73, (2, 52), 0,
+   'Extreme close-up. The old man slowly tilts the small glass and takes a long quiet sip of hot chai. The milky brown tea moves inside the glass and catches the golden sunlight, thin steam rises softly, his throat moves as he swallows and his fingers shift slightly on the glass. His wool scarf stays wrapped around his neck and hangs still. Calm air, no wind. The camera drifts slowly sideways.'),
+ 'n4_side': ('n4_side.png', None, 97, (2, 80), 12,
+   'Close-up side profile. The old man lifts the glass of hot chai to his lips, tilts it and takes a sip, then lowers it a little, swallows, closes his eyes and breathes out with a small content smile. Thin steam curls up from the chai, his grey hair and red scarf move in the breeze. The camera pushes in smoothly.'),
+ 'n6_view': ('n6_view.png', None, 113, (0, 104), 0,
+   'Epic cinematic wide shot. The camera pulls straight back slowly and rises a little, so the mountain view opens up wider and wider, while the old man on the bench and the parked motorcycle both stay in the middle of the picture the whole time. He lifts his glass, sips and lowers it again. The motorcycle stands still on its stand. White clouds roll through the valley, sun rays move across the ridges, the grass and wild flowers sway and his red scarf stirs gently in the breeze.'),
 }
-NEG = 'photorealistic, morphing, distorted face, extra fingers, extra limbs, second rider, duplicate motorcycle, text, watermark, scene cut'
+SEED = {'n1_track': 42, 'n2_back': 52, 'n3_roll': 62, 'n5_glass': 153, 'n4_side': 72, 'n6_view': 55}   # the takes used in the reel
+ZOOM = {'n6_view': 1.07}         # enlarge and keep the right side: hides a stray leaf at the left edge
+NEG = 'photorealistic, morphing, distorted face, extra fingers, extra limbs, second rider, duplicate motorcycle, riding backwards, still picture, frozen, text, watermark, scene cut'
 
 
 def graph(first, last, prompt, length, seed, name):
@@ -47,7 +58,7 @@ def graph(first, last, prompt, length, seed, name):
         'cond': n('LTXVConditioning', positive=['pos', 0], negative=['neg', 0], frame_rate=float(FPS)),
         'img': n('LoadImage', image=first),
         'fit': n('ResizeImageMaskNode', input=['img', 0], scale_method='lanczos', **size),
-        'pre': n('LTXVPreprocess', image=['fit', 0], img_compression=18),
+        'pre': n('LTXVPreprocess', image=['fit', 0], img_compression=35),
         'empty': n('EmptyLTXVLatentVideo', width=W // 2, height=H // 2, length=length, batch_size=1),
         'i2v1': n('LTXVImgToVideoInplace', vae=['ck', 2], image=['pre', 0], latent=['empty', 0], strength=.7, bypass=False),
         'aud': n('LTXVEmptyLatentAudio', frames_number=length, frame_rate=FPS, batch_size=1, audio_vae=['avae', 0]),
@@ -64,7 +75,7 @@ def graph(first, last, prompt, length, seed, name):
     if last:
         g['imgL'] = n('LoadImage', image=last)
         g['fitL'] = n('ResizeImageMaskNode', input=['imgL', 0], scale_method='lanczos', **size)
-        g['preL'] = n('LTXVPreprocess', image=['fitL', 0], img_compression=18)
+        g['preL'] = n('LTXVPreprocess', image=['fitL', 0], img_compression=35)
         g['end1'] = n('LTXVAddGuide', positive=['cond', 0], negative=['cond', 1], vae=['ck', 2], latent=['i2v1', 0], image=['preL', 0], frame_idx=-1, strength=.9)
         c1, l1 = 'end1', ['end1', 2]
     g['av1'] = n('LTXVConcatAVLatent', video_latent=l1, audio_latent=['aud', 0])
@@ -98,7 +109,7 @@ def call(path, data=None):
 
 def check():
     info, bad = call('/object_info'), []
-    for name, (first, last, length, prompt) in CLIPS.items():
+    for name, (first, last, length, _, _, prompt) in CLIPS.items():
         for f in filter(None, (first, last)):
             if not (P / 'frames' / f).exists(): bad.append(f'missing picture frames/{f}')
         for k, v in graph(first, last, prompt, length, 1, name).items():
@@ -122,7 +133,7 @@ def newest(name):
 
 
 def make(name, seed):
-    first, last, length, prompt = CLIPS[name]
+    first, last, length, _, _, prompt = CLIPS[name]
     up = []
     for f in (first, last):
         if f: shutil.copyfile(P / 'frames' / f, COMFY / 'input' / f'{PREFIX}_{f}')
@@ -137,15 +148,15 @@ def make(name, seed):
 
 
 def join(paths, out):
-    """Dissolve the clips together: 1080x1920, 24 fps, no sound track."""
+    """Trim the clips and cut (or dissolve) them together: 1080x1920, 24 fps, no sound track."""
     import av, numpy as np
     from fractions import Fraction
     from PIL import Image
-    def read(p):
+    def read(p, zoom):
         with av.open(str(p)) as c:
             for f in c.decode(video=0):
-                im = f.to_image(); w, h = im.size; s = max(1080 / w, 1920 / h)
-                im = im.resize((round(w * s), round(h * s)), Image.LANCZOS); x, y = (im.width - 1080) // 2, (im.height - 1920) // 2
+                im = f.to_image(); w, h = im.size; s = max(1080 / w, 1920 / h) * zoom
+                im = im.resize((round(w * s), round(h * s)), Image.LANCZOS); x, y = im.width - 1080 if zoom > 1 else (im.width - 1080) // 2, (im.height - 1920) // 2
                 yield np.asarray(im.crop((x, y, x + 1080, y + 1920)), np.float32)
     out.parent.mkdir(exist_ok=True); total = 0
     with av.open(str(out), 'w', options={'movflags': '+faststart'}) as o:
@@ -156,13 +167,13 @@ def join(paths, out):
             f = av.VideoFrame.from_ndarray(np.clip(a + .5, 0, 255).astype(np.uint8), 'rgb24'); f.pts = total; total += 1
             for pk in st.encode(f): o.mux(pk)
         tail = []
-        for i, p in enumerate(paths):
+        for p, (name, (_, _, _, (first, last), fade, _)) in zip(paths, CLIPS.items()):
             buf, k = [], 0
-            for fr in read(p):
+            for fr in islice(read(p, ZOOM.get(name, 1)), first, last):
                 if k < len(tail):
                     t = (k + 1) / (len(tail) + 1); t = t * t * (3 - 2 * t); fr = tail[k] * (1 - t) + fr * t
                 k += 1; buf.append(fr)
-                if len(buf) > (FADE if i < len(paths) - 1 else 0): put(buf.pop(0))
+                if len(buf) > fade: put(buf.pop(0))
             tail = buf
         for pk in st.encode(): o.mux(pk)
     print(f'{out}: {total} frames, {total / FPS:.1f} s')
@@ -171,15 +182,15 @@ def join(paths, out):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true'); ap.add_argument('--join', action='store_true')
-    ap.add_argument('--only', nargs='*', choices=list(CLIPS)); ap.add_argument('--redo', action='store_true'); ap.add_argument('--seed', type=int, default=42)
+    ap.add_argument('--only', nargs='*', choices=list(CLIPS)); ap.add_argument('--redo', action='store_true'); ap.add_argument('--seed', type=int)
     a = ap.parse_args()
     if a.check: raise SystemExit(0 if check() else 1)
     if not a.join:
         if not check(): raise SystemExit(1)
-        for i, name in enumerate(CLIPS):
+        for name in CLIPS:
             if a.only and name not in a.only: continue
             if newest(name) and not a.redo: print(name, 'exists, skipped'); continue
-            make(name, a.seed + 10 * i)
+            make(name, SEED[name] if a.seed is None else a.seed)
     clips = [newest(n) for n in CLIPS]
-    if all(clips): join(clips, P / 'output/pahadi-chai.mp4')
+    if all(clips): join(clips, P / 'output/pahadi-chai-silent.mp4'); print('now run mix.py for the sound')
     else: print('not joined yet, clips missing:', [n for n, c in zip(CLIPS, clips) if not c])

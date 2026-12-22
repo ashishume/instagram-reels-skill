@@ -1,0 +1,13 @@
+Pahadi Chai
+
+Sound effects (2026-12-22)
+Mixkit (mixkit.co), Mixkit Sound Effects Free License: free for commercial and social media videos, no redistribution of the files on their own. Not committed.
+To fetch one again: https://assets.mixkit.co/active_storage/sfx/<id>/<id>-preview.mp3 into audio/fx/<id>.mp3
+Used in mix.py: 2725 motorcycle, 2427 breeze through the trees, 1234 birds in the spring forest, 17 little birds singing.
+No music, no voice.
+
+Pictures (2026-12-22)
+Painted with the Codex CLI image tool (gen_frame.py, prompts in frames/prompts.json). Fictional character and place.
+
+Animation (2026-12-22)
+LTX-2.3 image-to-video on the local ComfyUI (gen_ltx.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.

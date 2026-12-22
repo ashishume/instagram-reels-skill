@@ -1,22 +1,33 @@
-# Pahadi Chai — Reel script (draft 2: one shot, wide to close)
+# Pahadi Chai — Reel script (draft 3: ride along, park, sip, look out)
 
 Style: 80s cel anime: painted backgrounds, warm sunrise light, soft film grain
-Format: 9:16 vertical · about 16 s · no brand names
-Sound: none. No voiceover, no foley, no music
+Format: 9:16 vertical · 1080x1920 · 24 fps · about 19 s · no brand names
+Sound: natural only: an old motorcycle, a soft breeze, mountain birds. No voiceover, no music (`mix.py`)
 Text: none on screen
-Made with: three painted key frames (Codex CLI), brought to life by LTX-2.3 on the creator's PC (`gen_ltx.py`)
+Made with: one painted opening frame per shot (Codex CLI, `gen_frame.py`), then real motion by LTX-2.3 on the creator's PC (`gen_ltx.py`)
 Rider: an older man with grey hair, olive jacket, red scarf and a cream vintage helmet, on an old green 1960s motorcycle
 
-## 1 — Far away · 0–3 s · `k1_start`
-Very wide. Sunrise on the snow peaks, a valley full of cloud. The tea stall glows on a cliff edge and the bench is empty. Far back on the hill road, a small headlamp comes round the pines.
-Camera: already gliding slowly forward.
+## 1 — Riding alongside · 0–3.8 s · `n1_track`
+Side view, near. The camera travels right beside the bike at the same speed. Trees, flowers and roadside stones rush past; the snow peaks hardly move.
+Sound: engine cruising, wind.
 
-## 2 — The ride in · 3–9 s · `k1_start` to `k2_arrive`
-The bike follows the road and grows larger. The camera keeps flying forward and reaches the stall as he does. He rolls onto the grass, stops beside the bench and puts one boot down.
+## 2 — Towards the stall · 3.8–6.8 s · `n2_back`
+From close behind. The road bends and the tea stall with its warm bulb grows larger ahead.
+Sound: the engine starts to slow.
 
-## 3 — The sip · 9–16 s · `k3_sip`
-A soft dissolve carries the same forward move into the close-up. Helmet off, both hands around a small glass of chai. He sips, breathes out and smiles, eyes closed. The bike and the mountains are soft behind him.
-Camera: the push slows until it is almost still.
+## 3 — Parking · 6.8–9.9 s · `n3_roll`
+Low, through the grass. He rolls in beside the stall, stops and puts a boot down.
+Sound: idle, then the engine is switched off. Birds take over.
+
+## 4 — The first sip · 9.9–12 s · `n5_glass`
+Extreme close-up from the side. The low sun glows through the glass of chai.
+
+## 5 — The smile · 12–14.8 s · `n4_side`
+Close side profile, the bike soft behind him. He sips, lowers the glass, closes his eyes and smiles.
+
+## 6 — The view · 14.8–19 s · `n6_view`
+Soft dissolve. Wide mountain view with the parked bike in the foreground and him on the bench. The camera pulls back slowly, clouds roll and the sun breaks over the ridge.
+Sound: birds and breeze, fading out.
 
 ## Instagram caption
 Some roads are only for the chai at the end. ☕🏔️

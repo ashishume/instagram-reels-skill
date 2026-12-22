@@ -9,6 +9,7 @@ joining needs av, numpy and pillow, which ComfyUI's own Python already has.
 Set COMFY_DIR if ComfyUI is not in E:/AI/ComfyUI. The graph follows reels/andha-kuan/gen_ltx.py.
 Each clip starts from one painting and the model moves everything after it. An end picture (LTXVAddGuide)
 is possible but unused: a pinned end tends to freeze and then snap.
+Other reels import this file and bring their own CLIPS: see reels/do-cup-chai/clips.py.
 """
 import argparse, json, os, shutil, time, urllib.request, urllib.error
 from itertools import islice
@@ -154,8 +155,12 @@ def join(paths, out):
     from PIL import Image
     def read(p, zoom):
         with av.open(str(p)) as c:
-            for f in c.decode(video=0):
-                im = f.to_image(); w, h = im.size; s = max(1080 / w, 1920 / h) * zoom
+            for k, f in enumerate(c.decode(video=0)):
+                im = f.to_image(); w, h = im.size
+                if callable(zoom):           # a moving zoom: zoom(frame) gives (left, top, size) as parts of a 9:16 picture
+                    s = min(w / 1080, h / 1920); fw, fh = 1080 * s, 1920 * s; l, t, z = zoom(k); x, y = (w - fw) / 2 + l * fw, (h - fh) / 2 + t * fh
+                    yield np.asarray(im.resize((1080, 1920), Image.LANCZOS, (x, y, x + z * fw, y + z * fh)), np.float32); continue
+                s = max(1080 / w, 1920 / h) * zoom
                 im = im.resize((round(w * s), round(h * s)), Image.LANCZOS); x, y = im.width - 1080 if zoom > 1 else (im.width - 1080) // 2, (im.height - 1920) // 2
                 yield np.asarray(im.crop((x, y, x + 1080, y + 1920)), np.float32)
     out.parent.mkdir(exist_ok=True); total = 0
@@ -169,7 +174,7 @@ def join(paths, out):
         tail = []
         for p, (name, (_, _, _, (first, last), fade, _)) in zip(paths, CLIPS.items()):
             buf, k = [], 0
-            for fr in islice(read(p, ZOOM.get(name, 1)), first, last):
+            for fr in islice(read(p, (lambda k, z=ZOOM[name], a=first, n=last - first: z(k - a, n)) if callable(ZOOM.get(name)) else ZOOM.get(name, 1)), first, last):
                 if k < len(tail):
                     t = (k + 1) / (len(tail) + 1); t = t * t * (3 - 2 * t); fr = tail[k] * (1 - t) + fr * t
                 k += 1; buf.append(fr)
@@ -179,7 +184,7 @@ def join(paths, out):
     print(f'{out}: {total} frames, {total / FPS:.1f} s')
 
 
-if __name__ == '__main__':
+def main(out):
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true'); ap.add_argument('--join', action='store_true')
     ap.add_argument('--only', nargs='*', choices=list(CLIPS)); ap.add_argument('--redo', action='store_true'); ap.add_argument('--seed', type=int)
@@ -192,5 +197,8 @@ if __name__ == '__main__':
             if newest(name) and not a.redo: print(name, 'exists, skipped'); continue
             make(name, SEED[name] if a.seed is None else a.seed)
     clips = [newest(n) for n in CLIPS]
-    if all(clips): join(clips, P / 'output/pahadi-chai-silent.mp4'); print('now run mix.py for the sound')
+    if all(clips): join(clips, P / 'output' / out); print('now run mix.py for the sound')
     else: print('not joined yet, clips missing:', [n for n, c in zip(CLIPS, clips) if not c])
+
+
+if __name__ == '__main__': main('pahadi-chai-silent.mp4')

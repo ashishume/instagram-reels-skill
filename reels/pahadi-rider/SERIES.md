@@ -1,23 +1,33 @@
 # Pahadi Rider • Instagram Reels series
 
-One old man, one old green bike, one quiet moment in the hills per reel. No voice, no text on screen, natural sound only. Each reel is 15 to 20 seconds, 9:16, and works on its own.
+One old man, one old green bike, one quiet moment in the hills per reel. No voice, no text on screen, natural sound only. Each reel is 15 to 20 seconds, or up to 30 when the story needs it, 9:16, and works on its own.
 
-**Progress • 1 video built.** Statuses in order: Idea, Script draft, Video built, Uploaded. Update the table whenever one changes.
+**Progress • 2 videos built.** Statuses in order: Idea, Script draft, Video built, Uploaded. Update the table whenever one changes.
 
-| Reel | Title | Status | The moment | Outfit |
-|---|---|---|---|---|
-| 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | Video built | One cup of chai at a stall above the clouds | chai |
-| 02 | Pehli Barf | Idea | First snow, and a hot bowl of noodles in cold hands | snow |
-| 03 | Do Cup Chai | Idea | He still orders two cups. One is for her, on the empty side of the bench | tweed |
-| 04 | Christmas Eve | Idea | He brings a small pine tree to a village church | christmas |
-| 05 | Baarish aur Bhutta | Idea | Waiting out the rain with roasted corn | rain |
-| 06 | The Last Ferry | Idea | He and the bike cross a golden river on a wooden boat | river |
-| 07 | Nayi Bike | Idea | The day he brought the bike home new, and her first ride on it | young couple |
-| 08 | Laal Muffler | Idea | She ties her red scarf around his neck. Cut to today: he is still wearing it | past and chai |
-| 09 | Pichhli Seat | Idea | He rides alone. In the mirror, for a moment, she is sitting behind him | chai |
-| 10 | Chaar Log, Ek Bike | Idea | The whole family squeezed on the bike, then the same road with only him | past and chai |
-| 11 | Video Call | Idea | His children call from abroad. He turns the phone to show them the mountains | tweed |
-| 12 | Woh Jagah | Idea | He rides to her favourite view with rhododendrons, and sits beside them | chai |
+**Order: from old to young.** Every reel is a separate story. He is 60 in the first ones and younger in each one after, until the day he first saw his wife. The full stories are in [STORIES.md](STORIES.md).
+
+| Reel | Title | His age | Status |
+|---|---|---|---|
+| 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | 60 | Video built |
+| 02 | [Do Cup Chai](../do-cup-chai/script/SCRIPT.md) | 60 | Video built |
+| 03 | Video Call | 60 | Idea |
+| 04 | Laal Muffler | 59 | Idea |
+| 05 | Alvida | 50 | Idea |
+| 06 | Chaar Log, Ek Bike | 34 | Idea |
+| 07 | Naya Mehmaan | 26 | Idea |
+| 08 | Nayi Bike | 25 | Idea |
+| 09 | Pehli Nazar | 24 | Idea |
+| 10 | Woh Jagah | 60 | Idea |
+
+**Extras, set today, that can be posted at any time:**
+
+| Title | The moment | Outfit |
+|---|---|---|
+| Pehli Barf | First snow, and a hot bowl of noodles in cold hands | snow |
+| Christmas Eve | He brings a small pine tree to a village church | christmas |
+| Baarish aur Bhutta | Waiting out the rain with roasted corn | rain |
+| The Last Ferry | He and the bike cross a golden river on a wooden boat | river |
+| Pichhli Seat | He rides alone. In the mirror, for a moment, she is behind him. Post after reel 04 | chai |
 
 Christmas Eve only works if it is posted by 24 December.
 
@@ -25,7 +35,7 @@ Christmas Eve only works if it is posted by 24 December.
 
 He met his wife when he was young, and the green bike was new. They loved each other very much and raised a son and a daughter in the hills. She has died. The children are married and live abroad, and they love him, but the house is quiet. He still rides to the places they went together.
 
-- **The red scarf was hers.** In memories she wears it and he does not. Today he always wears it.
+- **The red scarf was hers.** She gives it to him at the end of reel 04. In every earlier year she wears it and he does not. Today he always wears it, except in reel 02, where he lays it in her place on the bench.
 - **The bike is the same bike.** Glossy and without bags in memories; chipped, with canvas bags, today.
 - **Memories look warmer:** golden, a little faded, like an old photograph. Today keeps the blue and amber look of Pahadi Chai.
 - **Keep it gentle.** He misses her, but he also enjoys the view. End on warmth, not despair. Never show her illness or death.
@@ -52,8 +62,8 @@ Jacket, sweater, trousers and shoes, one outfit per reel, listed under `outfits`
 
 ## Making an episode
 
-1. Create `reels/<slug>/` with the same layout as `reels/pahadi-chai/`, and copy its `gen_frame.py`, `gen_ltx.py` and `mix.py`.
-2. Write the shot list and get it approved before painting or rendering.
+1. Create `reels/<slug>/` with `script/`, `frames/prompts.json`, a `clips.py` (the shots) and a `sound.py` (when each sound plays), as in `reels/do-cup-chai/`. Do not copy the tools: all reels share `gen_frame.py`, `gen_ltx.py` and `soundkit.py` in `reels/pahadi-chai/`.
+2. Pick shots from [SHOTS.md](SHOTS.md), write the shot list and get it approved before painting or rendering.
 3. Paint one opening frame per shot with Codex. Attach `refs/him_now.png` when he is seen (and `refs/face_side.png` for close-ups), the matching family sheet for anyone else, and `refs/bike_side.png` when the bike is seen, plus the closest matching angle. In an episode's `frames/prompts.json`, list them under `_refs` as `../../pahadi-rider/refs/him_now`.
 4. Compare every frame with `refs/` side by side. Repaint if the face or bike has drifted.
 5. Animate with the local LTX model, check every clip, then cut and mix.
@@ -64,6 +74,7 @@ To paint another character sheet, add it to `refs/prompts.json` and run `python 
 
 - Riding beside him, following from behind, close side views and slow pull-backs all moved well.
 - Avoid wind in close-ups: the scarf flew over his face.
+- Near a shop or a person, the bike rolls at walking speed. In Pahadi Chai it came in too fast. Start the shot close to the stall, so there is little distance left to ride, and keep the camera still. This worked in Do Cup Chai.
 - Say that he and the bike stay in the picture, or the camera drifts away from them.
 - Keep him in side view when he wears the helmet. When he turned to the camera, his face changed and the beard faded.
 - Two people touching or handing things over is the riskiest shot. Show hands only, or cut before contact.

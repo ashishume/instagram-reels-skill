@@ -1,12 +1,13 @@
 """Paint frames with the Codex CLI (same job as gen_frame.sh, but runs on Windows too).
 Usage: python gen_frame.py n1_track n2_back ...        several shots are painted side by side
        python gen_frame.py n1_track --out n1_track_b   another take under a new name
-A shot listed in "_refs" of frames/prompts.json is painted from those reference pictures. MODEL / EFFORT can be set in the environment."""
+A shot listed in "_refs" of frames/prompts.json is painted from those reference pictures. MODEL / EFFORT can be set in the environment.
+Another reel uses the same script: REEL=../do-cup-chai python gen_frame.py s1_ride   (paints from that reel's frames/prompts.json)"""
 import argparse, json, os, shutil, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-P = Path(__file__).resolve().parent
+P = Path(os.environ.get('REEL', Path(__file__).parent)).resolve()
 J = json.loads((P / 'frames/prompts.json').read_text(encoding='utf-8'))
 
 

@@ -1,0 +1,68 @@
+{
+  "sheet": "Character reference sheet on a plain, flat, warm off-white background with nothing else in the picture: no scenery, no props, no labels, no lines or boxes between the views. Every view shows exactly the same design, evenly lit.",
+  "style": "Style: hand-painted 1980s Japanese cel-anime film art, exactly the same drawing and colouring style as the attached pictures: clean thin ink outlines, flat cel colours with one soft shadow tone, realistic adult proportions for adults and natural proportions for children, fine film grain. Natural hands with five fingers. No text, no letters, no logos, no watermark, no border.",
+  "wide": "Wide landscape picture, 3:2.",
+  "tall": "Very tall, narrow 9:16 phone-screen portrait, the height 1.78 times the width.",
+  "sheets": {
+    "him_now": {
+      "refs": [
+        "face_side",
+        "face_smile",
+        "face_helmet"
+      ],
+      "prompt": "the same old man as in the attached pictures, with exactly the same face: about sixty years old, lean face with a straight strong nose, warm light-brown skin, short thick messy grey hair, thick dark-grey eyebrows, calm brown eyes with crow's-feet, soft lines on forehead and cheeks, short neat grey beard and moustache. Body: normal, healthy build, lightly fit for his age from years of riding: average height, flat stomach, natural shoulders, straight relaxed back and an easy upright posture; not muscular, not thin, not heavy, no belly, not hunched; clothes fit him neatly without being tight or baggy. He wears a red wool scarf, a dark olive field jacket, khaki trousers, brown lace-up boots, no helmet, hands relaxed at his sides, a calm gentle expression. In the front view his face must clearly be the same man as in the attached side views. Show the same person four times side by side: large head-and-shoulders front view, large head-and-shoulders three-quarter view, large head-and-shoulders side profile facing right, and one full-body standing front view from head to shoes."
+    },
+    "him_young": {
+      "refs": [
+        "face_side",
+        "face_smile"
+      ],
+      "prompt": "the same man as in the attached pictures, but young, about twenty-six years old: exactly the same bone structure, straight strong nose, ears, thick eyebrows, calm brown eyes and warm light-brown skin, now with smooth skin without wrinkles, thick messy black hair in the same style, and a short neat black moustache with a clean-shaven chin; normal, lightly fit build. He wears a brown 1980s leather jacket over a cream shirt, dark blue jeans and brown lace-up boots, NO scarf, a light confident smile. Show the same person four times side by side: large head-and-shoulders front view, large head-and-shoulders three-quarter view, large head-and-shoulders side profile facing right, and one full-body standing front view from head to shoes."
+    },
+    "wife_young": {
+      "refs": [
+        "face_side"
+      ],
+      "prompt": "The attached picture is only an example of the painting style; do not paint that man. Paint a young Indian woman from the Himalayan hills, about twenty-four years old: soft oval face, large warm dark-brown eyes with a playful look, gently arched black eyebrows, small straight nose with a small round gold nose stud on her right nostril, clear skin with no moles, warm light-brown skin, dimples when she smiles, long black hair in one thick loose braid over her shoulder with a few loose strands at the forehead; normal slim build, average height. She wears a modest mustard-yellow cotton salwar kameez with small white flowers, simple small gold earrings, a red wool scarf (the same red as in the attached picture) wrapped loosely around her neck, and simple brown leather shoes. A warm, bright smile. Show the same person four times side by side: large head-and-shoulders front view, large head-and-shoulders three-quarter view, large head-and-shoulders side profile facing right, and one full-body standing front view from head to shoes."
+    },
+    "bike_new": {
+      "refs": [
+        "bike_side",
+        "bike_front",
+        "bike_rear"
+      ],
+      "prompt": "the same 1960s motorcycle as in the attached pictures with exactly the same design and proportions, but BRAND NEW as it was the day it was bought: deep glossy dark green paint without a single chip or scratch on the teardrop tank and mudguards, gleaming chrome exhaust, mirrors and headlamp ring, clean spoked wheels with new black tyres, clean brown leather seat with room for two people, round red tail light, NO bags on the back, no badge, no number plate. No people. Show the motorcycle four times: large side view facing right, large three-quarter front view, rear view, and a close-up of the shining tank and round headlamp."
+    },
+    "wife_old": {
+      "refs": [
+        "wife_young",
+        "him_now"
+      ],
+      "prompt": "the same woman as in the first attached picture, but older, about fifty-seven years old: exactly the same oval face, eyes, eyebrows, nose with the small round gold stud on her right nostril (the nostril facing us in the views that look to the right) and the same dimpled smile, no moles, now with gentle wrinkles around her eyes and mouth, slightly softer cheeks, and long grey-and-silver hair with a few dark strands tied in a low loose braid; normal healthy build. She wears a modest maroon cotton saree with a thin gold border, a cream hand-knitted cardigan, small gold earrings and the same red wool scarf around her shoulders. A tender, loving smile. The second attached picture shows her husband and is only for matching age and painting style; do not paint him. Show the same person four times side by side: large head-and-shoulders front view, large head-and-shoulders three-quarter view, large head-and-shoulders side profile facing right, and one full-body standing front view from head to shoes."
+    },
+    "kids": {
+      "refs": [
+        "him_young",
+        "wife_young"
+      ],
+      "prompt": "the son and daughter of the two people in the attached pictures, in an ordinary happy childhood portrait. The son is eight years old, clearly a small child and not a teenager, with a round soft face and a child's proportions, a little taller than his sister: a small short nose, his father's thick eyebrows and messy black hair, his mother's large dark-brown eyes. The daughter is six years old: her mother's oval face, dimples and large warm eyes, her father's eyebrows, black hair in two short braids with red ribbons. The boy wears a navy-blue hand-knitted sweater, grey trousers and brown shoes; the girl wears a mustard-yellow hand-knitted sweater over a cream long-sleeved dress, thick brown leggings and brown shoes. Cheerful, natural expressions. Do not paint the parents. Two people, and for each of them: a large head-and-shoulders front view, a large head-and-shoulders side profile, and a full-body standing view. The boy or man on the left half, the girl or woman on the right half."
+    },
+    "couple_young": {
+      "scene": true,
+      "refs": [
+        "him_young",
+        "wife_young",
+        "bike_new"
+      ],
+      "prompt": "A happy memory from long ago, golden and warm like an old photograph. The young man from the first attached picture and the young woman from the second attached picture, exactly the same faces and clothes, ride together on the brand new glossy green motorcycle from the third attached picture along a Himalayan hill road at golden hour. Side view, near the camera, the motorcycle travelling from left to right and filling most of the picture's width, complete. He holds the handlebar and smiles; she sits behind him with one arm around his waist, laughing, her braid and the red scarf around HER neck streaming in the wind. He wears no scarf. Red rhododendron trees in bloom along the road, layers of blue ridges and golden snow peaks behind. Two people only. Natural hands."
+    },
+    "kids_grown": {
+      "refs": [
+        "kids",
+        "him_young",
+        "wife_young"
+      ],
+      "prompt": "the same boy and girl as in the first attached picture, now grown up and living abroad. The son is about thirty-four years old: clearly the same boy, with his father's straight nose and thick eyebrows, his mother's large dark-brown eyes, short neat black hair and light stubble; he wears a charcoal wool overcoat over a navy sweater, dark trousers and leather shoes, and a simple gold wedding ring. The daughter is about thirty-one years old: clearly the same girl, with her mother's oval face, dimples and warm eyes, shoulder-length black hair; she wears a camel-coloured long coat over a cream sweater, dark trousers and ankle boots, and a simple gold wedding ring. Normal builds, warm but slightly wistful expressions. Do not paint the parents. Two people, and for each of them: a large head-and-shoulders front view, a large head-and-shoulders side profile, and a full-body standing view. The boy or man on the left half, the girl or woman on the right half."
+    }
+  }
+}

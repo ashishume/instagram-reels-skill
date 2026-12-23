@@ -2,9 +2,11 @@
 
 One old man, one old green bike, one quiet moment in the hills per reel. No voice, no text on screen, natural sound only. Each reel is 15 to 20 seconds, or up to 30 when the story needs it, 9:16, and works on its own.
 
-**Progress • 2 videos built.** Statuses in order: Idea, Script draft, Video built, Uploaded. Update the table whenever one changes.
+**Progress • 3 videos built.** Statuses in order: Idea, Script draft, Video built, Uploaded. Update the table whenever one changes.
 
 **Order: from old to young.** Every reel is a separate story. He is 60 in the first ones and younger in each one after, until the day he first saw his wife. The full stories are in [STORIES.md](STORIES.md).
+
+**Every story is connected.** Read [RULES.md](RULES.md) before writing a new one.
 
 | Reel | Title | His age | Status |
 |---|---|---|---|
@@ -23,6 +25,7 @@ One old man, one old green bike, one quiet moment in the hills per reel. No voic
 
 | Title | The moment | Outfit |
 |---|---|---|
+| [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (video built) | He and his wife share an evening chai on the bench from reel 02. In one blink she is gone, and her glass is still full. Post after reel 02 | tweed |
 | Pehli Barf | First snow, and a hot bowl of noodles in cold hands | snow |
 | Christmas Eve | He brings a small pine tree to a village church | christmas |
 | Baarish aur Bhutta | Waiting out the rain with roasted corn | rain |
@@ -35,7 +38,7 @@ Christmas Eve only works if it is posted by 24 December.
 
 He met his wife when he was young, and the green bike was new. They loved each other very much and raised a son and a daughter in the hills. She has died. The children are married and live abroad, and they love him, but the house is quiet. He still rides to the places they went together.
 
-- **The red scarf was hers.** She gives it to him at the end of reel 04. In every earlier year she wears it and he does not. Today he always wears it, except in reel 02, where he lays it in her place on the bench.
+- **The red scarf was hers.** She gives it to him at the end of reel 04. In every earlier year she wears it and he does not. Today he always wears it, except in reel 02, where he lays it in her place on the bench, and in Aadhi Bench, where she wears it while he imagines her.
 - **The bike is the same bike.** Glossy and without bags in memories; chipped, with canvas bags, today.
 - **Memories look warmer:** golden, a little faded, like an old photograph. Today keeps the blue and amber look of Pahadi Chai.
 - **Keep it gentle.** He misses her, but he also enjoys the view. End on warmth, not despair. Never show her illness or death.
@@ -45,7 +48,7 @@ He met his wife when he was young, and the green bike was new. They loved each o
 | Him | About 26, black hair and moustache | About 60 | `him_young`, `him_now` |
 | His wife | About 24, black braid, yellow dress | Seen in memories up to about 57 | `wife_young`, `wife_old` |
 | Son | 8, navy sweater | About 34, abroad | `kids`, `kids_grown` |
-| Daughter | 6, red ribbons | About 31, abroad | `kids`, `kids_grown` |
+| Daughter | 6, red ribbons | About 32, abroad | `kids`, `kids_grown` |
 | The bike | New and glossy | Chipped, with bags | `bike_new`, `bike_side` |
 
 ## What never changes
@@ -62,7 +65,7 @@ Jacket, sweater, trousers and shoes, one outfit per reel, listed under `outfits`
 
 ## Making an episode
 
-1. Create `reels/<slug>/` with `script/`, `frames/prompts.json`, a `clips.py` (the shots) and a `sound.py` (when each sound plays), as in `reels/do-cup-chai/`. Do not copy the tools: all reels share `gen_frame.py`, `gen_ltx.py` and `soundkit.py` in `reels/pahadi-chai/`.
+1. Answer the seven questions at the end of [RULES.md](RULES.md). Then create `reels/<slug>/` with `script/`, `frames/prompts.json`, a `clips.py` (the shots) and a `sound.py` (when each sound plays), as in `reels/do-cup-chai/`. Do not copy the tools: all reels share `gen_frame.py`, `gen_ltx.py` and `soundkit.py` in `reels/pahadi-chai/`.
 2. Pick shots from [SHOTS.md](SHOTS.md), write the shot list and get it approved before painting or rendering.
 3. Paint one opening frame per shot with Codex. Attach `refs/him_now.png` when he is seen (and `refs/face_side.png` for close-ups), the matching family sheet for anyone else, and `refs/bike_side.png` when the bike is seen, plus the closest matching angle. In an episode's `frames/prompts.json`, list them under `_refs` as `../../pahadi-rider/refs/him_now`.
 4. Compare every frame with `refs/` side by side. Repaint if the face or bike has drifted.

@@ -42,6 +42,7 @@ CLIPS = {   # name: (first picture, end picture or None, frames = 8n+1, (first, 
 }
 SEED = {'n1_track': 42, 'n2_back': 52, 'n3_roll': 62, 'n5_glass': 153, 'n4_side': 72, 'n6_view': 55}   # the takes used in the reel
 ZOOM = {'n6_view': 1.07}         # enlarge and keep the right side: hides a stray leaf at the left edge
+LOOK = {}                        # name: function(picture, frame, frames used) -> picture; colour or light added while joining
 NEG = 'photorealistic, morphing, distorted face, extra fingers, extra limbs, second rider, duplicate motorcycle, riding backwards, still picture, frozen, text, watermark, scene cut'
 
 
@@ -175,6 +176,7 @@ def join(paths, out):
         for p, (name, (_, _, _, (first, last), fade, _)) in zip(paths, CLIPS.items()):
             buf, k = [], 0
             for fr in islice(read(p, (lambda k, z=ZOOM[name], a=first, n=last - first: z(k - a, n)) if callable(ZOOM.get(name)) else ZOOM.get(name, 1)), first, last):
+                if name in LOOK: fr = LOOK[name](fr, k, last - first)
                 if k < len(tail):
                     t = (k + 1) / (len(tail) + 1); t = t * t * (3 - 2 * t); fr = tail[k] * (1 - t) + fr * t
                 k += 1; buf.append(fr)

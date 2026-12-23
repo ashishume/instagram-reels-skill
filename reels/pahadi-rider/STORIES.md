@@ -17,13 +17,7 @@ Each reel is its own small story and makes sense alone. Watched in order, he get
 
 ## How every reel works
 
-- **15 to 20 seconds with five or six shots,** or up to 30 seconds when the story needs it. Shot codes such as `R2` are explained in [SHOTS.md](SHOTS.md).
-- **Memory reels (04 to 09) end with two seconds of today:** the same place and the same camera angle, but he is old and alone. That one cut shows how much he misses it.
-- **Each reel leaves a clue** that the next one explains, so people want to go back or follow.
-- **Do not show her face before reel 04.** Until then she is only a second cup, an empty seat and a scarf.
-- **The light gets warmer as he gets younger:** cold blue at 60, golden at 34, glowing sunset at 24.
-- **The bike gets newer too:** chipped with bags, then a few scratches, then glossy.
-- **The scarf:** he wears it from the end of reel 04 to today. In every earlier year it is hers. He takes it off only in reel 02, to give it her place on the bench.
+The rules that connect the stories, with the timeline and the question each reel leaves, are in [RULES.md](RULES.md). Shot codes such as `R2` are explained in [SHOTS.md](SHOTS.md). A reel has 15 to 20 seconds with five or six shots, or up to 30 seconds when the story needs it.
 
 ---
 
@@ -51,7 +45,7 @@ Their last winter together. Two silver-haired people on the old bike in light sn
 
 - **Shots:** L1 with both of them older → A7 → L5 → L4 → today: M4
 - **Today:** the same fireplace, cold. He pulls the scarf closer
-- **Clue:** her face, seen for the first time
+- **Clue:** a photograph of two children beside the fire
 - **Sound:** crackling fire, soft snow, her laugh
 
 ## 05 · Alvida · age 50
@@ -78,7 +72,7 @@ The slowest ride of his life. She sits beside the parked bike with a small bundl
 
 - **Shots:** B2 → tiny fingers around his thumb → the three of them walking at sunset → M8 with a warm, full window
 - **Today:** the same window, one light, one shape
-- **Clue:** the first height mark on a new wooden door
+- **Clue:** the first height mark on a new wooden door answers reel 03. The spotless green bike leads to reel 08
 - **Sound:** no engine at all, only footsteps, birds and a sleepy baby
 
 ## 08 · Nayi Bike · age 25

@@ -68,7 +68,7 @@ Each thing always means the same.
 
 - **Today:** blue, with a little amber.
 - **Memories:** golden and slightly faded. The younger he is, the warmer the light.
-- **When he imagines her:** warm while she is there. It cools the moment she is gone.
+- **When he imagines her:** warm while she is there. She fades slowly, and the light cools as she goes.
 
 ## When we see her
 

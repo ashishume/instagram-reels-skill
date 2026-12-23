@@ -25,7 +25,7 @@ One old man, one old green bike, one quiet moment in the hills per reel. No voic
 
 | Title | The moment | Outfit |
 |---|---|---|
-| [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (video built) | He and his wife share an evening chai on the bench from reel 02. In one blink she is gone, and her glass is still full. Post after reel 02 | tweed |
+| [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (video built) | He and his wife share an evening chai on the bench from reel 02. Slowly she fades away, and her glass is still full. Post after reel 02 | tweed |
 | Pehli Barf | First snow, and a hot bowl of noodles in cold hands | snow |
 | Christmas Eve | He brings a small pine tree to a village church | christmas |
 | Baarish aur Bhutta | Waiting out the rain with roasted corn | rain |

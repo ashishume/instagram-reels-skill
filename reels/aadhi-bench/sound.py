@@ -8,7 +8,7 @@ from soundkit import S, air, amp, filt, n
 LAUGH = 'laugh_13'                     # the take used in the reel
 cut, t = [0.], 0.                      # start of each shot, then the end of the film
 for _, _, _, (a, b), fade, _ in CLIPS.values(): t += (b - a - fade) / 24; cut.append(t)
-RIDE, CHAI, HER, HIM, WITH, GONE, TEA, SIP, VIEW, END = cut; T = n(END); curve = lambda *pts: kit.curve(T, *pts)
+RIDE, CHAI, HER, HIM, WITH, GONE, CLOSE, TEA, SIP, VIEW, END = cut; T = n(END); curve = lambda *pts: kit.curve(T, *pts)
 
 
 def own(name):                         # a take from voice_fx.py, trimmed to where it can be heard
@@ -24,13 +24,14 @@ def put(x, at, db, most=9.):           # place one sound in the film, softly in 
 
 bike = kit.engine(T, 9.) * curve((0, -14), (.4, -4), (CHAI - .1, -5), (CHAI + .5, -40), (CHAI + .6, -90), (END, -90))     # rides on, then the cut to the bench
 bike = air(bike, .10, .9)
-wind = kit.breeze(T) * curve((0, 1), (CHAI, -4), (GONE, -4), (GONE + .3, 1), (TEA, 0), (TEA + .4, -7), (SIP, -4), (VIEW + 1.5, 0), (END, 0))
-quiet = ((GONE - .02, 1), (GONE + .02, -60))            # the birds stop in the instant she is gone
-wood = kit.forest(T) * curve((0, -7), (CHAI, -1), quiet[0], quiet[1], (SIP - .5, -60), (SIP + 1.5, -5), (VIEW + 1.5, 1), (END, 2))
-near = kit.songbirds(T, (CHAI + .2, 0., 2.1, -31, .2), (HER + .6, 2.4, 1.6, -31, .3), (SIP + 1.9, 2.4, 1.6, -31, .7), (VIEW + 1.6, 5., 2.6, -29, .25)) * curve((0, 0), (GONE - .02, 0), (GONE + .02, -60), (SIP, -60), (SIP + .5, 0), (END, 0))
+wind = kit.breeze(T) * curve((0, 1), (CHAI, -4), (GONE, -4), (GONE + 3.2, 0), (CLOSE + 1, -3), (TEA, -4), (TEA + .4, -7), (SIP, -4), (VIEW + 1.5, 0), (END, 0))
+quiet = ((GONE, -1), (GONE + 1.7, -9), (GONE + 3.4, -60))      # the birds grow quiet as slowly as she fades
+wood = kit.forest(T) * curve((0, -7), (CHAI, -1), *quiet, (SIP - .5, -60), (SIP + 1.5, -5), (VIEW + 1.5, 1), (END, 2))
+near = kit.songbirds(T, (CHAI + .2, 0., 2.1, -31, .2), (HER + .6, 2.4, 1.6, -31, .3), (SIP + 1.9, 2.4, 1.6, -31, .7), (VIEW + 1.6, 5., 2.6, -29, .25)) * curve((0, 0), *quiet, (SIP, -60), (SIP + .5, 0), (END, 0))
 ha = filt(own(LAUGH), 140, 'highpass')
 far = air(filt(filt(ha, 350, 'highpass'), 2200, 'lowpass'), .75, 2.4)
-laugh = (put(ha, CHAI + .5, -25) + put(ha, HIM + .2, -32)) * curve((0, 0), (GONE - .02, 0), (GONE + .02, -90), (END, -90)) + put(np.vstack([far, np.zeros((n(.5), 2))]), VIEW + 2., -33)
+echo = np.vstack([far, np.zeros((n(.5), 2))])
+laugh = put(ha, CHAI + .4, -25) + put(ha, HIM + .1, -32) + put(echo, GONE + .9, -34) + put(echo, VIEW + 2., -33)      # like an echo: once while she fades, once at the end
 def hum(sec=.42):                      # a phone motor on a wooden bench: a low hum with a soft start and stop and a little rattle
     k = np.arange(n(sec)) / S; rng = np.random.default_rng(5); wob = np.cumsum(filt(rng.normal(size=len(k)), 12, 'lowpass')) ; f = 2 * np.pi * (168 * k + wob / max(abs(wob).max(), 1e-9) * .25)
     x = sum(a * np.sin(m * f) for m, a in ((1, 1), (2, .5), (3, .22), (4, .1))) + .12 * filt(rng.normal(size=len(k)), 900, 'lowpass') * (np.sin(f) > .6)

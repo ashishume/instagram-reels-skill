@@ -2,37 +2,39 @@
 
 One old man, one old green bike, one quiet moment in the hills per reel. No voice, no text on screen, natural sound only. Each reel is 15 to 20 seconds, or up to 30 when the story needs it, 9:16, and works on its own.
 
-**Progress • 3 videos built.** Statuses in order: Idea, Script draft, Video built, Uploaded. Update the table whenever one changes.
+**Every story is connected.** Read [RULES.md](RULES.md) before writing a new one. The full stories are in [STORIES.md](STORIES.md).
 
-**Order: from old to young.** Every reel is a separate story. He is 60 in the first ones and younger in each one after, until the day he first saw his wife. The full stories are in [STORIES.md](STORIES.md).
+## The list of reels
 
-**Every story is connected.** Read [RULES.md](RULES.md) before writing a new one.
+**3 of 16 built. Next to make: 03 Video Call.** (Updated 2026-12-23.) This is also the order to post and watch them in. Statuses: Idea, Script draft, Video built, Uploaded. Update this list whenever one changes.
 
-| Reel | Title | His age | Status |
-|---|---|---|---|
-| 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | 60 | Video built |
-| 02 | [Do Cup Chai](../do-cup-chai/script/SCRIPT.md) | 60 | Video built |
-| 03 | Video Call | 60 | Idea |
-| 04 | Laal Muffler | 59 | Idea |
-| 05 | Alvida | 50 | Idea |
-| 06 | Chaar Log, Ek Bike | 34 | Idea |
-| 07 | Naya Mehmaan | 26 | Idea |
-| 08 | Nayi Bike | 25 | Idea |
-| 09 | Pehli Nazar | 24 | Idea |
-| 10 | Woh Jagah | 60 | Idea |
+He is 60 in the first reels and younger in each one after, until the day he first saw his wife. The last reel comes back to today.
 
-**Extras, set today, that can be posted at any time:**
+| | Reel | Title | His age | What happens | Status |
+|---|---|---|---|---|---|
+| 1 | 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | 60 | He rides alone for a cup of chai | ✅ Video built |
+| 2 | 02 | [Do Cup Chai](../do-cup-chai/script/SCRIPT.md) | 60 | He orders two cups and lays his red scarf in the empty place | ✅ Video built |
+| 3 | Extra | [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) | 60 | He shares an evening chai with his wife. Slowly she fades away, and her glass is still full | ✅ Video built |
+| 4 | 03 | **Video Call** | 60 | His phone rings: his children, far away | Idea 👉 next |
+| 5 | 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf | Idea |
+| 6 | Extra | Pichhli Seat | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea |
+| 7 | 05 | Alvida | 50 | The day the children left home | Idea |
+| 8 | 06 | Chaar Log, Ek Bike | 34 | A family picnic with four people and one bike | Idea |
+| 9 | 07 | Naya Mehmaan | 26 | Bringing their first baby home | Idea |
+| 10 | 08 | Nayi Bike | 25 | The new bike, and her first ride | Idea |
+| 11 | 09 | Pehli Nazar | 24 | The first time he saw her | Idea |
+| 12 | 10 | Woh Jagah | 60 | Back to today, under the same tree | Idea |
 
-| Title | The moment | Outfit |
-|---|---|---|
-| [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (video built) | He and his wife share an evening chai on the bench from reel 02. Slowly she fades away, and her glass is still full. Post after reel 02 | tweed |
-| Pehli Barf | First snow, and a hot bowl of noodles in cold hands | snow |
-| Christmas Eve | He brings a small pine tree to a village church | christmas |
-| Baarish aur Bhutta | Waiting out the rain with roasted corn | rain |
-| The Last Ferry | He and the bike cross a golden river on a wooden boat | river |
-| Pichhli Seat | He rides alone. In the mirror, for a moment, she is behind him. Post after reel 04 | chai |
+**Season extras.** These are set today and can go between any two reels above:
 
-Christmas Eve only works if it is posted by 24 December.
+| Title | What happens | Best time to post | Outfit | Status |
+|---|---|---|---|---|
+| Christmas Eve | He brings a small pine tree to a village church | By 24 December only. If missed, next year | christmas | Idea |
+| Pehli Barf | First snow, and a hot bowl of noodles in cold hands | December to February | snow | Idea |
+| The Last Ferry | He and the bike cross a golden river on a wooden boat | Any time | river | Idea |
+| Baarish aur Bhutta | Waiting out the rain with roasted corn | June to September | rain | Idea |
+
+Outfits of the other extras: Aadhi Bench `tweed`, Pichhli Seat `chai`. Before reels 05, 06, 09 and 10 can be painted, some character pictures are still missing: see the end of [STORIES.md](STORIES.md).
 
 ## His story
 

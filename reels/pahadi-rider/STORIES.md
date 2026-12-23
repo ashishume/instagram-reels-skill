@@ -5,7 +5,8 @@ Each reel is its own small story and makes sense alone. Watched in order, he get
 | Reel | Title | His age | The story |
 |---|---|---|---|
 | 01 | Pahadi Chai (built) | 60 | He rides alone for a cup of chai |
-| 02 | Do Cup Chai | 60 | He orders two cups, and lays his red scarf in the empty place |
+| 02 | Do Cup Chai (built) | 60 | He orders two cups, and lays his red scarf in the empty place |
+| Extra | [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (built) | 60 | He shares an evening chai with his wife, and slowly she fades away |
 | 03 | Video Call | 60 | His children call from far away |
 | 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf |
 | 05 | Alvida | 50 | The day the children left home |
@@ -14,6 +15,8 @@ Each reel is its own small story and makes sense alone. Watched in order, he get
 | 08 | Nayi Bike | 25 | The new bike, and her first ride |
 | 09 | Pehli Nazar | 24 | The first time he saw her |
 | 10 | Woh Jagah | 60 | Back to today, under the same tree |
+
+What is built, what comes next and the season extras are in [SERIES.md](SERIES.md).
 
 ## How every reel works
 

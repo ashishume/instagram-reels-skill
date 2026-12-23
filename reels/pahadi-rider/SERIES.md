@@ -15,7 +15,7 @@ He is 60 in the first reels and younger in each one after, until the day he firs
 | 1 | 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | 60 | He rides alone for a cup of chai | ✅ Video built |
 | 2 | 02 | [Do Cup Chai](../do-cup-chai/script/SCRIPT.md) | 60 | He orders two cups and lays his red scarf in the empty place | ✅ Video built |
 | 3 | Extra | [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) | 60 | He shares an evening chai with his wife. Slowly she fades away, and her glass is still full | ✅ Video built |
-| 4 | 03 | **Video Call** | 60 | His phone rings: his children, far away | Idea 👉 next |
+| 4 | 03 | **[Video Call](../video-call/script/SCRIPT.md)** | 60 | His two small children play in front of him and vanish. Then his phone rings: the same two, grown up and far away | Script draft 👉 next |
 | 5 | 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf | Idea |
 | 6 | Extra | Pichhli Seat | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea |
 | 7 | 05 | Alvida | 50 | The day the children left home | Idea |

@@ -2,17 +2,17 @@
 
 ## Instagram caption
 
-One phone. Nearly 15 lakh people watching at the same second. How does that not break? 📱
+One phone. Nearly 1.5 million people watching at the same second. So why doesn't it break? 📱
 
-Watch till the end, the trick is something you did in college too.
+Scout and Qazi each went live after Bigg Boss, to more than a million people. The trick that keeps a live running is something you did in college too. Watch till the end.
 
-Save this and send it to the friend who never missed a single live.
+Save this, and send it to the friend who never misses a live. 🔥
 Follow @daily_new_stories9 for more simple explainers.
 
 Viewer numbers are as reported by the media, not confirmed by Instagram. The teacher and the crowds are AI-generated.
 Clip of Qazi: Bol Bollywood on YouTube, CC BY 3.0, shortened.
 
-#Tech #HowItWorks #InstagramLive #BiggBoss20 #LearnOnInstagram
+#BiggBoss #BiggBoss20 #InstagramLive #Tech #Trending
 
 ## YouTube title
 

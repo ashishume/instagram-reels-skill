@@ -1,0 +1,9 @@
+Laal Muffler
+
+Sound effects (2026-12-24): the same Mixkit recordings as Pahadi Chai, read from reels/pahadi-rider/pahadi-chai/audio/fx (list and licence in reels/pahadi-rider/pahadi-chai/CREDITS).
+Used in sound.py: 2725 motorcycle, 2427 breeze through the trees (only its low part, the hiss sounded like rain). No music, no spoken words.
+Her laugh is the one from Aadhi Bench. It is not a recording: it was made on this PC with the sound half of LTX-2.3. A crackling fire was made the same way (voice_fx.py) but taken out again, it sounded like a glitch.
+
+Pictures (2026-12-24): painted with the Codex CLI image tool (reels/pahadi-rider/pahadi-chai/gen_frame.py, prompts in frames/prompts.json). Fictional characters and place.
+
+Animation (2026-12-24): LTX-2.3 image-to-video on the local ComfyUI (clips.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.

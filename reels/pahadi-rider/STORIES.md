@@ -8,7 +8,7 @@ Each reel is its own small story and makes sense alone. Watched in order, he get
 | 02 | Do Cup Chai (uploaded) | 60 | He orders two cups, and lays his red scarf in the empty place |
 | Extra | [Aadhi Bench](aadhi-bench/script/SCRIPT.md) (uploaded) | 60 | He shares an evening chai with his wife, and slowly she fades away |
 | 03 | [Video Call](video-call/script/SCRIPT.md) (uploaded) | 60 | He sees his children small again, then they call, grown up and far away |
-| 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf |
+| 04 | [Laal Muffler](laal-muffler/script/SCRIPT.md) (built) | 59 | Their last winter ride, and how he got the scarf |
 | 05 | Alvida | 50 | The day the children left home |
 | 06 | Chaar Log, Ek Bike | 34 | A family picnic with four people and one bike |
 | 07 | Naya Mehmaan | 26 | Bringing their first baby home |

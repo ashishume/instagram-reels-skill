@@ -6,7 +6,7 @@ One old man, one old green bike, one quiet moment in the hills per reel. No voic
 
 ## The list of reels
 
-**4 of 16 built, all 4 uploaded. Next to make: 04 Laal Muffler.** (Updated 2026-12-24.) This is also the order to post and watch them in. Statuses: Idea, Script draft, Video built, Uploaded. Update this list whenever one changes.
+**5 of 16 built, 4 uploaded. Next to upload: 04 Laal Muffler. Next to make: Extra, Pichhli Seat.** (Updated 2026-12-24.) This is also the order to post and watch them in. Statuses: Idea, Script draft, Video built, Uploaded. Update this list whenever one changes.
 
 He is 60 in the first reels and younger in each one after, until the day he first saw his wife. The last reel comes back to today.
 
@@ -16,8 +16,8 @@ He is 60 in the first reels and younger in each one after, until the day he firs
 | 2 | 02 | [Do Cup Chai](do-cup-chai/script/SCRIPT.md) | 60 | He orders two cups and lays his red scarf in the empty place | ✅ Uploaded |
 | 3 | Extra | [Aadhi Bench](aadhi-bench/script/SCRIPT.md) | 60 | He shares an evening chai with his wife. Slowly she fades away, and her glass is still full | ✅ Uploaded |
 | 4 | 03 | [Video Call](video-call/script/SCRIPT.md) | 60 | His two small children play in front of him and slowly fade away. Then his phone rings: the same two, grown up and far away | ✅ Uploaded |
-| 5 | 04 | **Laal Muffler** | 59 | Their last winter ride, and how he got the scarf | Idea 👉 next |
-| 6 | Extra | Pichhli Seat | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea |
+| 5 | 04 | [Laal Muffler](laal-muffler/script/SCRIPT.md) | 59 | Their last winter ride, and how he got the scarf | Video built |
+| 6 | Extra | **Pichhli Seat** | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea 👉 next |
 | 7 | 05 | Alvida | 50 | The day the children left home | Idea |
 | 8 | 06 | Chaar Log, Ek Bike | 34 | A family picnic with four people and one bike | Idea |
 | 9 | 07 | Naya Mehmaan | 26 | Bringing their first baby home | Idea |

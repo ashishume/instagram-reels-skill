@@ -148,7 +148,7 @@ def clips(P, J, a):
             g['keep'] = node('SolidMask', value=0., width=1024, height=1024); g['aud'] = node('SetLatentNoiseMask', samples=['vlat', 0], mask=['keep', 0])
         return g
     ltx.graph = graph
-    ltx.CLIPS = {n: (f'{n}.png', None, 8 * math.ceil((e - s + .4) * FPS / 8) + 1, (0, 0), 0, S[n][1]['motion']) for n, (s, e) in span.items()}
+    ltx.CLIPS = {n: (f'{n}.png', f'{n}.png' if S[n][1].get('loop') else None, 8 * math.ceil((e - s + .4) * FPS / 8) + 1, (0, 0), 0, S[n][1]['motion']) for n, (s, e) in span.items()}
     def stale(n):          # no clip, a clip that is too short for a new voice, or a clip older than its picture
         c = ltx.newest(n)
         if not c: return True

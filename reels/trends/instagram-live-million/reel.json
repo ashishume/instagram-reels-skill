@@ -2,6 +2,7 @@
  "slug": "instagram-live-million",
  "trend": "Bigg Boss 20: ScoutOP and Qazi Touqeer's Instagram Lives (23-24 December 2026)",
  "lang": "hi",
+ "recording": "audio/narration.mp3",
  "look": "real",
  "cast": {
   "teacher": "A portrait of an invented man, a handsome Indian teacher of about 34. Lean, athletic build, defined jaw, short neat black beard, thick wavy black hair swept back, warm brown skin, kind dark-brown eyes, a confident, friendly half-smile. He wears a crisp light-blue shirt with rolled-up sleeves and a charcoal waistcoat, and a simple steel watch on his left wrist. He stands facing the camera, seen from the waist up, in a bright, sunlit classroom: a clean dark-green chalkboard with only a few faint chalk smudges, tall windows on the left, a wooden desk, a few books and a small plant."
@@ -27,7 +28,7 @@
    "shot": {
     "file": "own/scout.mp4",
     "picture": "A group of excited young Indian friends squeezed together on a sofa in a bright living room in the evening, warm lamps and fairy lights, all leaning in to one smartphone that the young woman in the middle holds up in front of them. We see the phone only from behind. Their faces are lit softly by its screen, they are laughing and amazed.",
-    "motion": "The four friends keep looking at the phone, laugh out loud, shake their heads in disbelief and glance at each other. The young woman keeps holding the phone in the same place in front of her chest. The camera is completely still, no zoom, the framing never changes."
+    "motion": "The four friends keep looking at the phone, laugh out loud, shake their heads in disbelief and glance at each other. The young woman keeps holding the phone in the same place in front of her chest. The camera is completely still, no zoom, the framing never changes.", "loop": true
    },
    "cards_at": 1000
   },
@@ -141,7 +142,7 @@
    "pause": 0.35,
    "shot": {
     "picture": "A bright Indian college photocopy shop in daylight. Close view of a large plain office photocopier: identical sheets of paper with a simple blue-pencil drawing of a mountain slide out into the tray in a thick, neat stack, one hand is taking the top sheets, several students' hands reach in from the sides.",
-    "motion": "The copier works slowly: one single sheet slides out of the slot and settles on top of the stack. The students stay where they are, watch the stack, smile and nod to each other. Nobody lifts or carries paper, nobody walks in front of the camera, the hands rest at the edge of the tray. The camera is completely still, no zoom, the framing never changes."
+    "motion": "The copier works slowly: one single sheet slides out of the slot and settles on top of the stack. The students stay where they are, watch the stack, smile and nod to each other. Nobody lifts or carries paper, nobody walks in front of the camera, the hands rest at the edge of the tray. The camera is completely still, no zoom, the framing never changes.", "loop": true
    }
   },
   {
@@ -160,7 +161,7 @@
    "pause": 0.45,
    "shot": {
     "picture": "Seen from directly above: a large, bright lecture hall with many neat rows of wooden desks and students sitting at them. On every desk lies one white sheet of paper, except on two desks near the edge, which are empty. Clean daylight, strong geometric pattern.",
-    "motion": "Seen from straight above, the students lift their sheets, lean over them, write and turn to each other, small natural movements at every desk. The two empty desks stay empty. The camera is completely still, no zoom, the framing never changes."
+    "motion": "The students stay in their seats, bend over their desks and read the sheet of paper in front of them. A few turn their heads a little or move a hand. Every sheet stays flat on its desk, the same size, for the whole shot. The light stays the same. The camera is completely still, no zoom, the framing never changes."
    }
   },
   {
@@ -185,7 +186,7 @@
      "teacher"
     ],
     "picture": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, head and shoulders, relaxed, warm smile, looking straight into the camera, mouth slightly open while speaking. Warm late sunlight from the windows.",
-    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, nods gently, and ends with a warm smile. The camera is almost still."
+    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, nods gently, and ends with a warm smile. The camera is almost still. The room stays bright until the very last frame, the picture never fades out."
    }
   }
  ],

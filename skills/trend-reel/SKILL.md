@@ -29,6 +29,7 @@ With words after the command (`/trend-reel IN3`, `/trend-reel why is gold fallin
 
 The format is in [references/reel-json.md](references/reel-json.md). Rules:
 
+- **Voice:** the local voice is free and is the default. If the user wants an ElevenLabs voice: **Ask before every ElevenLabs generation.** Say roughly how many credits it will use (`estimate_only: true` gives the cost, `account_get_usage` what is left) and wait for a yes. This covers voice-overs, samples and retakes. Record the whole script in one take, save it as `audio/narration.mp3`, set `"recording"` in reel.json, then run the `voice` step.
 - **Language:** Hinglish voice and Hinglish subtitles, unless the user asks for English. **Length:** 45 to 90 seconds.
 - First line: the trend itself, in one sentence with its most surprising number. Second or third: the question. Last line: something the viewer can use or repeat. No "in this video", no hype words, no teaser for another reel. More in [writing-style.md](../instagram-reels/references/writing-style.md).
 - One idea per line, one shot per line, 3 to 8 seconds each.

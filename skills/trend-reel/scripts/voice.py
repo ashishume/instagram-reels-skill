@@ -1,5 +1,6 @@
 """Record the narration of a trend reel with the local Maya 2 Native voice, check every line by listening back, and time the subtitles.
 make.py runs this for you:  E:/AI/maya2/venv/Scripts/python.exe voice.py <reel folder> [--redo 2 5]
+A finished recording of the whole script, e.g. from ElevenLabs, is used instead when reel.json has "recording": "audio/narration.mp3".
 Reads reel.json. Writes audio/raw/<line>_s<seed>.wav, audio/voice.wav and audio/timeline.json. No credits and no internet."""
 import argparse, difflib, hashlib, importlib.util, json, re, sys
 from fractions import Fraction
@@ -55,15 +56,44 @@ def cards(text):
     return out
 
 
+def split(x, lines, hw):
+    """Cut one recording of the whole script into its lines: the heard words say roughly where, the longest silence near there says exactly."""
+    bare_ = lambda s: re.sub(r'[\W\d_]|[\u093c\u0901\u0902]', '', s.lower()); A = ''.join(bare_(l['say']) for l in lines); B, at = '', []
+    for w in hw:
+        b = bare_(w.word); at += [w.start + (w.end - w.start) * i / max(1, len(b)) for i in range(len(b))]; B += b
+    xs, ys = [0], [0.]
+    for b in difflib.SequenceMatcher(None, A, B, False).get_matching_blocks():
+        if b.size >= 3: xs += [b.a, b.a + b.size - 1]; ys += [at[b.b], at[b.b + b.size - 1]]
+    h = SR // 100; e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)]); quiet = e < max(.004, np.percentile(e, 90) * .05); cuts, k = [0], 0
+    for l in lines[:-1]:
+        k += len(bare_(l['say'])); g = float(np.interp(k, xs, ys)); a, b = max(cuts[-1] // h + 50, int((g - 1.2) * 100)), int((g + 1.2) * 100); best, run = (0, int(g * 100)), 0
+        for i in range(a, min(b, len(quiet))):
+            run = run + 1 if quiet[i] else 0
+            if run > best[0]: best = (run, i - run // 2)
+        cuts.append(best[1] * h)
+    return [x[a:b] for a, b in zip(cuts, [*cuts[1:], len(x)])]
+
+
+def edges(x):
+    """Drop the silence around a line of a finished recording, without touching its loudness."""
+    m = SR // 100; e = np.sqrt(np.convolve(x ** 2, np.ones(2 * m) / (2 * m), 'same')); on = np.where(e > .006)[0]
+    x = x[max(0, on[0] - 5 * m):on[-1] + 12 * m].copy(); x[:m] *= np.linspace(0, 1, m); x[-4 * m:] *= np.linspace(1, 0, 4 * m); return x
+
+
 def main():
+    global SR
     ap = argparse.ArgumentParser(); ap.add_argument('reel', type=Path); ap.add_argument('--redo', nargs='*', type=int, default=[]); a = ap.parse_args()
-    sys.stdout.reconfigure(encoding='utf-8'); J = json.loads((a.reel / 'reel.json').read_text(encoding='utf-8')); lang = J.get('lang', 'en'); voice = J.get('voice') or VOICES[lang]
+    sys.stdout.reconfigure(encoding='utf-8'); J = json.loads((a.reel / 'reel.json').read_text(encoding='utf-8')); lang = J.get('lang', 'en'); voice = J.get('voice') or ('recording' if J.get('recording') else VOICES[lang])
     raw = a.reel / 'audio/raw'; raw.mkdir(parents=True, exist_ok=True); memo = a.reel / 'audio/takes.json'
     takes = json.loads(memo.read_text(encoding='utf-8')) if memo.exists() else {}      # line text -> every take made of it
     sys.path.insert(0, str(REELS / 'bhangarh-fort')); import rate_en as R      # its Whisper model and pitch meter
     tts = None
-    def hear(x): return [w for s in R.W.transcribe(sig.resample_poly(x, 2, 3).astype(np.float32), language=lang, word_timestamps=True, beam_size=2)[0] for w in s.words]
-    for n, l in enumerate(J['lines'], 1):
+    def hear(x): return [w for s in R.W.transcribe(sig.resample_poly(x, 16000, SR).astype(np.float32), language=lang, word_timestamps=True, beam_size=2)[0] for w in s.words]
+    done = None
+    if J.get('recording'):
+        SR = 48000; c = av.open(str(a.reel / J['recording'])); rs = av.AudioResampler('flt', 'mono', SR); x = np.concatenate([g.to_ndarray().ravel() for f in [*c.decode(audio=0), None] for g in rs.resample(f)]).astype(np.float32)
+        x *= .08 / np.sqrt((x[np.abs(x) > .01] ** 2).mean()); done = [edges(y) for y in split(x, J['lines'], hear(x))]
+    for n, l in enumerate([] if done else J['lines'], 1):
         key = f'{lang}|{voice}|{l["say"]}'; T = takes.setdefault(key, []); T[:] = [t for t in T if (raw / t['file']).exists()]
         want = len(T) + 3 if n in a.redo else 3
         while len(T) < want and (n in a.redo or len(T) < 1 or max(t['match'] for t in T) < GOOD[lang]):
@@ -76,17 +106,21 @@ def main():
             print(f'line {n} take {sd}: {q:.0%} understood, {len(x) / SR:.1f} s', flush=True)
     if tts: tts.close()
 
-    pool = [takes[f'{lang}|{voice}|{l["say"]}'] for l in J['lines']]; hz = np.median([t['hz'] for T in pool for t in T if t['hz']] or [0])
+    pool = [[dict(hz=0)]] * len(done) if done else [takes[f'{lang}|{voice}|{l["say"]}'] for l in J['lines']]; hz = np.median([t['hz'] for T in pool for t in T if t['hz']] or [0])
     out, t, tl, weak = [np.zeros(int(LEAD * SR), np.float32)], LEAD, [], []
     for n, (l, T) in enumerate(zip(J['lines'], pool), 1):
-        new = T[-3:] if n in a.redo else [t for t in T if t.get('chosen')] or T; best = max(t['match'] for t in new)      # after --redo only the new takes count
-        pick = min((t for t in new if t['match'] >= best - .02), key=lambda t: abs(t['hz'] - hz)); x, _ = sf.read(raw / pick['file'], dtype='float32')
-        if pick['match'] < GOOD[lang]: weak.append((n, pick))
-        if n in a.redo:
-            for t_ in T: t_['chosen'] = t_ is pick
-            memo.write_text(json.dumps(takes, ensure_ascii=False, indent=1), encoding='utf-8')
-        k = float(np.clip(hz / pick['hz'], .94, 1.06)) if pick['hz'] and hz else 1       # the same speaker's pitch in every line, at the same pace
-        x = tempo(sig.resample_poly(x, 1000, round(1000 * k)).astype(np.float32), J.get('speed', 1) / k); d = len(x) / SR
+        if done:
+            x = done[n - 1]; h = ' '.join(w.word.strip() for w in hear(x)); q = match(lang, l['say'], h); print(f'line {n}: {q:.0%} understood, {len(x) / SR:.1f} s', flush=True); d = len(x) / SR
+            if q < GOOD[lang]: weak.append((n, dict(match=q, heard=h)))
+        else:
+            new = T[-3:] if n in a.redo else [t for t in T if t.get('chosen')] or T; best = max(t['match'] for t in new)      # after --redo only the new takes count
+            pick = min((t for t in new if t['match'] >= best - .02), key=lambda t: abs(t['hz'] - hz)); x, _ = sf.read(raw / pick['file'], dtype='float32')
+            if pick['match'] < GOOD[lang]: weak.append((n, pick))
+            if n in a.redo:
+                for t_ in T: t_['chosen'] = t_ is pick
+                memo.write_text(json.dumps(takes, ensure_ascii=False, indent=1), encoding='utf-8')
+            k = float(np.clip(hz / pick['hz'], .94, 1.06)) if pick['hz'] and hz else 1       # the same speaker's pitch in every line, at the same pace
+            x = tempo(sig.resample_poly(x, 1000, round(1000 * k)).astype(np.float32), J.get('speed', 1) / k); d = len(x) / SR
         say = words(l['say']); pos = np.cumsum([0] + [len(w) + 1 for w in say]) / max(1, sum(len(w) + 1 for w in say)); hw = [(w.start, words(w.word)) for w in hear(x)]; hw = [(s, w[0]) for s, w in hw if w]
         xs, ys = [0.], [0.]                                                    # place in the sentence -> seconds, from the words that were recognised
         for b in difflib.SequenceMatcher(None, say, [w for _, w in hw]).get_matching_blocks():

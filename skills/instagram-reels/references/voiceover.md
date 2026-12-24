@@ -2,6 +2,7 @@
 
 ## Defaults
 
+- **Ask before every ElevenLabs generation.** Say roughly how many credits it will use (`estimate_only: true` gives the cost, `account_get_usage` what is left) and wait for a yes. This covers voice-overs, samples and retakes.
 - **Connector:** the ElevenLabs connector, using `creative_generate_speech`.
 - **Model:** `eleven_v4` (supports audio tags).
 - **Voice:** "Akash – Warm Hindi Storyteller" (voice id `5dSM8gaeKtuUewMUJSYl`), a warm, conversational voice that handles Hinglish. Use it unless the user names another. If it is not available, search `creative_list_voices` with `languages: ["hi"]`, gender male, use cases `informative_educational` / `social_media`.

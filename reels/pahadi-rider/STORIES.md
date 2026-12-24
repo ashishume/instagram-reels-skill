@@ -4,10 +4,10 @@ Each reel is its own small story and makes sense alone. Watched in order, he get
 
 | Reel | Title | His age | The story |
 |---|---|---|---|
-| 01 | Pahadi Chai (built) | 60 | He rides alone for a cup of chai |
-| 02 | Do Cup Chai (built) | 60 | He orders two cups, and lays his red scarf in the empty place |
-| Extra | [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) (built) | 60 | He shares an evening chai with his wife, and slowly she fades away |
-| 03 | Video Call | 60 | His children call from far away |
+| 01 | Pahadi Chai (uploaded) | 60 | He rides alone for a cup of chai |
+| 02 | Do Cup Chai (uploaded) | 60 | He orders two cups, and lays his red scarf in the empty place |
+| Extra | [Aadhi Bench](aadhi-bench/script/SCRIPT.md) (uploaded) | 60 | He shares an evening chai with his wife, and slowly she fades away |
+| 03 | [Video Call](video-call/script/SCRIPT.md) (uploaded) | 60 | He sees his children small again, then they call, grown up and far away |
 | 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf |
 | 05 | Alvida | 50 | The day the children left home |
 | 06 | Chaar Log, Ek Bike | 34 | A family picnic with four people and one bike |
@@ -28,19 +28,19 @@ The rules that connect the stories, with the timeline and the question each reel
 
 He rides in with an empty seat behind him, slows down and rolls gently up to the stall. He holds up two fingers and carries two glasses to an empty bench. He sets one on the far side and looks down the road, as if a friend is late. Then he takes off his red scarf, folds it and lays it beside the second glass. That is her place. He lifts his glass to it, and the breeze moves the end of the scarf.
 
-- **Shots:** R1 → R2, slowing to walking speed → two raised fingers → carrying both glasses → M1 → a sip from the side → M9 → the bench from behind → A1. Full script: [Do Cup Chai](../do-cup-chai/script/SCRIPT.md)
+- **Shots:** R1 → R2, slowing to walking speed → two raised fingers → carrying both glasses → M1 → a sip from the side → M9 → the bench from behind → A1. Full script: [Do Cup Chai](do-cup-chai/script/SCRIPT.md)
 - **Ends on:** the bench from behind, then a zoom out to the whole mountain range
 - **Clue:** whose scarf is it?
 - **Sound:** engine slowing to an idle, birds, breeze
 
 ## 03 · Video Call · age 60
 
-His phone rings on the bench. Two small faces on the screen, snow behind one of them and city lights behind the other. He turns the phone around so they can see the sunrise. The call ends. He keeps holding the phone.
+He rolls up to the tea house on the old bike and stops. Two small children play in the golden leaves in front of his bench, and he watches them, smiling. They stand hand in hand and laugh, and very slowly they fade away. Then his phone rings. It is the same two children, grown up, snow behind one of them and city lights behind the other. He smiles for them and ends the call a little too quickly. Only then do the tears come. He sips his chai, and the sun rises over the mountains.
 
-- **Shots:** A2 → F5 → F6 → F3 → A1
-- **Ends on:** his reflection in the dark screen. Simpler: his hand lowering the phone
-- **Clue:** the height marks on the old door
-- **Sound:** faint happy voices, then only wind
+- **Shots:** R2, short and slow → the children playing → they fade very slowly → his smile goes → F5 → F6 → tears and a sip → A1. Full script: [Video Call](video-call/script/SCRIPT.md)
+- **Ends on:** a slow pull back to the bench, the bike, the lake and the sunrise
+- **Clue:** his daughter sees the red scarf and touches her own neck
+- **Sound:** a short engine slowing to an idle, playful giggles that slowly drift away, wind, one soft laugh from the phone, morning birds. No words
 
 ## 04 · Laal Muffler · age 59
 
@@ -48,7 +48,7 @@ Their last winter together. Two silver-haired people on the old bike in light sn
 
 - **Shots:** L1 with both of them older → A7 → L5 → L4 → today: M4
 - **Today:** the same fireplace, cold. He pulls the scarf closer
-- **Clue:** a photograph of two children beside the fire
+- **Clue:** a photograph of two children beside the fire, next to a door with their height marks
 - **Sound:** crackling fire, soft snow, her laugh
 
 ## 05 · Alvida · age 50
@@ -75,7 +75,7 @@ The slowest ride of his life. She sits beside the parked bike with a small bundl
 
 - **Shots:** B2 → tiny fingers around his thumb → the three of them walking at sunset → M8 with a warm, full window
 - **Today:** the same window, one light, one shape
-- **Clue:** the first height mark on a new wooden door answers reel 03. The spotless green bike leads to reel 08
+- **Clue:** the first height mark on a new wooden door answers the marks seen in reel 04. The spotless green bike leads to reel 08
 - **Sound:** no engine at all, only footsteps, birds and a sleepy baby
 
 ## 08 · Nayi Bike · age 25

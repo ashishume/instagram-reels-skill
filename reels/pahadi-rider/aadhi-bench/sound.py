@@ -1,4 +1,4 @@
-"""Aadhi Bench: the natural sound. Real recordings and tools from Pahadi Chai (reels/pahadi-chai/soundkit.py), plus her laugh from voice_fx.py. The phone's vibration is calculated here: two short hums of a small motor on wood.
+"""Aadhi Bench: the natural sound. Real recordings and tools from Pahadi Chai (reels/pahadi-rider/pahadi-chai/soundkit.py), plus her laugh from voice_fx.py. The phone's vibration is calculated here: two short hums of a small motor on wood.
 Usage: E:/AI/ComfyUI/venv/Scripts/python.exe sound.py     reads output/aadhi-bench-silent.mp4, writes output/aadhi-bench.mp4"""
 from clips import CLIPS, P             # also makes the pahadi-chai folder importable
 import av, numpy as np

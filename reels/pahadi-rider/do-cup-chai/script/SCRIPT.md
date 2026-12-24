@@ -2,7 +2,7 @@
 
 **The idea:** we think he is waiting for a friend. Then he takes off his red scarf and lays it where that person should be sitting.
 
-Reel 02 of [Pahadi Rider](../../pahadi-rider/SERIES.md) · he is 60, today
+Reel 02 of [Pahadi Rider](../../SERIES.md) · he is 60, today
 Style: the Pahadi Rider painted style, cold blue dawn turning to warm gold
 Format: 9:16 vertical · 1080x1920 · 24 fps · about 28 s, never over 30
 Sound: natural only. No voice, no music

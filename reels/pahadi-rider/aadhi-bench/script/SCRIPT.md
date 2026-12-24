@@ -2,7 +2,7 @@
 
 **The idea:** an old couple shares an evening chai. Slowly she fades away, and her glass is still full. She was never there.
 
-Part of [Pahadi Rider](../../pahadi-rider/SERIES.md) · he is 60, today, imagining her beside him
+Part of [Pahadi Rider](../../SERIES.md) · he is 60, today, imagining her beside him
 Follows: [Do Cup Chai](../../do-cup-chai/script/SCRIPT.md). Same tea house, same lake, same bench, now at sunset
 Style: the Pahadi Rider painted style. Warm gold while she is there, cooler and quieter once she is gone
 Format: 9:16 vertical · 1080x1920 · 24 fps · 25 s
@@ -56,7 +56,7 @@ Camera: one slow, straight pull back, then still. Sound: a soft buzz at the star
 Viewer thinks: somebody is calling him. Who?
 
 ## How it connects to the other stories
-Checked against [RULES.md](../../pahadi-rider/RULES.md).
+Checked against [RULES.md](../../RULES.md).
 - **When:** today. He is 60, and she is gone.
 - **Answers:** whose scarf and whose glass were in Do Cup Chai. They were his wife's.
 - **New question:** who is calling him? Reel 03, Video Call, answers it: his children.

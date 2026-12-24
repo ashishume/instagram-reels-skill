@@ -38,8 +38,8 @@ He is two years older than his wife. The son is two years older than the daughte
 | 01 Pahadi Chai | – | Why does he ride so far for one cup of chai? |
 | 02 Do Cup Chai | He is not there only for the chai | Whose scarf and whose glass is that? |
 | Extra: Aadhi Bench | They are his wife's. We see her for the first time | His phone lights up. Who is calling him? |
-| 03 Video Call | His children, who live far away | Who made the height marks on the old door? |
-| 04 Laal Muffler | How the scarf became his | Who are the two children in the photograph by the fire? |
+| 03 Video Call | His children, who live far away | His daughter knows that red scarf. How did it become his? |
+| 04 Laal Muffler | She wrapped it around him on their last winter ride | The two children smile from a photograph by the fire. When did they leave? |
 | 05 Alvida | The day those children left home | Why did the daughter leave a red ribbon on the mirror? |
 | 06 Chaar Log, Ek Bike | She wore it as a little girl, on the rides together | Whose tiny knitted cap is on the handlebar? |
 | 07 Naya Mehmaan | The baby's, and the first mark on the door | Where did that spotless green bike come from? |
@@ -59,7 +59,7 @@ Each thing always means the same.
 | **Back seat of the bike** | Her seat | Full in memories, empty today |
 | **Red flowers and the tree** | The day they met | Only in reels 08, 09 and 10, so they stay special |
 | **Height marks on the door** | The children growing up | Same door, same marks. The first is made in reel 07 |
-| **Daughter's red ribbon** | The children leaving | She wears ribbons in reel 06, leaves one in reel 05 |
+| **Daughter's red ribbon** | The children leaving | She wears ribbons in reel 06 and when he imagines her in reel 03, and leaves one in reel 05 |
 | **Her laugh** | He still hears her | Use the same recording every time. Today it is only a faint echo |
 
 **Where these things are today:** the finished reels show no ribbon, cap or flower on the bike. So today he keeps them in a canvas saddlebag. Never show them hanging on the old bike.
@@ -69,6 +69,7 @@ Each thing always means the same.
 - **Today:** blue, with a little amber.
 - **Memories:** golden and slightly faded. The younger he is, the warmer the light.
 - **When he imagines her:** warm while she is there. She fades slowly, and the light cools as she goes.
+- **When he imagines the children (reel 03):** warm while they play. They fade very slowly, like her, and the light cools as they go.
 
 ## When we see her
 

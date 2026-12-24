@@ -18,49 +18,49 @@
   },
   "_refs": {
     "s1_ride": [
-      "../../pahadi-rider/refs/him_now",
-      "../../pahadi-rider/refs/bike_side",
-      "../../pahadi-rider/refs/face_helmet",
+      "../../refs/him_now",
+      "../../refs/bike_side",
+      "../../refs/face_helmet",
       "place_clean"
     ],
     "s2_arrive": [
       "place_clean",
-      "../../pahadi-rider/refs/bike_rear",
-      "../../pahadi-rider/refs/bike_side",
-      "../../pahadi-rider/refs/back_seated"
+      "../../refs/bike_rear",
+      "../../refs/bike_side",
+      "../../refs/back_seated"
     ],
     "s3_two": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now"
+      "../../refs/him_now"
     ],
     "s4_walk": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now",
-      "../../pahadi-rider/refs/back_seated"
+      "../../refs/him_now",
+      "../../refs/back_seated"
     ],
     "s5_empty": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now",
-      "../../pahadi-rider/refs/face_side"
+      "../../refs/him_now",
+      "../../refs/face_side"
     ],
     "s6_sip": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now",
-      "../../pahadi-rider/refs/face_side"
+      "../../refs/him_now",
+      "../../refs/face_side"
     ],
     "s7_place": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now"
+      "../../refs/him_now"
     ],
     "s8_back": [
       "place_clean",
-      "../../pahadi-rider/refs/him_now",
-      "../../pahadi-rider/refs/back_seated"
+      "../../refs/him_now",
+      "../../refs/back_seated"
     ],
     "s9_view": [
       "s8_fix",
       "place_clean",
-      "../../pahadi-rider/refs/bike_side"
+      "../../refs/bike_side"
     ],
     "place_clean": [
       "place"

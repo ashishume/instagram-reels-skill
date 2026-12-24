@@ -1,0 +1,8 @@
+Do Cup Chai
+
+Sound effects (2026-12-22): the same Mixkit recordings as Pahadi Chai, read from reels/pahadi-rider/pahadi-chai/audio/fx (list and licence in reels/pahadi-rider/pahadi-chai/CREDITS).
+Used in sound.py: 2725 motorcycle, 2427 breeze through the trees, 1234 birds in the spring forest, 17 little birds singing. No music, no voice.
+
+Pictures (2026-12-22): painted with the Codex CLI image tool (reels/pahadi-rider/pahadi-chai/gen_frame.py, prompts in frames/prompts.json). Fictional character and place.
+
+Animation (2026-12-22): LTX-2.3 image-to-video on the local ComfyUI (clips.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.

@@ -1,4 +1,4 @@
-"""Do Cup Chai: the natural sound. Same real recordings and tools as Pahadi Chai (reels/pahadi-chai/soundkit.py), placed for this film.
+"""Do Cup Chai: the natural sound. Same real recordings and tools as Pahadi Chai (reels/pahadi-rider/pahadi-chai/soundkit.py), placed for this film.
 Usage: E:/AI/ComfyUI/venv/Scripts/python.exe sound.py     reads output/do-cup-chai-silent.mp4, writes output/do-cup-chai.mp4"""
 from clips import CLIPS, P             # also makes the pahadi-chai folder importable
 import soundkit as kit

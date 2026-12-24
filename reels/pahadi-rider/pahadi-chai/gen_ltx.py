@@ -9,7 +9,7 @@ joining needs av, numpy and pillow, which ComfyUI's own Python already has.
 Set COMFY_DIR if ComfyUI is not in E:/AI/ComfyUI. The graph follows reels/andha-kuan/gen_ltx.py.
 Each clip starts from one painting and the model moves everything after it. An end picture (LTXVAddGuide)
 is possible but unused: a pinned end tends to freeze and then snap.
-Other reels import this file and bring their own CLIPS: see reels/do-cup-chai/clips.py.
+Other reels import this file and bring their own CLIPS: see reels/pahadi-rider/do-cup-chai/clips.py.
 """
 import argparse, json, os, shutil, time, urllib.request, urllib.error
 from itertools import islice

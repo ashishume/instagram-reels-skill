@@ -23,6 +23,7 @@ The skill covers:
 | `references/production.md` | Picking a style, building, review, folder layout |
 | `references/lemo-styles.md` | All 99 Lemo-Opuscar styles, with demo films and posters, for picking a look |
 | `references/instagram-upload.md` | Uploading to Instagram, only when the user asks |
+| `scripts/post_reel.py` | Checks a finished video and its caption before posting, and records what was posted in `reels/posted.json` |
 
 ## Repo layout
 
@@ -39,7 +40,8 @@ reels/<slug>/
 reels/andha-kuan/              horror series, built a different way (see below)
 reels/covers/                  Instagram covers for every posted reel (build.sh → output/)
 reels/DASHAVATARA-PLAN.md      plan and progress for the ten-avatar series
-reels/pahadi-rider/SERIES.md   plan, locked character and bike for the old-rider series
+reels/pahadi-rider/            the old-rider series: SERIES.md (plan, locked character and bike), refs/
+                               and one folder per reel
 voiceovers/                    voice files supplied for some reels (local only, not committed)
 ```
 

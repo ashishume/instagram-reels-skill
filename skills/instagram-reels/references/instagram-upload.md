@@ -32,15 +32,27 @@ Whenever you give a caption, also give a YouTube Shorts title and description, w
 
 ## Flow
 
-1. Draft the caption and show it to the user together with the account handle. Get a clear yes before posting, every time.
-2. Post through the Edits Mac app. The Edits connector (`mcp__edits__*`) has **no publish tool**, so it takes both the connector and computer use on Edits (`com.burbn.basel.mac`):
-   - copy the MP4 to `~/Movies/` (the only folder the connector can import from)
-   - `newProject`, `importMedia` with that path, `setTitle`, `saveProject`
-   - `setExportSettings`: 1080p, nineBySixteen, High, **SDR**, 60 fps (HD 60 fps, never 4K, never HDR)
-   - in the app: **Export** (top right). It renders for about 1 minute, then shows **Share to Instagram**
-   - the Share to Instagram window: check **"Sharing as aaashishdev"**. Click the Caption box, then type with `target: "focused"`
-   - scroll down and turn on **Trial reel**. Trial settings stays on Manual; Audience greys out when trial is on
-   - **Add AI Label**: ask the user (the voiceover is AI-generated)
-   - **Share**, then wait for the upload to finish and screenshot the result
-3. If posting through the app isn't possible, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.
-4. After posting, report where it went and whether it was posted as a trial reel.
+Post through the **Windsor.ai connector** (its tools include `get_connectors`, `list_actions`, `upload_files` and `execute_action`). It works from any computer, and the user copies nothing.
+
+1. **Check the file.** This prints the video path and the saved caption, and stops if Instagram would refuse the file or if it was posted before. It needs PyAV, so on the Windows PC run it with ComfyUI's Python:
+
+   ```powershell
+   E:/AI/ComfyUI/venv/Scripts/python.exe skills/instagram-reels/scripts/post_reel.py check <slug>
+   ```
+
+   For other file names or stories in parts, add `--video` and `--caption`. `list` shows every video and whether it is in the post log. The log misses most posts made by hand, so also compare with the captions of the account's latest posts (`get_data`: `timestamp`, `media_id`, `media_permalink`, `media_caption`).
+2. **Check the account.** `get_connectors` must list `aaashishdev` under `instagram` > `accounts`. If it is under `inactive_accounts` or missing, get the sign-in link from `get_connector_connect_info` and let the user sign in. Changing the Instagram password always breaks the link.
+3. **Ask once.** First ask about music: the connector can't add a song from Instagram's library, a posted reel can't be fixed from here, and `delete_media` works only for accounts connected with Facebook. The posted Pahadi Rider reels use "Halcyon" by Youzee Music, added in the Instagram app. A song can be mixed into the video only from a file the user is licensed to use, never from a copy taken off Instagram or Spotify. Then show the account, video, caption, music, cover, trial reel or normal, and AI label on or off (suggest on when the pictures or voice are AI-made). Get a clear yes before posting, every time.
+4. **Upload the file.** `upload_files` with action `upload_video`. Run the curl command it returns on the file from step 1. If there is a `covers/output/cover-<slug>.jpg`, send it the same way with `upload_image`. The links last 30 minutes and nothing is public yet.
+5. **Post.** `execute_action` with action `create_video_post`:
+   - `video_url` and `caption`, exactly as approved
+   - `trial_params: {"graduation_strategy": "MANUAL"}` for a trial reel; leave it out for a normal one
+   - `is_ai_generated: true` if the user said yes to the label. It can't be added through the connector later
+   - `cover_url` for a cover file, or `thumb_offset` in milliseconds for a frame of the video, never both. With neither, the first frame is the cover
+6. **Never post twice.** If step 5 times out or gives an unclear error, look at the account's latest posts with `get_data` before trying again.
+7. **Write it down.** Run `post_reel.py log <name> <media_id> --link <url>`, adding `--public` if it was not a trial reel. `<name>` is the video file without `.mp4`. Then set the status to Uploaded in the series list, if the reel has one.
+8. **Report** the link and whether it went out as a trial reel.
+
+Limits: 300 MB, 3 seconds to 15 minutes. Posts go out at once, because Instagram's API has no scheduling. It also can't add music from Instagram's library, so the sound must already be in the video.
+
+**If the connector can't be used**, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.

@@ -1,4 +1,4 @@
-"""Aadhi Bench: this reel's shots. The video code itself is reels/pahadi-chai/gen_ltx.py, used as it is.
+"""Aadhi Bench: this reel's shots. The video code itself is reels/pahadi-rider/pahadi-chai/gen_ltx.py, used as it is.
   python clips.py --check | --only s3_her --redo --seed 7 | --join      (same options as gen_ltx.py)
 Joining needs ComfyUI's own Python. Result: output/aadhi-bench-silent.mp4, then sound.py adds the sound."""
 import sys

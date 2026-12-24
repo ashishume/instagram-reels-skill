@@ -1,4 +1,4 @@
-"""Do Cup Chai: this reel's shots. The video code itself is reels/pahadi-chai/gen_ltx.py, used as it is.
+"""Do Cup Chai: this reel's shots. The video code itself is reels/pahadi-rider/pahadi-chai/gen_ltx.py, used as it is.
   python clips.py --check | --only s2_arrive --redo --seed 7 | --join      (same options as gen_ltx.py)
 Joining needs ComfyUI's own Python. Result: output/do-cup-chai-silent.mp4, then sound.py adds the sound."""
 import sys

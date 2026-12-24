@@ -1,0 +1,1384 @@
+{
+ "voice": "Vasant",
+ "duration": 86.65,
+ "lines": [
+  {
+   "start": 0.35,
+   "end": 7.15,
+   "cards": [
+    {
+     "start": 0.35,
+     "end": 4.08,
+     "words": [
+      [
+       "Bigg",
+       false
+      ],
+      [
+       "Boss",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "baad",
+       false
+      ],
+      [
+       "Scout",
+       true
+      ],
+      [
+       "Instagram",
+       false
+      ],
+      [
+       "par",
+       false
+      ],
+      [
+       "live",
+       false
+      ],
+      [
+       "aaye,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 4.08,
+     "end": 7.15,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "ek",
+       false
+      ],
+      [
+       "saath",
+       false
+      ],
+      [
+       "kareeb",
+       false
+      ],
+      [
+       "12.8",
+       true
+      ],
+      [
+       "lakh",
+       true
+      ],
+      [
+       "log",
+       false
+      ],
+      [
+       "unhe",
+       false
+      ],
+      [
+       "dekh",
+       false
+      ],
+      [
+       "rahe",
+       false
+      ],
+      [
+       "the.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 7.45,
+   "end": 12.08,
+   "cards": [
+    {
+     "start": 7.45,
+     "end": 8.95,
+     "words": [
+      [
+       "Phir",
+       false
+      ],
+      [
+       "Qazi",
+       true
+      ],
+      [
+       "live",
+       false
+      ],
+      [
+       "aaye,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 8.95,
+     "end": 12.08,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "yeh",
+       false
+      ],
+      [
+       "number",
+       false
+      ],
+      [
+       "kareeb",
+       false
+      ],
+      [
+       "14.85",
+       true
+      ],
+      [
+       "lakh",
+       true
+      ],
+      [
+       "tak",
+       false
+      ],
+      [
+       "pahunch",
+       false
+      ],
+      [
+       "gaya.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 12.53,
+   "end": 17.25,
+   "cards": [
+    {
+     "start": 12.53,
+     "end": 16.01,
+     "words": [
+      [
+       "Ab",
+       false
+      ],
+      [
+       "sochiye,",
+       false
+      ],
+      [
+       "ek",
+       true
+      ],
+      [
+       "phone",
+       true
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       "nikla",
+       false
+      ],
+      [
+       "video",
+       false
+      ],
+      [
+       "ek",
+       false
+      ],
+      [
+       "saath",
+       false
+      ],
+      [
+       "itne",
+       false
+      ],
+      [
+       "logon",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 16.01,
+     "end": 17.25,
+     "words": [
+      [
+       "tak",
+       false
+      ],
+      [
+       "pahunchta",
+       false
+      ],
+      [
+       "kaise",
+       true
+      ],
+      [
+       "hai?",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 17.65,
+   "end": 22.48,
+   "cards": [
+    {
+     "start": 17.65,
+     "end": 20.34,
+     "words": [
+      [
+       "Agar",
+       false
+      ],
+      [
+       "woh",
+       false
+      ],
+      [
+       "phone",
+       false
+      ],
+      [
+       "har",
+       false
+      ],
+      [
+       "viewer",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "khud",
+       true
+      ],
+      [
+       "video",
+       false
+      ],
+      [
+       "bhejta,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 20.34,
+     "end": 22.48,
+     "words": [
+      [
+       "toh",
+       false
+      ],
+      [
+       "pehle",
+       false
+      ],
+      [
+       "hi",
+       false
+      ],
+      [
+       "second",
+       false
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "haar",
+       true
+      ],
+      [
+       "maan",
+       true
+      ],
+      [
+       "leta.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 22.83,
+   "end": 27.15,
+   "cards": [
+    {
+     "start": 22.83,
+     "end": 25.89,
+     "words": [
+      [
+       "Isliye",
+       false
+      ],
+      [
+       "phone",
+       false
+      ],
+      [
+       "apna",
+       false
+      ],
+      [
+       "video",
+       false
+      ],
+      [
+       "sirf",
+       true
+      ],
+      [
+       "ek",
+       true
+      ],
+      [
+       "jagah",
+       true
+      ],
+      [
+       "bhejta",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 25.89,
+     "end": 27.15,
+     "words": [
+      [
+       "Instagram",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "ek",
+       false
+      ],
+      [
+       "server",
+       true
+      ],
+      [
+       "ko.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 27.5,
+   "end": 33.73,
+   "cards": [
+    {
+     "start": 27.5,
+     "end": 29.97,
+     "words": [
+      [
+       "Wahan",
+       false
+      ],
+      [
+       "usi",
+       false
+      ],
+      [
+       "video",
+       false
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "kai",
+       true
+      ],
+      [
+       "copies",
+       true
+      ],
+      [
+       "banti",
+       false
+      ],
+      [
+       "hain,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 29.97,
+     "end": 31.44,
+     "words": [
+      [
+       "HD",
+       false
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "aur",
+       false
+      ],
+      [
+       "halki",
+       false
+      ],
+      [
+       "bhi,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 31.44,
+     "end": 33.73,
+     "words": [
+      [
+       "taaki",
+       false
+      ],
+      [
+       "slow",
+       true
+      ],
+      [
+       "internet",
+       true
+      ],
+      [
+       "par",
+       false
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "live",
+       false
+      ],
+      [
+       "chalta",
+       false
+      ],
+      [
+       "rahe.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 34.08,
+   "end": 37.0,
+   "cards": [
+    {
+     "start": 34.08,
+     "end": 36.3,
+     "words": [
+      [
+       "Phir",
+       false
+      ],
+      [
+       "video",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "kuch-kuch",
+       false
+      ],
+      [
+       "second",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "chhote",
+       true
+      ],
+      [
+       "tukdon",
+       true
+      ],
+      [
+       "mein",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 36.3,
+     "end": 37.0,
+     "words": [
+      [
+       "kaata",
+       false
+      ],
+      [
+       "jaata",
+       false
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 37.35,
+   "end": 42.51,
+   "cards": [
+    {
+     "start": 37.35,
+     "end": 40.27,
+     "words": [
+      [
+       "Aur",
+       false
+      ],
+      [
+       "yeh",
+       false
+      ],
+      [
+       "tukde",
+       false
+      ],
+      [
+       "duniya",
+       false
+      ],
+      [
+       "bhar",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "aise",
+       false
+      ],
+      [
+       "servers",
+       false
+      ],
+      [
+       "par",
+       false
+      ],
+      [
+       "rakhe",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 40.27,
+     "end": 42.51,
+     "words": [
+      [
+       "jaate",
+       false
+      ],
+      [
+       "hain,",
+       false
+      ],
+      [
+       "jo",
+       false
+      ],
+      [
+       "logon",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "ghar",
+       true
+      ],
+      [
+       "ke",
+       true
+      ],
+      [
+       "paas",
+       true
+      ],
+      [
+       "hote",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 42.96,
+   "end": 47.83,
+   "cards": [
+    {
+     "start": 42.96,
+     "end": 44.89,
+     "words": [
+      [
+       "Asli",
+       false
+      ],
+      [
+       "mushkil",
+       false
+      ],
+      [
+       "tab",
+       false
+      ],
+      [
+       "aati",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 44.89,
+     "end": 47.83,
+     "words": [
+      [
+       "jab",
+       false
+      ],
+      [
+       "lakhon",
+       true
+      ],
+      [
+       "log",
+       true
+      ],
+      [
+       "ek",
+       false
+      ],
+      [
+       "hi",
+       false
+      ],
+      [
+       "second",
+       false
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "wahi",
+       true
+      ],
+      [
+       "tukda",
+       true
+      ],
+      [
+       "maang",
+       false
+      ],
+      [
+       "lete",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 48.23,
+   "end": 52.86,
+   "cards": [
+    {
+     "start": 48.23,
+     "end": 50.7,
+     "words": [
+      [
+       "Tab",
+       false
+      ],
+      [
+       "server",
+       false
+      ],
+      [
+       "sirf",
+       false
+      ],
+      [
+       "pehli",
+       true
+      ],
+      [
+       "request",
+       true
+      ],
+      [
+       "aage",
+       false
+      ],
+      [
+       "bhejta",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 50.7,
+     "end": 52.86,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "baaki",
+       false
+      ],
+      [
+       "sabko",
+       false
+      ],
+      [
+       "line",
+       true
+      ],
+      [
+       "mein",
+       true
+      ],
+      [
+       "rok",
+       false
+      ],
+      [
+       "leta",
+       false
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 53.21,
+   "end": 57.27,
+   "cards": [
+    {
+     "start": 53.21,
+     "end": 55.99,
+     "words": [
+      [
+       "Tukda",
+       false
+      ],
+      [
+       "aate",
+       false
+      ],
+      [
+       "hi",
+       false
+      ],
+      [
+       "woh",
+       false
+      ],
+      [
+       "uski",
+       false
+      ],
+      [
+       "ek",
+       true
+      ],
+      [
+       "copy",
+       true
+      ],
+      [
+       "apne",
+       false
+      ],
+      [
+       "paas",
+       false
+      ],
+      [
+       "rakh",
+       false
+      ],
+      [
+       "leta",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 55.99,
+     "end": 57.27,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "wahi",
+       true
+      ],
+      [
+       "sabko",
+       true
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       "deta",
+       false
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 57.62,
+   "end": 63.38,
+   "cards": [
+    {
+     "start": 57.62,
+     "end": 60.69,
+     "words": [
+      [
+       "Jaise",
+       false
+      ],
+      [
+       "class",
+       false
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "notes",
+       false
+      ],
+      [
+       "ek",
+       true
+      ],
+      [
+       "hi",
+       true
+      ],
+      [
+       "student",
+       true
+      ],
+      [
+       "laata",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 60.69,
+     "end": 63.38,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "baaki",
+       false
+      ],
+      [
+       "sab",
+       false
+      ],
+      [
+       "usi",
+       false
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "photocopy",
+       true
+      ],
+      [
+       "le",
+       false
+      ],
+      [
+       "lete",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 63.78,
+   "end": 71.86,
+   "cards": [
+    {
+     "start": 63.78,
+     "end": 67.17,
+     "words": [
+      [
+       "Isi",
+       false
+      ],
+      [
+       "company",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "engineers",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "2015",
+       false
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "bataya",
+       false
+      ],
+      [
+       "tha",
+       false
+      ],
+      [
+       "ki",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 67.17,
+     "end": 71.12,
+     "words": [
+      [
+       "Facebook",
+       false
+      ],
+      [
+       "Live",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "98%",
+       true
+      ],
+      [
+       "se",
+       true
+      ],
+      [
+       "zyada",
+       true
+      ],
+      [
+       "tukde",
+       false
+      ],
+      [
+       "paas",
+       true
+      ],
+      [
+       "ke",
+       true
+      ],
+      [
+       "server",
+       true
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       "hi",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 71.12,
+     "end": 71.86,
+     "words": [
+      [
+       "mil",
+       false
+      ],
+      [
+       "jaate",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 72.31,
+   "end": 79.06,
+   "cards": [
+    {
+     "start": 72.31,
+     "end": 74.35,
+     "words": [
+      [
+       "Phir",
+       false
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "har",
+       false
+      ],
+      [
+       "live",
+       false
+      ],
+      [
+       "perfect",
+       false
+      ],
+      [
+       "nahi",
+       false
+      ],
+      [
+       "hota.",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 74.35,
+     "end": 77.5,
+     "words": [
+      [
+       "Khabron",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "mutabik,",
+       false
+      ],
+      [
+       "Scout",
+       true
+      ],
+      [
+       "ka",
+       true
+      ],
+      [
+       "live",
+       true
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "technical",
+       true
+      ],
+      [
+       "dikkat",
+       true
+      ]
+     ]
+    },
+    {
+     "start": 77.5,
+     "end": 79.06,
+     "words": [
+      [
+       "ki",
+       false
+      ],
+      [
+       "wajah",
+       false
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       "jaldi",
+       false
+      ],
+      [
+       "khatam",
+       false
+      ],
+      [
+       "ho",
+       false
+      ],
+      [
+       "gaya",
+       false
+      ],
+      [
+       "tha.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 79.51,
+   "end": 84.85,
+   "cards": [
+    {
+     "start": 79.51,
+     "end": 81.33,
+     "words": [
+      [
+       "Toh",
+       false
+      ],
+      [
+       "agli",
+       false
+      ],
+      [
+       "baar",
+       false
+      ],
+      [
+       "koi",
+       false
+      ],
+      [
+       "live",
+       false
+      ],
+      [
+       "atke,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 81.33,
+     "end": 84.35,
+     "words": [
+      [
+       "toh",
+       false
+      ],
+      [
+       "yaad",
+       false
+      ],
+      [
+       "rakhiye,",
+       false
+      ],
+      [
+       "aapke",
+       false
+      ],
+      [
+       "saath",
+       false
+      ],
+      [
+       "lakhon",
+       true
+      ],
+      [
+       "log",
+       true
+      ],
+      [
+       "usi",
+       false
+      ],
+      [
+       "ek",
+       true
+      ],
+      [
+       "tukde",
+       true
+      ],
+      [
+       "ka",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 84.35,
+     "end": 84.85,
+     "words": [
+      [
+       "intezaar",
+       false
+      ],
+      [
+       "kar",
+       false
+      ],
+      [
+       "rahe",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

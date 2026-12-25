@@ -1,0 +1,9 @@
+Aadhi Bench
+
+Sound effects (2026-12-23): the same Mixkit recordings as Pahadi Chai, read from reels/pahadi-rider/pahadi-chai/audio/fx (list and licence in reels/pahadi-rider/pahadi-chai/CREDITS).
+Used in sound.py: 2725 motorcycle, 2427 breeze through the trees, 1234 birds in the spring forest, 17 little birds singing. No music, no spoken voice.
+Her laugh is not a recording: it was made on this PC with the sound half of LTX-2.3 (voice_fx.py, take 13). The phone's vibration is calculated in sound.py.
+
+Pictures (2026-12-23): painted with the Codex CLI image tool (reels/pahadi-rider/pahadi-chai/gen_frame.py, prompts in frames/prompts.json). Fictional characters and place.
+
+Animation (2026-12-23): LTX-2.3 image-to-video on the local ComfyUI (clips.py), no credits. LTX-2.3 has its own community licence: read it before posting a monetised video.

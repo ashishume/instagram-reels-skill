@@ -6,18 +6,18 @@ One old man, one old green bike, one quiet moment in the hills per reel. No voic
 
 ## The list of reels
 
-**3 of 16 built. Next to make: 03 Video Call.** (Updated 2026-12-23.) This is also the order to post and watch them in. Statuses: Idea, Script draft, Video built, Uploaded. Update this list whenever one changes.
+**5 of 16 built, 4 uploaded. Next to upload: 04 Laal Muffler. Next to make: Extra, Pichhli Seat.** (Updated 2026-12-24.) This is also the order to post and watch them in. Statuses: Idea, Script draft, Video built, Uploaded. Update this list whenever one changes.
 
 He is 60 in the first reels and younger in each one after, until the day he first saw his wife. The last reel comes back to today.
 
 | | Reel | Title | His age | What happens | Status |
 |---|---|---|---|---|---|
-| 1 | 01 | [Pahadi Chai](../pahadi-chai/script/SCRIPT.md) | 60 | He rides alone for a cup of chai | ✅ Video built |
-| 2 | 02 | [Do Cup Chai](../do-cup-chai/script/SCRIPT.md) | 60 | He orders two cups and lays his red scarf in the empty place | ✅ Video built |
-| 3 | Extra | [Aadhi Bench](../aadhi-bench/script/SCRIPT.md) | 60 | He shares an evening chai with his wife. Slowly she fades away, and her glass is still full | ✅ Video built |
-| 4 | 03 | **Video Call** | 60 | His phone rings: his children, far away | Idea 👉 next |
-| 5 | 04 | Laal Muffler | 59 | Their last winter ride, and how he got the scarf | Idea |
-| 6 | Extra | Pichhli Seat | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea |
+| 1 | 01 | [Pahadi Chai](pahadi-chai/script/SCRIPT.md) | 60 | He rides alone for a cup of chai | ✅ Uploaded |
+| 2 | 02 | [Do Cup Chai](do-cup-chai/script/SCRIPT.md) | 60 | He orders two cups and lays his red scarf in the empty place | ✅ Uploaded |
+| 3 | Extra | [Aadhi Bench](aadhi-bench/script/SCRIPT.md) | 60 | He shares an evening chai with his wife. Slowly she fades away, and her glass is still full | ✅ Uploaded |
+| 4 | 03 | [Video Call](video-call/script/SCRIPT.md) | 60 | His two small children play in front of him and slowly fade away. Then his phone rings: the same two, grown up and far away | ✅ Uploaded |
+| 5 | 04 | [Laal Muffler](laal-muffler/script/SCRIPT.md) | 59 | Their last winter ride, and how he got the scarf | Video built |
+| 6 | Extra | **Pichhli Seat** | 60 | He rides alone. In the mirror, for a moment, she is behind him | Idea 👉 next |
 | 7 | 05 | Alvida | 50 | The day the children left home | Idea |
 | 8 | 06 | Chaar Log, Ek Bike | 34 | A family picnic with four people and one bike | Idea |
 | 9 | 07 | Naya Mehmaan | 26 | Bringing their first baby home | Idea |
@@ -67,9 +67,9 @@ Jacket, sweater, trousers and shoes, one outfit per reel, listed under `outfits`
 
 ## Making an episode
 
-1. Answer the seven questions at the end of [RULES.md](RULES.md). Then create `reels/<slug>/` with `script/`, `frames/prompts.json`, a `clips.py` (the shots) and a `sound.py` (when each sound plays), as in `reels/do-cup-chai/`. Do not copy the tools: all reels share `gen_frame.py`, `gen_ltx.py` and `soundkit.py` in `reels/pahadi-chai/`.
+1. Answer the seven questions at the end of [RULES.md](RULES.md). Then create `reels/pahadi-rider/<slug>/` with `script/`, `frames/prompts.json`, a `clips.py` (the shots) and a `sound.py` (when each sound plays), as in `reels/pahadi-rider/do-cup-chai/`. Do not copy the tools: all reels share `gen_frame.py`, `gen_ltx.py` and `soundkit.py` in `reels/pahadi-rider/pahadi-chai/`.
 2. Pick shots from [SHOTS.md](SHOTS.md), write the shot list and get it approved before painting or rendering.
-3. Paint one opening frame per shot with Codex. Attach `refs/him_now.png` when he is seen (and `refs/face_side.png` for close-ups), the matching family sheet for anyone else, and `refs/bike_side.png` when the bike is seen, plus the closest matching angle. In an episode's `frames/prompts.json`, list them under `_refs` as `../../pahadi-rider/refs/him_now`.
+3. Paint one opening frame per shot with Codex. Attach `refs/him_now.png` when he is seen (and `refs/face_side.png` for close-ups), the matching family sheet for anyone else, and `refs/bike_side.png` when the bike is seen, plus the closest matching angle. In an episode's `frames/prompts.json`, list them under `_refs` as `../../refs/him_now`.
 4. Compare every frame with `refs/` side by side. Repaint if the face or bike has drifted.
 5. Animate with the local LTX model, check every clip, then cut and mix.
 

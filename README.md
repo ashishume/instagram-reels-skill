@@ -9,6 +9,8 @@ mkdir -p ~/.claude/skills
 cp -R skills/instagram-reels ~/.claude/skills/
 ```
 
+For reels about what is trending right now there is a second skill, `skills/trend-reel`. Type `/trend-reel` in this repo: it lists the top 10 Google trends in the USA, Canada and India, you pick one, and it makes a narrated, informative reel on this PC (local voice, pictures, animation, sound effects and subtitles).
+
 Then ask Claude for something like "make a reel on why India can't just print money" or "write a reel script on ghee vs butter".
 
 The skill covers:
@@ -23,6 +25,7 @@ The skill covers:
 | `references/production.md` | Picking a style, building, review, folder layout |
 | `references/lemo-styles.md` | All 99 Lemo-Opuscar styles, with demo films and posters, for picking a look |
 | `references/instagram-upload.md` | Uploading to Instagram, only when the user asks |
+| `scripts/post_reel.py` | Checks a finished video and its caption before posting, and records what was posted in `reels/posted.json` |
 
 ## Repo layout
 
@@ -39,7 +42,10 @@ reels/<slug>/
 reels/andha-kuan/              horror series, built a different way (see below)
 reels/covers/                  Instagram covers for every posted reel (build.sh → output/)
 reels/DASHAVATARA-PLAN.md      plan and progress for the ten-avatar series
-reels/pahadi-rider/SERIES.md   plan, locked character and bike for the old-rider series
+reels/pahadi-rider/            the old-rider series: SERIES.md (plan, locked character and bike), refs/
+                               and one folder per reel
+skills/trend-reel/             trending topics to finished reel, typed as /trend-reel
+reels/trends/<slug>/           one folder per trend reel: reel.json, script/ (facts and captions), CREDITS
 voiceovers/                    voice files supplied for some reels (local only, not committed)
 ```
 
@@ -91,6 +97,7 @@ Needs Python with numpy, scipy, soundfile, opencv and Pillow, plus ffmpeg.
 | `gold-price-journey` | How the price of gold got where it is | Isometric Infographic | Built, cover made |
 | `car-buying` | The Car Buying Map: every cost between showroom and the final bill | Transit Map | Built, cover made |
 | `diamond-illusion` | Why engagement rings have diamonds | Comic History Cartoon | Built, cover made |
+| `trends/instagram-live-million` | How Instagram Live reaches 15 lakh people at once, after Scout's and Qazi's Lives | Photographic, with a speaking teacher | Built, cover made |
 | `diamond-india` | India Se Shuru, India Pe Khatam: the diamond's story from India and back | Art Deco | Built |
 
 Music and voices are credited in each reel's `CREDITS` file.

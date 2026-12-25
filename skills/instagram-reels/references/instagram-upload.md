@@ -32,9 +32,34 @@ Whenever you give a caption, also give a YouTube Shorts title and description, w
 
 ## Flow
 
-Post through the **Edits Mac app** only. Don't use third-party publishing connectors or Meta's API. The Edits connector (`mcp__edits__*`) has **no publish tool**, so sharing needs computer use on Edits (`com.burbn.basel.mac`).
+Post through the **Windsor.ai connector** (its tools include `get_connectors`, `list_actions`, `upload_files` and `execute_action`). It works from any computer, and the user copies nothing.
 
-1. **Get a clear yes, every time.** Show the user the account, video, cover, full caption, and any music with its volume. Ask whether to turn on **Add AI Label** (the voiceover is AI-generated).
+1. **Check the file.** This prints the video path and the saved caption, and stops if Instagram would refuse the file or if it was posted before. It needs PyAV, so on the Windows PC run it with ComfyUI's Python:
+
+   ```powershell
+   E:/AI/ComfyUI/venv/Scripts/python.exe skills/instagram-reels/scripts/post_reel.py check <slug>
+   ```
+
+   For other file names or stories in parts, add `--video` and `--caption`. `list` shows every video and whether it is in the post log. The log misses most posts made by hand, so also compare with the captions of the account's latest posts (`get_data`: `timestamp`, `media_id`, `media_permalink`, `media_caption`).
+2. **Check the account.** `get_connectors` must list `aaashishdev` under `instagram` > `accounts`. If it is under `inactive_accounts` or missing, get the sign-in link from `get_connector_connect_info` and let the user sign in. Changing the Instagram password always breaks the link.
+3. **Ask once.** First ask about music: the connector can't add a song from Instagram's library, a posted reel can't be fixed from here, and `delete_media` works only for accounts connected with Facebook. The posted Pahadi Rider reels use "Halcyon" by Youzee Music, added in the Instagram app. A song can be mixed into the video only from a file the user is licensed to use, never from a copy taken off Instagram or Spotify. Then show the account, video, caption, music, cover, trial reel or normal, and AI label on or off (suggest on when the pictures or voice are AI-made). Get a clear yes before posting, every time.
+4. **Upload the file.** `upload_files` with action `upload_video`. Run the curl command it returns on the file from step 1. If there is a `covers/output/cover-<slug>.jpg`, send it the same way with `upload_image`. The links last 30 minutes and nothing is public yet.
+5. **Post.** `execute_action` with action `create_video_post`:
+   - `video_url` and `caption`, exactly as approved
+   - `trial_params: {"graduation_strategy": "MANUAL"}` for a trial reel; leave it out for a normal one
+   - `is_ai_generated: true` if the user said yes to the label. It can't be added through the connector later
+   - `cover_url` for a cover file, or `thumb_offset` in milliseconds for a frame of the video, never both. With neither, the first frame is the cover
+6. **Never post twice.** If step 5 times out or gives an unclear error, look at the account's latest posts with `get_data` before trying again.
+7. **Write it down.** Run `post_reel.py log <name> <media_id> --link <url>`, adding `--public` if it was not a trial reel. `<name>` is the video file without `.mp4`. Then set the status to Uploaded in the series list, if the reel has one.
+8. **Report** the link and whether it went out as a trial reel.
+
+Limits: 300 MB, 3 seconds to 15 minutes. Posts go out at once, because Instagram's API has no scheduling. It also can't add music from Instagram's library, so the sound must already be in the video.
+
+### Through the Edits Mac app
+
+Use this on the Mac when the user asks for Edits, or wants a song from Instagram's library, which the connector can't add. The Edits connector (`mcp__edits__*`) has **no publish tool**, so sharing needs computer use on Edits (`com.burbn.basel.mac`).
+
+1. **Get a clear yes, every time.** Show the user the account, video, cover, full caption, and any music with its volume. Ask whether to turn on **Add AI Label**.
 2. **Check the account** in Edits > Settings. Edits holds one account at a time; to switch, the user logs out and signs in themselves.
 3. **Set up the project.** Copy the MP4 and the cover to `~/Movies/`, start a new project, import the MP4 and add it to the timeline. If dragging doesn't land, open the clip and use its **Add to timeline** button.
 4. **Music, only if the user asks.** Search Edits' Audio panel, add the track with the playhead at 0, and set the clip volume in dB (20% is −14 dB). The copy saved to the Mac loses licensed music longer than 60 seconds; the version shared to Instagram keeps it.
@@ -48,4 +73,4 @@ Post through the **Edits Mac app** only. Don't use third-party publishing connec
 7. **Screenshot and check it all, then Share.** If the account is wrong, stop. If there is no Trial reel switch, stop and ask before posting a normal reel. (`aaashishdev` has the switch; `daily_new_stories9` didn't on 2026-12-22, with 3 followers.)
 8. **Report** the account, the link, and whether it went out as a trial reel. For a Dashavatara reel, update `reels/DASHAVATARA-PLAN.md`.
 
-If Edits can't post, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.
+**If neither the connector nor Edits can be used**, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.

@@ -1,0 +1,201 @@
+{
+ "slug": "instagram-live-million",
+ "trend": "Bigg Boss 20: ScoutOP and Qazi Touqeer's Instagram Lives (23-24 December 2026)",
+ "lang": "hi",
+ "recording": "audio/narration.mp3",
+ "look": "real",
+ "cast": {
+  "teacher": "A portrait of an invented man, a handsome Indian teacher of about 34. Lean, athletic build, defined jaw, short neat black beard, thick wavy black hair swept back, warm brown skin, kind dark-brown eyes, a confident, friendly half-smile. He wears a crisp light-blue shirt with rolled-up sleeves and a charcoal waistcoat, and a simple steel watch on his left wrist. He stands facing the camera, seen from the waist up, in a bright, sunlit classroom: a clean dark-green chalkboard with only a few faint chalk smudges, tall windows on the left, a wooden desk, a few books and a small plant."
+ },
+ "bed": [
+  {
+   "sound": "market",
+   "to": 2,
+   "db": -34
+  }
+ ],
+ "lines": [
+  {
+   "say": "बिग बॉस के बाद स्काउट इंस्टाग्राम पर लाइव आए, और एक साथ करीब बारह लाख अस्सी हज़ार लोग उन्हें देख रहे थे।",
+   "sub": "Bigg Boss ke baad **Scout** Instagram par live aaye, aur ek saath kareeb **12.8 lakh** log unhe dekh rahe the.",
+   "tag": "Scout goes live",
+   "counter": {
+    "to": 1280000,
+    "start": 500000,
+    "label": "live viewers, media reports"
+   },
+   "pause": 0.3,
+   "shot": {
+    "file": "own/scout.mp4",
+    "picture": "A group of excited young Indian friends squeezed together on a sofa in a bright living room in the evening, warm lamps and fairy lights, all leaning in to one smartphone that the young woman in the middle holds up in front of them. We see the phone only from behind. Their faces are lit softly by its screen, they are laughing and amazed.",
+    "motion": "The four friends keep looking at the phone, laugh out loud, shake their heads in disbelief and glance at each other. The young woman keeps holding the phone in the same place in front of her chest. The camera is completely still, no zoom, the framing never changes.", "loop": true
+   },
+   "cards_at": 1000
+  },
+  {
+   "say": "फिर क़ाज़ी लाइव आए, और यह नंबर करीब चौदह लाख पचासी हज़ार तक पहुँच गया।",
+   "sub": "Phir **Qazi** live aaye, aur yeh number kareeb **14.85 lakh** tak pahunch gaya.",
+   "tag": "Then Qazi goes live",
+   "counter": {
+    "to": 1485000,
+    "start": 1280000,
+    "label": "live viewers, media reports"
+   },
+   "pause": 0.45,
+   "shot": {
+    "file": "own/qazi.mp4",
+    "picture": "A busy Indian evening street market with warm shop lights, in clear blue dusk light. Everywhere people have stopped and are looking down at their own smartphones with surprised smiles: a fruit seller, two college students, a man on a parked scooter, an older woman in a sari. Shot from slightly above, the crowd reaching far back.",
+    "motion": "Everyone stays where they are: they look at their phones, smile, laugh and nudge the person next to them, the older woman nods, the man on the scooter shakes his head in surprise. People move far in the background, warm lights sway. The camera is completely still, no zoom, the framing never changes.",
+    "from": 17.4,
+    "credit": "Qazi at the Bigg Boss 20 finale. Video: Bol Bollywood, CC BY 3.0"
+   },
+   "cards_at": 1000
+  },
+  {
+   "say": "अब सोचिए, एक फ़ोन से निकला वीडियो एक साथ इतने लोगों तक पहुँचता कैसे है?",
+   "sub": "Ab sochiye, **ek phone** se nikla video ek saath itne logon tak pahunchta **kaise** hai?",
+   "pause": 0.4,
+   "shot": {
+    "talk": true,
+    "refs": [
+     "teacher"
+    ],
+    "picture": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom. He stands in front of the desk, seen from the waist up, facing the camera, and holds up a plain black smartphone in his right hand beside his shoulder, its screen turned away from us. His mouth is slightly open as he begins to speak.",
+    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, with raised eyebrows and a curious look, gives the phone a small lift and opens his free hand as he asks a question. The camera is almost still."
+   }
+  },
+  {
+   "say": "अगर वह फ़ोन हर देखने वाले को खुद वीडियो भेजता, तो पहले ही सेकंड में हार मान लेता।",
+   "sub": "Agar woh phone har viewer ko **khud** video bhejta, toh pehle hi second mein **haar maan leta**.",
+   "pause": 0.35,
+   "shot": {
+    "picture": "On a light wooden table one plain black smartphone stands upright on a small stand, and hundreds of thin colourful cables burst out of it in every direction towards the camera and over the edges of the table, a hopeless tangle. A thin wisp of steam rises from the overheated phone. Bright daylight, plain cream wall behind.",
+    "motion": "The cables tighten and tug from both sides, the phone shakes and wobbles on its stand in the same place, more and more steam rises from it, loose cables slide across the table. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "इसलिए फ़ोन अपना वीडियो सिर्फ़ एक जगह भेजता है, इंस्टाग्राम के एक सर्वर को।",
+   "sub": "Isliye phone apna video **sirf ek jagah** bhejta hai, Instagram ke ek **server** ko.",
+   "tag": "Step 1: one upload",
+   "pause": 0.35,
+   "shot": {
+    "picture": "A realistic tabletop miniature on a light wooden table in daylight: on the near side a plain black smartphone on a small stand, on the far side a small neat model of a white server cabinet with tiny green and blue lights. One single glowing orange thread of light runs in a clean curve from the phone to the cabinet. Nothing else on the table.",
+    "motion": "Bright pulses of orange light travel along the single thread from the phone to the server cabinet, and the tiny lights on the cabinet start blinking faster. The camera follows the pulses slowly along the thread."
+   }
+  },
+  {
+   "say": "वहाँ उसी वीडियो की कई कॉपियाँ बनती हैं, साफ़ भी और हल्की भी, ताकि धीमे इंटरनेट पर भी लाइव चलता रहे।",
+   "sub": "Wahan usi video ki **kai copies** banti hain, HD bhi aur halki bhi, taaki **slow internet** par bhi live chalta rahe.",
+   "tag": "Step 2: many qualities",
+   "pause": 0.35,
+   "shot": {
+    "picture": "A bright, modern data centre aisle with white server cabinets. In the middle, four frameless screens of different sizes stand in a row on a white table, all showing the same picture of a green mountain valley: the largest one razor sharp, each smaller one a little softer and blockier.",
+    "motion": "White clouds drift and the river sparkles in the same mountain valley on all four screens at once, tiny lights blink on the white server cabinets behind. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "फिर वीडियो को कुछ-कुछ सेकंड के छोटे टुकड़ों में काटा जाता है।",
+   "sub": "Phir video ko kuch-kuch second ke **chhote tukdon** mein kaata jaata hai.",
+   "tag": "Step 3: small pieces",
+   "pause": 0.35,
+   "shot": {
+    "picture": "Close view of a light wooden workbench in daylight. A long strip of real 35 mm film comes in from the left and lies flat across the bench. In the middle stands a small brass film cutter, and on the right lie five short pieces of the same film, all cut to the same length, in a neat row.",
+    "motion": "The film strip slides steadily to the right into the brass cutter, the blade comes down with a clean cut, and each short piece slides on to the right and joins the neat row. The camera is still."
+   }
+  },
+  {
+   "say": "और यह टुकड़े दुनिया भर के ऐसे सर्वरों पर रखे जाते हैं, जो लोगों के घरों के पास होते हैं।",
+   "sub": "Aur yeh tukde duniya bhar ke aise servers par rakhe jaate hain, jo logon ke **ghar ke paas** hote hain.",
+   "tag": "Step 4: servers near you",
+   "pause": 0.45,
+   "shot": {
+    "picture": "A realistic miniature landscape at golden hour seen from above: several small towns with tiny houses, trees and roads between green hills. In the middle of each town stands one small white server cabinet with a soft blue light, and thin glowing orange lines run from it to the houses around it.",
+    "motion": "The orange lines between the box and the houses glow and pulse gently, one after another. The grass and the trees move a little in a light breeze. The sky, the sun and the daylight stay exactly as bright as at the start, the clouds do not move. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "असली मुश्किल तब आती है, जब लाखों लोग एक ही सेकंड में वही टुकड़ा माँग लेते हैं।",
+   "sub": "Asli mushkil tab aati hai, jab **lakhon log** ek hi second mein **wahi tukda** maang lete hain.",
+   "pause": 0.4,
+   "shot": {
+    "talk": true,
+    "refs": [
+     "teacher"
+    ],
+    "picture": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, closer: head and shoulders, leaning slightly towards the camera with one hand raised, all fingers natural, a serious and lively look, mouth slightly open while speaking.",
+    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, leans in a little, and moves his raised hand to stress the important words. The camera pushes in very slowly.", "loop": true
+   }
+  },
+  {
+   "say": "तब सर्वर सिर्फ़ पहली रिक्वेस्ट आगे भेजता है, और बाकी सबको लाइन में रोक लेता है।",
+   "sub": "Tab server sirf **pehli request** aage bhejta hai, aur baaki sabko **line mein** rok leta hai.",
+   "tag": "The clever trick",
+   "pause": 0.35,
+   "shot": {
+    "picture": "An Indian railway station ticket hall in bright morning light. A long, orderly queue of ordinary travellers with bags stands behind a rope. Only the first person, a young man with a backpack, has stepped forward to the wooden ticket window. Seen from the side, the queue reaching far back.",
+    "motion": "The young man at the front talks to the clerk at the ticket window while everyone in the long queue stays behind the rope and waits: they shift their weight, look at their watches and lean out to peer ahead. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "टुकड़ा आते ही वह उसकी एक कॉपी अपने पास रख लेता है, और वही सबको दे देता है।",
+   "sub": "Tukda aate hi woh uski **ek copy** apne paas rakh leta hai, aur **wahi sabko** de deta hai.",
+   "pause": 0.35,
+   "shot": {
+    "picture": "A bright Indian college photocopy shop in daylight. Close view of a large plain office photocopier: identical sheets of paper with a simple blue-pencil drawing of a mountain slide out into the tray in a thick, neat stack, one hand is taking the top sheets, several students' hands reach in from the sides.",
+    "motion": "The copier works slowly: one single sheet slides out of the slot and settles on top of the stack. The students stay where they are, watch the stack, smile and nod to each other. Nobody lifts or carries paper, nobody walks in front of the camera, the hands rest at the edge of the tray. The camera is completely still, no zoom, the framing never changes.", "loop": true
+   }
+  },
+  {
+   "say": "जैसे क्लास में नोट्स एक ही स्टूडेंट लाता है, और बाकी सब उसी की फ़ोटोकॉपी ले लेते हैं।",
+   "sub": "Jaise class mein notes **ek hi student** laata hai, aur baaki sab usi ki **photocopy** le lete hain.",
+   "pause": 0.4,
+   "shot": {
+    "picture": "A lively, sunny Indian college classroom. In the middle a cheerful young woman student in a yellow kurta stands holding a thick stack of paper sheets and hands them out, and a dozen classmates around her, young men and women with backpacks, reach for a sheet and smile.",
+    "motion": "The young woman hands out one sheet after another to the left and the right, classmates take them, look at them and smile. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "इसी कंपनी के इंजीनियरों ने दो हज़ार पंद्रह में बताया था कि फ़ेसबुक लाइव के अट्ठानवे परसेंट से ज़्यादा टुकड़े पास के सर्वर से ही मिल जाते हैं।",
+   "sub": "Isi company ke engineers ne 2015 mein bataya tha ki Facebook Live ke **98% se zyada** tukde **paas ke server** se hi mil jaate hain.",
+   "tag": "98% served nearby",
+   "pause": 0.45,
+   "shot": {
+    "picture": "Seen from directly above: a large, bright lecture hall with many neat rows of wooden desks and students sitting at them. On every desk lies one white sheet of paper, except on two desks near the edge, which are empty. Clean daylight, strong geometric pattern.",
+    "motion": "The students stay in their seats, bend over their desks and read the sheet of paper in front of them. A few turn their heads a little or move a hand. Every sheet stays flat on its desk, the same size, for the whole shot. The light stays the same. The camera is completely still, no zoom, the framing never changes."
+   }
+  },
+  {
+   "say": "फिर भी हर लाइव परफ़ेक्ट नहीं होता। खबरों के मुताबिक, स्काउट का लाइव भी टेक्निकल दिक्कत की वजह से जल्दी खत्म हो गया था।",
+   "sub": "Phir bhi har live perfect nahi hota. Khabron ke mutabik, **Scout ka live** bhi **technical dikkat** ki wajah se jaldi khatam ho gaya tha.",
+   "pause": 0.45,
+   "shot": {
+    "talk": true,
+    "refs": [
+     "teacher"
+    ],
+    "picture": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, now sitting casually on the edge of the wooden desk, seen from the thighs up, both hands resting on the desk, a slight knowing smile, mouth slightly open while speaking.",
+    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, tilts his head, gives a small shrug and lifts one hand from the desk. The camera is almost still."
+   }
+  },
+  {
+   "say": "तो अगली बार कोई लाइव अटके, तो याद रखिए, आपके साथ लाखों लोग उसी एक टुकड़े का इंतज़ार कर रहे हैं।",
+   "sub": "Toh agli baar koi live atke, toh yaad rakhiye, aapke saath **lakhon log** usi **ek tukde** ka intezaar kar rahe hain.",
+   "shot": {
+    "talk": true,
+    "refs": [
+     "teacher"
+    ],
+    "picture": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, head and shoulders, relaxed, warm smile, looking straight into the camera, mouth slightly open while speaking. Warm late sunlight from the windows.",
+    "motion": "The teacher talks directly to the camera in Hindi, his lips clearly forming the words, nods gently, and ends with a warm smile. The camera is almost still. The room stays bright until the very last frame, the picture never fades out.", "loop": true
+   }
+  }
+ ],
+ "cover": {
+  "shot": "s03",
+  "kicker": "Instagram Live",
+  "title": [
+   "15 lakh log,",
+   "ek phone?"
+  ]
+ }
+}

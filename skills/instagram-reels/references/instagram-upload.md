@@ -32,15 +32,20 @@ Whenever you give a caption, also give a YouTube Shorts title and description, w
 
 ## Flow
 
-1. Draft the caption and show it to the user together with the account handle. Get a clear yes before posting, every time.
-2. Post through the Edits Mac app. The Edits connector (`mcp__edits__*`) has **no publish tool**, so it takes both the connector and computer use on Edits (`com.burbn.basel.mac`):
-   - copy the MP4 to `~/Movies/` (the only folder the connector can import from)
-   - `newProject`, `importMedia` with that path, `setTitle`, `saveProject`
-   - `setExportSettings`: 1080p, nineBySixteen, High, **SDR**, 60 fps (HD 60 fps, never 4K, never HDR)
-   - in the app: **Export** (top right). It renders for about 1 minute, then shows **Share to Instagram**
-   - the Share to Instagram window: check **"Sharing as aaashishdev"**. Click the Caption box, then type with `target: "focused"`
-   - scroll down and turn on **Trial reel**. Trial settings stays on Manual; Audience greys out when trial is on
-   - **Add AI Label**: ask the user (the voiceover is AI-generated)
-   - **Share**, then wait for the upload to finish and screenshot the result
-3. If posting through the app isn't possible, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.
-4. After posting, report where it went and whether it was posted as a trial reel.
+Post through the **Edits Mac app** only. Don't use third-party publishing connectors or Meta's API. The Edits connector (`mcp__edits__*`) has **no publish tool**, so sharing needs computer use on Edits (`com.burbn.basel.mac`).
+
+1. **Get a clear yes, every time.** Show the user the account, video, cover, full caption, and any music with its volume. Ask whether to turn on **Add AI Label** (the voiceover is AI-generated).
+2. **Check the account** in Edits > Settings. Edits holds one account at a time; to switch, the user logs out and signs in themselves.
+3. **Set up the project.** Copy the MP4 and the cover to `~/Movies/`, start a new project, import the MP4 and add it to the timeline. If dragging doesn't land, open the clip and use its **Add to timeline** button.
+4. **Music, only if the user asks.** Search Edits' Audio panel, add the track with the playhead at 0, and set the clip volume in dB (20% is −14 dB). The copy saved to the Mac loses licensed music longer than 60 seconds; the version shared to Instagram keeps it.
+5. **Export settings:** 1080p (FHD), 9:16, High, **SDR**, and the video's own frame rate. Never 4K or HDR. Then **Export**, and **Share to Instagram** when it finishes.
+6. **Fill in the share window:**
+   - check that **"Sharing as …"** shows the right account
+   - type the caption
+   - **Edit cover** > **Import** > the cover image > **Done**
+   - scroll down and turn on **Trial reel**; Trial settings stays on Manual
+   - set **Add AI Label** as the user answered
+7. **Screenshot and check it all, then Share.** If the account is wrong, stop. If there is no Trial reel switch, stop and ask before posting a normal reel. (`aaashishdev` has the switch; `daily_new_stories9` didn't on 2026-12-22, with 3 followers.)
+8. **Report** the account, the link, and whether it went out as a trial reel. For a Dashavatara reel, update `reels/DASHAVATARA-PLAN.md`.
+
+If Edits can't post, say so plainly. Give the user the file path, the caption ready to paste, and the steps: Instagram → + → Reel → pick the video → paste the caption → turn on **Trial** → Share.

@@ -1,0 +1,7 @@
+Instagram Live, a million viewers (2026-12-25)
+
+Voice: ElevenLabs, voice id FF20guQVlAWTxmSRcTSk, model eleven_v4, one take of the whole script (673 credits). Cut into lines by skills/trend-reel/scripts/voice.py.
+Pictures: painted with the Codex CLI image tool from reel.json. The teacher, the friends and the crowds are invented.
+Clip: Qazi Touqeer (shot 2, 5 seconds), "Qazi Touqeer Spotted For Bigg Boss 20 Grand Finale Shoot" by Bol Bollywood, https://www.youtube.com/watch?v=xTC-t0VVBas, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/). Changed: shortened, sound removed, text added.
+Animation: LTX-2.3 image-to-video on the local ComfyUI, with the teacher's lips driven by our own voice track. LTX-2.3 has its own community licence: read it before posting a monetised video.
+Sound: Mixkit 368 (market), Mixkit Sound Effects Free License. The soft thump under the headlines is calculated in make.py. No music.

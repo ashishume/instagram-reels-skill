@@ -1,0 +1,35 @@
+{
+ "_style": "Style: a real photograph, a frame from a high-end documentary shot on a full-frame cinema camera with a 35 mm lens. Natural skin with pores, real materials, soft daylight, gentle depth of field, natural warm colours. Not a drawing, not a cartoon, not a 3D render. Very tall, narrow 9:16 phone-screen portrait, exactly 1080 by 1920 pixels, the height 1.78 times the width. The main subject sits in the middle of the picture, with simple, quiet background in the lower quarter. Bright and readable, never a dark picture. Any people are invented, ordinary people, not a likeness of anyone real. No text, no letters, no numbers, no signs, no logos, no brand names, no watermark, no border.",
+ "shots": {
+  "teacher": "A portrait of an invented man, a handsome Indian teacher of about 34. Lean, athletic build, defined jaw, short neat black beard, thick wavy black hair swept back, warm brown skin, kind dark-brown eyes, a confident, friendly half-smile. He wears a crisp light-blue shirt with rolled-up sleeves and a charcoal waistcoat, and a simple steel watch on his left wrist. He stands facing the camera, seen from the waist up, in a bright, sunlit classroom: a clean dark-green chalkboard with only a few faint chalk smudges, tall windows on the left, a wooden desk, a few books and a small plant.",
+  "s01": "A group of excited young Indian friends squeezed together on a sofa in a bright living room in the evening, warm lamps and fairy lights, all leaning in to one smartphone that the young woman in the middle holds up in front of them. We see the phone only from behind. Their faces are lit softly by its screen, they are laughing and amazed.",
+  "s02": "A busy Indian evening street market with warm shop lights, in clear blue dusk light. Everywhere people have stopped and are looking down at their own smartphones with surprised smiles: a fruit seller, two college students, a man on a parked scooter, an older woman in a sari. Shot from slightly above, the crowd reaching far back.",
+  "s03": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom. He stands in front of the desk, seen from the waist up, facing the camera, and holds up a plain black smartphone in his right hand beside his shoulder, its screen turned away from us. His mouth is slightly open as he begins to speak.",
+  "s04": "On a light wooden table one plain black smartphone stands upright on a small stand, and hundreds of thin colourful cables burst out of it in every direction towards the camera and over the edges of the table, a hopeless tangle. A thin wisp of steam rises from the overheated phone. Bright daylight, plain cream wall behind.",
+  "s05": "A realistic tabletop miniature on a light wooden table in daylight: on the near side a plain black smartphone on a small stand, on the far side a small neat model of a white server cabinet with tiny green and blue lights. One single glowing orange thread of light runs in a clean curve from the phone to the cabinet. Nothing else on the table.",
+  "s06": "A bright, modern data centre aisle with white server cabinets. In the middle, four frameless screens of different sizes stand in a row on a white table, all showing the same picture of a green mountain valley: the largest one razor sharp, each smaller one a little softer and blockier.",
+  "s07": "Close view of a light wooden workbench in daylight. A long strip of real 35 mm film comes in from the left and lies flat across the bench. In the middle stands a small brass film cutter, and on the right lie five short pieces of the same film, all cut to the same length, in a neat row.",
+  "s08": "A realistic miniature landscape at golden hour seen from above: several small towns with tiny houses, trees and roads between green hills. In the middle of each town stands one small white server cabinet with a soft blue light, and thin glowing orange lines run from it to the houses around it.",
+  "s09": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, closer: head and shoulders, leaning slightly towards the camera with one hand raised, all fingers natural, a serious and lively look, mouth slightly open while speaking.",
+  "s10": "An Indian railway station ticket hall in bright morning light. A long, orderly queue of ordinary travellers with bags stands behind a rope. Only the first person, a young man with a backpack, has stepped forward to the wooden ticket window. Seen from the side, the queue reaching far back.",
+  "s11": "A bright Indian college photocopy shop in daylight. Close view of a large plain office photocopier: identical sheets of paper with a simple blue-pencil drawing of a mountain slide out into the tray in a thick, neat stack, one hand is taking the top sheets, several students' hands reach in from the sides.",
+  "s12": "A lively, sunny Indian college classroom. In the middle a cheerful young woman student in a yellow kurta stands holding a thick stack of paper sheets and hands them out, and a dozen classmates around her, young men and women with backpacks, reach for a sheet and smile.",
+  "s13": "Seen from directly above: a large, bright lecture hall with many neat rows of wooden desks and students sitting at them. On every desk lies one white sheet of paper, except on two desks near the edge, which are empty. Clean daylight, strong geometric pattern.",
+  "s14": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, now sitting casually on the edge of the wooden desk, seen from the thighs up, both hands resting on the desk, a slight knowing smile, mouth slightly open while speaking.",
+  "s15": "Exactly the same man as in the attached portrait, same face, hair, beard and clothes, in the same bright classroom, head and shoulders, relaxed, warm smile, looking straight into the camera, mouth slightly open while speaking. Warm late sunlight from the windows."
+ },
+ "_refs": {
+  "s03": [
+   "teacher"
+  ],
+  "s09": [
+   "teacher"
+  ],
+  "s14": [
+   "teacher"
+  ],
+  "s15": [
+   "teacher"
+  ]
+ }
+}

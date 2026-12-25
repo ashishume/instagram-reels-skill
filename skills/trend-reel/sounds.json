@@ -1,0 +1,20 @@
+{
+  "_note": "Real Mixkit recordings already on this PC (free licence, not committed; ids and links in the CREDITS of the two reels). path is under reels/. db is a good starting loudness. To add one: put <id>.mp3 in reels/trends/fx/ and add a line here.",
+  "breeze": {"path": "pahadi-rider/pahadi-chai/audio/fx/2427.mp3", "what": "soft wind through trees", "lowpass": 2000, "db": -32},
+  "forest": {"path": "pahadi-rider/pahadi-chai/audio/fx/1234.mp3", "what": "birds in a spring forest", "from": 20, "db": -33},
+  "songbirds": {"path": "pahadi-rider/pahadi-chai/audio/fx/17.mp3", "what": "small birds close by", "db": -32},
+  "motorcycle": {"path": "pahadi-rider/pahadi-chai/audio/fx/2725.mp3", "what": "motorcycle cruising, then idling", "db": -26},
+  "market": {"path": "bhangarh-fort/audio/fx/368.mp3", "what": "busy old market, people talking", "db": -28},
+  "bazaar": {"path": "bhangarh-fort/audio/fx/353.mp3", "what": "another market crowd", "db": -28},
+  "riot": {"path": "bhangarh-fort/audio/fx/376.mp3", "what": "loud angry crowd", "db": -26},
+  "marching": {"path": "bhangarh-fort/audio/fx/461.mp3", "what": "many feet marching", "db": -26},
+  "heartbeat": {"path": "bhangarh-fort/audio/fx/494.mp3", "what": "heartbeat", "db": -25},
+  "deep-drum": {"path": "bhangarh-fort/audio/fx/559.mp3", "what": "one deep drum hit", "db": -20},
+  "war-drums": {"path": "bhangarh-fort/audio/fx/2780.mp3", "what": "drums, tense", "db": -23},
+  "falling-rock": {"path": "bhangarh-fort/audio/fx/1703.mp3", "what": "rock crashing down", "db": -18},
+  "rockslide": {"path": "bhangarh-fort/audio/fx/403.mp3", "what": "rocks rolling", "db": -23},
+  "glass": {"path": "bhangarh-fort/audio/fx/759.mp3", "what": "glass breaking", "db": -20},
+  "door": {"path": "bhangarh-fort/audio/fx/190.mp3", "what": "old door", "db": -24},
+  "gate-slam": {"path": "bhangarh-fort/audio/fx/201.mp3", "what": "heavy gate slamming", "db": -20},
+  "horse": {"path": "bhangarh-fort/audio/fx/76.mp3", "what": "horse", "db": -23}
+}

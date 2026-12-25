@@ -2,7 +2,7 @@
 
 One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https://vedabase.io/en/library/sb/11/3/47/). This telling includes Balarama and Buddha. Krishna’s own stories are bonus options outside the ten.
 
-**Progress • 4 of 10 uploaded.** Matsya, Kurma, Varaha and Narasimha are live according to the creator. Vamana's video is built and waiting for upload. Picks for 06–10 are suggestions and can change.
+**Progress • 6 of 10 uploaded.** Matsya, Kurma, Varaha and Narasimha are live according to the creator. Vamana was posted as a trial reel on 2026-12-22, so only non-followers see it until it is shared with everyone. Parashurama was posted on 2026-12-25 from @aaashishdev, also set up as a trial reel. Picks for 07–10 are suggestions and can change.
 
 **Keep this file current.** Update the progress line and the table every time a video is generated for this series, and again when it is uploaded. Statuses in order: Planned, Script draft, Video built, Uploaded.
 
@@ -12,8 +12,8 @@ One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https:/
 | 02 | Kurma | Uploaded | [The Mountain That Sank](kurma-avatar/script/SCRIPT.md) · [Source check](kurma-avatar/script/FACTCHECK.md) |
 | 03 | Varaha | Uploaded | [The Day Earth Disappeared](varaha-avatar/script/SCRIPT.md) · [Source check](varaha-avatar/script/FACTCHECK.md) |
 | 04 | Narasimha | Uploaded | [The One Place He Never Looked](narasimha-avatar/script/SCRIPT.md) · [One-minute version](narasimha-avatar/script/SCRIPT-1min.md) · [Source check](narasimha-avatar/script/FACTCHECK.md) |
-| 05 | Vamana | Video built | [The Guard at Bali’s Door](vamana-avatar/script/SCRIPT.md) · [Source check](vamana-avatar/script/FACTCHECK.md) |
-| 06 | Parashurama | Planned | The Son Who Brought His Mother Back |
+| 05 | Vamana | Uploaded | [The Guard at Bali’s Door](vamana-avatar/script/SCRIPT.md) · [Source check](vamana-avatar/script/FACTCHECK.md) |
+| 06 | Parashurama | Uploaded | [The Son Who Brought His Mother Back](parashurama-avatar/script/SCRIPT.md) · [Source check](parashurama-avatar/script/FACTCHECK.md) |
 | 07 | Rama | Planned | The Bird Who Fought Ravana |
 | 08 | Balarama | Planned | The Princess Who Travelled Through Time |
 | 09 | Buddha | Planned | The Mother and the Mustard Seed |

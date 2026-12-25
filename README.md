@@ -83,6 +83,7 @@ Needs Python with numpy, scipy, soundfile, opencv and Pillow, plus ffmpeg.
 | `matsya-avatar` | Dashavatara 01: The Fish That Asked for Help | Leather puppet (Tholu Bommalata), 2.5D | Posted |
 | `kurma-avatar` | Dashavatara 02: The Mountain That Sank | Leather puppet | Built, cover made |
 | `varaha-avatar` | Dashavatara 03: The Day Earth Disappeared | Leather puppet | Built, cover made |
+| `parashurama-avatar` | Dashavatara 06: The Son Who Brought His Mother Back | Leather puppet | Posted |
 | `gandhari-curse` | Gandhari's curse on Krishna | Leather puppet | Script and puppets, cover made |
 | `krishna-and-jara` | Krishna forgives the hunter Jara | Leather puppet (proposed) | Script only on main; build code on branch `claude/project-thread-s5w58i`, never rendered |
 | `protein-powder-file` | What protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | Built, cover made |

@@ -1,0 +1,10 @@
+Parashurama Avatar: The Son Who Brought His Mother Back
+Story adapted from Bhagavata Purana 9.16.2-8. See script/FACTCHECK.md.
+Original canvas artwork inspired by Tholu Bommalata leather puppetry. Scenery kit shared with the Kurma reel, new puppets in html/puppets.js. Lemo-Opuscar renderer.
+
+Voiceover (2026-12-25, approved)
+ElevenLabs eleven_v4, voice "Vikas - Cinematic Documentary Narrator" (RKDbtFhfwlGmWOOvIXyK), 1 take, 591 credits. Text: audio/tts_prompt.txt. File: audio/vikas_take1.mp3 (74.7 s, not committed). Three breaths lengthened in prep_vo.py.
+
+Jost by indestructible type* and Inter by Rasmus Andersson, SIL Open Font License.
+Courtyard air, river, fire and water beds synthesized in mix.py. No music in the built file.
+Music in the posted version (added in Edits): "O Paalanhaare Flute" by Rup Music, at -14 dB.

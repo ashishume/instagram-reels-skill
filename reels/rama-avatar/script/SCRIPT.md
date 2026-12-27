@@ -148,7 +148,9 @@ Sita told him he couldn't stop Ravana. 🪶
 He was old, he was alone, and he fought anyway.
 Watch till the end to know why.
 Save this and send it to someone who stands up for what is right.
-Follow @daily_new_stories9 for more.
+Follow @aaashishdev for more.
+
+📖 Valmiki Ramayana, Aranya Kanda
 
 #Ramayana #Jatayu #HinduMythology #IndianMythology #Rama
 
@@ -160,7 +162,7 @@ Follow @daily_new_stories9 for more.
 An old bird sees Ravana carrying Sita away, and stands in his path alone.
 The story of Jatayu, his last words and what Rama did for him.
 Retold from the Valmiki Ramayana, Aranya Kanda, with dialogue shortened.
-Follow @daily_new_stories9 for more.
+Follow @aaashishdev for more.
 #Ramayana #Jatayu #HinduMythology #Rama
 
 **Cover idea** Kicker `RAMA AVATAR`, hook line “Phir bhi woh Ravan se **lad gaya**”, over the old bird with his wings open in front of the chariot.

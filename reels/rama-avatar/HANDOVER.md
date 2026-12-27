@@ -104,7 +104,7 @@ Then:
 
 1. Send the user the video, the cover and the caption from `script/SCRIPT.md`.
 2. Set row 07 in `reels/DASHAVATARA-PLAN.md` to `Video built` and update its progress line.
-3. Commit the pictures in `frames/` (not `frames/old/`) and the texts, **only if the user asks**. Videos stay out of the repo. `audio/voice.wav` is in it only because the user asked for it.
+3. Delete the pictures the final render doesn't use (`frames/old/`, the character pictures, check images), then commit the shot pictures in `frames/` and the texts, **only if the user asks**. Videos stay out of the repo. `audio/voice.wav` is in it only because the user asked for it.
 4. **Never post without a clear yes for this reel.** The steps are in `skills/instagram-reels/references/instagram-upload.md`.
 
 ## Tested on the Mac, and not tested

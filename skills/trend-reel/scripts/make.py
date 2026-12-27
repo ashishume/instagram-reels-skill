@@ -257,7 +257,7 @@ def video(P, J, a):
         """Who filmed the clip and what it shows, small, under the subtitles, for as long as the clip is on screen."""
         f = font('segoeui.ttf', 28); im = Image.new('RGBA', (W, 60)); d = ImageDraw.Draw(im); w = f.getlength(t) / 2 + 20; d.rounded_rectangle([W / 2 - w, 6, W / 2 + w, 54], 10, fill=(*INK, 190)); d.text((W / 2, 29), t, font=f, fill=(*CREAM, 255), anchor='mm'); return im
     CREDIT = [(*span[n], credit(q['credit'])) for n, q in Q.items() if n in span and q.get('credit') and own(P, q)]
-    NOTE = [(*span[n], credit(q['note'])) for n, q in Q.items() if n in span and q.get('note')]
+    NOTE = [(*span[n], credit(q['note']), q.get('note_at', 330)) for n, q in Q.items() if n in span and q.get('note')]
     class Clip:
         def __init__(s, n):
             s.t0, e = span[n]; mine = own(P, Q[n]); s.fr = []
@@ -290,8 +290,8 @@ def video(P, J, a):
                 if s <= t < s + 3.2: k = min(1, (t - s) / .25); k = 1 - (1 - k) ** 3; put(im, ov, y - 40 * (1 - k), min(k, (s + 3.2 - t) / .3))
             for s, e, ov in CREDIT:
                 if s <= t < e: put(im, ov, 1515, min(1, (t - s) / .2, (e - t) / .2))
-            for s, e, ov in NOTE:
-                if s <= t < e: put(im, ov, 330, min(1, (t - s) / .2, (e - t) / .2))
+            for s, e, ov, y in NOTE:
+                if s <= t < e: put(im, ov, y, min(1, (t - s) / .2, (e - t) / .2))
             for s, e, q, y in COUNT:
                 if s <= t < e + .1: k = min(1, (t - s) / min(2.2, (e - s) * .7)); k = 1 - (1 - k) ** 3; a0 = q.get('start', 0); put(im, number(int(a0 + (q['to'] - a0) * k), q['label']), y, min(1, (t - s) / .2, (e + .1 - t) / .2))
             f = av.VideoFrame.from_image(im); f.pts = i; [o.mux(p) for p in v.encode(f)]

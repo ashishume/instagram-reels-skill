@@ -56,3 +56,5 @@ The format is in [references/reel-json.md](references/reel-json.md). Rules:
 ## 5. Hand over
 
 Send the video, its cover (`output/cover-<slug>.jpg`) and `script/CAPTION.md` (written with the rules in [instagram-upload.md](../instagram-reels/references/instagram-upload.md)). Say the length, and list anything in the reel that is only "reportedly" true. **Never post it without a clear yes** for that reel; posting follows the same file.
+
+Then delete the pictures the final render does not use (`frames/old/`, character pictures, check images), before any commit. Keep the shot pictures and the cover.

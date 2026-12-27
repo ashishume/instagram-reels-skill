@@ -44,6 +44,7 @@ Shots are named after their line: line 3 is `s03`.
 | `file`, `from` | The user's own clip, e.g. `own/scout.mp4`, starting at second `from`. Its own sound is not used. While the file is missing, `picture` is used instead |
 | `credit` | Small line under the subtitles while an own clip is on screen: what it shows and who filmed it, e.g. "X at the finale. Video: Y, CC BY 3.0" |
 | `note` | Small line at the top while this shot is on screen, e.g. the book a story comes from. Not together with `tag` |
+| `note_at` | Height of the `note` in pixels, 330 if left out. 1480 puts it under a one-line subtitle, away from faces |
 | `loop` | `true`: the clip also ends on its own first picture. Use it when things vanish, strangers walk in, or faces lose their smile towards the end |
 | `seed` | A fixed take |
 

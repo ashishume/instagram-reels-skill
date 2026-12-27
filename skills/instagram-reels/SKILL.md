@@ -12,7 +12,7 @@ Every reel goes through the same steps (the sixth only when the user asks to pos
 3. **Voiceover**: ElevenLabs, **one take** to save credits ([references/voiceover.md](references/voiceover.md)). The user listens and approves it, or asks for another.
 4. **Build**: the animation in the chosen style, with subtitles burned in ([references/subtitles.md](references/subtitles.md)) and a mix of voice and dry foley (music only if the user asks). Follow the `lemo-opuscar` skill for the style itself, and [references/production.md](references/production.md) for this repo's folders.
 5. **Deliver**: the MP4 in `reels/<slug>/output/` **and its Instagram cover** (see *Cover* below), plus an English Instagram caption with English category hashtags and a YouTube title and description ([references/instagram-upload.md](references/instagram-upload.md)). Report its length honestly; if it would cross 3 minutes, say by how much and offer specific cuts.
-6. **Upload, only when asked**: as an Instagram **trial reel**, with a caption that teases but never gives the answer, and a "Follow @daily_new_stories9" line. Get the user's yes on the caption first. See [references/instagram-upload.md](references/instagram-upload.md).
+6. **Upload, only when asked**: as an Instagram **trial reel**, with a caption that teases but never gives the answer, and a "Follow @aaashishdev" line. Get the user's yes on the caption first. See [references/instagram-upload.md](references/instagram-upload.md).
 
 ## The non-negotiables
 
@@ -57,3 +57,5 @@ reels/covers/
 ```
 
 Never commit video or audio files. `.gitignore` already excludes `output/` and media extensions; check `git status` before every commit.
+
+**Delete pictures the final render doesn't use.** Once the final video is built and checked, and before any commit, remove every picture of that reel that isn't in it: replaced versions (`frames/old/`), character reference pictures, rejected options and check images. Keep the pictures the shots were made from and the cover. Reference pictures that a whole series shares (such as `reels/pahadi-rider/refs/`) stay, because the next reel needs them.

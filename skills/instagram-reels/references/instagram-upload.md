@@ -18,7 +18,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
   2. A "watch till the end" line.
   3. Optionally, one teaser of what the reel covers, without the answer (e.g. "Plus: concentrate vs isolate").
   4. "Save this and send it to the friend who …": a save and share line.
-  5. **"Follow @daily_new_stories9 for more …"** in every Instagram caption unless the user specifies another handle.
+  5. **"Follow @aaashishdev for more …"** in every Instagram caption unless the user specifies another handle.
   6. "Not medical advice." for health topics.
   7. 5 English hashtags: popular, high-reach tags for the story's category (horror, mythology, crime, health, money …), plus one for the exact topic. No brand names anywhere.
 - **Language:** always English, for the caption and the hashtags, even when the voiceover is Hindi or Hinglish. Natural, with no hype words (see [writing-style.md](writing-style.md)).
@@ -28,7 +28,7 @@ Never upload on your own. Uploading publishes content, so it happens only when t
 Whenever you give a caption, also give a YouTube Shorts title and description, without being asked. Both are in English and follow the same rules: tease, never give the answer, no brand names.
 
 - **Title:** under 100 characters, with the words people search for (the place, person or topic) near the front, ending in `#Shorts`.
-- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), a follow line for @daily_new_stories9, then 3–5 of the same category hashtags.
+- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), a follow line for @aaashishdev, then 3–5 of the same category hashtags.
 
 ## Flow
 

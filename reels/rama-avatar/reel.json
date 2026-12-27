@@ -1,0 +1,348 @@
+{
+ "slug": "rama-avatar",
+ "trend": "Dashavatara reel 07, Rama: The Bird Who Fought Ravana",
+ "lang": "hi",
+ "look": "pahadi",
+ "recording": "audio/voice.wav",
+ "cast": {
+  "jatayu": "Full-body portrait of Jatayu, the old king of vultures from the Ramayana. An enormous, noble, very old vulture, far larger than a man, standing upright on a rock with folded wings. Dark blue-grey feathers like a rain cloud, a wide pale cream-white chest, the unmistakable head of an old Indian vulture, clearly not an eagle: a long, bare, gently S-curved neck of wrinkled grey-pink skin with thin silver down, a thick soft ruff of pale silver feathers only at the base of the neck, a small, nearly bald head with thin silver-grey down, a long heavy grey-brown beak hooked at the tip, hunched shoulders, big powerful grey talons, deep wrinkles around calm, wise amber eyes. Dignified and kind, a real bird: no clothes, no crown, no jewellery, no human features. Plain warm sky and forest hills far behind.",
+  "ravana": "Full-body portrait of Ravana, the mighty king of Lanka from the Ramayana, shown with one head and two arms. A very tall, broad, powerful man in the prime of life, dark blue-black skin like a storm cloud, a proud handsome face, thick black curled moustache, long black hair, slightly reddish eyes, a confident half-smile. Tall ornate gold crown, heavy round gold earrings, gold armour on the chest, gold armbands, a flowing deep-red silk dhoti and red shawl. In his left hand a large golden bow set with pearls. He stands upright, facing us. Plain warm sky behind.",
+  "sita": "Full-body portrait of Sita from the Ramayana, a graceful young Indian woman of about twenty-five, warm golden skin, large expressive dark eyes, long black hair in a loose braid with small white flowers, a small red bindi. She wears a simple bright-yellow silk sari, fully and modestly draped, with gold earrings, necklace, bangles and anklets. Gentle, brave and dignified. Plain warm forest clearing behind.",
+  "rama": "Full-body portrait of Rama from the Ramayana during his forest exile, a calm, noble young Indian man, tall, with long strong arms, soft dusky blue skin, large lotus-shaped dark eyes, a clean-shaven gentle face, long black matted hair tied up in a topknot. He wears simple ochre-brown bark cloth wrapped as a dhoti and a dark antelope skin over one shoulder, a plain string of wooden beads, no crown, no gold. A long wooden bow in his left hand and a quiver of arrows on his back, bare feet. Plain warm forest behind.",
+  "lakshmana": "Full-body portrait of Lakshmana from the Ramayana during the forest exile, Rama's younger brother: a lean, alert young Indian man with fair golden skin, clean-shaven, sharp eyebrows, long black matted hair tied up in a topknot. He wears simple pale-brown bark cloth wrapped as a dhoti and a dark antelope skin over one shoulder, no crown, no gold. A long wooden bow in his hand and a quiver on his back, bare feet. Plain warm forest behind.",
+  "dasharatha": "Full-body portrait of King Dasharatha of Ayodhya from the Ramayana, a kind, dignified Indian king of about fifty-five, warm brown skin, a full neat silver-grey beard and moustache, gentle eyes. A simple gold crown, a white and gold silk dhoti, a saffron shawl, a few gold ornaments. He stands on a sunlit stone palace terrace with a warm smile.",
+  "chariot": "A huge, magnificent flying chariot from the Ramayana, seen from the side, hanging in a bright golden sky above white clouds. Its body is all carved gold with small coloured gems, two large gold spoked wheels, one round white parasol like a full moon on a tall pole above the seat. It is drawn by two strong grey mules with gold breastplates. Nobody is in it. No flags, no writing."
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  },
+  {
+   "sound": "forest",
+   "line": 4,
+   "to": 5,
+   "db": -35
+  },
+  {
+   "sound": "forest",
+   "line": 14,
+   "to": 21,
+   "db": -35
+  }
+ ],
+ "lines": [
+  {
+   "say": "सीता ने कहा, तुम रावण को रोक नहीं पाओगे।",
+   "sub": "Sita ne kaha, “Tum Ravan ko **rok nahi** paoge.”",
+   "shot": {
+    "picture": "Sita, exactly the same young woman as in the attached picture, same face, hair, yellow silk sari and gold ornaments, seen close, head and shoulders, at the golden side rail of the flying chariot. She looks down past the camera with wide, worried eyes, her mouth slightly open as she calls to someone below, one hand on the rail. Her loose hair and yellow silk stream in the wind. Bright sky and white clouds behind her. Only she is in the picture.",
+    "motion": "Sita looks down, calls out once and shakes her head slowly with worried eyes. Her hair and her yellow silk stream strongly in the wind, clouds rush past behind her from left to right. She stays in the same place and in the same view, her hand stays on the rail. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "sita",
+     "chariot"
+    ],
+    "note": "Valmiki Ramayana, Aranya Kanda",
+    "note_at": 1480
+   }
+  },
+  {
+   "say": "फिर भी एक बूढ़ा पक्षी अकेला रावण के सामने खड़ा हो गया।",
+   "sub": "Phir bhi ek **boodha pakshi** akela **Ravan ke saamne** khada ho gaya.",
+   "tag": "He fought anyway",
+   "cards_at": 1200,
+   "shot": {
+    "picture": "High in a bright golden sky above white clouds. In the foreground on the left, seen from behind and very large, Jatayu, exactly the same old vulture as in the attached picture, hovers with both enormous dark blue-grey wings spread wide, filling the width of the picture. In front of him on the right, smaller, the golden flying chariot from the attached picture has been forced to stop, and Ravana, exactly the same man as in the attached picture, one head and two arms, stands in it and stares at the bird in surprise.",
+    "loop": true,
+    "motion": "The great bird stays low in the foreground, in exactly the same place and the same size, always below the chariot and never in front of it. Only his huge spread wings rise and sink a little, slowly and powerfully, and the ruff at his neck ripples. The chariot rocks a little and stays where it is, the king stands in it and stares. The clouds drift slowly. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu",
+     "ravana",
+     "chariot"
+    ]
+   }
+  },
+  {
+   "say": "उसे पता था कि उसकी जान जा सकती है। तो फिर वो लड़ा क्यों?",
+   "sub": "Use pata tha ki uski **jaan** ja sakti hai. Toh phir woh **lada kyun**?",
+   "shot": {
+    "picture": "Extreme close-up of the head of Jatayu, exactly the same old vulture as in the attached picture, three-quarter view. His calm, wise amber eye with deep wrinkles looks firmly ahead, golden sunlight on his wrinkled, nearly bald head with thin silver down, his bare neck and the silver ruff below it, soft bright sky behind.",
+    "motion": "The old bird looks steadily ahead, blinks once, slowly, and lifts his head a little with quiet determination. The silver ruff at the base of his neck moves in the wind. He stays in the same view. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "उस पक्षी का नाम जटायु था। वो राम के पिता राजा दशरथ के दोस्त थे।",
+   "sub": "Us pakshi ka naam **Jatayu** tha. Woh Ram ke pita, **Raja Dasharath** ke dost the.",
+   "tag": "Jatayu",
+   "cards_at": 1200,
+   "shot": {
+    "picture": "A warm golden memory, slightly faded like an old painting. On a sunlit stone palace terrace high above a green river plain, King Dasharatha, exactly the same man as in the attached picture, stands beside Jatayu, exactly the same vulture as in the attached picture, but both a little younger. The bird is as tall as the king. They stand side by side like old friends with a clear gap between them, the king on the left, the bird on the right, both seen in full. The king turns his face to the bird and smiles. The bird looks out to the right over the plain, his beak points to the right, away from the king. They do not touch. Marigold garlands on the railing, soft morning haze.",
+    "loop": true,
+    "motion": "A quiet moment between two old friends. The king smiles warmly at the bird and breathes calmly, his chest rises and falls. The great bird keeps looking out to the right over the plain, his folded wings stay at his sides, he blinks once, slowly, and the ruff at his neck ripples. The king's saffron shawl and the leaves above sway in a light breeze, clouds drift slowly. The gap between them stays the same. The air is clear and empty. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "dasharatha",
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "उस दिन वो पेड़ पर थे जब उन्होंने सीता की पुकार सुनी।",
+   "sub": "Us din woh **ped par** the, jab unhone **Sita ki pukaar** suni.",
+   "shot": {
+    "picture": "Jatayu, exactly the same old vulture as in the attached picture, sits asleep on a thick branch of a huge old banyan tree in a quiet sunlit forest. His eyes are closed, his head has sunk on his pale chest, his wings are folded. Soft sun rays fall through green leaves. Seen from slightly below, the whole bird in the middle of the picture.",
+    "motion": "At first the old bird breathes calmly in his sleep. Then the leaves tremble, he opens his eyes, raises his head quickly and looks up to the right at the sky, alert. He stays on the same branch, his wings stay folded. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "उन्होंने रावण से कहा, मैं बूढ़ा हूँ और तुम जवान हो।",
+   "sub": "Unhone Ravan se kaha, “Main **boodha** hoon, aur tum jawaan ho.",
+   "tag": "The warning",
+   "shot": {
+    "picture": "In the bright sky, a face-to-face meeting seen from the side. On the left Jatayu, exactly the same old vulture as in the attached picture, hovers with spread wings. On the right Ravana, exactly the same man as in the attached picture, one head and two arms, stands tall in his golden chariot and looks down on him with a mocking smile. A wide gap of golden sky between them, white clouds below.",
+    "motion": "The old bird hovers in the same place with slow, heavy wing beats and speaks calmly, his beak opens and closes a little. The king stands still in his chariot, listens and smiles mockingly. His red shawl flutters, clouds drift below them. The gap between them stays the same. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu",
+     "ravana",
+     "chariot"
+    ]
+   }
+  },
+  {
+   "say": "तुम्हारे पास रथ है, हथियार है।",
+   "sub": "Tumhare paas **rath** hai, **hathiyaar** hain.",
+   "shot": {
+    "picture": "Ravana, exactly the same man as in the attached picture, one head and two arms, seen from below and from the waist up. He stands in his golden chariot under the round white parasol, holds up his great golden bow set with pearls in one hand and looks down at us with a proud, amused half-smile. Bright sky behind.",
+    "motion": "The king raises his chin, his smile grows a little and he lifts the golden bow slightly. His red shawl and long black hair wave in the wind, sunlight glints on his crown. He stays in the same place. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "ravana",
+     "chariot"
+    ]
+   }
+  },
+  {
+   "say": "पर मेरे देखते हुए तुम सीता को नहीं ले जा सकते।",
+   "sub": "Par **mere dekhte hue**, tum Sita ko **nahi le ja sakte**.”",
+   "shot": {
+    "picture": "Jatayu, exactly the same old vulture as in the attached picture, seen from the front, very close: head, silver ruff and pale chest fill the picture, both dark wings open wide behind him like a wall. He looks straight at us with firm amber eyes, the low golden sun behind his wings.",
+    "motion": "The old bird looks straight at us without fear and leans forward slightly, his beak moves a little as he speaks, his neck feathers rise. His open wings stay spread and tremble in the wind. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "फिर आसमान में लड़ाई हुई।",
+   "sub": "Phir **aasmaan** mein ladai hui.",
+   "tag": "In the sky",
+   "shot": {
+    "picture": "Epic wide shot of a bright golden sky full of towering white clouds. Jatayu, exactly the same old vulture as in the attached picture, dives in a great curve with spread wings around the golden flying chariot from the attached picture. Ravana, exactly the same man as in the attached picture, one head and two arms, crown and red shawl, stands in the chariot and holds up his golden bow against the bird. The bird and the chariot do not touch, clear sky lies between them. Both are fairly small in the middle of the picture, far below lie green forest hills and a river.",
+    "motion": "The great bird sweeps in a fast wide curve past the chariot, his wings beating powerfully. The chariot tilts and swerves in the air. The clouds are torn into swirls by the wind. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "jatayu",
+     "ravana",
+     "chariot"
+    ]
+   }
+  },
+  {
+   "say": "जटायु ने रावण का धनुष तोड़ दिया और उसका रथ भी तोड़ दिया।",
+   "sub": "Jatayu ne Ravan ka **dhanush** tod diya, aur uska **rath** bhi tod diya.",
+   "shot": {
+    "picture": "Bright sky above white clouds. A large golden bow set with pearls, already broken in two clean halves with a loose string, and a big gold spoked chariot wheel tumble through the air, with a few splinters of gilded wood. Behind them, soft and farther away, in front of the sun, the dark silhouette of the great vulture from the attached picture: very broad wings with long finger-like feathers at the tips, a long thin bare curved neck and a small bald head with a hooked beak, clearly a vulture and not an eagle. No people.",
+    "motion": "The two halves of the bow and the golden wheel fall slowly, turning over in the air, splinters drift down past them. In the background the great bird glides past the sun. The clouds move upwards. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "ravana",
+     "chariot",
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "रावण जमीन पर आ गिरा।",
+   "sub": "Ravan **zameen par** aa gira.",
+   "shot": {
+    "picture": "A dusty sunlit clearing in the forest. Ravana, exactly the same man as in the attached picture, one head and two arms, has dropped to the ground: he is down on one knee and one hand, his crown a little crooked, and looks up in angry surprise. Behind him lie parts of the golden chariot and the white parasol in a cloud of dust. No bow in his hand, no wound, no blood.",
+    "loop": true,
+    "motion": "The king stays down on one knee and one hand and breathes heavily, his chest and shoulders rise and fall. He glares up to the left, his mouth closed, his long hair and red shawl stir a little. The leaves of the trees far behind him sway and the sunbeams shimmer. The air in front of him is completely clear. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "ravana",
+     "chariot"
+    ]
+   },
+   "sfx": [
+    {
+     "sound": "falling-rock",
+     "at": 0.25,
+     "for": 1.6,
+     "db": -30
+    }
+   ]
+  },
+  {
+   "say": "पर जटायु अब थक चुके थे।",
+   "sub": "Par Jatayu ab **thak chuke** the.",
+   "shot": {
+    "picture": "Jatayu, exactly the same old vulture as in the attached picture, has landed on a rock in the sunlit forest. He is exhausted: his head hangs low, his wings droop down on both sides and touch the rock, his beak is slightly open. No wound, no blood. The whole bird in the middle of the picture.",
+    "loop": true,
+    "motion": "The tired old bird keeps his head hanging low the whole time and breathes slowly and heavily, his chest and back rise and fall. His drooping wings tremble a little, he blinks once, slowly, his amber eyes stay the same. The ruff moves in the breeze. He stays in the same pose on the rock. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "रावण ने उनके पंख काट दिए और सीता को लेकर चला गया।",
+   "sub": "Ravan ne unke **pankh** kaat diye, aur Sita ko lekar chala gaya.",
+   "shot": {
+    "picture": "Looking up into a bright golden sky with a large soft sun. Several very large dark blue-grey feathers drift down close to us through the sunlight. Very small and far away in the upper right, one plain, solid, almost black silhouette without any inner detail or face: the king from the attached picture, with his tall pointed Indian crown, long hair and flowing dhoti and shawl, flies off above the clouds and carries a small figure whose long bright-yellow silk streams behind them. Ancient Indian clothes only: no suit, no trousers, no shoes, no cape. The background is only sky, sun and clouds from top to bottom: no land, no sea, no hills, no buildings. No bird, no wound, no blood.",
+    "loop": true,
+    "motion": "The large feathers sink slowly, rocking from side to side in the sunlight. The tiny dark silhouette stays small, far away in the upper right corner above all the feathers, only its long yellow silk ripples in the wind. The clouds drift slowly and the sunbeams shimmer. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "ravana"
+    ]
+   }
+  },
+  {
+   "say": "जब राम वहां पहुंचे तो उन्हें लगा कि इसी पक्षी ने सीता को खा लिया है।",
+   "sub": "Jab **Ram** wahan pahunche, toh unhe laga ki isi pakshi ne Sita ko **khaa liya** hai.",
+   "shot": {
+    "picture": "A quiet sunlit forest clearing. Rama and Lakshmana, exactly the same two men as in the attached pictures, stand side by side on flat grass, seen in full from head to bare feet, their feet clearly on the ground. A few large dark feathers lie on the grass around their feet. Rama on the left holds his long bow lowered and looks at something on the ground in front of him, just outside the picture, his face hard with anger and suspicion. Lakshmana on the right looks the same way, shocked.",
+    "loop": true,
+    "motion": "Rama's eyes narrow, his jaw tightens and his chest rises with an angry breath. Lakshmana looks at him, then back to the ground. Both stay where they stand, the bows stay lowered. The feathers lie completely still on the grass and do not move. Only the leaves of the trees behind them sway in the breeze. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama",
+     "lakshmana"
+    ]
+   }
+  },
+  {
+   "say": "तब जटायु ने आखिरी सांसों में कहा,",
+   "sub": "Tab Jatayu ne **aakhri saanson** mein kaha,",
+   "tag": "He told Rama",
+   "shot": {
+    "picture": "Jatayu, exactly the same old vulture as in the attached picture, lies weak on the grass of a sunlit forest clearing, his body on the ground, and lifts only his head to speak. Rama, exactly the same man as in the attached picture, kneels beside him at a little distance and bends forward to listen, his bow laid aside in the grass. The bird's head is on its own above the grass, not on Rama's lap. No wound, no blood.",
+    "loop": true,
+    "motion": "The old bird keeps his head lifted a little, his beak opens and closes weakly as he speaks. Rama listens with bowed head, his hands stay on his own knees, his face grows sorrowful. Both stay exactly where they are, with the same gap of grass between them. Leaves and grass sway in the breeze. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "jatayu",
+     "rama"
+    ]
+   }
+  },
+  {
+   "say": "सीता को रावण ले गया है। दक्षिण की तरफ।",
+   "sub": "“Sita ko **Ravan** le gaya hai, **dakshin** ki taraf.”",
+   "shot": {
+    "picture": "Close-up of Rama, exactly the same man as in the attached picture, head and shoulders, in warm forest light. His dark eyes are wide and shine with tears, his lips are slightly parted. Behind him, between the trees, blue hills lie far away in the south under a golden sky.",
+    "loop": true,
+    "motion": "Rama listens and looks past us in the same direction the whole time, his head hardly moves. His eyes fill with tears, one tear runs down his cheek, his lips tremble, he takes a slow breath. He does not speak. His hair and the leaves behind him move softly in the breeze. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama"
+    ],
+    "note": "Valmiki Ramayana, Aranya Kanda",
+    "note_at": 1480
+   }
+  },
+  {
+   "say": "राम उन्हें गले लगाकर रो पड़े।",
+   "sub": "Ram unhe **gale laga kar** ro pade.",
+   "tag": "Like a father",
+   "cards_at": 1200,
+   "shot": {
+    "picture": "In the same sunlit clearing. Rama, exactly the same man as in the attached picture, kneels on the grass and holds the great old bird Jatayu, exactly as in the attached picture, in a gentle embrace: both arms lie around the bird's shoulders, his cheek rests against the soft silver ruff, his eyes are closed, one tear on his cheek. The bird's eyes are half closed and peaceful, his body lies on the grass. Seen close. No wound, no blood.",
+    "loop": true,
+    "motion": "Rama holds the old bird close and weeps quietly with closed eyes, his eyes stay closed the whole time. His shoulders rise and fall with his breath, a tear runs down his cheek. His arms and hands stay in exactly the same place on the bird. The bird's eyes stay half closed. The ruff and the grass move softly in the breeze. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama",
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "उन्होंने कहा कि जटायु उनके लिए पिता दशरथ जैसे हैं",
+   "sub": "Unhone kaha ki Jatayu unke liye **pita Dasharath** jaise hain.",
+   "shot": {
+    "picture": "Close view of Rama, exactly the same man as in the attached picture, in side view, kneeling with folded hands and bowed head, eyes closed, in deep respect. In the soft golden light behind him, large and see-through like a memory in the sunlit mist, the kind face of King Dasharatha, exactly the same man as in the attached picture, smiles gently.",
+    "loop": true,
+    "motion": "Rama stays kneeling with both palms pressed together in front of his face, his folded hands never move apart and never sink. He takes a slow, deep breath, his hair stirs. The see-through golden face of the king behind him glows softly and smiles, mist and sunbeams drift through it. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama",
+     "dasharatha"
+    ]
+   }
+  },
+  {
+   "say": "और राम ने अपने हाथों से उनका अंतिम संस्कार किया।",
+   "sub": "Aur Ram ne **apne haathon se** unka **antim sanskaar** kiya.",
+   "shot": {
+    "picture": "The bank of a wide calm river in the golden light of late afternoon. A neat pyre of stacked wood covered with marigold flowers and green leaves, with nobody on it. Rama, exactly the same man as in the attached picture, stands beside it, seen from the side, and holds a small burning torch low towards the wood with both hands, his face quiet and sad. A few steps behind him stands Lakshmana, exactly the same man as in the attached picture, with folded hands.",
+    "loop": true,
+    "motion": "Rama holds the small torch to the wood with both hands and does not turn away. The torch flame flickers, a small calm flame glows between the logs, thin pale smoke rises. Lakshmana stands behind him with folded hands and bows his head slightly. The river glitters. It stays bright golden afternoon. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama",
+     "lakshmana"
+    ]
+   }
+  },
+  {
+   "say": "जटायु सीता को बचा नहीं पाए थे",
+   "sub": "Jatayu Sita ko **bacha nahi** paaye the.",
+   "shot": {
+    "picture": "Close view of an open palm with dusky blue skin, held out in warm sunlight. One large dark blue-grey feather lies across it. Soft green forest behind, out of focus. Only one hand, five natural fingers.",
+    "motion": "The hand stays still, the feather trembles and lifts a little in the breeze but stays on the palm. Sunlight moves softly over it. The camera is completely still, no zoom, the framing never changes.",
+    "refs": [
+     "rama"
+    ]
+   }
+  },
+  {
+   "say": "पर राम को रावण का नाम उन्होंने ही बताया था।",
+   "sub": "Par Ram ko **Ravan ka naam** unhone hi bataya tha.",
+   "shot": {
+    "picture": "Seen from behind: Rama and Lakshmana, exactly the same two men as in the attached pictures, walk away from us side by side along a forest path towards far blue hills under a golden sky. Bows over their shoulders. Rama holds one dark feather in his free hand.",
+    "motion": "The two brothers walk steadily away from us along the path, side by side, at a calm, determined pace, and slowly become smaller. The grass and the leaves sway. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "rama",
+     "lakshmana"
+    ]
+   }
+  },
+  {
+   "say": "जीतना हमेशा हमारे हाथ में नहीं होता",
+   "sub": "**Jeetna** hamesha hamare haath mein nahi hota.",
+   "shot": {
+    "picture": "A single large dark blue-grey feather floats high in the bright golden air above a wide green valley with forest, a shining river and far hills. Lots of open sky.",
+    "loop": true,
+    "motion": "The feather floats in the middle of the sky, always in full view and always the same size. It rocks gently from side to side and rises only a little on the wind. Clouds drift slowly, mist moves through the valley far below. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  },
+  {
+   "say": "पर गलत के सामने खड़े होना हमेशा हमारे हाथ में होता है।",
+   "sub": "Par **galat ke saamne** khade hona, hamesha **hamare haath mein** hota hai.",
+   "shot": {
+    "picture": "Heroic final picture. Jatayu, exactly the same old vulture as in the attached picture, whole and strong, stands on a high rock above a sea of white clouds with both enormous wings opened wide across the picture, facing us, the large golden sun directly behind him, its light shining through the edges of his feathers. His eyes are calm and proud.",
+    "motion": "The great bird holds his wings wide open, they rise and fall very slightly with his breath and the feathers ripple in the wind. He looks at us calmly and blinks once. Clouds flow slowly below the rock. He stays in exactly the same place and the same pose until the last frame. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "jatayu"
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "shot": "s02",
+  "kicker": "Rama Avatar",
+  "title": [
+   "Phir bhi woh",
+   "Ravan se lad gaya"
+  ]
+ }
+}

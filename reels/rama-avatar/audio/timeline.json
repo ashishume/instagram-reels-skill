@@ -1,0 +1,1270 @@
+{
+ "voice": "Ranga (ElevenLabs)",
+ "duration": 88.27,
+ "lines": [
+  {
+   "start": 0.56,
+   "end": 3.78,
+   "cards": [
+    {
+     "start": 0.56,
+     "end": 2.04,
+     "words": [
+      [
+       "Sita",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "kaha,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 2.04,
+     "end": 3.78,
+     "words": [
+      [
+       "“Tum",
+       false
+      ],
+      [
+       "Ravan",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "rok",
+       true
+      ],
+      [
+       "nahi",
+       true
+      ],
+      [
+       "paoge.”",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 4.48,
+   "end": 8.56,
+   "cards": [
+    {
+     "start": 4.48,
+     "end": 6.32,
+     "words": [
+      [
+       "Phir",
+       false
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "ek",
+       false
+      ],
+      [
+       "boodha",
+       true
+      ],
+      [
+       "pakshi",
+       true
+      ]
+     ]
+    },
+    {
+     "start": 6.32,
+     "end": 8.56,
+     "words": [
+      [
+       "akela",
+       false
+      ],
+      [
+       "Ravan",
+       true
+      ],
+      [
+       "ke",
+       true
+      ],
+      [
+       "saamne",
+       true
+      ],
+      [
+       "khada",
+       false
+      ],
+      [
+       "ho",
+       false
+      ],
+      [
+       "gaya.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 8.62,
+   "end": 12.2,
+   "cards": [
+    {
+     "start": 8.62,
+     "end": 11.22,
+     "words": [
+      [
+       "Use",
+       false
+      ],
+      [
+       "pata",
+       false
+      ],
+      [
+       "tha",
+       false
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "uski",
+       false
+      ],
+      [
+       "jaan",
+       true
+      ],
+      [
+       "ja",
+       false
+      ],
+      [
+       "sakti",
+       false
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 11.22,
+     "end": 12.2,
+     "words": [
+      [
+       "Toh",
+       false
+      ],
+      [
+       "phir",
+       false
+      ],
+      [
+       "woh",
+       false
+      ],
+      [
+       "lada",
+       true
+      ],
+      [
+       "kyun?",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 13.08,
+   "end": 18.86,
+   "cards": [
+    {
+     "start": 13.08,
+     "end": 15.58,
+     "words": [
+      [
+       "Us",
+       false
+      ],
+      [
+       "pakshi",
+       false
+      ],
+      [
+       "ka",
+       false
+      ],
+      [
+       "naam",
+       false
+      ],
+      [
+       "Jatayu",
+       true
+      ],
+      [
+       "tha.",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 15.58,
+     "end": 18.86,
+     "words": [
+      [
+       "Woh",
+       false
+      ],
+      [
+       "Ram",
+       false
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "pita,",
+       false
+      ],
+      [
+       "Raja",
+       true
+      ],
+      [
+       "Dasharath",
+       true
+      ],
+      [
+       "ke",
+       false
+      ],
+      [
+       "dost",
+       false
+      ],
+      [
+       "the.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 18.94,
+   "end": 22.92,
+   "cards": [
+    {
+     "start": 18.94,
+     "end": 20.78,
+     "words": [
+      [
+       "Us",
+       false
+      ],
+      [
+       "din",
+       false
+      ],
+      [
+       "woh",
+       false
+      ],
+      [
+       "ped",
+       true
+      ],
+      [
+       "par",
+       true
+      ],
+      [
+       "the,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 20.78,
+     "end": 22.92,
+     "words": [
+      [
+       "jab",
+       false
+      ],
+      [
+       "unhone",
+       false
+      ],
+      [
+       "Sita",
+       true
+      ],
+      [
+       "ki",
+       true
+      ],
+      [
+       "pukaar",
+       true
+      ],
+      [
+       "suni.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 22.96,
+   "end": 27.02,
+   "cards": [
+    {
+     "start": 22.96,
+     "end": 24.5,
+     "words": [
+      [
+       "Unhone",
+       false
+      ],
+      [
+       "Ravan",
+       false
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       "kaha,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 24.5,
+     "end": 27.02,
+     "words": [
+      [
+       "“Main",
+       false
+      ],
+      [
+       "boodha",
+       true
+      ],
+      [
+       "hoon,",
+       false
+      ],
+      [
+       "aur",
+       false
+      ],
+      [
+       "tum",
+       false
+      ],
+      [
+       "jawaan",
+       false
+      ],
+      [
+       "ho.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 27.06,
+   "end": 29.54,
+   "cards": [
+    {
+     "start": 27.06,
+     "end": 29.54,
+     "words": [
+      [
+       "Tumhare",
+       false
+      ],
+      [
+       "paas",
+       false
+      ],
+      [
+       "rath",
+       true
+      ],
+      [
+       "hai,",
+       false
+      ],
+      [
+       "hathiyaar",
+       true
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 29.58,
+   "end": 32.72,
+   "cards": [
+    {
+     "start": 29.58,
+     "end": 31.06,
+     "words": [
+      [
+       "Par",
+       false
+      ],
+      [
+       "mere",
+       true
+      ],
+      [
+       "dekhte",
+       true
+      ],
+      [
+       "hue,",
+       true
+      ]
+     ]
+    },
+    {
+     "start": 31.06,
+     "end": 32.72,
+     "words": [
+      [
+       "tum",
+       false
+      ],
+      [
+       "Sita",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "nahi",
+       true
+      ],
+      [
+       "le",
+       true
+      ],
+      [
+       "ja",
+       true
+      ],
+      [
+       "sakte.”",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 33.32,
+   "end": 35.24,
+   "cards": [
+    {
+     "start": 33.32,
+     "end": 35.24,
+     "words": [
+      [
+       "Phir",
+       false
+      ],
+      [
+       "aasmaan",
+       true
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "ladai",
+       false
+      ],
+      [
+       "hui.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 35.28,
+   "end": 39.22,
+   "cards": [
+    {
+     "start": 35.28,
+     "end": 37.54,
+     "words": [
+      [
+       "Jatayu",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "Ravan",
+       false
+      ],
+      [
+       "ka",
+       false
+      ],
+      [
+       "dhanush",
+       true
+      ],
+      [
+       "tod",
+       false
+      ],
+      [
+       "diya,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 37.54,
+     "end": 39.22,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "uska",
+       false
+      ],
+      [
+       "rath",
+       true
+      ],
+      [
+       "bhi",
+       false
+      ],
+      [
+       "tod",
+       false
+      ],
+      [
+       "diya.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 39.3,
+   "end": 41.06,
+   "cards": [
+    {
+     "start": 39.3,
+     "end": 41.06,
+     "words": [
+      [
+       "Ravan",
+       false
+      ],
+      [
+       "zameen",
+       true
+      ],
+      [
+       "par",
+       true
+      ],
+      [
+       "aa",
+       false
+      ],
+      [
+       "gira.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 41.1,
+   "end": 42.96,
+   "cards": [
+    {
+     "start": 41.1,
+     "end": 42.96,
+     "words": [
+      [
+       "Par",
+       false
+      ],
+      [
+       "Jatayu",
+       false
+      ],
+      [
+       "ab",
+       false
+      ],
+      [
+       "thak",
+       true
+      ],
+      [
+       "chuke",
+       true
+      ],
+      [
+       "the.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 43.6,
+   "end": 48.18,
+   "cards": [
+    {
+     "start": 43.6,
+     "end": 45.84,
+     "words": [
+      [
+       "Ravan",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "unke",
+       false
+      ],
+      [
+       "pankh",
+       true
+      ],
+      [
+       "kaat",
+       false
+      ],
+      [
+       "diye,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 45.84,
+     "end": 48.18,
+     "words": [
+      [
+       "aur",
+       false
+      ],
+      [
+       "Sita",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "lekar",
+       false
+      ],
+      [
+       "chala",
+       false
+      ],
+      [
+       "gaya.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 48.24,
+   "end": 53.1,
+   "cards": [
+    {
+     "start": 48.24,
+     "end": 49.72,
+     "words": [
+      [
+       "Jab",
+       false
+      ],
+      [
+       "Ram",
+       true
+      ],
+      [
+       "wahan",
+       false
+      ],
+      [
+       "pahunche,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 49.72,
+     "end": 53.1,
+     "words": [
+      [
+       "toh",
+       false
+      ],
+      [
+       "unhe",
+       false
+      ],
+      [
+       "laga",
+       false
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "isi",
+       false
+      ],
+      [
+       "pakshi",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "Sita",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "khaa",
+       true
+      ],
+      [
+       "liya",
+       true
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 53.14,
+   "end": 55.32,
+   "cards": [
+    {
+     "start": 53.14,
+     "end": 55.32,
+     "words": [
+      [
+       "Tab",
+       false
+      ],
+      [
+       "Jatayu",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "aakhri",
+       true
+      ],
+      [
+       "saanson",
+       true
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "kaha,",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 55.34,
+   "end": 59.22,
+   "cards": [
+    {
+     "start": 55.34,
+     "end": 58.3,
+     "words": [
+      [
+       "“Sita",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "Ravan",
+       true
+      ],
+      [
+       "le",
+       false
+      ],
+      [
+       "gaya",
+       false
+      ],
+      [
+       "hai,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 58.3,
+     "end": 59.22,
+     "words": [
+      [
+       "dakshin",
+       true
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "taraf.”",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 60.34,
+   "end": 62.84,
+   "cards": [
+    {
+     "start": 60.34,
+     "end": 62.84,
+     "words": [
+      [
+       "Ram",
+       false
+      ],
+      [
+       "unhe",
+       false
+      ],
+      [
+       "gale",
+       true
+      ],
+      [
+       "laga",
+       true
+      ],
+      [
+       "kar",
+       true
+      ],
+      [
+       "ro",
+       false
+      ],
+      [
+       "pade.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 62.9,
+   "end": 66.72,
+   "cards": [
+    {
+     "start": 62.9,
+     "end": 65.4,
+     "words": [
+      [
+       "Unhone",
+       false
+      ],
+      [
+       "kaha",
+       false
+      ],
+      [
+       "ki",
+       false
+      ],
+      [
+       "Jatayu",
+       false
+      ],
+      [
+       "unke",
+       false
+      ],
+      [
+       "liye",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 65.4,
+     "end": 66.72,
+     "words": [
+      [
+       "pita",
+       true
+      ],
+      [
+       "Dasharath",
+       true
+      ],
+      [
+       "jaise",
+       false
+      ],
+      [
+       "hain.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 67.22,
+   "end": 71.32,
+   "cards": [
+    {
+     "start": 67.22,
+     "end": 69.28,
+     "words": [
+      [
+       "Aur",
+       false
+      ],
+      [
+       "Ram",
+       false
+      ],
+      [
+       "ne",
+       false
+      ],
+      [
+       "apne",
+       true
+      ],
+      [
+       "haathon",
+       true
+      ],
+      [
+       "se",
+       true
+      ]
+     ]
+    },
+    {
+     "start": 69.28,
+     "end": 71.32,
+     "words": [
+      [
+       "unka",
+       false
+      ],
+      [
+       "antim",
+       true
+      ],
+      [
+       "sanskaar",
+       true
+      ],
+      [
+       "kiya.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 71.38,
+   "end": 73.46,
+   "cards": [
+    {
+     "start": 71.38,
+     "end": 73.46,
+     "words": [
+      [
+       "Jatayu",
+       false
+      ],
+      [
+       "Sita",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "bacha",
+       true
+      ],
+      [
+       "nahi",
+       true
+      ],
+      [
+       "paaye",
+       false
+      ],
+      [
+       "the.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 74.08,
+   "end": 78.24,
+   "cards": [
+    {
+     "start": 74.08,
+     "end": 78.24,
+     "words": [
+      [
+       "Par",
+       false
+      ],
+      [
+       "Ram",
+       false
+      ],
+      [
+       "ko",
+       false
+      ],
+      [
+       "Ravan",
+       true
+      ],
+      [
+       "ka",
+       true
+      ],
+      [
+       "naam",
+       true
+      ],
+      [
+       "unhone",
+       false
+      ],
+      [
+       "hi",
+       false
+      ],
+      [
+       "bataya",
+       false
+      ],
+      [
+       "tha.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 78.3,
+   "end": 80.94,
+   "cards": [
+    {
+     "start": 78.3,
+     "end": 80.94,
+     "words": [
+      [
+       "Jeetna",
+       true
+      ],
+      [
+       "hamesha",
+       false
+      ],
+      [
+       "hamare",
+       false
+      ],
+      [
+       "haath",
+       false
+      ],
+      [
+       "mein",
+       false
+      ],
+      [
+       "nahi",
+       false
+      ],
+      [
+       "hota.",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "start": 81.5,
+   "end": 85.52,
+   "cards": [
+    {
+     "start": 81.5,
+     "end": 83.72,
+     "words": [
+      [
+       "Par",
+       false
+      ],
+      [
+       "galat",
+       true
+      ],
+      [
+       "ke",
+       true
+      ],
+      [
+       "saamne",
+       true
+      ],
+      [
+       "khade",
+       false
+      ],
+      [
+       "hona,",
+       false
+      ]
+     ]
+    },
+    {
+     "start": 83.72,
+     "end": 85.52,
+     "words": [
+      [
+       "hamesha",
+       false
+      ],
+      [
+       "hamare",
+       true
+      ],
+      [
+       "haath",
+       true
+      ],
+      [
+       "mein",
+       true
+      ],
+      [
+       "hota",
+       false
+      ],
+      [
+       "hai.",
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

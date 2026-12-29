@@ -1,6 +1,6 @@
-# She Came Back • set aside
+# She Came Back • earlier copy
 
-Taken out of the chapters on 2026-12-29. Saved for the end of the story, after the Shakti Peeths.
+Back in the story since 2026-12-29 as chapter 8 of [SERIES.md](../SERIES.md). Kept for reference.
 
 **Story** Shiva returns to Kailash and keeps telling Sati's story. She is born again as Parvati, daughter of the Himalaya. Everyone says Shiva is out of reach. She wins him with her penance, and they are together again.
 

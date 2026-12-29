@@ -2,6 +2,13 @@
 
 Never upload on your own. Uploading publishes content, so it happens only when the user asks for this reel.
 
+## First: the shared folder and the duplicate check
+
+Both computers do this before any upload, to YouTube or Instagram. Run `share_reel.py status <name> youtube|instagram`, then compare with the account itself: https://www.youtube.com/@axpolabs/shorts, or the post list of `aaashishdev`. After posting, run `share_reel.py done <name> youtube|instagram --link <url>`. The full rule is in [CLAUDE.md](../../../CLAUDE.md).
+
+- **A song from Instagram's library** can only be added in the Edits app: on the Mac (see *Through the Edits Mac app*) or on the phone. The Windows PC can't add one.
+- **YouTube (@axpolabs)** goes through the Windsor.ai connector: `upload_video`, private first, then public after a look in Studio. It allows 100 MB a file, and 1 upload a day on the plan of December 2026.
+
 ## Defaults
 
 - **Post as a trial reel**, Instagram's option that first shows the reel to non-followers only. Turn the trial option on in the share flow, every time, unless the user says otherwise.

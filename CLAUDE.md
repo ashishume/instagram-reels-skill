@@ -1,0 +1,43 @@
+# Reels: one shared folder for every computer
+
+Reels are made on a Windows PC and on a Mac. Finished reels live in one Google Drive folder, `reels-video`, which both computers and the phone can open. Drive decides what exists and what is posted, not the files on this computer.
+
+Run the commands with any Python 3.8 or newer: `python3` on the Mac. On the PC, use `E:/AI/ComfyUI/venv/Scripts/python.exe`.
+
+**When a reel is finished**, add it without being asked:
+
+```
+python skills/instagram-reels/scripts/share_reel.py add <slug>
+```
+
+It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says what is missing. Add `--music "song, artist, volume"` when the user wants a song. Run it again after any change to the video or captions.
+
+**Before any upload to YouTube or Instagram**, on either computer:
+
+```
+python skills/instagram-reels/scripts/share_reel.py status <name> youtube
+python skills/instagram-reels/scripts/share_reel.py status <name> instagram
+```
+
+- **Not posted** (exit 0): use the video, cover and texts from that folder.
+- **Already posted** (exit 1): stop and tell the user where and when. Post again only if they say so.
+- **Not there** (exit 2): look for the reel on this computer and `add` it. If it isn't here either, tell the user it is probably on the other computer.
+
+**Then check the account itself**, because the record only knows what was logged. Compare the story, not just the title: titles and captions change.
+
+- **YouTube:** https://www.youtube.com/@axpolabs/shorts shows the public Shorts. Private ones show only in YouTube Studio, or in the Windsor.ai data (`youtube`: `video`, `video_title`, `privacy_status`).
+- **Instagram:** https://www.instagram.com/aaashishdev/. Reels go out as **trial reels**, and those do not show on the profile page. Read the account's post list through Windsor.ai (`instagram`: `timestamp`, `media_permalink`, `media_caption`), which includes trial reels.
+
+If the reel is there but not in the record, don't post it. Write it down with `done` and tell the user.
+
+**Right after an upload**, write it down, so the other computer knows:
+
+```
+python skills/instagram-reels/scripts/share_reel.py done <name> youtube --link <url>
+```
+
+A reel moves from `Ready to post` to `Posted` by itself once it is on both. Then delete its video from the shared folder to save space, but only if the computer that made it still has the same file. Keep the texts and `posted.txt`: they are the record against posting twice.
+
+If Google Drive isn't found, say so and ask the user to start it or sign in. Don't upload without the check.
+
+Uploading still needs the user's yes for that reel. The steps are in [instagram-upload.md](skills/instagram-reels/references/instagram-upload.md).

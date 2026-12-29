@@ -30,4 +30,4 @@ __pycache__/
 # The user's own footage for a trend reel, and voice takes
 reels/trends/*/own/
 reels/trends/*/audio/takes.json
-reels/trends/*/frames/old/
+**/frames/old/

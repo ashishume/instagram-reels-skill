@@ -19,7 +19,7 @@ python skills/instagram-reels/scripts/share_reel.py status <name> youtube
 python skills/instagram-reels/scripts/share_reel.py status <name> instagram
 ```
 
-- **Not posted** (exit 0): use the video, cover and texts from that folder.
+- **Not posted** (exit 0): use the video, cover and texts from that folder. If it prints a NOTE, follow it first: it says, for example, that a private copy is already uploaded.
 - **Already posted** (exit 1): stop and tell the user where and when. Post again only if they say so.
 - **Not there** (exit 2): look for the reel on this computer and `add` it. If it isn't here either, tell the user it is probably on the other computer.
 
@@ -28,7 +28,7 @@ python skills/instagram-reels/scripts/share_reel.py status <name> instagram
 - **YouTube:** https://www.youtube.com/@axpolabs/shorts shows the public Shorts. Private ones show only in YouTube Studio, or in the Windsor.ai data (`youtube`: `video`, `video_title`, `privacy_status`).
 - **Instagram:** https://www.instagram.com/aaashishdev/. Reels go out as **trial reels**, and those do not show on the profile page. Read the account's post list through Windsor.ai (`instagram`: `timestamp`, `media_permalink`, `media_caption`), which includes trial reels.
 
-If the reel is there but not in the record, don't post it. Write it down with `done` and tell the user.
+If the reel is there but not in the record, don't post it. Write it down with `done` and tell the user. If it has no folder yet, make one first with `add <slug> --no-video`.
 
 **Right after an upload**, write it down, so the other computer knows:
 

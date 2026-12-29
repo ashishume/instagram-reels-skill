@@ -10,7 +10,7 @@ add options:  --video PATH    another file than output/<slug>.mp4 (the folder is
               --caption PATH  another caption file than script/SCRIPT.md or script/CAPTION*.md
               --cover PATH    another cover than covers/output/cover-<name>.jpg or output/cover-<name>.jpg
               --music TEXT    the song and its volume, written to music.txt
-              --no-video      only the cover, texts and record, to save space (for a reel that is on both)
+              --no-video      only the cover, texts and record: to save space, or when the video isn't here
 done options: --link URL, --date 2026-12-29 (default: today)
 
 It finds Google Drive by itself. With several accounts on one computer, choose once with "where".
@@ -112,7 +112,7 @@ def home(root, name):
 
 def add(a):
     video = Path(a.video).resolve() if a.video else folder(a.slug) / 'output' / f'{a.slug}.mp4'
-    if not video.exists():
+    if not video.exists() and not a.no_video:
         others = sorted((folder(a.slug) / 'output').glob('*.mp4'))
         sys.exit(f'No video at {video}.' + (' Pass --video with one of:\n' if others else '')
                  + '\n'.join(f'  {o}' for o in others))
@@ -169,7 +169,10 @@ def status(a):
               sep='\n')
         return 2
     on = posted_on(at)
-    print(at, *(f'  {f.name}' for f in sorted(at.iterdir()) if not f.name.startswith('.')), sep='\n')
+    print(at, *(f'  {f.name}' for f in sorted(at.iterdir()) if f.name[0] != '.' and f.name != 'desktop.ini'), sep='\n')
+    note = at / 'note.txt'
+    if note.exists():
+        print('  NOTE, read before posting: ' + note.read_text(encoding='utf-8').strip().replace('\n', '\n    '))
     for p in PLACES:
         print(f'  {p}: ' + (f'ALREADY POSTED {on[p]}' if p in on else 'not posted'))
     return 1 if a.place in on or (not a.place and on) else 0

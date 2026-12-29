@@ -21,7 +21,7 @@ python skills/instagram-reels/scripts/share_reel.py status <name> instagram
 
 - **Not posted** (exit 0): use the video, cover and texts from that folder. If it prints a NOTE, follow it first: it says, for example, that a private copy is already uploaded.
 - **Already posted** (exit 1): stop and tell the user where and when. Post again only if they say so.
-- **Not there** (exit 2): look for the reel on this computer and `add` it. If it isn't here either, tell the user it is probably on the other computer.
+- **Not there** (exit 2): look for the reel on this computer and `add` it. If it isn't here either, tell the user it is probably on the other computer. Reels made before 2026-12-29 were cleared from the folder on purpose, except Chhaya Sita and Rama, so for an older reel the check of the account below is the only one.
 
 **Then check the account itself**, because the record only knows what was logged. Compare the story, not just the title: titles and captions change.
 
@@ -37,6 +37,8 @@ python skills/instagram-reels/scripts/share_reel.py done <name> youtube --link <
 ```
 
 A reel moves from `Ready to post` to `Posted` by itself once it is on both. Then delete its video from the shared folder to save space, but only if the computer that made it still has the same file. Keep the texts and `posted.txt`: they are the record against posting twice.
+
+**Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
 
 If Google Drive isn't found, say so and ask the user to start it or sign in. Don't upload without the check.
 

@@ -14,6 +14,11 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
 - **Post as a trial reel**, Instagram's option that first shows the reel to non-followers only. Turn the trial option on in the share flow, every time, unless the user says otherwise.
 - **The file** is `reels/<slug>/output/<slug>.mp4` (HD 1080×1920, 60 fps, SDR). Burned-in subtitles stay as they are. Upload `output/subtitles_hinglish.srt` too if the flow allows captions files.
 - **Cover:** `reels/covers/output/cover-<slug>.jpg` (made with the reel; see *Every reel gets a cover* in SKILL.md), or the frame the user picks.
+- **Music: always confirm the song, before every post.** The volume is always 30%, and [CLAUDE.md](../../../CLAUDE.md) says which song goes with which kind of story. Never post a reel without an answer about music, even if the user didn't mention it. A song can't be counted on to go in after posting.
+  - Offer the song CLAUDE.md names for that kind of story, or else the one from the last related reel: "Same song as last time, *title* by *artist*, at 30%?" The user can pick another song, or say no song. In Edits, `elements` on that reel's project shows its song, start point and volume.
+  - Songs used so far, with the volumes they had before the 30% rule: Rama Avatar and Chhaya Sita "Rama Theme (From "Ramayana")" by Hans Zimmer, A.R. Rahman (40%, −8 dB); Parashurama Avatar "O Paalanhaare Flute" by Rup Music (20%, −14 dB); Vamana Avatar "Shri Krishna - Flute" by Jackey Mishra (21%, −13.5 dB); Pahadi Rider "Halcyon" by Youzee Music.
+  - If the user wants a song from Instagram's library, post through Edits, because the connector can't add one.
+  - If the way of posting changes after the yes, for example from the connector to Edits, ask about music again.
 
 ## Caption rules
 
@@ -25,7 +30,7 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
   2. A "watch till the end" line.
   3. Optionally, one teaser of what the reel covers, without the answer (e.g. "Plus: concentrate vs isolate").
   4. "Save this and send it to the friend who …": a save and share line.
-  5. **"Follow @aaashishdev for more …"** in every Instagram caption unless the user specifies another handle.
+  5. **"Follow @daily_fictions for more …"** in every Instagram caption. This is the only page a caption names. If a saved caption says to follow any other page (`@aaashishdev`, `@daily_new_stories9`, `@axpolabs` …), change it to `@daily_fictions` before showing or posting it. Use another page only if the user asks for it for that reel. This is about the caption only: the account that posts is still `aaashishdev`.
   6. "Not medical advice." for health topics.
   7. 5 English hashtags: popular, high-reach tags for the story's category (horror, mythology, crime, health, money …), plus one for the exact topic. No brand names anywhere.
 - **Language:** always English, for the caption and the hashtags, even when the voiceover is Hindi or Hinglish. Natural, with no hype words (see [writing-style.md](writing-style.md)).
@@ -35,7 +40,7 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
 Whenever you give a caption, also give a YouTube Shorts title and description, without being asked. Both are in English and follow the same rules: tease, never give the answer, no brand names.
 
 - **Title:** under 100 characters, with the words people search for (the place, person or topic) near the front, ending in `#Shorts`.
-- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), a follow line for @aaashishdev, then 3–5 of the same category hashtags.
+- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), "Follow @daily_fictions on Instagram for more …" (the same rule as the caption: no other page), then 3–5 of the same category hashtags.
 
 ## Flow
 
@@ -49,7 +54,7 @@ Post through the **Windsor.ai connector** (its tools include `get_connectors`, `
 
    For other file names or stories in parts, add `--video` and `--caption`. `list` shows every video and whether it is in the post log. The log misses most posts made by hand, so also compare with the captions of the account's latest posts (`get_data`: `timestamp`, `media_id`, `media_permalink`, `media_caption`).
 2. **Check the account.** `get_connectors` must list `aaashishdev` under `instagram` > `accounts`. If it is under `inactive_accounts` or missing, get the sign-in link from `get_connector_connect_info` and let the user sign in. Changing the Instagram password always breaks the link.
-3. **Ask once.** First settle the music: every reel gets a song at 30% volume, so post through Edits unless the user says to post without it. The connector can't add a song from Instagram's library, a posted reel can't be fixed from here, and `delete_media` works only for accounts connected with Facebook. The posted Pahadi Rider reels use "Halcyon" by Youzee Music, added in the Instagram app. A song can be mixed into the video only from a file the user is licensed to use, never from a copy taken off Instagram or Spotify. Then show the account, video, caption, music, cover, trial reel or normal, and AI label on or off (suggest on when the pictures or voice are AI-made). Get a clear yes before posting, every time.
+3. **Ask once.** First settle the music (see *Defaults*): every reel gets a song at 30% volume, so post through Edits unless the user says to post without it. The connector can't add a song from Instagram's library, a posted reel can't be fixed from here, and `delete_media` works only for accounts connected with Facebook. The posted Pahadi Rider reels use "Halcyon" by Youzee Music, added in the Instagram app. A song can be mixed into the video only from a file the user is licensed to use, never from a copy taken off Instagram or Spotify. Then show the account, video, caption, music, cover, trial reel or normal, and AI label on or off (suggest on when the pictures or voice are AI-made). Get a clear yes before posting, every time.
 4. **Upload the file.** `upload_files` with action `upload_video`. Run the curl command it returns on the file from step 1. If there is a `covers/output/cover-<slug>.jpg`, send it the same way with `upload_image`. The links last 30 minutes and nothing is public yet.
 5. **Post.** `execute_action` with action `create_video_post`:
    - `video_url` and `caption`, exactly as approved
@@ -66,10 +71,10 @@ Limits: 300 MB, 3 seconds to 15 minutes. Posts go out at once, because Instagram
 
 Use this on the Mac when the user asks for Edits, or wants a song from Instagram's library, which the connector can't add. The Edits connector (`mcp__edits__*`) has **no publish tool**, so sharing needs computer use on Edits (`com.burbn.basel.mac`).
 
-1. **Get a clear yes, every time.** Show the user the account, video, cover, full caption, and any music with its volume. Ask whether to turn on **Add AI Label**.
+1. **Get a clear yes, every time.** Show the user the account, video, cover, full caption, and the music with its volume, or "no song". If the user hasn't answered about music for this reel, ask now (see *Defaults*). Ask whether to turn on **Add AI Label**.
 2. **Check the account** in Edits > Settings. Edits holds one account at a time; to switch, the user logs out and signs in themselves.
 3. **Set up the project.** Copy the MP4 and the cover to `~/Movies/`, start a new project, import the MP4 and add it to the timeline. If dragging doesn't land, open the clip and use its **Add to timeline** button.
-4. **Music, always, at 30% volume** (which song: see [CLAUDE.md](../../../CLAUDE.md)). Search Edits' Audio panel, add the track with the playhead at 0, and set the clip volume to 30%, which is −10.5 dB. The copy saved to the Mac loses licensed music longer than 60 seconds; the version shared to Instagram keeps it.
+4. **Music, always, at 30% volume**, with the song the user confirmed (see *Defaults*). Search Edits' Audio panel, add the track with the playhead at 0, and set the clip volume to 30%, which is −10.5 dB. The copy saved to the Mac loses licensed music longer than 60 seconds; the version shared to Instagram keeps it.
 5. **Export settings:** 1080p (FHD), 9:16, High, **SDR**, and the video's own frame rate. Never 4K or HDR. Then **Export**, and **Share to Instagram** when it finishes.
 6. **Fill in the share window:**
    - check that **"Sharing as …"** shows the right account

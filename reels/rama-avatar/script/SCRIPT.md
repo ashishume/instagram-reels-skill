@@ -162,8 +162,10 @@ Follow @aaashishdev for more.
 An old bird sees Ravana carrying Sita away, and stands in his path alone.
 The story of Jatayu, his last words and what Rama did for him.
 Retold from the Valmiki Ramayana, Aranya Kanda, with dialogue shortened.
-Follow @aaashishdev for more.
+Follow @axpolabs for more stories from the Puranas and the epics.
 #Ramayana #Jatayu #HinduMythology #Rama
+
+**Posted on YouTube** 2026-12-29: https://www.youtube.com/shorts/c-kZzgFCVIM
 
 **Cover idea** Kicker `RAMA AVATAR`, hook line “Phir bhi woh Ravan se **lad gaya**”, over the old bird with his wings open in front of the chariot.
 

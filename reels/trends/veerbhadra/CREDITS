@@ -1,0 +1,7 @@
+The Rise of Veerbhadra
+
+Voice: ElevenLabs, "Pavan M - Grand Hindu Mythology Narrator" (HvtjkB4qXezhvD9lP84O), model eleven_v4, one take of the whole script (569 credits). Split and timed by skills/trend-reel/scripts/voice.py.
+Story: Bhagavata Purana 4.5 and Shiva Purana, Rudra Samhita, Sati Khanda 32-37, traditionally credited to Maharshi Ved Vyasa. Verses are listed in reels/shiva-sati/FACTCHECK.md.
+Pictures: painted with the Codex CLI image tool from reel.json, look "epic". Shiva's reference portrait is reels/chhaya-sita/frames/shiva.png.
+Animation: LTX-2.3 image-to-video on the local ComfyUI. LTX-2.3 has its own community licence: read it before posting a monetised video.
+Sound: Mixkit 2427 (breeze), 559 (deep drum), 494 (heartbeat), 1703 (falling rock), 403 (rockslide), 376 (crowd), Mixkit Sound Effects Free License. No music.

@@ -43,10 +43,11 @@ def cards(text):
     for part in re.split(r'(\*\*)', text):
         if part == '**': hl = not hl; continue
         for k, w in enumerate(part.split()):
-            if k == 0 and ws and not part[0].isspace() and not re.match(r'\w', w): ws[-1][0] += w      # a comma right after a highlighted word
+            if k == 0 and ws and not part[0].isspace() and not re.match(r'[\w“‘(|]', w): ws[-1][0] += w      # a comma right after a highlighted word
             else: ws.append([w, hl])
     out, cur = [], []; size = lambda c: len(' '.join(w for w, _ in c))
     for w in ws:
+        if w[0] == '|': out += [cur] if cur else []; cur = []; continue          # a card break asked for in reel.json
         if cur and size(cur + [w]) > 56: out.append(cur); cur = []
         cur.append(w)
         if size(cur) >= 20 and re.search(r'[,.?!:;।]$', w[0]): out.append(cur); cur = []

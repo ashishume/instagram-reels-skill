@@ -1,9 +1,9 @@
 """Put a finished reel in the shared Google Drive folder, so the Mac, the PC and the phone all have it.
 
-  share_reel.py add <slug>                       copy the video, cover and captions to reels-video/Ready to post/<name>
+  share_reel.py add <slug>                       copy the video, cover and captions to Reels/Ready to post/<name>
   share_reel.py status <name> [instagram|youtube]  before any upload: is it there, and is it posted already
   share_reel.py done <name> instagram|youtube    note where it was posted; after both, its files are deleted and
-                                                 only the links stay, in reels-video/Posted
+                                                 only the links stay, in Reels/Posted
   share_reel.py list                             what is waiting and what is posted
   share_reel.py where [PATH]                     show the shared folder, or choose it on this computer
 
@@ -14,7 +14,8 @@ add options:  --video PATH    another file than output/<slug>.mp4 (the folder is
               --no-video      only the cover, texts and record: to save space, or when the video isn't here
 done options: --link URL, --date 2026-12-29 (default: today)
 
-It finds Google Drive by itself. With several accounts on one computer, choose once with "where".
+It uses the "Reels" folder in the My Drive of the axpolabs Google account, and finds it by itself, also with several
+accounts on one computer. If more than one account has a "Reels" folder, choose once with "where".
 Deleted files stay in Google Drive's trash for 30 days. It never posts anything, and it needs nothing but Python.
 """
 import argparse
@@ -31,7 +32,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from post_reel import REELS, find_caption, folder  # noqa: E402
 
 CHOSEN = Path.home() / '.reels-folder'          # this computer's choice, never in the repo
-NAME = 'reels-video'                          # the folder in My Drive
+NAME = 'Reels'                                # the folder in the My Drive of the axpolabs account
+OLD = 'reels-video'                           # used until 2026-12-29, in another account
 READY, POSTED = 'Ready to post', 'Posted'
 PLACES = ('instagram', 'youtube')
 
@@ -50,6 +52,8 @@ def shared():
         return Path(os.environ['REELS_FOLDER'])
     if CHOSEN.exists():
         path = Path(CHOSEN.read_text(encoding='utf-8').strip())
+        if path.name == OLD:
+            sys.exit(f'{path} is the old folder. Choose the new one with: share_reel.py where PATH/{NAME}')
         if not path.parent.is_dir():
             sys.exit(f'{path.parent} is not there. Is Google Drive running and signed in?')
         return path
@@ -57,10 +61,14 @@ def shared():
     if not found:
         sys.exit('Google Drive was not found. Install Google Drive for desktop and sign in, '
                  'or choose a folder with: share_reel.py where PATH')
-    if len(found) > 1:
-        sys.exit('Several Google Drives were found. Choose one with: share_reel.py where PATH\n'
-                 + '\n'.join(f'  {p / NAME}' for p in found))
-    return found[0] / NAME
+    ready = [p / NAME for p in found if (p / NAME).is_dir()]
+    if not ready:         # never make the folder here: in the wrong account it would split the record in two
+        sys.exit(f'No "{NAME}" folder in the Google Drives on this computer. Sign in to the axpolabs account '
+                 'in Google Drive for desktop. Found only:\n' + '\n'.join(f'  {p}' for p in found))
+    if len(ready) > 1:
+        sys.exit(f'Several "{NAME}" folders were found. Choose one with: share_reel.py where PATH\n'
+                 + '\n'.join(f'  {p}' for p in ready))
+    return ready[0]
 
 
 def digest(path):

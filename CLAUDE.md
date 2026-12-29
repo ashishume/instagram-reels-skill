@@ -36,7 +36,7 @@ If the reel is there but not in the record, don't post it. Write it down with `d
 python skills/instagram-reels/scripts/share_reel.py done <name> youtube --link <url>
 ```
 
-A reel moves from `Ready to post` to `Posted` by itself once it is on both. Then delete its video from the shared folder to save space, but only if the computer that made it still has the same file. Keep the texts and `posted.txt`: they are the record against posting twice.
+Once a reel is on both, `done` deletes its video, cover and texts from the shared folder by itself (the user's rule). Only `posted.txt`, with the links, stays in `Posted`: it is the record against posting twice. So run `done` only for a post you have seen on the account. Deleted files stay in Drive's trash for 30 days.
 
 **Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
 

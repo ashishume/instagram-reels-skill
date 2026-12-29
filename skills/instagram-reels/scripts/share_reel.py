@@ -2,7 +2,8 @@
 
   share_reel.py add <slug>                       copy the video, cover and captions to reels-video/Ready to post/<name>
   share_reel.py status <name> [instagram|youtube]  before any upload: is it there, and is it posted already
-  share_reel.py done <name> instagram|youtube    note where it was posted; after both it moves to reels-video/Posted
+  share_reel.py done <name> instagram|youtube    note where it was posted; after both, its files are deleted and
+                                                 only the links stay, in reels-video/Posted
   share_reel.py list                             what is waiting and what is posted
   share_reel.py where [PATH]                     show the shared folder, or choose it on this computer
 
@@ -14,7 +15,7 @@ add options:  --video PATH    another file than output/<slug>.mp4 (the folder is
 done options: --link URL, --date 2026-12-29 (default: today)
 
 It finds Google Drive by itself. With several accounts on one computer, choose once with "where".
-It only copies files. It never posts anything, and it needs nothing but Python.
+Deleted files stay in Google Drive's trash for 30 days. It never posts anything, and it needs nothing but Python.
 """
 import argparse
 import datetime
@@ -156,6 +157,10 @@ def done(a):
     if at.parent.name == READY and all(p in on for p in PLACES):
         (root / POSTED).mkdir(exist_ok=True)
         at = at.rename(root / POSTED / a.name)
+        for f in at.iterdir():
+            if f.is_file() and f.name not in ('posted.txt', 'note.txt', 'desktop.ini'):
+                f.unlink()
+        print('On both, so its files were deleted from the shared folder. Only the links stay.')
     print(at, *(f'  {k} {v}' for k, v in on.items()), sep='\n')
 
 

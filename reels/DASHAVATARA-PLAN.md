@@ -2,7 +2,7 @@
 
 One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https://vedabase.io/en/library/sb/11/3/47/). This telling includes Balarama and Buddha. Krishna’s own stories are bonus options outside the ten.
 
-**Progress • 7 of 10 uploaded** (checked 2026-12-29). All seven are on Instagram, from @aaashishdev. Five are on YouTube, @axpolabs: Varaha and Rama are still missing there. Vamana and Parashurama went out as trial reels, which only non-followers see until they are shared with everyone. Picks for 08–10 are suggestions and can change.
+**Progress • 7 of 10 uploaded** (checked 2026-12-29). All seven are on Instagram, from @aaashishdev. Six are on YouTube, @axpolabs: only Varaha is still missing there. Vamana and Parashurama went out as trial reels, which only non-followers see until they are shared with everyone. Picks for 08–10 are suggestions and can change.
 
 **Keep this file current.** Update the progress line and the table every time a video is generated for this series, and again when it is uploaded. Statuses in order: Planned, Script draft, Video built, Uploaded.
 
@@ -14,7 +14,7 @@ One main reel per avatar, in the order of [Jayadeva’s hymn to Keshava](https:/
 | 04 | Narasimha | Uploaded | [Posted](https://www.instagram.com/reel/DhMsxDuTCOs/) | [Posted](https://www.youtube.com/shorts/qjYYlX-vqJo) | [The One Place He Never Looked](narasimha-avatar/script/SCRIPT.md) · [One-minute version](narasimha-avatar/script/SCRIPT-1min.md) · [Source check](narasimha-avatar/script/FACTCHECK.md) |
 | 05 | Vamana | Uploaded | [Posted](https://www.instagram.com/reel/DhQdrsJzPCu/) | [Posted](https://www.youtube.com/shorts/BzNt76xe-E0) | [The Guard at Bali’s Door](vamana-avatar/script/SCRIPT.md) · [Source check](vamana-avatar/script/FACTCHECK.md) |
 | 06 | Parashurama | Uploaded | [Posted](https://www.instagram.com/reel/DhXiQG4vrUW/) | [Posted](https://www.youtube.com/shorts/iIYfqSYRRVw) | [The Son Who Brought His Mother Back](parashurama-avatar/script/SCRIPT.md) · [Source check](parashurama-avatar/script/FACTCHECK.md) |
-| 07 | Rama | Uploaded | [Posted](https://www.instagram.com/reel/DhcdJuOvxi0/) | Not yet | [The Bird Who Fought Ravana](rama-avatar/script/SCRIPT.md) · [Source check](rama-avatar/script/FACTCHECK.md) · [PC handover](rama-avatar/HANDOVER.md) |
+| 07 | Rama | Uploaded | [Posted](https://www.instagram.com/reel/DhcdJuOvxi0/) | [Posted](https://www.youtube.com/shorts/c-kZzgFCVIM) | [The Bird Who Fought Ravana](rama-avatar/script/SCRIPT.md) · [Source check](rama-avatar/script/FACTCHECK.md) · [PC handover](rama-avatar/HANDOVER.md) |
 | 08 | Balarama | Planned | – | – | The Princess Who Travelled Through Time |
 | 09 | Buddha | Planned | – | – | The Mother and the Mustard Seed |
 | 10 | Kalki | Planned | – | – | The Last Days of Kali Yuga |

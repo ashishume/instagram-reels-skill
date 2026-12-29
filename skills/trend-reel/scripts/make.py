@@ -22,6 +22,9 @@ LOOKS = {   # "look" in reel.json: (painting style, how it moves, what to avoid)
  'pahadi': ('Style: hand-painted 1980s Japanese cel-anime film still. Gouache-painted background with visible brushwork, clean thin ink outlines and flat cel colours on people and objects, soft bloom around lights, fine film grain. Calm, cinematic. ' + TALL,
             'Hand-painted 1980s cel anime film with full, fluid animation. Keep exactly the same painting style, people, objects and colours as the first frame. One continuous shot, no cuts, no text.',
             'photorealistic, morphing, distorted face, extra fingers, extra limbs, duplicate person, still picture, frozen, text, letters, subtitles, watermark, scene cut, lightning, flicker'),
+ 'epic': ('Style: a frame from a grand hand-painted Japanese animated fantasy feature film. Lush gouache and watercolour backgrounds with visible brushwork, towering sunlit cumulus clouds, deep layered distance and rich natural detail; characters in clean fine ink lines with soft flat cel colours and expressive, dignified faces. Epic cinema composition: dramatic camera angle, huge sense of scale, strong foreground, middle and far layers, wind in cloth and hair, golden rim light and drifting dust or embers. Warm saffron, copper and ash white against deep blue. ' + TALL,
+          'Grand hand-painted Japanese animated feature film with full, fluid, weighty animation. Wind moves cloth, hair, dust and clouds in every layer. Keep exactly the same painting style, people, objects and colours as the first frame. One continuous shot, no cuts, no text.',
+          'photorealistic, 3d render, morphing, distorted face, extra fingers, duplicate person, still picture, frozen, text, letters, subtitles, watermark, scene cut, lightning, flicker, strobe'),
  'real': ('Style: a real photograph, a frame from a high-end documentary shot on a full-frame cinema camera with a 35 mm lens. Natural skin with pores, real materials, soft daylight, gentle depth of field, natural warm colours. Not a drawing, not a cartoon, not a 3D render. ' + TALL,
           'Real live-action documentary footage with natural, believable movement and physics. Keep exactly the same people, faces, objects, light and colours as the first frame. One continuous shot, no cuts, no text.',
           'cartoon, anime, drawing, 3d render, plastic skin, morphing, distorted face, bad teeth, extra fingers, extra limbs, duplicate person, still picture, frozen, text, letters, subtitles, watermark, scene cut, flicker')}
@@ -260,7 +263,7 @@ def video(P, J, a):
     NOTE = [(*span[n], credit(q['note']), q.get('note_at', 330)) for n, q in Q.items() if n in span and q.get('note')]
     class Clip:
         def __init__(s, n):
-            s.t0, e = span[n]; mine = own(P, Q[n]); s.fr = []
+            s.t0, e = span[n]; mine = own(P, Q[n]); s.fr = []; s.cam, s.len = Q[n].get('cam'), e - s.t0
             with av.open(str(src[n])) as c:
                 fps = float(c.streams.video[0].average_rate); a = Q[n].get('from', 0) if mine else 0; nxt = a      # an own clip may have any frame rate: take the picture due at each 1/24 s
                 for f in c.decode(video=0):
@@ -274,10 +277,14 @@ def video(P, J, a):
         def at(s, t):
             k = max(0, (t - s.t0) * FPS * s.v); i = min(round(k) if s.v == 1 else int(k), len(s.fr) - 1); x = s.fr[i]; u = k - i
             if s.v < 1 and u > .05 and i + 1 < len(s.fr): x = (x * (1 - u) + s.fr[i + 1] * u).astype(np.uint8)
-            im = Image.fromarray(x); h = min(im.height, im.width * 16 / 9); w = h * 9 / 16; x0, y0 = (im.width - w) / 2, (im.height - h) / 2; return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+            im = Image.fromarray(x); h = min(im.height, im.width * 16 / 9); w = h * 9 / 16; x0, y0 = (im.width - w) / 2, (im.height - h) / 2
+            if s.cam:          # a slow camera move over the finished clip: eased, and in parts of a pixel, so it never jerks
+                u = min(1, max(0, (t - s.t0) / s.len)); u = u * u * (3 - 2 * u); go = lambda k, d: (lambda a, b: a + (b - a) * u)(*s.cam.get(k, d))
+                z = go('zoom', [1, 1]); x0 += (w - w / z) * go('x', [.5, .5]); y0 += (h - h / z) * go('y', [.5, .5]); w, h = w / z, h / z
+            return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
     pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{P.name}.mp4'
     with av.open(str(out), 'w', options={'movflags': '+faststart'}) as o:
-        v = o.add_stream('libx264', rate=FPS, options={'crf': '18', 'preset': 'medium'}); v.width, v.height, v.pix_fmt, v.time_base = W, H, 'yuv420p', Fraction(1, FPS); au = o.add_stream('aac', rate=48000); au.bit_rate = 256000; au.layout = 'stereo'
+        v = o.add_stream('libx264', rate=FPS, options={'crf': str(J.get('crf', 18)), 'preset': 'medium'}); v.width, v.height, v.pix_fmt, v.time_base = W, H, 'yuv420p', Fraction(1, FPS); au = o.add_stream('aac', rate=48000); au.bit_rate = 256000; au.layout = 'stereo'
         for i in range(N):
             t = i / FPS
             while j + 1 < len(names) and t >= span[names[j + 1]][0] - 1e-6: j += 1; prev, cur = cur, Clip(names[j])

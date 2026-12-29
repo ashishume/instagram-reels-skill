@@ -1,6 +1,6 @@
 # Reels: one shared folder for every computer
 
-Reels are made on a Windows PC and on a Mac. Finished reels live in one Google Drive folder, `reels-video`, which both computers and the phone can open. Drive decides what exists and what is posted, not the files on this computer.
+Reels are made on a Windows PC and on a Mac. Finished reels live in one Google Drive folder, `Reels`, in the **axpolabs** Google account, which both computers and the phone can open. The old `reels-video` folder in the other account is no longer used (since 2026-12-29). Drive decides what exists and what is posted, not the files on this computer.
 
 Run the commands with any Python 3.8 or newer: `python3` on the Mac. On the PC, use `E:/AI/ComfyUI/venv/Scripts/python.exe`.
 
@@ -47,6 +47,6 @@ Once a reel is on both, `done` deletes its video, cover and texts from the share
 
 **Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
 
-If Google Drive isn't found, say so and ask the user to start it or sign in. Don't upload without the check.
+If Google Drive or its `Reels` folder isn't found, say so and ask the user to start Drive or sign in to the axpolabs account. Don't make a new `Reels` folder in another account. Don't upload without the check.
 
 Uploading still needs the user's yes for that reel. The steps are in [instagram-upload.md](skills/instagram-reels/references/instagram-upload.md).

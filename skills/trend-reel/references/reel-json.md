@@ -7,7 +7,9 @@ One file describes the whole reel. `reels/trends/instagram-live-million/reel.jso
  "slug": "folder-name",
  "trend": "what was trending, where and when",
  "lang": "hi",                 // hi = Hinglish, en = English
- "look": "real",               // real or pahadi
+"crf": 20,                    // optional: a smaller file. Leave it out for 18; use 20 when the video is over 100 MB
+                              // in a line's "sub", a lone | starts a new subtitle card
+ "look": "real",               // real, pahadi, or epic (grand painted anime film, for stories of the gods)
  "voice": "Vasant",            // optional. Default: Vasant (hi), Akshat (en)
  "recording": "audio/narration.mp3",   // optional: a finished recording of the whole script, e.g. from ElevenLabs, used instead of the local voice
  "speed": 1.0,                 // optional
@@ -46,6 +48,7 @@ Shots are named after their line: line 3 is `s03`.
 | `note` | Small line at the top while this shot is on screen, e.g. the book a story comes from. Not together with `tag` |
 | `note_at` | Height of the `note` in pixels, 330 if left out. 1480 puts it under a one-line subtitle, away from faces |
 | `loop` | `true`: the clip also ends on its own first picture. Use it when things vanish, strangers walk in, or faces lose their smile towards the end |
+| `cam` | A slow camera move added in the video step, smooth and without the model's mistakes: `{"zoom": [1.25, 1.0], "y": [0.9, 0.5]}` starts close and low and ends on the whole picture. `zoom` 1 is the whole picture, at most about 1.25; `x` and `y` say where the close view sits (0 left or top, 1 right or bottom) |
 | `seed` | A fixed take |
 
 Put own clips in `reels/trends/<slug>/own/`. They are never committed.

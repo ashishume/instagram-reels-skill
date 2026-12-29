@@ -1,0 +1,489 @@
+{
+ "slug": "sati-janm",
+ "trend": "Mahadev and Sati, chapter 2: The Condition (Shiva Purana, Rudra Samhita, Sati Khanda 10-14 and 16). Script and sources: reels/shiva-sati",
+ "lang": "hi",
+ "look": "epic",
+ "crf": 21,
+ "recording": "audio/narration.mp3",
+ "cast": {
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "daksha": "Full-body portrait of Prajapati Daksha, a proud ancient Indian patriarch and king of about sixty: broad and upright, warm light-brown skin, a stern, haughty face with sharp eyebrows, a neat long grey beard and moustache, a tall ornate gold crown set with red stones, a cream-white silk dhoti with a wide maroon border, a maroon silk shawl over one shoulder, a sacred thread, heavy gold necklaces and rings. One hand holds a small golden ladle for the fire offering. He stands facing us with his chin raised, seen in full from head to bare feet. Plain bright sunlit pillared hall behind. Only one person.",
+  "veerbhadra": "Full-body portrait of Veerbhadra, the giant warrior born from Shiva's anger: an immensely tall, powerful man with deep storm-blue skin, a fierce, noble face with a thick black moustache and short beard, three glowing amber eyes (the third upright on his forehead), long wild black matted hair that rises and glows copper at the tips like embers. He wears a tiger skin, a dark copper breastplate, heavy gold anklets with bells, gold armbands, a garland of simple round pale beads, and holds one huge copper trident upright. One head, two arms in this picture. Fierce but dignified, a divine guardian and not a monster, no fangs, no blood, no skulls. He stands facing us, seen in full from head to bare feet, from slightly below. Plain bright saffron and copper sky behind. Only one person.",
+  "devi": "Full-body portrait of the great Goddess Shakti in her divine form: a majestic, beautiful, fully and modestly dressed Indian goddess with deep dusky-blue skin that glows softly from within, large calm eyes with a warm reddish-gold light, long loose flowing black hair, a tall golden crown with a small crescent. She has exactly four arms: one hand holds a blue lotus, one holds a golden sword pointed down, one is raised in blessing, one is open towards us. She wears a deep red silk sari with a wide gold border covering her from shoulder to ankle, gold jewellery and a garland of red hibiscus. She sits upright on a calm, noble golden lion that stands on a bright cloud. A great soft golden halo behind her. Powerful, motherly and dignified. Plain bright golden sky. Only one person and one lion.",
+  "brahma": "Full-body portrait of Lord Brahma, the creator: a dignified old god with warm golden skin, exactly four faces around one head (one facing us, one at each side, the fourth hardly visible behind), each with a long white beard and a small golden crown. Exactly four arms, holding a small water pot, prayer beads, a palm-leaf book without writing and a lotus. White and pale-red silk robes, gold jewellery. He stands on an open pink lotus, seen in full, with a thoughtful, worried, kind face. Plain bright pale-gold sky with soft clouds behind. Only one person.",
+  "virini": "Full-body portrait of Queen Virini, Daksha's wife and Sati's mother: a gentle, graceful Indian queen of about forty with warm light-brown skin, a soft loving face, long black hair in a braid with white jasmine, a small red dot on her forehead, a cream and rose-pink silk sari with a gold border that covers her modestly, a light veil over her hair, gold necklaces and bangles. She stands facing us with a tender smile, seen in full. Plain bright sunlit palace room behind. Only one person.",
+  "sati": "Full-body portrait of little Sati at about seven years old: a bright, happy Indian girl with glowing golden-brown skin, large calm dark eyes, long black hair in a neat braid with one red hibiscus flower, a small red dot on her forehead, a simple marigold-yellow long-sleeved blouse and a long red silk skirt with a gold border and a red shawl, small gold earrings and anklets. She stands facing us with a gentle, wise smile, seen in full. Plain bright palace garden behind. Only one person."
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  }
+ ],
+ "cover": {
+  "shot": "s11",
+  "kicker": "Mahadev aur Sati",
+  "title": [
+   "Sati ka janm",
+   "aur ek shart"
+  ]
+ },
+ "lines": [
+  {
+   "say": "जिस गुस्से से वीरभद्र का जन्म हुआ, उसकी शुरुआत आख़िर हुई कैसे?",
+   "sub": "Jis **gusse** se **Veerbhadra** ka janm hua, uski **shuruaat** aakhir hui kaise?",
+   "shot": {
+    "picture": "The bright ruined sacrificial hall with tall broken sandstone pillars, a cold square altar and torn saffron flags. In the middle stands the giant Veerbhadra, exactly the same storm-blue warrior as in the attached picture, same face, three amber eyes, ember-tipped wild hair, copper breastplate and trident, with only two arms, seen in full from the front and slightly below. All around him broken stones, pieces of pillar, golden dust and glowing embers hang weightless in the air and are drawn upwards and back into place in one great slow spiral, as if time ran backwards. Strong golden light behind him. Only one person.",
+    "motion": "Time runs backwards. The broken stones, golden dust and embers float slowly upwards in a wide spiral around the giant and rise back towards the pillars. He stands rooted, his face the same, his hair and red sash wave. The golden light behind him grows gently. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -21
+    },
+    {
+     "sound": "rockslide",
+     "at": 1.0,
+     "for": 4,
+     "db": -28
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "सती के जन्म से पहले, शिव कैलाश पर अकेले थे।",
+   "sub": "**Sati** ke janm se pehle, Shiv **Kailash** par akele the.",
+   "shot": {
+    "picture": "A very wide, majestic view of snow-white Mount Kailash at sunrise above a sea of glowing clouds. On a small flat rock in the lower middle sits Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, very small in the huge landscape, cross-legged on a tiger skin, seen in full, alone. First golden sunlight touches the peak and him. Bright blue and gold sky with towering clouds. Only one person.",
+    "motion": "The sea of clouds flows slowly past below the rock and golden sunlight spreads over the snowy peak. Shiva sits perfectly still, only his hair stirs. A few snowflakes glitter. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.18
+     ],
+     "y": [
+      0.5,
+      0.8
+     ]
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "शिव पुराण कहता है, शिव और शक्ति कभी अलग नहीं होते।",
+   "sub": "Shiv Puran kehta hai, **Shiv aur Shakti** kabhi alag nahi hote.",
+   "shot": {
+    "picture": "A divine vision in a bright golden sky of light and clouds: two great calm figures side by side, their shoulders melting into one another in the same golden light. On the left Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture. On the right the Goddess, exactly the same dusky-blue crowned divine woman as in the second attached picture, without the lion, modestly dressed in her red silk sari. Seen from the waist up, both with peacefully closed eyes. One single great round halo of golden light surrounds both of them. Streams of light flow between them. Dignified and sacred. Only two people.",
+    "motion": "The one great halo behind both figures glows softly and its rays turn slowly. Streams of golden light flow from one to the other, their hair floats gently. Both keep their eyes closed and breathe calmly. They stay where they are. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva",
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "y": [
+      0.3,
+      0.5
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.35
+  },
+  {
+   "say": "पर तब शक्ति ने उनकी पत्नी का रूप नहीं लिया था।",
+   "sub": "Par tab **Shakti** ne unki **patni ka roop** nahi liya tha.",
+   "shot": {
+    "picture": "Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, sits cross-legged in meditation with closed eyes on the left half of a wide white rock on Kailash, seen in full. On the right half beside him there is no person, only a soft, formless column of drifting golden light with tiny sparks, tall as a seated person, clearly without any face or body. Snowy peaks in bright morning light. Only one person.",
+    "motion": "The soft column of golden light beside Shiva shimmers and slowly rises and dissolves into tiny golden sparks that drift up into the sky. Shiva sits perfectly still with closed eyes, only his hair stirs. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "x": [
+      0.5,
+      0.75
+     ],
+     "y": [
+      0.5,
+      0.6
+     ]
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "शिव एक योगी थे। वो अपने ध्यान में ख़ुश थे, और शादी को एक बंधन मानते थे।",
+   "sub": "Shiv ek **yogi** the. | Woh apne **dhyaan** mein khush the, | aur shaadi ko ek **bandhan** maante the.",
+   "shot": {
+    "picture": "A large, close, calm view of the face and shoulders of Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, same crescent moon, ash stripes, cobra and rudraksha beads. His eyes are closed in deep meditation and he has a faint blissful smile. Fine snow lies on his hair and shoulders. Soft golden morning light on one side of his face, blurred snowy peaks behind. Only one person.",
+    "motion": "There is no wind. Shiva is in deep meditation and sits as still as a statue: his face, his closed eyes, his closed lips with the faint smile and his long hair do not move at all. A few tiny snowflakes fall slowly, the cobra moves its head a little and the golden clouds far behind drift gently. The air stays crystal clear with no mist, no haze and no white, and the colours stay equally strong the whole time. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "y": [
+      0.5,
+      0.3
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.6
+  },
+  {
+   "say": "पर ब्रह्मा को चिंता थी कि शिव की शादी के बिना सृष्टि आगे नहीं बढ़ेगी।",
+   "sub": "Par **Brahma** ko chinta thi ki Shiv ki shaadi ke bina **srishti** aage nahi badhegi.",
+   "shot": {
+    "picture": "Lord Brahma, exactly the same white-bearded god with four faces and four arms as in the attached picture, stands on his great pink lotus high in the bright clouds on the left, seen in full, and looks down with a worried face. Below him in the right half lies a wide, beautiful young world that has stopped: a still river, still trees and birds hanging motionless in the pale golden air. Soft light. Only one person.",
+    "motion": "Brahma slowly lowers his head and looks down at the silent world, his beard and silk robes stir in the wind. Clouds drift slowly past his lotus. The world below stays completely motionless. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "brahma"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "x": [
+      0.5,
+      0.4
+     ],
+     "y": [
+      0.5,
+      0.4
+     ]
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "उनके कहने पर दक्ष ने तीन हज़ार दिव्य साल तपस्या की,",
+   "sub": "Unke kehne par **Daksh** ne **teen hazaar divya saal** tapasya ki,",
+   "shot": {
+    "picture": "Prajapati Daksha, exactly the same grey-bearded patriarch as in the attached picture, but now as a humble ascetic without crown and jewels, in a plain cream dhoti, his grey hair and beard grown very long, stands on one leg in deep prayer with both palms joined above his head on the shore of a shining milk-white ocean, seen in full from the side. Vines with small white flowers have grown around his leg. A huge sky with the sun and long curved trails of stars wheels above him, as if thousands of years passed. Bright pearl and gold light. Only one person.",
+    "motion": "Daksha stands perfectly still in prayer. Above him the clouds stream quickly across the sky and the curved trails of stars turn slowly, as if years were passing. The milk-white waves roll in and out, the vine flowers open. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.16,
+      1.0
+     ],
+     "y": [
+      0.7,
+      0.5
+     ]
+    }
+   },
+   "pause": 0.35
+  },
+  {
+   "say": "और देवी से माँगा, आप मेरी बेटी बनकर जन्म लीजिए, और शिव की पत्नी बनिए।",
+   "sub": "aur Devi se maanga, | “Aap meri **beti** ban kar janm lijiye, | aur **Shiv ki patni** baniye.”",
+   "shot": {
+    "picture": "A breathtaking divine moment over a shining milk-white ocean. High in the parted golden clouds appears the Goddess, exactly the same dusky-blue crowned woman with four arms on her golden lion as in the first attached picture, very large and radiant, with great rays of golden light pouring down. Far below on the shore, very small and from behind, kneels Daksha, the long-haired man in the plain cream dhoti from the second attached picture, without a crown, his palms joined, looking up. Only two people and one lion.",
+    "motion": "Great rays of golden light pour slowly down from the Goddess over the ocean. Her hair and red silk float, her lion breathes calmly, the clouds roll slowly apart. Daksha kneels far below with joined palms and bows his head. The Goddess stays where she is and keeps her four arms. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "devi",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.2,
+      1.0
+     ],
+     "y": [
+      1.0,
+      0
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -25
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "देवी मान गईं, पर उन्होंने एक शर्त रखी,",
+   "sub": "**Devi** maan gayin, par unhone ek **shart** rakhi,",
+   "shot": {
+    "picture": "A large, solemn view of the Goddess, exactly the same divine woman as in the attached picture, from the waist up, facing us, with her tall golden crown and long loose hair, one hand raised in blessing. She looks down at us kindly but very seriously. A great golden halo and bright clouds behind her. Warm golden light. Only one person, no lion.",
+    "motion": "The Goddess slowly lowers her eyes to us, her kind smile becomes serious. Her long hair floats, the golden halo behind her glows a little stronger. Her raised hand stays still. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "y": [
+      0.5,
+      0.25
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.3
+  },
+  {
+   "say": "अगर कभी तुमने मेरा आदर कम किया, तो मैं ये शरीर त्याग दूँगी।",
+   "sub": "“Agar kabhi tumne mera **aadar** kam kiya, toh main yeh **shareer tyaag** dungi.”",
+   "shot": {
+    "picture": "A close, intense and dignified view of the face of the Goddess, exactly the same divine woman as in the attached picture. Her large eyes with a warm red-gold light look straight at us, calm and completely serious. Her golden crown, her red hibiscus garland. Red petals and golden sparks hang in the air around her. Behind her the bright clouds turn deep copper and rose. Only one person.",
+    "motion": "The Goddess looks straight at us without blinking, her eyes glow steadily a little brighter. Red petals drift slowly past her face and turn into soft golden sparks. Her hair floats. Her mouth stays closed. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.16
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.2,
+     "for": 4,
+     "db": -26
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "say": "फिर दक्ष के घर सती का जन्म हुआ।",
+   "sub": "Phir **Daksh** ke ghar **Sati** ka janm hua.",
+   "shot": {
+    "picture": "The most sacred moment of the film. A high, bright palace chamber of white marble and carved gold, open to the morning sky. In the centre, on a large open golden lotus with soft white silk, lies a newborn baby girl wrapped completely in red and gold silk up to her chin, peaceful, with a tiny calm face. From her streams an immense, soft, divine golden light that rises as one great column up into the opened sky, with a faint golden halo of a lotus with a thousand petals behind her. Fine golden dust, white and pink petals float in the light. White curtains blow inwards. Nobody else is there, only the baby.",
+    "motion": "The divine golden light around the baby breathes and slowly grows, its rays open like the petals of a lotus. Golden dust and petals float slowly upwards in the light, the white curtains wave. The baby lies peacefully wrapped in silk and moves only her tiny face a little. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "cam": {
+     "zoom": [
+      1.24,
+      1.0
+     ],
+     "y": [
+      0.85,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -23
+    }
+   ],
+   "pause": 2.0
+  },
+  {
+   "say": "आसमान से फूल बरसे, और देवताओं ने बाजे बजाए।",
+   "sub": "Aasmaan se **phool** barse, aur **devtaon** ne baaje bajaye.",
+   "shot": {
+    "picture": "A grand, joyful, divine view up into an enormous bright sky above a white and gold palace. On towering sunlit clouds stand many small radiant gods and heavenly musicians in colourful silk and golden crowns, with long horns, conch shells, drums and veenas. Thousands of pink, white and marigold petals pour down from the clouds in the sunlight over the palace towers. A soft rainbow, golden rays, white birds. Wide and majestic, all people small.",
+    "motion": "It keeps raining flowers without a pause: from the first frame to the last, thousands of new petals keep pouring down from the clouds, whirl in the sunlight and fall over the palace. The heavenly musicians on the clouds sway as they play, silk scarves wave, the golden rays turn slowly, the clouds roll. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.2
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "songbirds",
+     "at": 0,
+     "for": 5,
+     "db": -30
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "दक्ष ने उस तेजस्वी बच्ची को देखते ही पहचान लिया, और हाथ जोड़ लिए।",
+   "sub": "Daksh ne us **tejasvi** bachchi ko dekhte hi **pehchaan** liya, aur haath jod liye.",
+   "shot": {
+    "picture": "In the bright marble palace chamber with floating petals, Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the attached picture, with crown, cream dhoti and maroon shawl, kneels on the left before a large golden lotus cradle. In it lies a newborn baby girl wrapped completely in red and gold silk, from whom soft golden light shines on his face. His palms are joined before his chest, his proud face is full of wonder, with tears in his eyes. High on the wall behind them the light forms a faint, huge golden shape of the crowned Goddess with four arms. Only Daksha and the baby.",
+    "motion": "Daksha looks at the glowing baby with wonder, a tear runs down, and he slowly bows his head over his joined palms. The golden light on his face glows softly, the faint golden shape of the Goddess on the wall shimmers. Petals drift down. The baby lies still. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "x": [
+      0.5,
+      0.5
+     ],
+     "y": [
+      0.5,
+      0.45
+     ]
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "देवी ने उनसे चुपके से कहा, तुम्हारी इच्छा पूरी हो गई।",
+   "sub": "Devi ne unse **chupke se** kaha, “Tumhari **ichchha** poori ho gayi.”",
+   "shot": {
+    "picture": "A tender, magical close view of a newborn baby girl wrapped completely in red and gold silk up to her chin, lying on white silk in a golden lotus cradle. She is awake, and her large, calm, wise dark eyes with a tiny golden light in them look straight at us. A small red dot and a tiny glowing golden crescent of light on her forehead. Soft golden light, floating dust and a few petals around her. Only the baby.",
+    "motion": "The baby looks calmly and wisely at us and gives a tiny gentle smile. The small golden crescent on her forehead glows softly, fine golden dust floats in the air. The white silk sheet, the red blanket and the golden lotus lie completely still and never rise or move. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.4
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "फिर वो एक आम बच्चे की तरह रोने लगीं। माँ ने ये बात सुनी ही नहीं।",
+   "sub": "Phir woh ek **aam bachche** ki tarah rone lagin. | **Maa** ne yeh baat suni hi nahi.",
+   "shot": {
+    "picture": "In a warm, sunlit palace room Queen Virini, exactly the same gentle woman in the cream and rose sari as in the first attached picture, sits on a carved bed and lovingly holds her crying newborn baby, who is wrapped completely in red and gold silk. Virini smiles tenderly down at her. In the background by a pillar stands Daksha, exactly the same crowned grey-bearded man as in the second attached picture, smaller and a little out of focus, quietly watching with a knowing face. Petals on the floor, soft morning light. Only Virini, the baby and Daksha.",
+    "motion": "The mother gently rocks the crying baby and smiles down at her with love. The baby's mouth opens and closes as she cries. Daksha stands still behind and watches quietly. The curtains stir, a petal falls. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "virini",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "y": [
+      0.5,
+      0.4
+     ]
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "सती बड़ी होने लगीं, और हर रोज़ शिव की तस्वीर बनाती थीं।",
+   "sub": "**Sati** badi hone lagin, aur har roz **Shiv ki tasveer** banati thin.",
+   "shot": {
+    "picture": "A bright palace courtyard full of flowers in morning light. Little Sati, exactly the same seven-year-old girl in the yellow blouse and long red skirt as in the first attached picture, kneels before a tall smooth white wall, seen in full from the side, and paints with a brush. On the wall is her large, simple, beautiful drawing in blue and ochre of Lord Shiva sitting in meditation with a crescent moon and trident, like the ascetic in the second attached picture. Little bowls of colour, marigolds, a peacock nearby. The lines of the drawing glow faintly golden. Only one girl, no writing.",
+    "motion": "The little girl stays kneeling in the same place, moves her brush slowly along the finished yellow line and smiles. She adds no new paint and no blots to the wall. The lines of the drawing glow softly golden, nothing flies or falls through the air, only her braid and shawl stir and the leaves on the wall sway a little. The peacock turns its head. The drawing stays the same. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "sati",
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "x": [
+      0.5,
+      0.5
+     ],
+     "y": [
+      0.8,
+      0.5
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "songbirds",
+     "at": 0,
+     "for": 6,
+     "db": -31
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "पर क्या दक्ष को वो शर्त याद रही?",
+   "sub": "Par kya **Daksh** ko woh **shart** yaad rahi?",
+   "shot": {
+    "picture": "A wide, quiet, beautiful evening view of a long palace hall with tall pillars and golden light. In front on the right, large, Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the first attached picture, walks away from the light towards us with a proud, hard face, looking to the side. Far behind him in the bright doorway stands little Sati, exactly the same girl in yellow and red as in the second attached picture, small, holding one red hibiscus flower out to him. Her long soft shadow on the floor has the shape of the crowned Goddess with four arms. Only two people.",
+    "motion": "Daksha stands proud and still in front, only his shawl and beard stir and his eyes turn away. Far behind, little Sati stands in the doorway with the flower in her hand. Her long shadow on the floor keeps its shape. The air is perfectly clear with no dust, no smoke and no mist, and the sunlight keeps exactly the same brightness the whole time, without any flash. Neither of them walks. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha",
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.16
+     ],
+     "x": [
+      0.5,
+      0.35
+     ],
+     "y": [
+      0.5,
+      0.55
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.6,
+     "for": 3,
+     "db": -27
+    }
+   ]
+  }
+ ]
+}

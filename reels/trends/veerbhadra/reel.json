@@ -1,0 +1,455 @@
+{
+ "slug": "veerbhadra",
+ "trend": "Mahadev and Sati, chapter 1: The Rise of Veerbhadra (Bhagavata Purana 4.5, Shiva Purana, Sati Khanda). Script and sources: reels/shiva-sati",
+ "lang": "hi",
+ "look": "epic",
+ "recording": "audio/narration.mp3",
+ "cast": {
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "veerbhadra": "Full-body portrait of Veerbhadra, the giant warrior born from Shiva's anger: an immensely tall, powerful man with deep storm-blue skin, a fierce, noble face with a thick black moustache and short beard, three glowing amber eyes (the third upright on his forehead), long wild black matted hair that rises and glows copper at the tips like embers. He wears a tiger skin, a dark copper breastplate, heavy gold anklets with bells, gold armbands, a garland of simple round pale beads, and holds one huge copper trident upright. One head, two arms in this picture. Fierce but dignified, a divine guardian and not a monster, no fangs, no blood, no skulls. He stands facing us, seen in full from head to bare feet, from slightly below. Plain bright saffron and copper sky behind. Only one person.",
+  "daksha": "Full-body portrait of Prajapati Daksha, a proud ancient Indian patriarch and king of about sixty: broad and upright, warm light-brown skin, a stern, haughty face with sharp eyebrows, a neat long grey beard and moustache, a tall ornate gold crown set with red stones, a cream-white silk dhoti with a wide maroon border, a maroon silk shawl over one shoulder, a sacred thread, heavy gold necklaces and rings. One hand holds a small golden ladle for the fire offering. He stands facing us with his chin raised, seen in full from head to bare feet. Plain bright sunlit pillared hall behind. Only one person.",
+  "narada": "Full-body portrait of the sage Narada: a slim, ageless, clean-shaven Indian man with fair golden skin, expressive dark eyes, black hair tied up in a high topknot wound with white flowers, a thin yellow sandal-paste mark on his forehead, a plain saffron dhoti and a light yellow shawl, flower garlands, a sacred thread, and a long wooden veena held against his shoulder. He looks serious and sad. He stands facing us, seen in full from head to bare feet. Plain bright pale morning mist behind. Only one person."
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  }
+ ],
+ "cover": {
+  "shot": "s07",
+  "kicker": "Mahadev aur Sati",
+  "title": [
+   "Shiv ke gusse se",
+   "kaun janma?"
+  ]
+ },
+ "crf": 20,
+ "lines": [
+  {
+   "say": "शिव के गुस्से से एक योद्धा पैदा हुए थे, और उनका नाम काल भैरव नहीं था।",
+   "sub": "Shiv ke **gusse** se ek yoddha paida hue the, aur unka naam **Kaal Bhairav** nahi tha.",
+   "shot": {
+    "picture": "A vast, bright, open-air sacrificial hall with tall carved sandstone pillars and saffron flags at midday, seen from high up. Across the sunlit stone floor falls one gigantic soft copper-brown shadow of a standing warrior with wild hair and a trident. Many small priests in white and nobles in colourful silk stand around a square fire altar and look up in wonder, seen small and from behind. The owner of the shadow is not seen.",
+    "motion": "The huge shadow slides slowly across the sunlit floor and over the pillars. The small people turn their heads up and take a step back. The altar fire flickers and the saffron flags stir. Nobody new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -24
+    }
+   ]
+  },
+  {
+   "say": "एक दिन नारद ने शिव को एक ख़बर दी।",
+   "sub": "Ek din **Narad** ne Shiv ko ek **khabar** di.",
+   "shot": {
+    "picture": "Snow-white Mount Kailash in bright, still morning light. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, sits cross-legged on a tiger skin on a flat white rock, seen in full, his face very still. The sage Narada, exactly the same man as in the second attached picture, with topknot, saffron cloth and veena, stands beside him, bends towards him and speaks quietly with a sad face. Snowy peaks and a pale gold sky behind. Only two people.",
+    "motion": "A quiet moment. Narada stands rooted in the same spot and stays bent close to Shiva's ear from the first frame to the last, one hand raised near his mouth. His face keeps the same side view. Only his lips move a little and his yellow scarf waves softly. Shiva sits perfectly still with lowered eyes, only his hair stirs. Fine snow drifts through the air. Both men are in the picture the whole time and neither walks or turns. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva",
+     "narada"
+    ],
+    "seed": 4102
+   }
+  },
+  {
+   "say": "ख़बर सुनते ही शिव ने अपने होंठ दाँतों से दबा लिए,",
+   "sub": "Khabar sunte hi Shiv ne apne **honth** daanton se daba liye,",
+   "shot": {
+    "picture": "A large close view of the face and shoulders of Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, same crescent moon, ash stripes, cobra and rudraksha beads. He faces us, his brows drawn hard together, his eyes wide open and burning with grief and anger, his lips pressed tightly together. His third eye is closed but glows softly golden along its line. Bright white snowy sky behind him.",
+    "motion": "Shiva's brows draw together, his jaw tightens, his nostrils flare and his chest rises with one deep breath. The line of his closed third eye glows a little brighter. His matted hair begins to lift in the air. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "y": [
+      0.5,
+      0.38
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.3,
+     "for": 2.5,
+     "db": -27
+    }
+   ]
+  },
+  {
+   "say": "और अपनी एक जटा उखाड़ ली, जो बिजली की तरह चमक रही थी।",
+   "sub": "aur apni ek **jata** ukhaad li, jo **bijli** ki tarah chamak rahi thi.",
+   "shot": {
+    "picture": "Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, stands on a snowy summit, seen from the waist up, one arm raised high. In his fist he holds one long loose lock of his own black matted hair, which shines from root to tip in brilliant white-gold light with fine glowing threads running along it. Its light falls on his fierce face. His other long hair streams loose in the wind. Bright copper-gold clouds behind him.",
+    "motion": "The glowing lock of hair in his raised fist waves and shimmers with steady white-gold light, small golden sparks drift off it. His loose hair streams in the wind, his chest heaves. The glow is steady and never flashes. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "y": [
+      0.1,
+      0.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "फिर वो ज़ोर से हँसे, और वो जटा ज़मीन पर दे मारी।",
+   "sub": "Phir woh zor se **hanse**, aur woh jata **zameen** par de maari.",
+   "shot": {
+    "picture": "Low, dramatic view from the ground. Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, stands upright with wide-planted feet on a snowy rock summit, seen in full from the front, head thrown back a little in a fierce, open-mouthed laugh with a plain, even row of normal human upper teeth, no pointed teeth, no fangs. His right arm is stretched straight down to the side and his closed fist grips the upper end of one long shining white-gold lock of hair like a whip. The lock runs only from his fist down to the rock beside his feet, well away from his face and mouth, and where its tip strikes the stone, bright golden cracks race out through the rock towards us. Snow and small stones leap up. His long black hair streams in the wind. Huge copper-gold clouds behind him. Nothing at all comes out of his mouth. Only one person.",
+    "motion": "Shiva stands rooted and laughs, his shoulders shaking a little, his whole head and topknot always well inside the picture. His long hair and tiger skin blow in the wind. His fist holds the glowing lock still against the rock. The golden cracks in the stone glow brighter, a few small stones hop up and fall back. The mountains and clouds behind stay exactly where they are. The camera is completely still, no zoom, no tilt, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.07
+     ],
+     "y": [
+      0,
+      0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "falling-rock",
+     "at": 2.4,
+     "db": -19
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "उसी जगह से वीरभद्र उठे।",
+   "sub": "Usi jagah se **Veerbhadra** uthe.",
+   "shot": {
+    "picture": "A view from the ground far up: Veerbhadra, exactly the same storm-blue giant warrior as in the attached picture, same face, three amber eyes, wild ember-tipped hair, copper breastplate and trident, towers over a snowy mountain ridge, seen from the knees up, his head above the white clouds. Golden light shines up from the cracked mountain below him. Pieces of rock float in the air around him. Bright saffron and copper sky.",
+    "motion": "The giant slowly straightens to his full height and lifts his head, his wild hair rises and glows at the tips. Clouds roll past his chest, pieces of rock float slowly upwards beside him, golden light streams up from below. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.26,
+      1.0
+     ],
+     "y": [
+      1.0,
+      0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "rockslide",
+     "at": 0.0,
+     "for": 3.5,
+     "db": -24
+    },
+    {
+     "sound": "deep-drum",
+     "at": 2.0,
+     "db": -21
+    }
+   ],
+   "pause": 2.0
+  },
+  {
+   "say": "वो आसमान जितने ऊँचे थे, उनके हज़ारों हाथ थे, और उनका तेज तीन सूरज जैसा था।",
+   "sub": "Woh **aasmaan** jitne oonche the, unke **hazaaron haath** the, aur unka tej **teen suraj** jaisa tha.",
+   "shot": {
+    "picture": "Veerbhadra, exactly the same storm-blue giant warrior as in the attached picture, same face, three amber eyes, wild ember-tipped hair and copper breastplate, stands facing us in the sky, seen from the thighs up, perfectly symmetrical. Behind his shoulders a huge round fan of countless blue arms with gold armbands opens like the feathers of a peacock, row behind row, the outer ones soft and hazy, each holding a simple golden weapon. Behind his head shine exactly three large pale-gold suns side by side. White clouds far below him. Bright saffron sky.",
+    "motion": "The great fan of arms opens slowly a little wider like a peacock's tail, the arms sway gently. The three suns glow steadily and their soft rays turn slowly. His hair rises like flames, clouds drift below. His face stays the same, he breathes and looks at us. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.24,
+      1.0
+     ],
+     "y": [
+      0.3,
+      0.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "उन्होंने हाथ जोड़कर पूछा, मैं क्या करूँ, प्रभु?",
+   "sub": "Unhone haath jod kar poocha, **“Main kya karun**, prabhu?”",
+   "shot": {
+    "picture": "A wide, quiet view of a snowy summit in soft golden light. The enormous Veerbhadra, exactly the same storm-blue giant as in the first attached picture, now with only two arms, kneels and bows his great head, his two palms joined in front of his chest. Before him stands Lord Shiva, exactly the same ash-blue ascetic as in the second attached picture, small as a child beside him, upright and calm, seen in full from the side with his trident. Only two people.",
+    "motion": "The giant bows his head slowly a little deeper with joined palms and breathes. Shiva stands still and looks up at him, his hair and cloth stir in the wind. A few snowflakes float. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "veerbhadra",
+     "shiva"
+    ],
+    "loop": true,
+    "cam": {
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "x": [
+      0.5,
+      0.3
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "शिव ने कहा, जाओ, और दक्ष का यज्ञ ख़त्म कर दो।",
+   "sub": "Shiv ne kaha, “Jao, aur **Daksh ka yagya** khatam kar do.”",
+   "shot": {
+    "picture": "Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, seen from the waist up from slightly below, stands against a bright copper-gold sky, stern and still, with wet, sorrowful eyes, and points with one stretched arm out over the snowy mountains to the side. His long matted hair hangs loose over his shoulders. Only one person.",
+    "motion": "Shiva speaks a few short words with a stern face, his stretched arm stays still and points to the side. His loose hair and the cobra's head move a little, golden clouds drift behind him. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "x": [
+      0.5,
+      0.7
+     ],
+     "y": [
+      0.5,
+      0.3
+     ]
+    }
+   },
+   "pause": 0.6
+  },
+  {
+   "say": "प्रजापति दक्ष के यज्ञ में अचानक ज़मीन काँपने लगी। दिन में ही तारे दिखने लगे।",
+   "sub": "Prajapati **Daksh** ke yagya mein | achanak **zameen kaanpne** lagi. | Din mein hi **taare** dikhne lage.",
+   "shot": {
+    "picture": "The bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags and a square fire altar. In front, large, three brass water pots stand on the stone floor, with rings rippling on the water. Behind the altar stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the attached picture, seen in full, looking up in alarm, with a few priests in white. The midday sky above is glowing copper with pale rings around the sun and many clear white stars.",
+    "motion": "The brass pots tremble and rings run over the water in them. Daksha and the priests look up and around in alarm. The stars twinkle softly in the copper sky, and two of them fall in thin slow lines. The flags hang still. Nobody new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.16,
+      1.0
+     ],
+     "y": [
+      1.0,
+      0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "rockslide",
+     "at": 0.8,
+     "for": 4,
+     "db": -29
+    }
+   ]
+  },
+  {
+   "say": "हवा बिल्कुल नहीं थी, फिर भी धूल का तूफ़ान पास आ रहा था।",
+   "sub": "**Hawa** bilkul nahi thi, phir bhi **dhool ka toofan** paas aa raha tha.",
+   "shot": {
+    "picture": "A view out between two tall carved sandstone pillars of the sacrificial hall over a wide, bright, dry plain. On the horizon stands an enormous wall of golden sand-coloured dust as high as the sky. The saffron flags on the pillars hang straight down and completely limp. In front, small and from behind, a few priests in white stand and stare at it.",
+    "motion": "The enormous wall of golden dust rolls slowly closer and grows taller, billowing. The flags hang limp and do not move at all. The priests step slowly backwards. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame."
+   }
+  },
+  {
+   "say": "फिर वीरभद्र अंदर आए।",
+   "sub": "Phir **Veerbhadra** andar aaye.",
+   "shot": {
+    "picture": "Bright golden dust fills the great pillared hall. Out of the dust between two tall pillars steps the giant Veerbhadra, exactly the same storm-blue warrior as in the attached picture, same face, three amber eyes, ember-tipped wild hair, copper breastplate and trident, with only two arms, seen in full from low down. One huge foot with a gold anklet is planted in front on the cracked stone floor. The dust parts around his trident. He is taller than the pillars. Only one person.",
+    "motion": "The giant leans forward out of the dust and lifts his head, his eyes glow steadily. The golden dust parts and rolls away to both sides, small stones jump on the floor, his hair streams. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.18,
+      1.0
+     ],
+     "y": [
+      1.0,
+      0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 1.6,
+     "db": -19
+    }
+   ],
+   "pause": 1.8
+  },
+  {
+   "say": "खंभे गिर गए, आग बुझ गई, और सब लोग भागने लगे।",
+   "sub": "**Khambe** gir gaye, **aag** bujh gayi, aur sab log **bhaagne** lage.",
+   "shot": {
+    "picture": "The great sandstone hall falls apart in golden dust. In front, a few priests in white and nobles in colourful silk run towards us and past us, frightened but unhurt. In the middle two tall carved pillars lean and break, saffron flags tear loose, and the big square altar has only grey smoke left. Far behind in the bright dust stands the huge soft blue silhouette of the giant warrior with his trident. No one is hurt, no blood.",
+    "motion": "The people run forward and out of the picture. The pillars lean further and topple in the background, dust billows up, torn saffron flags fly, grey smoke rises from the dead altar. The giant silhouette stands still behind. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "y": [
+      0.5,
+      0.3
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "falling-rock",
+     "at": 0.5,
+     "db": -19
+    },
+    {
+     "sound": "riot",
+     "at": 1.8,
+     "for": 3,
+     "db": -30
+    }
+   ]
+  },
+  {
+   "say": "दक्ष वेदी के पीछे छुप गए, पर वीरभद्र ने उन्हें ढूँढ लिया,",
+   "sub": "Daksh **vedi** ke peeche chhup gaye, par Veerbhadra ne unhe **dhoondh** liya,",
+   "shot": {
+    "picture": "Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the attached picture, crouches low behind a square brick altar in the bright, dusty, ruined hall, large in the picture, pressing his back against the bricks, and looks up with wide, frightened eyes. A huge soft shadow with wild hair falls over the altar and over half of him. The rest is in warm golden light. Only one person.",
+    "motion": "Daksha breathes fast, presses himself against the altar and slowly raises his eyes. The huge soft shadow creeps slowly further over him. Dust floats in the golden light. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.18
+     ],
+     "y": [
+      0.5,
+      0.45
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.5,
+     "for": 4,
+     "db": -25
+    }
+   ]
+  },
+  {
+   "say": "और उनका सर धड़ से अलग कर दिया।",
+   "sub": "aur unka **sar dhad se alag** kar diya.",
+   "shot": {
+    "picture": "Only an object, no people: the tall ornate gold crown with red stones from the attached picture lies on its side on the bright, dusty, cracked stone floor of the ruined hall, large in the picture, seen from low down. Behind it, out of focus, the cold square altar with a thin thread of smoke and broken sandstone pillars. Soft golden light. No person, no body, no blood.",
+    "motion": "The gold crown rocks from side to side on the stone floor, more and more slowly, and comes to rest. Dust settles, a thin thread of smoke rises behind it. No people. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "y": [
+      0.5,
+      0.6
+     ]
+    }
+   },
+   "pause": 1.0
+  },
+  {
+   "say": "पर उस ख़बर में ऐसा क्या था,",
+   "sub": "Par us **khabar** mein aisa kya tha,",
+   "shot": {
+    "picture": "A very wide, still view of the ruined sacrificial hall in pale, soft light: broken pillars, a cold altar in the middle, torn saffron flags. Pale ash falls like snow. In the middle, seen in full from behind, stands Veerbhadra, exactly the same storm-blue warrior as in the attached picture, with two arms, his head bowed and his trident lowered to the ground. No one else is there.",
+    "motion": "Pale ash falls slowly like snow. Veerbhadra stands with his back to us and slowly lowers his head a little more. The torn flags stir faintly. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "veerbhadra"
+    ],
+    "cam": {
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "y": [
+      0.75,
+      0.5
+     ]
+    }
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "जिसे सुनकर शिव को इतना गुस्सा आ गया?",
+   "sub": "jise sun kar Shiv ko itna **gussa** aa gaya?",
+   "shot": {
+    "picture": "Snow-white Mount Kailash in quiet golden evening light. On a wide flat white rock with a tiger skin sits Lord Shiva, exactly the same ash-blue ascetic as in the attached picture, on the left half, seen in full, his head bowed, his long hair hanging loose, a single tear on his cheek. The place beside him on the right half is empty: only one red hibiscus flower lies there on a folded saffron-red silk shawl. Soft golden petals drift through the air. Only one person.",
+    "motion": "Shiva sits still with his head bowed, breathes slowly and looks at the empty place beside him. Soft golden petals drift slowly down, the edge of the silk shawl stirs, the red flower stays where it is. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "loop": true,
+    "cam": {
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "x": [
+      0.5,
+      0.8
+     ],
+     "y": [
+      0.5,
+      0.75
+     ]
+    }
+   }
+  }
+ ]
+}

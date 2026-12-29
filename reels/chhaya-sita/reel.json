@@ -1,0 +1,323 @@
+{
+ "slug": "chhaya-sita",
+ "trend": "Chhaya Sita: the shadow who went to Lanka (Devi Bhagavata Purana 9.16)",
+ "lang": "hi",
+ "look": "pahadi",
+ "recording": "audio/voice.wav",
+ "cast": {
+  "sita": "Full-body portrait of Sita from the Ramayana: exactly the same young woman as in the attached picture, same face, same large dark eyes, same loose black braid with small white flowers, small red bindi, same simple bright-yellow silk sari, fully and modestly draped, same gold earrings, necklace and bangles, gold anklets. She stands upright facing us, calm and gentle, with a faint kind smile, hands loosely joined in front of her, seen in full from head to bare feet. Warm golden morning light on her. Plain warm sunlit forest clearing behind. Only one person.",
+  "chhaya": "Full-body portrait of Chhaya Sita, the magical shadow-double of Sita: exactly the same woman as in the attached picture, same face, same height, same braid with small white flowers, same bindi, same yellow silk sari and gold ornaments, equally solid and beautiful. The only differences: a thin, soft, pale moon-blue rim of light runs along the whole outline of her body and hair, her yellow silk is a little paler and cooler, the light on her is cool and silvery like early morning, and there is no shadow at all on the ground at her feet. She stands upright facing us, quiet and a little sad, seen in full from head to bare feet. Plain pale misty morning meadow behind, bright. Only one person.",
+  "agni": "Full-body portrait of Agni Dev, the Hindu god of fire, in his kind, divine form: a tall, radiant young man with warm copper-gold skin, a calm, gentle, clean-shaven face, amber eyes, long flowing hair of deep red-gold that ends in soft golden light like small quiet flame tips, a simple gold crown, gold armbands and necklace, a flowing saffron and deep-orange silk dhoti and shawl. One head, two arms. A soft golden glow around him. He stands upright facing us with one open palm raised in blessing, seen in full from head to bare feet. Plain bright warm golden sky behind. No burning, no smoke.",
+  "brahmin": "Full-body portrait of a very old, dignified Indian brahmin sage: thin, slightly bent, warm brown skin, long white beard, white hair tied in a small knot, kind but serious face, unusual glowing amber eyes. He wears a plain off-white cotton dhoti and a saffron shoulder cloth, a sacred thread across his chest, a string of wooden beads, a plain wooden walking staff in his right hand and a small brass water pot in the left. A few tiny golden sparks float near his bare feet. Seen in full from head to feet. Plain warm sunlit forest clearing behind.",
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "draupadi": "Full-body portrait of Draupadi from the Mahabharata: a radiant, proud young Indian woman of about twenty, with exactly the same eyes, the same face shape and the same gentle mouth as the woman in the attached picture, as if she were the same soul born again, but with deep dark-brown, glowing skin, and very long, open, wavy blue-black hair falling below her waist. She wears a deep crimson silk sari with a thin gold border, fully and modestly draped, gold earrings, a gold necklace, bangles and a small gold ornament on the parting of her hair, a small red bindi. She stands upright facing us, strong, calm and dignified, seen in full from head to bare feet, with a clear dark shadow on the ground beside her. Warm golden light. Plain sunlit stone courtyard behind. Only one person.",
+  "brothers": "Rama (left, dusky blue skin) and Lakshmana (right, golden skin). Reused: this is picture s14 of the Jatayu reel, reels/rama-avatar."
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  },
+  {
+   "sound": "forest",
+   "line": 3,
+   "to": 11,
+   "db": -35
+  },
+  {
+   "sound": "forest",
+   "line": 20,
+   "to": 24,
+   "db": -36
+  }
+ ],
+ "lines": [
+  {
+   "say": "रावण जिस सीता को लंका ले गया,",
+   "sub": "Ravan jis Sita ko **Lanka** le gaya,",
+   "shot": {
+    "picture": "Sita, exactly the same young woman as in the attached picture, same face, hair, yellow silk sari and gold ornaments, seen close, head and shoulders, at the golden side rail of the flying chariot. She looks down past the camera with wide, worried eyes, her mouth slightly open as she calls to someone below, one hand on the rail. Her loose hair and yellow silk stream in the wind. Bright sky and white clouds behind her. Only she is in the picture.",
+    "motion": "Sita looks out from the chariot with worried eyes, breathes, blinks and turns her head a little. Her loose hair and her yellow silk stream strongly in the wind, white clouds rush past behind her from left to right. She does not speak. She stays in the same place, her hand stays on the rail. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame."
+   }
+  },
+  {
+   "say": "वो असली सीता थी ही नहीं।",
+   "sub": "woh **asli Sita** thi hi nahi.",
+   "tag": "Not the real Sita",
+   "shot": {
+    "picture": "Exactly the same picture as the attached one of the woman at the golden chariot rail: the same woman, same face, same pose, same framing, same golden rail, same sky. What is different: she now looks calmly straight at us with closed lips and a quiet, secret, slightly sad look, a clear soft moon-blue rim of light runs along her hair, shoulders and arms, her yellow silk is paler and cooler, and tiny pale-blue points of light drift from the ends of her hair and her veil, as if she were made of light. Bright sky and white clouds.",
+    "motion": "She looks straight at us, blinks once slowly and lowers her chin a little with a quiet, sad look. The moon-blue rim of light along her hair and shoulders glows a little stronger, tiny pale-blue points of light drift away from the ends of her hair in the wind. Her hair and silk stream in the wind, the clouds rush past behind her. Her lips stay closed. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "s01",
+     "chhaya"
+    ]
+   },
+   "cards_at": 1190
+  },
+  {
+   "say": "ये राज़ लक्ष्मण को भी पता नहीं था।",
+   "sub": "Yeh raaz **Lakshman** ko bhi pata nahi tha.",
+   "shot": {
+    "picture": "Lakshmana alone, exactly the same golden-skinned man as on the right in the attached picture, with topknot, pale-brown bark cloth, antelope skin and quiver, in a sunlit green forest. He stands between big tree trunks, seen from the knees up, one hand on a trunk, his long bow in the other hand, and searches with worried eyes to the side. Sunbeams fall through the leaves. Only one person.",
+    "motion": "Lakshmana turns his head slowly from one side to the other, searching, his eyes worried, his chest rises and falls quickly. Leaves sway, sunbeams shimmer, a few leaves fall. He stays where he stands. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "brothers"
+    ]
+   }
+  },
+  {
+   "say": "तो फिर वो कौन थी? और बाद में उसका क्या हुआ?",
+   "sub": "Toh phir woh **kaun** thi? Aur baad mein uska **kya hua**?",
+   "shot": {
+    "picture": "Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, stands with her back to us in a wide misty morning meadow with small white flowers and turns her head over her shoulder to look at us, seen from the knees up. Her long flower braid hangs down her back. The early light is pale blue and silver, the sky softly pink at the horizon. Bright and quiet. Only one person.",
+    "motion": "She slowly turns her head over her shoulder a little more towards us and looks at us with a quiet, questioning look, then blinks. Mist drifts across the meadow, the flowers and the end of her sari move in a soft breeze, the pale-blue rim of light shimmers gently. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ]
+   }
+  },
+  {
+   "say": "ये कहानी वाल्मीकि रामायण में नहीं, देवी भागवत पुराण में है।",
+   "sub": "Yeh kahani Valmiki Ramayan mein nahi, **Devi Bhagwat Puran** mein hai.",
+   "shot": {
+    "picture": "An old bundle of Indian palm-leaf manuscript lies open on a low carved wooden book stand on a sunlit stone veranda, long narrow golden-brown leaves held by a red thread. The leaves are covered only with soft, blurred, unreadable brown lines, no real letters. Next to it a small brass oil lamp, a few orange marigold flowers, and behind it a green garden in warm morning sun.",
+    "motion": "Many small pink and orange flower petals fall slowly through the picture and settle on the old pages and on the stone floor. The flame of the small brass lamp flickers and sways clearly. Bright spots of sunlight and leaf shadows move back and forth over the old pages and the stone floor. The hanging leaves and red flowers at the top left swing in the breeze, the trees behind sway. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "loop": true
+   }
+  },
+  {
+   "say": "वनवास में अग्नि देव, एक ब्राह्मण बनकर राम के पास आए।",
+   "sub": "Vanvaas mein **Agni Dev**, ek **brahman** ban kar Ram ke paas aaye.",
+   "shot": {
+    "picture": "Morning at a small leaf-and-bamboo forest hut under big green trees, with the blue sea shining far behind in soft morning light. On the right the very old brahmin, exactly the same man as in the attached picture, with white beard, saffron shoulder cloth and wooden staff, comes walking along the path, a few tiny golden sparks at his bare feet. On the left Rama, exactly the same dusky-blue-skinned man as on the left in the attached picture of the two brothers, with topknot, ochre bark-cloth dhoti, dark spotted antelope skin over one shoulder and wooden beads, rises respectfully in front of the hut and folds his hands in greeting. Both seen in full, with a clear gap between them.",
+    "motion": "The old man on the right leans on his staff, breathes and slowly nods his head in greeting, his white beard and saffron cloth stir. Rama on the left stands with folded hands and bows his head a little. Both stay standing on their own side of the picture, with the same wide gap between them. Leaves sway, the sea glitters far behind. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "brahmin",
+     "brothers"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "उन्होंने कहा, सीता का हरण होने वाला है।",
+   "sub": "Unhone kaha, “Sita ka **haran** hone waala hai.",
+   "shot": {
+    "picture": "Close-up of the very old brahmin, exactly the same man as in the attached picture, head and shoulders, three-quarter view. His glowing amber eyes look at us very seriously, warm golden light from inside him shines on his white beard, a few golden sparks float around him. His body and saffron cloth continue all the way down to the bottom edge of the picture, no grass or fog in front of him. Soft green forest behind.",
+    "motion": "The old man speaks a few quiet, serious words, his lips and white beard move a little, his brows draw together. His amber eyes glow slowly brighter like embers. Golden sparks float upwards around him, the leaves behind him sway. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "brahmin"
+    ]
+   }
+  },
+  {
+   "say": "असली सीता को मुझे दे दीजिए। समय आने पर, मैं उन्हें लौटा दूंगा।",
+   "sub": "**Asli Sita** ko mujhe de dijiye. Samay aane par, main unhe **lauta dunga**.”",
+   "shot": {
+    "picture": "In front of a small leaf-and-bamboo forest hut in warm morning light. Rama, exactly the same dusky-blue-skinned man as on the left in the attached picture of the two brothers, with topknot, ochre bark-cloth dhoti, dark spotted antelope skin over one shoulder and wooden beads, stands on the left, seen from the waist up, turned to the side, listening with a shocked, worried face. Behind him in the doorway of the hut, a little smaller, stands Sita, exactly the same young woman as in the attached picture, same face, flower braid, bright-yellow silk sari and gold ornaments, and looks at him quietly. Only these two people.",
+    "motion": "Rama listens, shocked: his eyes widen, he blinks, his brows draw together, his chest rises with a deep breath. His face stays turned towards us, he does not turn around. Sita in the doorway behind him breathes and blinks calmly. His hair and her veil stir a little. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "sita",
+     "brothers"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "फिर उन्होंने बिल्कुल सीता जैसी, एक छाया सीता बनाई।",
+   "sub": "Phir unhone bilkul Sita jaisi, ek **Chhaya Sita** banayi.",
+   "tag": "The shadow Sita",
+   "shot": {
+    "picture": "Two women who look exactly the same face each other like a mirror image, in profile, seen in full, close to each other, in a sunlit forest clearing. On the left the real Sita, exactly the same young woman as in the attached picture, same face, flower braid, bright-yellow silk sari and gold ornaments, in warm golden light. On the right Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, in cool silvery light, her veil and braid ending in fine points of golden and pale-blue light, as if she had just been formed out of light. They look into each other's eyes in wonder. Between them a soft upright seam of warm light. They raise one hand each, the palms a hand's width apart. Both are seen in full from head to bare feet on sunlit forest ground. Important: the real Sita on the left throws a clear dark shadow on the ground at her feet, but Chhaya Sita on the right throws no shadow at all, the ground under and around her feet is evenly bright.",
+    "motion": "The two women stand still, face to face, and look into each other's eyes in wonder, breathe and blink. Their raised open palms stay close together without touching. The upright seam of light between them glows and shimmers the whole time, golden and pale-blue points of light rise slowly between them. The woman on the right keeps her bright moon-blue outline glow the whole time. Their hair and the ends of their saris stir softly. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "sita",
+     "chhaya"
+    ],
+    "loop": true
+   },
+   "cards_at": 1190
+  },
+  {
+   "say": "राम का दिल बहुत दुखा, पर वो मान गए।",
+   "sub": "Ram ka **dil** bahut dukha, par woh **maan gaye**.",
+   "shot": {
+    "picture": "Close-up of Rama, exactly the same man as in the attached picture, head and shoulders, in warm forest light. His dark eyes are wide and shine with tears, his lips are slightly parted. Behind him, between the trees, blue hills lie far away in the south under a golden sky.",
+    "motion": "Rama looks past us with shining eyes, one tear runs down his cheek. He slowly closes his eyes, lowers his head a little and nods once, very slightly, in sorrowful agreement. His lips stay closed. His hair and the leaves behind him move softly in the breeze. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame."
+   }
+  },
+  {
+   "say": "और ये राज़ उन्होंने किसी को नहीं बताया।",
+   "sub": "Aur yeh **raaz** unhone kisi ko nahi bataya.",
+   "shot": {
+    "picture": "Seen from behind in a sunlit forest: the real Sita, exactly the same young woman as in the attached picture, same face, flower braid, bright-yellow silk sari and gold ornaments, walks away from us into a tall, soft, round gate of warm golden light between the trees, side by side with Agni Dev, exactly the same radiant man with red-gold hair, gold crown and orange silk as in the attached picture, who shows her the way with an open hand. They do not touch. On the near left edge, large and seen from behind over his shoulder, stands Rama, exactly the same dusky-blue-skinned man as on the left in the attached picture of the two brothers, with topknot, ochre bark-cloth dhoti, dark spotted antelope skin over one shoulder and wooden beads, and watches them go. Bright, warm, peaceful.",
+    "motion": "Sita and the radiant man walk slowly and steadily away from us along the path, side by side, and become a little smaller in the warm golden light. The dark-haired man at the left edge stands in the foreground the whole time, large and completely still, in the same place, only his hair stirs. Golden points of light float between the trees. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "sita",
+     "agni",
+     "brothers"
+    ]
+   }
+  },
+  {
+   "say": "रावण उसी छाया सीता को ले गया।",
+   "sub": "Ravan usi **Chhaya Sita** ko le gaya.",
+   "shot": {
+    "picture": "Ravana, exactly the same man as in the attached picture, one head and two arms, seen from below and from the waist up. He stands in his golden chariot under the round white parasol, holds up his great golden bow set with pearls in one hand and looks down at us with a proud, amused half-smile. Bright sky behind.",
+    "motion": "The king stands proudly in his flying chariot, narrows his eyes and smiles slightly with closed lips. His long hair and red silk stream in the wind, the golden clouds rush past behind him, the white parasol trembles. He stays in the same place, his hands stay where they are. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame."
+   }
+  },
+  {
+   "say": "लंका की क़ैद, सीता की जगह उसने काटी।",
+   "sub": "Lanka ki **qaid**, Sita ki jagah **usne** kaati.",
+   "shot": {
+    "picture": "Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, sits alone on the grass under a large ashoka tree full of orange-red blossoms, seen in full, her knees drawn to the side, hands in her lap, and looks into the distance. Far behind, beyond a garden wall, the golden domes of a palace on a hill above the blue sea, under a bright, softly clouded evening sky. She is small and lonely in the wide garden. Only one person.",
+    "motion": "She sits still, breathes, lifts her eyes slowly to the far sky and blinks. Orange-red blossoms fall slowly one after another around her, clouds drift, the light on the golden domes changes gently, the grass and her veil stir. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ]
+   }
+  },
+  {
+   "say": "युद्ध के बाद, अग्नि परीक्षा भी छाया सीता की हुई।",
+   "sub": "Yuddh ke baad, **agni pariksha** bhi Chhaya Sita ki hui.",
+   "shot": {
+    "picture": "Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, stands upright and fearless with folded hands and closed eyes, seen in full, on a wide pale beach under a bright golden evening sky. Around her, at a distance, a wide circle of tall, soft, golden-orange flames shaped like the petals of a huge lotus flower, opened, none of them touching her. The flames look like glowing silk petals. No wood, no smoke, no pain. Only one person.",
+    "motion": "She stands completely calm with folded hands and closed eyes and breathes, her hair and the end of her sari stir softly. The golden petal-shaped flames behind her sway slowly like silk in the wind, always behind her and beside her, never in front of her and never touching her. Golden points of light float upwards behind her. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "और उसी वक़्त, अग्नि देव असली सीता को वापस ले आए।",
+   "sub": "Aur usi waqt, Agni Dev **asli Sita** ko wapas le aaye.",
+   "shot": {
+    "picture": "Huge soft golden petals of light, shaped like an opened lotus flower, on a wide pale beach under a bright golden sky. Out of the light step two people side by side towards us, seen in full: on the left Agni Dev, exactly the same radiant man with red-gold hair, gold crown and orange silk as in the attached picture, his open hand showing the way, on the right the real Sita, exactly the same young woman as in the attached picture, same face, flower braid, bright-yellow silk sari and gold ornaments, smiling gently, in warm golden light, without any blue light. They do not touch. Bright and joyful.",
+    "motion": "Agni Dev and Sita take one slow step towards us out of the golden light. Behind them the golden petals of light open wider like a flower and shimmer. Sita lifts her eyes and smiles gently. Their silk moves in the breeze, golden points of light float upwards. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "agni",
+     "sita"
+    ]
+   }
+  },
+  {
+   "say": "राम को उनकी सीता मिल गई।",
+   "sub": "Ram ko unki **Sita mil gayi**.",
+   "shot": {
+    "picture": "On a bright beach at golden hour Rama, exactly the same dusky-blue-skinned man as on the left in the attached picture of the two brothers, with topknot, ochre bark-cloth dhoti, dark spotted antelope skin over one shoulder and wooden beads, on the left, and the real Sita, exactly the same young woman as in the attached picture, same face, flower braid, bright-yellow silk sari and gold ornaments, on the right, stand facing each other in profile, seen from the waist up, an arm's length apart. Rama's eyes shine with tears and he smiles with deep relief, Sita smiles at him with folded hands. Warm golden light, sparkling sea behind. Only two people.",
+    "motion": "Rama and Sita stand still, face to face in profile, and look into each other's eyes the whole time. She keeps her hands folded, smiles and blinks. He smiles, breathes, a tear shines on his cheek. Neither of them turns towards us. Their hair and her veil stir in the sea breeze, the water sparkles behind them. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "brothers",
+     "sita"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "पर छाया सीता अकेली रह गई।",
+   "sub": "Par Chhaya Sita **akeli** reh gayi.",
+   "shot": {
+    "picture": "A very wide, quiet, bright view of a long empty beach in pale blue evening light. Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, stands alone, small, a little right of the middle, seen in full from the side, looking after two far figures, seen from behind, who walk away side by side in warm golden light at the far left of the beach: a dusky-blue-skinned man with a topknot and an ochre-brown dhoti, and a woman in a bright-yellow sari with a long black braid. A long empty stretch of wet sand between them, soft waves, high pale sky. There is no shadow under her.",
+    "motion": "Chhaya Sita stands upright and completely still, only her veil, the end of her sari and her braid stir a little in the wind. The two far figures walk slowly away. Small waves run up the sand and slide back, the clouds drift slowly. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "उसने पूछा, अब मैं क्या करूं?",
+   "sub": "Usne poocha, “Ab main **kya karun**?”",
+   "shot": {
+    "picture": "Close-up of Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, head and shoulders, almost facing us, in soft pale-blue evening light by the sea. Her large dark eyes shine with tears, her lips are slightly parted, a lost, honest, questioning look. The moon-blue rim of light glows softly along her hair. Pale sea and sky behind her.",
+    "motion": "The young woman alone. Her eyes shine with tears, her lips move a little as she quietly asks a short question, then she closes her mouth and blinks. One tear runs down her cheek. Her hair stirs in the sea breeze. Only sea and sky behind her. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "राम और अग्नि देव ने कहा, पुष्कर जाकर तपस्या करो।",
+   "sub": "Ram aur Agni Dev ne kaha, “**Pushkar** jaakar tapasya karo.”",
+   "shot": {
+    "picture": "On a bright beach at golden hour stand two men side by side, seen from the waist up, and look kindly at someone just beside us: on the left Rama, exactly the same dusky-blue-skinned man as on the left in the attached picture of the two brothers, with topknot, ochre bark-cloth dhoti, dark spotted antelope skin over one shoulder and wooden beads, with one open palm raised in a kind, reassuring way, on the right Agni Dev, exactly the same radiant man with red-gold hair, gold crown and orange silk as in the attached picture, smiling gently and pointing with an open hand to far pale hills. Warm light, sea behind. Only two people.",
+    "motion": "Rama speaks a few kind words and nods slowly, his raised palm stays up. Agni Dev smiles gently and nods, his arm keeps pointing to the far hills. Both stay in the same place and the same size. Their hair and silk stir in the breeze, the sea sparkles. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "brothers",
+     "agni"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "वहां उसने शिव जी से, पांच बार एक ही वरदान मांगा, मुझे पति दीजिए।",
+   "sub": "Wahan usne **Shiv ji** se **paanch baar** ek hi vardaan maanga, “Mujhe **pati** dijiye.”",
+   "shot": {
+    "picture": "Dawn at the holy lake of Pushkar: a calm round lake between low desert hills, with pale stone steps leading into the water, bright pink and gold sky. Chhaya Sita, exactly the same woman as in the attached picture, same face, flower braid, pale-yellow silk sari and gold ornaments, with the same thin pale moon-blue rim of light along her whole outline, sits cross-legged on the lowest stone step at the right, seen from the side, with folded hands and closed eyes. On the still water in front of her float exactly five small clay oil lamps with little warm flames, in a row. Only one person.",
+    "motion": "She stays sitting in the same place on the stone step with folded hands, breathes deeply, slowly bows her head in prayer and then lifts it again. Her veil and the end of her braid stir in the breeze. The five small lamps rock gently up and down in the same place, their little flames sway. Calm golden sun glitter and soft small ripples move over the whole lake, the pink clouds drift slowly, a few tiny white birds fly far away across the sky. The water stays calm, no splash, nothing falls. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "chhaya"
+    ],
+    "loop": true
+   }
+  },
+  {
+   "say": "शिव जी मुस्कुराए, तुम्हें पांच पति मिलेंगे।",
+   "sub": "Shiv ji muskuraye, “Tumhe **paanch pati** milenge.”",
+   "shot": {
+    "picture": "Lord Shiva, exactly the same ascetic as in the attached picture, with ash-blue skin, crescent moon in his matted hair, rudraksha beads and the small quiet cobra around his neck, appears very large, head and shoulders, out of bright pale-gold morning mist above a calm lake. He looks down kindly with half-closed eyes and an amused, warm smile.",
+    "motion": "Shiva slowly opens his eyes a little more, looks down kindly and his smile grows warm and amused. He nods once, very slightly. The bright mist drifts around his shoulders, the crescent moon in his hair glows softly, the cobra stays quiet. The camera is completely still, no zoom, the framing never changes. The light stays the same until the last frame.",
+    "refs": [
+     "shiva"
+    ]
+   }
+  },
+  {
+   "say": "अगले युग में, वो एक यज्ञ कुंड से प्रकट हुई।",
+   "sub": "Agle yug mein, woh ek **yagya kund** se prakat hui.",
+   "tag": "Born again",
+   "shot": {
+    "picture": "A bright royal courtyard in warm morning sun with a large square stepped brick fire altar decorated with marigolds. Out of the soft golden glow above the altar rises Draupadi, exactly the same dark-skinned young woman with long open black hair and crimson silk sari as in the attached picture, seen in full, upright, with calm face, surrounded by golden light and floating blue lotus petals. The glow is like golden mist, she is not burning. No other people.",
+    "motion": "Draupadi hovers calmly upright in the golden light in the same place above the altar and lifts her chin a little with quiet pride. Her long open hair and her crimson silk wave softly, golden mist streams upwards around her, blue lotus petals float slowly in the air. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "draupadi"
+    ],
+    "loop": true
+   },
+   "cards_at": 1190
+  },
+  {
+   "say": "इस बार उसका नाम था, द्रौपदी।",
+   "sub": "Is baar uska naam tha, **Draupadi**.",
+   "shot": {
+    "picture": "Close-up of Draupadi, exactly the same dark-skinned young woman as in the first attached picture, head and shoulders, facing us, with long open wavy black hair, crimson silk and gold ornaments. Her eyes are closed and her face is lowered a little. Warm golden light behind her, a few blue lotus petals in the air. A last thin trace of the moon-blue light of the woman in the second attached picture shines along her hair.",
+    "motion": "Her eyes are closed at first. Slowly she lifts her face and then opens her large dark eyes and looks straight at us, calm, proud and strong. Her lips stay closed. Her long black hair waves softly, golden light shimmers behind her. The blue petals fall straight down far behind her and leave the picture, no petal ever passes in front of her face, her face stays clean and clear. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "draupadi",
+     "chhaya"
+    ]
+   }
+  },
+  {
+   "say": "जिसे दुनिया ने सिर्फ़ छाया समझा, उसकी भी अपनी एक कहानी थी।",
+   "sub": "Jise duniya ne sirf **chhaya** samjha, uski bhi apni ek **kahani** thi.",
+   "shot": {
+    "picture": "Seen from behind, Draupadi, exactly the same dark-skinned young woman as in the attached picture, with very long open black hair and crimson silk sari, walks alone along a wide sunlit stone path towards a huge, bright, low golden sun over green fields and white palace roofs. On the path behind her, towards us, falls her own long, clear, dark shadow. Seen in full, in the middle of the picture. Only one person.",
+    "motion": "Draupadi walks very slowly and calmly away from us along the wide stone path, with small steps, and becomes only a little smaller. Her long hair and crimson silk sway with every step, and her long dark shadow stays on the path behind her and moves with her. The path, the walls and the fields stay exactly the same. The grass and the trees sway a little. Nobody and nothing new comes into the picture. The camera is completely still, no zoom, the framing never changes. The light stays bright and the same until the last frame.",
+    "refs": [
+     "draupadi"
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "shot": "s09",
+  "kicker": "Chhaya Sita",
+  "title": [
+   "Lanka mein asli",
+   "Sita thi hi nahi?"
+  ]
+ }
+}

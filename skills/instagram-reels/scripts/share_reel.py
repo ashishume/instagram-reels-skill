@@ -10,7 +10,7 @@
 add options:  --video PATH    another file than output/<slug>.mp4 (the folder is named after the file)
               --caption PATH  another caption file than script/SCRIPT.md or script/CAPTION*.md
               --cover PATH    another cover than covers/output/cover-<name>.jpg or output/cover-<name>.jpg
-              --music TEXT    the song and its volume, written to music.txt
+              --music TEXT    the song and artist, written to music.txt; its volume is 30% unless you give another
               --no-video      only the cover, texts and record: to save space, or when the video isn't here
 done options: --link URL, --date 2026-12-29 (default: today)
 
@@ -125,6 +125,8 @@ def add(a):
     files, caption = find_caption(a.slug, a.caption)
     if a.cover and not cover:
         sys.exit(f'No cover at {a.cover}')
+    if a.music and '%' not in a.music:
+        a.music += ', volume 30%'
     texts = {'instagram.txt': caption, 'youtube.txt': youtube_text(files), 'music.txt': a.music}
 
     to = home(root, name) or root / READY / name
@@ -142,7 +144,8 @@ def add(a):
             (to / file).write_text(text.strip() + '\n', encoding='utf-8', newline='\n')
             print(f'  {file}: written')
     missing = [n for n, there in [('cover', cover), ('Instagram caption', caption),
-                                  ('YouTube text', texts['youtube.txt'])] if not there]
+                                  ('YouTube text', texts['youtube.txt']),
+                                  ('song (--music)', a.music or (to / 'music.txt').exists())] if not there]
     if missing:
         print('  MISSING:', ', '.join(missing))
 

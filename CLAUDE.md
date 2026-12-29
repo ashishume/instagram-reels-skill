@@ -10,7 +10,14 @@ Run the commands with any Python 3.8 or newer: `python3` on the Mac. On the PC, 
 python skills/instagram-reels/scripts/share_reel.py add <slug>
 ```
 
-It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says what is missing. Add `--music "song, artist, volume"` when the user wants a song. Run it again after any change to the video or captions.
+It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says what is missing. Add the song with `--music "song, artist"`. Run it again after any change to the video or captions.
+
+**Every reel gets music at 30% volume on Instagram** (the user's rule). The rendered video stays without music: the song comes from Instagram's library and is added in the Edits app, on the Mac or the phone, with its volume at 30% (about −10.5 dB). The voice stays at 100%.
+
+- **Stories of the gods, Ramayana and Puranas:** Rama Theme (From "Ramayana"), Hans Zimmer and A.R. Rahman.
+- **Any other reel:** ask which song, unless the user already named one.
+- The PC and the Windsor.ai connector can't add a library song. Don't post a reel to Instagram without its music unless the user says so.
+- YouTube gets the video without the song. Never mix in a copy taken from a film, Instagram or Spotify.
 
 **Before any upload to YouTube or Instagram**, on either computer:
 

@@ -6,12 +6,12 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 
 ## Chapters and to-do
 
-**Progress • 0 of 8 uploaded, 1 of 8 made.** Chapter 1 is finished and waits for the user's yes before posting: [reels/trends/veerbhadra](../trends/veerbhadra/script/SCRIPT.md). The other seven are script drafts. (Updated 2026-12-30.)
+**Progress • 0 of 8 uploaded, 2 of 8 made.** Chapters 1 and 2 are finished and wait for the user's yes before posting: [veerbhadra](../trends/veerbhadra/script/SCRIPT.md) and [sati-janm](../trends/sati-janm/script/SCRIPT.md). Chapter 3 has an approved script, the other five are drafts. (Updated 2026-12-30.)
 
 | Ch. | Title | Est. length | Script written | Script approved | Voice | Pictures | Video + cover | Posted |
 |---|---|---|---|---|---|---|---|---|
 | 1 | The Rise of Veerbhadra 🔥 | 1:20 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 2 | The Condition | ~1:29 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
 | 3 | She Chose Him | ~1:29 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
 | 4 | Her Father's House | ~0:51 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | 5 | Her Own Fire | ~0:50 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |

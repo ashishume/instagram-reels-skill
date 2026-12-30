@@ -1,0 +1,60 @@
+# The Tandav
+
+Chapter 5, the last one, of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script and voice approved by the user on 2026-12-30. Sources: [FACTCHECK.md](../../../shiva-sati/FACTCHECK.md), rows marked 5.
+
+**Voice** ElevenLabs, Pavan M (grand, heavy). **Look** `epic`, a grand hand-painted anime film, with action in every shot. The only text on the video besides the subtitles is the end card, which the user asked for.
+**Music** Rama Theme (From "Ramayana"), Hans Zimmer and A.R. Rahman, 30%, added in Edits. Confirm the song before posting.
+**Before posting** The end card sends viewers to the profile, so parts 1 to 4 must be visible there. Trial reels are not.
+
+## Script
+
+1. Narad ne Shiv ko woh khabar di, “Sati ab nahi rahi.”
+2. Shiv ke gusse se Veerbhadra uthe, aur Daksh ka yagya khatam ho gaya. Par Shiv ka dukh nahi.
+3. Wahan Sati ko dekhte hi Shiv ro pade, “Meri Sati! Meri Sati!”
+4. Unhone Sati ko apne kandhe par uthaya, aur unka dukh Tandav ban gaya.
+5. Dharti kaanpne lagi, pahaad hilne lage, aur unki khuli jatayein taaron se takrane lagi.
+6. Poori srishti khatam hone wali thi, aur devta bhi darr gaye.
+7. Tab srishti ko bachane ke liye, Vishnu ne apna Sudarshan Chakra chalaya.
+8. Chakra ne Sati ke shareer ko kai hisson mein baant diya.
+9. Jahan jahan Sati ke ang gire, wahan Shakti Peeth bane. Kai paramparaon mein yeh 51 maane jaate hain.
+10. Shiv ka kandha khaali ho gaya, aur Tandav tham gaya.
+11. Unhone poocha, “Meri Sati kahan hai?”
+12. Narad ne kaha, “Woh aapko phir milengi.”
+13. Phir jiske kaaran Sati gayi thi, us Daksh ko bhi Shiv ne maaf kar diya.
+14. Daksh bakre ke sar ke saath jee uthe. Nandi ka shraap sach ho gaya.
+15. Unhone ro kar kaha, “Maine aapka apmaan kiya, phir bhi aapne mujh par daya ki.”
+16. Phir Shiv Kailash laut aaye, aur Sati ki yaad mein gehre dhyan mein chale gaye.
+17. Wahan unhe Sati ki awaaz sunayi di, “Main aapse kabhi alag nahi hui.”
+18. Shareer mit jaata hai, par prem nahi. Jahan Shiv hain, wahan Shakti hain.
+19. Aur yahin Mahadev aur Sati ki yeh katha poori hoti hai. Har Har Mahadev.
+
+End card: “Mahadev aur Sati”, “Poori katha, 5 parts”, the covers of parts 1 to 4, “Saare parts profile par dekhiye”.
+
+## Instagram caption
+
+Part 5: The Tandav (Mahadev and Sati)
+
+When Shiva lifted Sati onto his shoulder, his grief shook the whole creation. 🔥
+Even the gods were afraid. Only one of them could stop the dance, and it broke his heart to do it.
+This is the last part of the story. Watch till the end, then see parts 1 to 4 on the profile. Which part moved you most? Tell me in the comments.
+
+Save this and send it to the friend who loves stories of Mahadev.
+Follow @daily_fictions for more.
+
+✍️ Writer: Maharshi Ved Vyasa (by tradition)
+📖 Books: Mahabhagavata Purana, Chapter 11, Brihaddharma Purana, Devi Bhagavata Purana, Book 7, Chapter 30, and Bhagavata Purana, Book 4, Chapters 5 to 7
+The books differ. In the Devi Bhagavata, arrows are used instead of the chakra. In the Mahabhagavata, the body is Sati's shadow form, Chaya Sati. The Shiva Purana says her body had turned to ash. We joined the scenes in our own order.
+
+#Mahadev #Shiva #Sati #ShaktiPeeth #HinduMythology
+
+## YouTube title and description
+
+**Title** Part 5: The Tandav | Who Stopped Shiva's Dance of Grief? #Shorts
+
+**Description**
+Part 5: The Tandav (Mahadev and Sati)
+Shiva lifted Sati onto his shoulder, and his grief became a dance that shook creation.
+The last part of the story of Shiva and Sati, and how the Shakti Peethas are said to have come to be. Parts 1 to 4 are on the channel.
+Source: Mahabhagavata Purana, Chapter 11, Brihaddharma Purana, Devi Bhagavata Purana, Book 7, Chapter 30, and Bhagavata Purana, Book 4, Chapters 5 to 7, traditionally credited to Maharshi Ved Vyasa. The books differ in some details.
+Follow @daily_fictions on Instagram for more stories from the Puranas.
+#Mahadev #Shiva #Sati #ShaktiPeeth #HinduMythology

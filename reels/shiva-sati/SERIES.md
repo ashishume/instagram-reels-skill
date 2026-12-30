@@ -6,7 +6,7 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 
 ## Chapters and to-do
 
-**Progress • 4 of 5 uploaded, chapter 5 is being made.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
+**Progress • 4 of 5 uploaded, chapter 5 is being made.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. The covers with their part numbers are in [covers/](covers/). Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
 
 | Ch. | Title | Est. length | Script written | Script approved | Voice | Pictures | Video + cover | Posted |
 |---|---|---|---|---|---|---|---|---|

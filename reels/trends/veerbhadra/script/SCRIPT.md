@@ -27,6 +27,8 @@ Chapter 1 of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script approved 
 
 ## Instagram caption
 
+Part 1: The Rise of Veerbhadra (Mahadev and Sati)
+
 A warrior was born from Shiva's anger, and his name was not Kaal Bhairav. 🔥
 He was as tall as the sky, and even Daksha's great hall could not stop him.
 Watch till the end. What do you think Narada told Shiva? Tell me in the comments.
@@ -42,9 +44,10 @@ Some later retellings name Kaal Bhairav here. These two books name Veerbhadra.
 
 ## YouTube title and description
 
-**Title** Shiva's Anger Gave Birth to This Warrior. He Is Not Kaal Bhairav. #Shorts
+**Title** Part 1: The Rise of Veerbhadra | He Is Not Kaal Bhairav #Shorts
 
 **Description**
+Part 1: The Rise of Veerbhadra (Mahadev and Sati)
 Narada brought Shiva one piece of news, and a giant rose from a single lock of hair.
 The story of Veerbhadra and the sacrifice of Daksha.
 Source: Bhagavata Purana, Book 4, Chapter 5, and Shiva Purana, Sati Khanda, traditionally credited to Maharshi Ved Vyasa.

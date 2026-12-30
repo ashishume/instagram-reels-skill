@@ -21,6 +21,12 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 
 **Every caption says "Follow @daily_fictions"** (the user's rule), on Instagram and in the YouTube description. If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page to follow, change it to `@daily_fictions` before posting, and run `add` again if the reel is in the shared folder. The accounts that post stay the same: `aaashishdev` on Instagram and `@axpolabs` on YouTube.
 
+**A reel that belongs to a series starts with its part number** (the user's rule), on Instagram and on YouTube: the part first, then the name, then the usual description.
+
+- First line of the Instagram caption: `Part 1: The Rise of Veerbhadra (Mahadev and Sati)`, then an empty line and the caption.
+- YouTube title: `Part 1: The Rise of Veerbhadra | He Is Not Kaal Bhairav #Shorts`, at most 100 characters. The same first line opens the description.
+- The numbers come from the series list. A reel that is not part of a series gets no number.
+
 **Before any upload to YouTube or Instagram**, on either computer:
 
 ```

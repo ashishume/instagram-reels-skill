@@ -33,6 +33,7 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
   5. **"Follow @daily_fictions for more …"** in every Instagram caption. This is the only page a caption names. If a saved caption says to follow any other page (`@aaashishdev`, `@daily_new_stories9`, `@axpolabs` …), change it to `@daily_fictions` before showing or posting it. Use another page only if the user asks for it for that reel. This is about the caption only: the account that posts is still `aaashishdev`.
   6. "Not medical advice." for health topics.
   7. 5 English hashtags: popular, high-reach tags for the story's category (horror, mythology, crime, health, money …), plus one for the exact topic. No brand names anywhere.
+  - **A series:** the part number and the name come before everything else, e.g. `Part 1: The Rise of Veerbhadra (Mahadev and Sati)`, as the first line of the Instagram caption, at the start of the YouTube title and as the first line of its description (the user's rule, see CLAUDE.md).
 - **Language:** always English, for the caption and the hashtags, even when the voiceover is Hindi or Hinglish. Natural, with no hype words (see [writing-style.md](writing-style.md)).
 
 ## YouTube title and description (always)

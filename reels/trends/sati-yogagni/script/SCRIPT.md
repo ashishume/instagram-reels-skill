@@ -25,6 +25,8 @@ Chapter 4 of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script approved 
 
 ## Instagram caption
 
+Part 4: Her Own Fire (Mahadev and Sati)
+
 Her father did not say one word to her. Not one. 🌺
 Every god had a place at his sacrifice, except the one she loved. So she spoke, in front of everyone.
 Many believe she jumped into the sacrificial fire. The Bhagavata Purana tells it differently. Did you know? Tell me in the comments.
@@ -42,9 +44,10 @@ Both books tell of her own yogic fire. The voice from the sky is in the Shiva Pu
 
 ## YouTube title and description
 
-**Title** Sati Did Not Jump Into the Fire. What the Purana Really Says. #Shorts
+**Title** Part 4: Her Own Fire | Sati Did Not Jump Into the Fire #Shorts
 
 **Description**
+Part 4: Her Own Fire (Mahadev and Sati)
 Daksha invited every god except Shiva. When Sati arrived, her own father would not speak to her. What she did next shook the heavens.
 The story of Sati at Daksha's sacrifice.
 This is the sacred story of a Goddess leaving one form, not an example to follow.

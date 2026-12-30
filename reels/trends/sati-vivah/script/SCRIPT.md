@@ -26,6 +26,8 @@ Chapter 3 of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script approved 
 
 ## Instagram caption
 
+Part 3: She Chose Him (Mahadev and Sati)
+
 Sati prayed for a whole year for the one who never wanted to marry. 🌺
 Her father gave her away with a smile. Then he sat down to a sacrifice and did not call her.
 Watch till the end. Would you go to your father's house without an invitation? Tell me in the comments.
@@ -41,9 +43,10 @@ The two books differ in places. The wedding follows the Shiva Purana.
 
 ## YouTube title and description
 
-**Title** Sati Won Shiva's Heart. Then Her Father Turned Against Him. #Shorts
+**Title** Part 3: She Chose Him | How Sati Won Shiva #Shorts
 
 **Description**
+Part 3: She Chose Him (Mahadev and Sati)
 Sati kept vows for a year to marry Shiva. Her father was happy, until one insult changed everything.
 The story of Sati and Shiva's wedding, and the quarrel between Daksha and Shiva.
 Source: Shiva Purana, Sati Khanda, Chapters 15 to 18, 26 and 27, and Bhagavata Purana, Book 4, Chapters 2 to 4, traditionally credited to Maharshi Ved Vyasa.

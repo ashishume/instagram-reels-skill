@@ -15,6 +15,12 @@
   "tandav": "A key portrait for a grand animated film. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), dances the great cosmic Tandava, seen in full from slightly below: standing on one bent leg with the other leg lifted high across, his body turned with enormous power, one arm stretched wide, all of his very long black matted hair loose and flying out in a wide circle. Over his left shoulder, held safely and tenderly by his arm, lies Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace: her eyes closed, peaceful as if asleep, her head resting on his shoulder, her very long red shawl streaming in a great curve through the air. His face is full of grief and power, his eyes glow golden. Exactly two arms and two legs for him. Around them a wide ring of golden fire, behind them a copper and deep blue sky. Only these two figures.",
   "goat": "Full-body portrait of Daksha after he was given new life: the strong upright body, cream silk robe with gold border, maroon shawl and golden jewellery of the king in the attached picture, but with the noble, dignified white head of a goat, with two long curved horns, soft ears, a long grey beard and large, wise, sad, human-like dark eyes. No crown. Humble posture, his hands folded in front of his chest. Not funny and not frightening: solemn and touching, like a figure in a sacred story. A bright sandstone hall and blue sky behind him. Only one person.",
   "s04_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he is now standing at his full height on both legs, seen in full, still holding her in both arms with her head on his shoulder. His topknot is open and all his long black hair flies wildly to the right. Her long red shawl streams far out to the right in the wind. Dust and embers whirl around his feet.",
+  "s04f_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has turned and stamped down: the foot that was raised now stands hard on the rock right in front of the camera, very large at the bottom of the picture, golden fire and pebbles burst out from under it. The other leg is lifted behind him, his free arm is now stretched straight up into the sky, his body leans to the other side, and his long hair and the red shawl have swung round to the opposite side in a wide circle. Sati still rests safely on his shoulder with closed eyes.",
+  "s05_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has danced on: he now stands on the other leg and the first leg is lifted, his free arm is raised high above his head, his hair and the red shawl have swung to the other side. The mountains are breaking: huge avalanches of white snow pour down all the slopes, and a gigantic boiling cloud of snow and ice blocks rolls towards us and fills the lower third of the picture. The pines are bent and snowy dust flies high.",
+  "s05b_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the gigantic long black hair has swept across like a whip and now reaches in a mighty curve over the top of the picture to the upper right corner. All the big golden stars have been hit and fly apart: dozens of blazing stars shoot off in all directions with long bright golden trails and showers of sparks, filling the whole sky. The shoulder and the crescent moon are at the same place.",
+  "s06_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the wave has broken: the whole wall of turquoise water has crashed down, a gigantic boiling mass of white foam and spray rolls towards us and fills the lower half of the picture, fountains of water shoot up high. The dark dancing giant in front of the sun has turned and stands on the other leg with his free arm raised high, his hair and the shawl swung to the other side. The sun glows deep red-gold.",
+  "s07_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has just thrown the golden disc: the arm that held it is now stretched out far towards us with open fingers, his body leans forward with power, his eyes are open and resolute, his hair and golden shawl fly back. The golden toothed disc, now blazing with light, flies tilted towards the camera, very large in the lower left of the picture, with a bright spiral trail of golden light from his hand. His other three arms and what they hold are unchanged.",
+  "s07b_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: we have flown almost all the way: the mountain top with the dancing god and the ring of golden fire is now very near and fills the upper two thirds of the picture, he is seen in full with Sati safe on his shoulder, on the other leg, his arm lifted. The golden wheel has shot ahead and is now smaller, in the lower middle just in front of the mountain, with a long bright trail of light that leads from the camera to it. Torn clouds rush past at both edges.",
   "s08_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: Sati is no longer there. His left shoulder and his arm are empty, his arm still held as if he carried her. In her place a great swirl of red flower petals and small golden lights streams from his shoulder to the upper right of the sky.",
   "s09b_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: on the spot where the golden light touched the hilltop now stands a small, beautiful carved sandstone temple with a pointed tower, a saffron flag on top, a brass bell in the entrance and a warm oil lamp burning in the open doorway. The tree, the flowers, the river and the mountains are exactly the same.",
   "s09c_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: now about fifty small warm golden temple lamps glow all over the land, on mountains, along the river, in the forests, on the plains and along the coast, like stars on the earth, with soft light around each one.",
@@ -77,6 +83,29 @@
    "s04",
    "shiva",
    "sati"
+  ],
+  "s04f_end": [
+   "s04f",
+   "tandav"
+  ],
+  "s05_end": [
+   "s05",
+   "tandav"
+  ],
+  "s05b_end": [
+   "s05b"
+  ],
+  "s06_end": [
+   "s06",
+   "tandav"
+  ],
+  "s07_end": [
+   "s07",
+   "vishnu"
+  ],
+  "s07b_end": [
+   "s07b",
+   "tandav"
   ],
   "s08_end": [
    "s08",

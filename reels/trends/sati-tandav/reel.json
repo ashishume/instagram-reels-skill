@@ -39,6 +39,47 @@
     "sati"
    ]
   },
+  "s04f_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has turned and stamped down: the foot that was raised now stands hard on the rock right in front of the camera, very large at the bottom of the picture, golden fire and pebbles burst out from under it. The other leg is lifted behind him, his free arm is now stretched straight up into the sky, his body leans to the other side, and his long hair and the red shawl have swung round to the opposite side in a wide circle. Sati still rests safely on his shoulder with closed eyes.",
+   "refs": [
+    "s04f",
+    "tandav"
+   ]
+  },
+  "s05_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has danced on: he now stands on the other leg and the first leg is lifted, his free arm is raised high above his head, his hair and the red shawl have swung to the other side. The mountains are breaking: huge avalanches of white snow pour down all the slopes, and a gigantic boiling cloud of snow and ice blocks rolls towards us and fills the lower third of the picture. The pines are bent and snowy dust flies high.",
+   "refs": [
+    "s05",
+    "tandav"
+   ]
+  },
+  "s05b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the gigantic long black hair has swept across like a whip and now reaches in a mighty curve over the top of the picture to the upper right corner. All the big golden stars have been hit and fly apart: dozens of blazing stars shoot off in all directions with long bright golden trails and showers of sparks, filling the whole sky. The shoulder and the crescent moon are at the same place.",
+   "refs": [
+    "s05b"
+   ]
+  },
+  "s06_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the wave has broken: the whole wall of turquoise water has crashed down, a gigantic boiling mass of white foam and spray rolls towards us and fills the lower half of the picture, fountains of water shoot up high. The dark dancing giant in front of the sun has turned and stands on the other leg with his free arm raised high, his hair and the shawl swung to the other side. The sun glows deep red-gold.",
+   "refs": [
+    "s06",
+    "tandav"
+   ]
+  },
+  "s07_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has just thrown the golden disc: the arm that held it is now stretched out far towards us with open fingers, his body leans forward with power, his eyes are open and resolute, his hair and golden shawl fly back. The golden toothed disc, now blazing with light, flies tilted towards the camera, very large in the lower left of the picture, with a bright spiral trail of golden light from his hand. His other three arms and what they hold are unchanged.",
+   "refs": [
+    "s07",
+    "vishnu"
+   ]
+  },
+  "s07b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: we have flown almost all the way: the mountain top with the dancing god and the ring of golden fire is now very near and fills the upper two thirds of the picture, he is seen in full with Sati safe on his shoulder, on the other leg, his arm lifted. The golden wheel has shot ahead and is now smaller, in the lower middle just in front of the mountain, with a long bright trail of light that leads from the camera to it. Torn clouds rush past at both edges.",
+   "refs": [
+    "s07b",
+    "tandav"
+   ]
+  },
   "s08_end": {
    "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: Sati is no longer there. His left shoulder and his arm are empty, his arm still held as if he carried her. In her place a great swirl of red flower petals and small golden lights streams from his shoulder to the upper right of the sky.",
    "refs": [
@@ -292,6 +333,7 @@
       "tandav"
      ],
      "cut": true,
+     "end": "s04f_end",
      "at": 9.35
     }
    ],
@@ -357,7 +399,8 @@
     "refs": [
      "tandav"
     ],
-    "cut": true
+    "cut": true,
+    "end": "s05_end"
    },
    "cuts": [
     {
@@ -366,6 +409,7 @@
      "refs": [
       "tandav"
      ],
+     "end": "s05b_end",
      "at": 3.1
     }
    ],
@@ -404,7 +448,8 @@
     "motion": "The gigantic wave rises higher and higher, its crest curls over and crashes down towards the camera in white foam, spray flies everywhere. Behind it the dancing silhouette turns in front of the shaking sun. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
     "refs": [
      "tandav"
-    ]
+    ],
+    "end": "s06_end"
    },
    "cuts": [
     {
@@ -443,19 +488,21 @@
    "sub": "Tab srishti ko bachane ke liye, | Vishnu ne apna **Sudarshan Chakra** chalaya.",
    "shot": {
     "picture": "A majestic, calm medium view from the waist up of Lord Vishnu, exactly the same blue-skinned god in yellow silk as in the only attached picture, on a cloud in front of a wide golden sky. His face is sad and full of compassion, one tear in the corner of his eye. His upper right hand is raised, and above its one raised finger floats the golden toothed disc, still motionless. Only one person.",
-    "motion": "He closes his eyes for a moment in sorrow, then opens them with calm resolve. The golden disc above his finger begins to spin, faster and faster, until it is a blazing wheel of light that throws golden rays over his face. His hair and shawl begin to blow. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "motion": "He opens his eyes with calm resolve, swings his raised arm back and then forward in one powerful, flowing movement and sends off the golden disc: it spins, blazes up and flies towards the camera. His hair and his golden shawl fly back in the rush of air. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
     "refs": [
      "vishnu"
-    ]
+    ],
+    "end": "s07_end"
    },
    "cuts": [
     {
      "picture": "A spectacular view from close behind a flying golden wheel of light with a fine toothed edge, the Sudarshana Chakra, large in the centre of the picture, racing away from us through a deep blue sky full of golden stars and torn clouds, with a long trail of golden light. Far ahead, small, on a mountain top in a ring of golden fire, dances the god with the red shawl from the attached picture.",
-     "motion": "The camera flies at great speed close behind the spinning golden wheel. Stars and torn clouds rush past on both sides, the wheel cuts through a cloud, golden sparks stream off its edge, and the dancing god in his ring of fire ahead grows quickly larger. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "motion": "The camera flies at great speed close behind the spinning golden wheel towards the mountain top. Clouds rush past on both sides, sparks stream off the wheel's edge, the wheel shoots ahead and the dancing god in his ring of fire comes closer and closer and grows larger and larger. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
      "refs": [
       "tandav"
      ],
      "cut": true,
+     "end": "s07b_end",
      "at": 3.0
     }
    ],

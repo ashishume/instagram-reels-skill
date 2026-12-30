@@ -16,6 +16,8 @@ One file describes the whole reel. `reels/trends/instagram-live-million/reel.jso
  "cast": {"teacher": "a full description of an invented person, from the waist up"},
  "bed": [{"sound": "market", "line": 1, "to": 2, "db": -34}],   // quiet background, from line .. to line
  "lines": [ ... ],
+ "music": [{"file": "audio/drums.wav", "at": 35.5, "from": 0, "for": 12, "db": -13, "out": 2}],   // optional, only when the user wants music in the video itself: our own 48 kHz wav, "at" in seconds of the video. "duck": 8 = how many dB it goes down while the voice speaks
+ "first": 0,                   // optional: the number of the first line. 0 puts an opening line before line 1 without renaming the other shots
  "tail": 1.8,                  // optional: seconds after the last word, e.g. 6 for an end card
  "end_card": {"shot": "s20c", "title": "...", "sub": "...", "note": "where to watch the rest", "covers": ["covers/output/cover-x.jpg"]},   // optional, only when the user asks for text on the video
  "cover": {"shot": "s03", "kicker": "Topic", "title": ["two short", "lines"], "part": 2}   // "part" only for a series: a big "PART 2" on the cover. A folder called part-2-<slug> sets it by itself
@@ -56,5 +58,15 @@ Shots are named after their line: line 3 is `s03`.
 | `cam` | A slow camera move added in the video step, smooth and without the model's mistakes: `{"zoom": [1.25, 1.0], "y": [0.9, 0.5]}` starts close and low and ends on the whole picture. `zoom` 1 is the whole picture, at most about 1.25; `x` and `y` say where the close view sits (0 left or top, 1 right or bottom) |
 | `cut` | `true`: this shot starts with a hard cut, not the short dissolve. For action on a drum beat |
 | `seed` | A fixed take |
+| `speed` | Only with `file`: plays the clip faster, e.g. 1.2 |
+| `hits` | `[0.58]`: the picture jolts for a moment at these seconds of the shot, for a foot that lands on a drum beat |
+
+## A second version
+
+`make.py <slug> video --v 2` reads `reel-v2.json`, `audio/timeline-v2.json` and `audio/voice-v2.wav`, and writes `output/<slug>-v2.mp4`. It uses the same pictures and clips, makes no new cover, and never touches the first version.
+
+## A series shares its portraits
+
+A portrait or place that several parts use lies once in `reels/<series>/cast/<name>.png`. A picture with the same name in the part's own `frames` folder comes first. `cast/same.json` gives a name to a picture that is already a shot of another part, e.g. `{"ruin": "part-1-veerbhadra/frames/s15.png"}`. Never copy a portrait into every part.
 
 Put own clips in `reels/trends/<slug>/own/`. They are never committed.

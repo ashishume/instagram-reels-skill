@@ -11,10 +11,19 @@ P = Path(os.environ.get('REEL', Path(__file__).parent)).resolve()
 J = json.loads((P / 'frames/prompts.json').read_text(encoding='utf-8'))
 
 
+def picture(P, name):
+    """A finished picture: the reel's own frames/<name>.png, or the one its series shares in <series>/cast (same.json there points to a picture inside another part)."""
+    own, cast = P / 'frames' / f'{name}.png', P.parent / 'cast'
+    if own.exists() or not cast.is_dir(): return own
+    same = json.loads((cast / 'same.json').read_text(encoding='utf-8')) if (cast / 'same.json').exists() else {}
+    f = P.parent / same[name] if name in same else cast / f'{name}.png'
+    return f if f.exists() else own
+
+
 def paint(shot, out):
     dst = P / 'frames' / f'{out}.png'
     if dst.exists(): return f'{dst.name} already exists; give another --out name'
-    imgs = [x for r in J['_refs'].get(shot, []) for x in ('-i', str(P / 'frames' / f'{r}.png'))]
+    imgs = [x for r in J['_refs'].get(shot, []) for x in ('-i', str(picture(P, r)))]
     ask = (f'Use your image generation tool to create ONE image and save it unchanged (copy it, do not edit or redraw) as frames/{out}.png. '
            f'Do nothing else. Image: {J["shots"][shot]} {J["_style"]}')
     cmd = [shutil.which('codex'), 'exec', '-m', os.environ.get('MODEL', 'gpt-6.3-astra'), '-c', f'model_reasoning_effort={os.environ.get("EFFORT", "low")}',

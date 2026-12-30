@@ -31,8 +31,11 @@ LOOKS = {   # "look" in reel.json: (painting style, how it moves, what to avoid)
 INK, CREAM, AMBER = (38, 34, 40), (255, 248, 232), (255, 200, 92)
 
 
+VER = ''                     # '-v2' with --v 2: reel-v2.json with its own timeline, voice and video, next to the first version, which stays as it is
+
+
 def read(slug):
-    P = next((d for d in [REELS / 'trends' / slug, *sorted(REELS.glob(f'*/{slug}')), *sorted(REELS.glob(f'*/part-[0-9]*-{slug}'))] if (d / 'reel.json').exists()), REELS / 'trends' / slug); f = P / 'reel.json'
+    P = next((d for d in [REELS / 'trends' / slug, *sorted(REELS.glob(f'*/{slug}')), *sorted(REELS.glob(f'*/part-[0-9]*-{slug}'))] if (d / 'reel.json').exists()), REELS / 'trends' / slug); f = P / f'reel{VER}.json'
     if not f.exists(): raise SystemExit(f'{f} does not exist yet')
     return P, json.loads(f.read_text(encoding='utf-8'))
 
@@ -49,7 +52,7 @@ def part(P, c):
 
 def shots(J):
     """Every line with a "shot" starts a new picture; a line without one stays on the picture before it. Its "cuts" follow as s03b, s03c ..."""
-    return {f's{k:02}' + ('' if i == 0 else 'abcdefghij'[i]): (k, q) for k, l in enumerate(J['lines'], 1) if l.get('shot') for i, q in enumerate([l['shot'], *l.get('cuts', [])])}
+    return {f's{k:02}' + ('' if i == 0 else 'abcdefghij'[i]): (k, q) for k, l in enumerate(J['lines'], J.get('first', 1)) if l.get('shot') for i, q in enumerate([l['shot'], *l.get('cuts', [])])}
 
 
 def own(P, q):
@@ -103,11 +106,11 @@ def check(P, J):
 
 
 def times(P, J):
-    f = P / 'audio/timeline.json'
+    f = P / f'audio/timeline{VER}.json'
     if not f.exists(): raise SystemExit('no voice yet: run the voice step first')
     T = json.loads(f.read_text(encoding='utf-8')); S = shots(J)
     if len(T['lines']) != len(J['lines']): raise SystemExit('the lines changed: run the voice step again')
-    st = [0. if i == 0 else T['lines'][k - 1]['start'] + q.get('at', -.12) for i, (k, q) in enumerate(S.values())]
+    st = [0. if i == 0 else T['lines'][k - J.get('first', 1)]['start'] + q.get('at', -.12) for i, (k, q) in enumerate(S.values())]
     if any(b - a < .5 for a, b in zip(st, st[1:] + [T['duration']])): raise SystemExit('a shot is shorter than half a second or starts too late: check "at"')
     return T, {n: (a, b) for n, a, b in zip(S, st, st[1:] + [T['duration']])}
 
@@ -119,18 +122,19 @@ def voice(P, J, a):
 
 
 def frames(P, J, a):
-    F = P / 'frames'; F.mkdir(exist_ok=True); A = {n: c if isinstance(c, dict) else dict(picture=c) for n, c in J.get('cast', {}).items()} | {n: q for n, (_, q) in shots(J).items() if not own(P, q)}
-    todo = [n for n in A if (not a.only or n in a.only) and (a.redo or not (F / f'{n}.png').exists())]
+    os.environ['REEL'] = str(P); (P / 'frames').mkdir(exist_ok=True); (P / 'frames/prompts.json').exists() or (P / 'frames/prompts.json').write_text('{}'); sys.path.insert(0, str(TOOLS)); from gen_frame import picture; pic = lambda n: picture(P, n)      # its own picture, or the one the series shares
+    F = P / 'frames'; A = {n: c if isinstance(c, dict) else dict(picture=c) for n, c in J.get('cast', {}).items()} | {n: q for n, (_, q) in shots(J).items() if not own(P, q)}
+    todo = [n for n in A if (not a.only or n in a.only) and (a.redo or not pic(n).exists())]
     (F / 'prompts.json').write_text(json.dumps(dict(_style=LOOKS[J.get('look', 'pahadi')][0], shots={n: q['picture'] for n, q in A.items()}, _refs={n: q['refs'] for n, q in A.items() if q.get('refs')}), ensure_ascii=False, indent=1), encoding='utf-8')
     for n in todo:
         if (F / f'{n}.png').exists(): (F / 'old').mkdir(exist_ok=True); (F / f'{n}.png').replace(F / f'old/{n}_{int(time.time())}.png')
     while todo:                                                            # a picture that others are painted from comes first
         now = [n for n in todo if not set(A[n].get('refs', [])) & set(todo)]; todo = [n for n in todo if n not in now]
         sp.run([sys.executable, str(TOOLS / 'gen_frame.py'), *now], env={**os.environ, 'REEL': str(P)})
-        if miss := [n for n in now if not (F / f'{n}.png').exists()]: raise SystemExit(f'not painted: {miss}. Run the frames step again')
+        if miss := [n for n in now if not pic(n).exists()]: raise SystemExit(f'not painted: {miss}. Run the frames step again')
     from PIL import Image
-    A = [n for n in A if (F / f'{n}.png').exists()]                        # with --only, some may not be painted yet
-    ims = [Image.open(F / f'{n}.png').convert('RGB') for n in A]
+    A = [n for n in A if pic(n).exists()]                        # with --only, some may not be painted yet
+    ims = [Image.open(pic(n)).convert('RGB') for n in A]
     for n, im in zip(A, ims):
         if not .5 < im.width / im.height < .62: print(f'CHECK {n}: {im.width}x{im.height} is not 9:16, its sides or top will be cropped')
     sheet(P / 'output/check-frames.jpg', [(n, [im]) for n, im in zip(A, ims)], 6)
@@ -170,7 +174,7 @@ def clips(P, J, a):
         g = plain(first, last, prompt, length, seed, name)
         if name in talk:
             s, f = span[name][0], f'{ltx.PREFIX}_{name}.wav'
-            with wave.open(str(P / 'audio/voice.wav')) as w: sr = w.getframerate(); w.setpos(int(s * sr)); pcm = w.readframes(int(length / FPS * sr))
+            with wave.open(str(P / f'audio/voice{VER}.wav')) as w: sr = w.getframerate(); w.setpos(int(s * sr)); pcm = w.readframes(int(length / FPS * sr))
             with wave.open(str(ltx.COMFY / 'input' / f), 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.ljust(int(length / FPS * sr) * 2, b'\0'))
             node = lambda c, **i: {'class_type': c, 'inputs': i}; g['voice'] = node('LoadAudio', audio=f); g['vlat'] = node('LTXVAudioVAEEncode', audio=['voice', 0], audio_vae=['avae', 0])
             g['keep'] = node('SolidMask', value=0., width=1024, height=1024); g['aud'] = node('SetLatentNoiseMask', samples=['vlat', 0], mask=['keep', 0])
@@ -182,7 +186,7 @@ def clips(P, J, a):
         if not c: return True
         import av
         with av.open(str(c)) as v: k = v.streams.video[0].frames
-        if n in talk and c.stat().st_mtime < (P / 'audio/voice.wav').stat().st_mtime: return True      # the lips must match the new voice
+        if n in talk and c.stat().st_mtime < (P / f'audio/voice{VER}.wav').stat().st_mtime: return True      # the lips must match the new voice
         return k < (span[n][1] - span[n][0]) * FPS * .85 or c.stat().st_mtime < (P / f'frames/{n}.png').stat().st_mtime
     todo = [n for n in S if (not a.only or n in a.only) and (P / f'frames/{n}.png').exists() and (a.redo or stale(n))]; mine = None
     if late := [n for n in S if not (P / f'frames/{n}.png').exists()]: print('no picture yet, left for later:', *late)
@@ -226,12 +230,12 @@ def mix(P, J, T):
     def put(bus, x, t, db, a=.05, b=.3):
         i = max(0, n(t)); x = x[:N - i].copy(); a, b = min(n(a), len(x) // 2), min(n(b), len(x) // 2); x[:a] *= np.linspace(0, 1, a)[:, None]; x[len(x) - b:] *= np.linspace(1, 0, b)[:, None]
         pk = np.sqrt(uniform_filter1d((x ** 2).mean(1), min(n(.3), len(x))).max() + 1e-12); bus[i:i + len(x)] += x * amp(db) / pk      # db = its loudest 0.3 s
-    with wave.open(str(P / 'audio/voice.wav')) as w: v = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(float) / 32768; sr = w.getframerate()
+    with wave.open(str(P / f'audio/voice{VER}.wav')) as w: v = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(float) / 32768; sr = w.getframerate()
     v = kit.sig.resample_poly(v, S // 1000, sr // 1000); v = np.pad(v, (0, max(0, N - len(v))))[:N]; v = np.stack([v, v], 1); v = kit.filt(v, 70, 'highpass'); v += kit.filt(v, 2800, 'highpass') * .15
     e = lambda x, s: np.sqrt(uniform_filter1d((x ** 2).mean(1), n(s)) + 1e-9); on = e(v, .03) > amp(-45); v *= amp(-19) / np.sqrt((v[on] ** 2).mean()); v *= np.minimum(1, (e(v, .03) / amp(-19)) ** -.35)[:, None]
     fx, bed = np.zeros((N, 2)), np.zeros((N, 2)); rng = np.random.default_rng(5)
     for q in J.get('bed', []):
-        x = sound(q['sound']); a = T['lines'][q.get('line', 1) - 1]['start'] if q.get('line', 1) > 1 else 0; b = T['lines'][q['to'] - 1]['end'] + .3 if q.get('to') else T['duration']
+        x = sound(q['sound']); o = J.get('first', 1); a = T['lines'][q['line'] - o]['start'] if q.get('line', o) > o else 0; b = T['lines'][q['to'] - o]['end'] + .3 if q.get('to') else T['duration']
         put(bed, kit.loop(x, n(b - a), min(2., len(x) / S / 4)), a, q.get('db', lib[q['sound']]['db']), .8, 1.)
     for l, t in zip(J['lines'], T['lines']):
         for q in l.get('sfx', []):
@@ -239,11 +243,15 @@ def mix(P, J, T):
         if l.get('tag'):                                                   # a soft paper-dry thump when a headline lands
             k = np.arange(n(.16)) / S; x = np.sin(2 * np.pi * (70 * k + 3 * (1 - np.exp(-k * 40)))) * np.exp(-k * 32) + kit.sig.lfilter([.12], [1, -.88], rng.normal(size=len(k))) * np.exp(-k * 60) * .5
             put(fx, np.stack([x, x], 1), t['start'] + .05, -25, .002, .04)
-    talk = uniform_filter1d((maximum_filter1d(e(v, .05), n(.3)) > amp(-38)).astype(float), n(.2)); fx *= amp(-6 * talk)[:, None]; bed *= amp(-3 * talk)[:, None]; m = v + fx + bed; k = n(.8); m[-k:] *= np.cos(np.linspace(0, np.pi / 2, k))[:, None]; G = 1.
+    mus = np.zeros((N, 2))
+    for q in J.get('music', []):                                           # our own 48 kHz wav, laid at "at" seconds. It goes down by "duck" dB while the voice speaks
+        with wave.open(str(P / q['file'])) as w: x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(float).reshape(-1, w.getnchannels()) / 32768
+        x = np.repeat(x, 2, 1) if x.shape[1] == 1 else x; x = x[n(q.get('from', 0)):]; put(mus, x[:n(q['for'])] if q.get('for') else x, q.get('at', 0), q.get('db', -16), q.get('in', .02), q.get('out', 1.))
+    talk = uniform_filter1d((maximum_filter1d(e(v, .05), n(.3)) > amp(-38)).astype(float), n(.2)); fx *= amp(-6 * talk)[:, None]; bed *= amp(-3 * talk)[:, None]; mus *= amp(-J.get('duck', 8) * uniform_filter1d(talk, n(.35)))[:, None]; fx = fx + mus; m = v + fx + bed; k = n(.8); m[-k:] *= np.cos(np.linspace(0, np.pi / 2, k))[:, None]; G = 1.
     for _ in range(5): G *= amp(-14 - kit.lufs(kit.limit(m * G)))
     db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9); t = talk > .5; print(f'sound: {kit.lufs(kit.limit(m * G)):.1f} LUFS, voice is {db(v[t]) - db((fx + bed)[t]):.0f} dB above the effects while talking')
     pcm = (np.clip(kit.limit(m * G), -1, 1) * 32767).astype('<i2')
-    with wave.open(str(P / f'output/{name(P)}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
+    with wave.open(str(P / f'output/{name(P)}{VER}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
     return pcm
 
 
@@ -286,13 +294,13 @@ def video(P, J, a):
     NOTE = [(*span[n], credit(q['note']), q.get('note_at', 330)) for n, q in Q.items() if n in span and q.get('note')]
     class Clip:
         def __init__(s, n):
-            s.t0, e = span[n]; mine = own(P, Q[n]); s.fr = []; s.cam, s.len = Q[n].get('cam'), e - s.t0
+            s.t0, e = span[n]; mine = own(P, Q[n]); s.fr = []; s.cam, s.len, s.hits = Q[n].get('cam'), e - s.t0, Q[n].get('hits', [])
             with av.open(str(src[n])) as c:
-                fps = float(c.streams.video[0].average_rate); a = Q[n].get('from', 0) if mine else 0; nxt = a      # an own clip may have any frame rate: take the picture due at each 1/24 s
+                fps = float(c.streams.video[0].average_rate); a = Q[n].get('from', 0) if mine else 0; fast = Q[n].get('speed', 1); nxt = a      # an own clip may have any frame rate: take the picture due at each 1/24 s
                 for f in c.decode(video=0):
                     tf = f.time if mine else len(s.fr) / FPS
                     while tf + .5 / fps >= nxt and len(s.fr) < (e - s.t0 + .5) * FPS or not mine and tf >= nxt:
-                        s.fr.append(f.to_ndarray(format='rgb24')); nxt = a + len(s.fr) / FPS
+                        s.fr.append(f.to_ndarray(format='rgb24')); nxt = a + len(s.fr) / FPS * (fast if mine else 1)
                         if not mine: break
                     if mine and len(s.fr) >= (e - s.t0 + .5) * FPS: break
             s.v = min(1, (len(s.fr) - 1) / ((e - s.t0 + .25) * FPS))
@@ -304,9 +312,12 @@ def video(P, J, a):
             if s.cam:          # a slow camera move over the finished clip: eased, and in parts of a pixel, so it never jerks
                 u = min(1, max(0, (t - s.t0) / s.len)); u = u * u * (3 - 2 * u); go = lambda k, d: (lambda a, b: a + (b - a) * u)(*s.cam.get(k, d))
                 z = go('zoom', [1, 1]); x0 += (w - w / z) * go('x', [.5, .5]); y0 += (h - h / z) * go('y', [.5, .5]); w, h = w / z, h / z
+            for a in s.hits:   # the picture jolts when a foot lands: "hits" are seconds from the start of the shot
+                if 0 <= (d := t - s.t0 - a) < .5:
+                    k = math.exp(-d * 9); z = 1 + .05 * k; x0 += (w - w / z) / 2 + w * .012 * k * math.sin(d * 75); y0 += (h - h / z) / 2 + h * .011 * k * math.cos(d * 62); w, h = w / z, h / z; x0, y0 = min(max(0, x0), im.width - w), min(max(0, y0), im.height - h)
             return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
     EC = J.get('end_card'); CARD = EC and (span[EC['shot']][0], EC, [Image.open(REELS / f).convert('RGB') for f in EC.get('covers', [])])
-    pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{name(P)}.mp4'
+    pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{name(P)}{VER}.mp4'
     with av.open(str(out), 'w', options={'movflags': '+faststart'}) as o:
         v = o.add_stream('libx264', rate=FPS, options={'crf': str(J.get('crf', 18)), 'preset': 'medium'}); v.width, v.height, v.pix_fmt, v.time_base = W, H, 'yuv420p', Fraction(1, FPS); au = o.add_stream('aac', rate=48000); au.bit_rate = 256000; au.layout = 'stereo'
         for i in range(N):
@@ -314,7 +325,7 @@ def video(P, J, a):
             while j + 1 < len(names) and t >= span[names[j + 1]][0] - 1e-6: j += 1; prev, cur = cur, Clip(names[j])
             im = cur.at(t); u = 1 if Q[names[j]].get('cut') else (t - cur.t0) / X
             if prev and u < 1: im = Image.blend(prev.at(t), im, max(0, u))
-            if abs(t - tcov) < .5 / FPS: cover(P, im.copy(), cov)
+            if abs(t - tcov) < .5 / FPS and not VER: cover(P, im.copy(), cov)
             for c, ov, e in zip(C, SUB, ends):
                 if c['start'] - .08 <= t < e: put(im, ov, c['y'], min(1, (t - c['start'] + .08) / .12)); break
             for s, ov, y in TAG:
@@ -332,7 +343,7 @@ def video(P, J, a):
             f = av.AudioFrame.from_ndarray(pcm[i:i + 1024].reshape(1, -1).copy(), format='s16', layout='stereo'); f.sample_rate = 48000; f.pts = i; f.time_base = Fraction(1, 48000); [o.mux(p) for p in au.encode(f)]
         [o.mux(p) for p in au.encode(None)]
     ts = lambda s: f'{int(s // 3600):02}:{int(s // 60 % 60):02}:{int(s % 60):02},{int(s % 1 * 1000):03}'
-    (P / f'output/{name(P)}.srt').write_text('\n'.join(f'{k}\n{ts(c["start"])} --> {ts(e if e < 1e8 else c["end"])}\n{" ".join(w for w, _ in c["words"])}\n' for k, (c, e) in enumerate(zip(C, ends), 1)), encoding='utf-8')
+    (P / f'output/{name(P)}{VER}.srt').write_text('\n'.join(f'{k}\n{ts(c["start"])} --> {ts(e if e < 1e8 else c["end"])}\n{" ".join(w for w, _ in c["words"])}\n' for k, (c, e) in enumerate(zip(C, ends), 1)), encoding='utf-8')
     print(f'{out}: {N / FPS:.1f} s, {out.stat().st_size / 1e6:.0f} MB')
 
 
@@ -370,7 +381,7 @@ def cover(P, im, c):
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8'); STEPS = dict(voice=voice, frames=frames, clips=clips, video=video)
-    ap = argparse.ArgumentParser(); ap.add_argument('slug'); ap.add_argument('step', choices=['check', *STEPS, 'all']); ap.add_argument('--only', nargs='*', default=[]); ap.add_argument('--redo', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('slug'); ap.add_argument('step', choices=['check', *STEPS, 'all']); ap.add_argument('--only', nargs='*', default=[]); ap.add_argument('--redo', action='store_true'); ap.add_argument('--v', type=int, default=1, help='2 works on reel-v2.json and leaves the first version alone'); a = ap.parse_args(); global VER; VER = f'-v{a.v}' if a.v > 1 else ''
     if a.step == 'all' and (a.only or a.redo): ap.error('--only and --redo work with one step')
     P, J = read(a.slug); check(P, J)
     for n, f in STEPS.items():

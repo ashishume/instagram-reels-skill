@@ -57,6 +57,6 @@ The format is in [references/reel-json.md](references/reel-json.md). Rules:
 
 ## 5. Hand over
 
-Send the video, its cover (`output/cover-<slug>.jpg`) and `script/CAPTION.md` (written with the rules in [instagram-upload.md](../instagram-reels/references/instagram-upload.md)). Say the length, and list anything in the reel that is only "reportedly" true. **Never post it without a clear yes** for that reel; posting follows the same file. Put the reel in the shared Google Drive folder with `skills/instagram-reels/scripts/share_reel.py add <slug>` (see [CLAUDE.md](../../CLAUDE.md)).
+Send the video, its cover (`output/cover-<slug>.jpg`) and `script/CAPTION.md` (written with the rules in [instagram-upload.md](../instagram-reels/references/instagram-upload.md)). Say the length, and list anything in the reel that is only "reportedly" true. **Never post it**: the user posts by hand. Put the reel in the shared Google Drive folder with `skills/instagram-reels/scripts/share_reel.py add <slug>` (see [CLAUDE.md](../../CLAUDE.md)).
 
 Then delete the pictures the final render does not use (`frames/old/`, character pictures, check images), before any commit. Keep the shot pictures and the cover.

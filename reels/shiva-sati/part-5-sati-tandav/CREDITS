@@ -5,3 +5,8 @@ Story: Mahabhagavata Purana 11, Brihaddharma Purana (abridged, chapter 35), Devi
 Pictures: painted with the Codex CLI image tool from reel.json, look "epic". The portraits are those of the first four chapters, plus Vishnu, the Tandav and Daksha with the goat's head.
 Animation: LTX-2.3 image-to-video on the local ComfyUI. LTX-2.3 has its own community licence: read it before posting a monetised video.
 Sound: Mixkit 2427 (breeze), 559 (deep drum), 2780 (war drums), 494 (heartbeat), 403 (rockslide), 1703 (falling rock), 1234 (forest), 17 (small birds), Mixkit Sound Effects Free License. No music.
+
+Version 2 (2026-12-30)
+Opening line: the same ElevenLabs voice and model, one take, 46 credits (audio/hook.mp3).
+New Tandav shots: painted with the Codex CLI image tool, animated with MiniMax H3 (8-step turbo) on the local ComfyUI.
+Tandav music: put together in script/v2/drums.py. The drums and the horn are Mixkit recordings 2780, 559 and 2785 (Mixkit Sound Effects Free License), the bells, manjira, tanpura and drum-stick clicks are calculated. No film music.

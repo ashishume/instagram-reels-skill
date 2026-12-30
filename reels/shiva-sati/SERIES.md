@@ -14,7 +14,7 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 | 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/Dhi5ZhWsPir/) · [YouTube](https://www.youtube.com/shorts/fYCSG4eF_FQ) |
 | 3 | She Chose Him | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkYtjXTOxl/) · [YouTube](https://www.youtube.com/shorts/DFL7MLnWSIM) |
 | 4 | Her Own Fire | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkavEHvUoO/) · [YouTube](https://www.youtube.com/shorts/GhhG-kTzwiA) |
-| 5 | The Tandav (the finale) | 2:05 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
+| 5 | The Tandav (the finale) | 2:05 (made), version 2 with the Tandav as the opening 2:21 | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
 
 Lengths are estimates at the pace of the finished Rama reel (226 words in 88 seconds, pauses included). Chapter 1 also counts 4 seconds without voice.
 

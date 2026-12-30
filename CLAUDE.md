@@ -16,7 +16,6 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 
 - **Stories of the gods, Ramayana and Puranas:** Rama Theme (From "Ramayana"), Hans Zimmer and A.R. Rahman.
 - **Any other reel:** ask which song, unless the user already named one.
-- The PC and the Windsor.ai connector can't add a library song. Don't post a reel to Instagram without its music unless the user says so.
 - YouTube gets the video without the song. Never mix in a copy taken from a film, Instagram or Spotify.
 
 **Every text names one page to follow** (the user's rule), and it differs per platform:
@@ -24,7 +23,7 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 - **Instagram caption:** `Follow @daily_fictions for more …`
 - **YouTube description:** `Follow https://www.youtube.com/@axpolabs for more …`
 
-If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page, change it before posting, and run `add` again if the reel is in the shared folder. The accounts that post stay the same: `aaashishdev` on Instagram and `@axpolabs` on YouTube.
+If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page, change it, and run `add` again if the reel is in the shared folder. The user posts from `aaashishdev` on Instagram and `@axpolabs` on YouTube.
 
 **A reel that belongs to a series starts with its part number** (the user's rule), on Instagram and on YouTube: the part first, then the name, then the usual description.
 
@@ -35,34 +34,17 @@ If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared fold
 
 **All parts of a series stay in one folder** (the user's rule): `reels/<series>/part-<n>-<slug>/`, next to the series list, as in `reels/shiva-sati/part-1-veerbhadra/`. The commands still take just the slug.
 
-**Before any upload to YouTube or Instagram**, on either computer:
+**The user posts by hand** (the user's rule, since 2026-12-30). Don't post, upload or schedule anything on Instagram or YouTube, don't offer to, and don't ask whether to post. The work ends when the reel is in the shared folder with everything needed to post it: the video, `cover.jpg`, `instagram.txt`, `youtube.txt` and `music.txt` (the song and its volume). Then tell the user that it is there.
 
-```
-python skills/instagram-reels/scripts/share_reel.py status <name> youtube
-python skills/instagram-reels/scripts/share_reel.py status <name> instagram
-```
-
-- **Not posted** (exit 0): use the video, cover and texts from that folder. If it prints a NOTE, follow it first: it says, for example, that a private copy is already uploaded.
-- **Already posted** (exit 1): stop and tell the user where and when. Post again only if they say so.
-- **Not there** (exit 2): look for the reel on this computer and `add` it. If it isn't here either, tell the user it is probably on the other computer. Reels made before 2026-12-29 were cleared from the folder on purpose, except Chhaya Sita and Rama, so for an older reel the check of the account below is the only one.
-
-**Then check the account itself**, because the record only knows what was logged. Compare the story, not just the title: titles and captions change.
-
-- **YouTube:** https://www.youtube.com/@axpolabs/shorts shows the public Shorts. Private ones show only in YouTube Studio, or in the Windsor.ai data (`youtube`: `video`, `video_title`, `privacy_status`).
-- **Instagram:** https://www.instagram.com/aaashishdev/. Reels go out as **trial reels**, and those do not show on the profile page. Read the account's post list through Windsor.ai (`instagram`: `timestamp`, `media_permalink`, `media_caption`), which includes trial reels.
-
-If the reel is there but not in the record, don't post it. Write it down with `done` and tell the user. If it has no folder yet, make one first with `add <slug> --no-video`.
-
-**Right after an upload**, write it down, so the other computer knows:
+**When the user says they posted a reel**, write it down with the link they give, so the other computer knows:
 
 ```
 python skills/instagram-reels/scripts/share_reel.py done <name> youtube --link <url>
+python skills/instagram-reels/scripts/share_reel.py done <name> instagram --link <url>
 ```
 
-Once a reel is on both, `done` deletes its video, cover and texts from the shared folder by itself (the user's rule). Only `posted.txt`, with the links, stays in `Posted`: it is the record against posting twice. So run `done` only for a post you have seen on the account. Deleted files stay in Drive's trash for 30 days.
+Once a reel is on both, `done` deletes its video, cover and texts from the shared folder by itself (the user's rule). Only `posted.txt`, with the links, stays in `Posted`. Deleted files stay in Drive's trash for 30 days. `status <name> youtube|instagram` shows what was written down.
 
-**Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`, `reels/shiva-sati/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
+**Keep every list current, without being asked.** When the user says they posted a reel, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`, `reels/shiva-sati/SERIES.md`), with the link for each platform. Log the right version when a story has two.
 
-If Google Drive or its `Reels` folder isn't found, say so and ask the user to start Drive or sign in to the axpolabs account. Don't make a new `Reels` folder in another account. Don't upload without the check.
-
-Uploading still needs the user's yes for that reel. The steps are in [instagram-upload.md](skills/instagram-reels/references/instagram-upload.md).
+If Google Drive or its `Reels` folder isn't found, say so and ask the user to start Drive or sign in to the axpolabs account. Don't make a new `Reels` folder in another account.

@@ -1,6 +1,6 @@
-# Uploading to Instagram (only when the user asks)
+# Preparing a reel for Instagram and YouTube
 
-Never upload on your own. Uploading publishes content, so it happens only when the user asks for this reel.
+**The user posts by hand (their rule, since 2026-12-30).** Never upload, and don't offer to. Use this file for the captions, the cover and the song, and put everything in the shared folder. The upload steps below are kept only in case the user asks for uploads again.
 
 ## First: the shared folder and the duplicate check
 

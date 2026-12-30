@@ -24,7 +24,7 @@ The skill covers:
 | `references/subtitles.md` | Hinglish captions and Instagram safe zones |
 | `references/production.md` | Picking a style, building, review, folder layout |
 | `references/lemo-styles.md` | All 99 Lemo-Opuscar styles, with demo films and posters, for picking a look |
-| `references/instagram-upload.md` | Uploading to Instagram, only when the user asks |
+| `references/instagram-upload.md` | How captions, covers and music are prepared for Instagram. The user posts by hand |
 | `scripts/post_reel.py` | Checks a finished video and its caption before posting, and records what was posted in `reels/posted.json` |
 
 ## Repo layout

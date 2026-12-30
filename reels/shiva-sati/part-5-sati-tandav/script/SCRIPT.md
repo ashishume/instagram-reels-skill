@@ -30,6 +30,15 @@ Chapter 5, the last one, of [Mahadev and Sati](../../SERIES.md). Script and voic
 
 End card: “Mahadev aur Sati”, “Poori katha, 5 parts”, the covers of parts 1 to 4, “Saare parts profile par dekhiye”.
 
+## Version 2 (2026-12-30)
+
+Asked for by the user: the reel opens on the Tandav, the dance is new and longer, and has music. Version 1 stays. The cover, the captions and the rest of the script are the same.
+
+- **Opening line, before line 1:** Yeh Shiv ka Tandav hai, jisse poori srishti kaanp uthi thi. / Par iski shuruaat, sirf ek khabar se hui thi.
+- **The Tandav after line 4:** about 10 seconds of dance without voice, seven new shots, cut on the drum beat (104 a minute). The voice comes back at line 5, with the music low under it until line 6.
+- **Files:** `reel-v2.json`, `audio/timeline-v2.json`, video `output/sati-tandav-v2.mp4`. Made with `make.py sati-tandav video --v 2`. The scripts that made the music, the clips and the new timeline are in `script/v2/`.
+- **In Edits:** the drums are already in the video from 0:00 to 0:10 and from 0:35 to 0:57. Let Rama Theme start after 0:10 and pause it between 0:35 and 0:57, or the two will play over each other.
+
 ## Instagram caption
 
 Part 5: The Tandav (Mahadev and Sati)

@@ -19,7 +19,12 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 - The PC and the Windsor.ai connector can't add a library song. Don't post a reel to Instagram without its music unless the user says so.
 - YouTube gets the video without the song. Never mix in a copy taken from a film, Instagram or Spotify.
 
-**Every caption says "Follow @daily_fictions"** (the user's rule), on Instagram and in the YouTube description. If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page to follow, change it to `@daily_fictions` before posting, and run `add` again if the reel is in the shared folder. The accounts that post stay the same: `aaashishdev` on Instagram and `@axpolabs` on YouTube.
+**Every text names one page to follow** (the user's rule), and it differs per platform:
+
+- **Instagram caption:** `Follow @daily_fictions for more …`
+- **YouTube description:** `Follow https://www.youtube.com/@axpolabs for more …`
+
+If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page, change it before posting, and run `add` again if the reel is in the shared folder. The accounts that post stay the same: `aaashishdev` on Instagram and `@axpolabs` on YouTube.
 
 **A reel that belongs to a series starts with its part number** (the user's rule), on Instagram and on YouTube: the part first, then the name, then the usual description.
 

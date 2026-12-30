@@ -56,5 +56,5 @@ Part 5: The Tandav (Mahadev and Sati)
 Shiva lifted Sati onto his shoulder, and his grief became a dance that shook creation.
 The last part of the story of Shiva and Sati, and how the Shakti Peethas are said to have come to be. Parts 1 to 4 are on the channel.
 Source: Mahabhagavata Purana, Chapter 11, Brihaddharma Purana, Devi Bhagavata Purana, Book 7, Chapter 30, and Bhagavata Purana, Book 4, Chapters 5 to 7, traditionally credited to Maharshi Ved Vyasa. The books differ in some details.
-Follow @daily_fictions on Instagram for more stories from the Puranas.
+Follow https://www.youtube.com/@axpolabs for more stories from the Puranas.
 #Mahadev #Shiva #Sati #ShaktiPeeth #HinduMythology

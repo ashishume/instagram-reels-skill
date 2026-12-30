@@ -38,8 +38,8 @@ def read(slug):
 
 
 def shots(J):
-    """Every line with a "shot" starts a new picture; a line without one stays on the picture before it."""
-    return {f's{k:02}': (k, l['shot']) for k, l in enumerate(J['lines'], 1) if l.get('shot')}
+    """Every line with a "shot" starts a new picture; a line without one stays on the picture before it. Its "cuts" follow as s03b, s03c ..."""
+    return {f's{k:02}' + ('' if i == 0 else 'abcdefghij'[i]): (k, q) for k, l in enumerate(J['lines'], 1) if l.get('shot') for i, q in enumerate([l['shot'], *l.get('cuts', [])])}
 
 
 def own(P, q):
@@ -67,8 +67,19 @@ def check(P, J):
             if x.get('sound') not in lib: bad.append(f'line {k}: unknown sound {x.get("sound")}. There are: {", ".join(lib)}')
         for f in ('picture', 'motion'):
             if l.get('shot') and not l['shot'].get(f): bad.append(f'line {k}: the shot has no "{f}"')
+        if (e := (l.get('shot') or {}).get('end')) and e not in J.get('cast', {}): bad.append(f'line {k}: end {e} must be a name in "cast"')
         for r in (l.get('shot') or {}).get('refs', []):
             if r not in J.get('cast', {}) and (r not in S or S[r][0] >= k): bad.append(f'line {k}: ref {r} must be an earlier shot or a name in "cast"')
+    for n, (k, q) in S.items():
+        if len(n) == 3: continue
+        if 'at' not in q: bad.append(f'{n}: a cut needs "at", in seconds from the start of line {k}')
+        for f in ('picture', 'motion'):
+            if not q.get(f): bad.append(f'{n}: the cut has no "{f}"')
+        for r in [*q.get('refs', []), *([q['end']] if q.get('end') else [])]:
+            if r not in J.get('cast', {}) and r not in list(S)[:list(S).index(n)]: bad.append(f'{n}: {r} must be an earlier shot or a name in "cast"')
+    if (c := J.get('end_card')) and c.get('shot') not in S: bad.append('"end_card" needs a "shot" that exists')
+    for f in J.get('end_card', {}).get('covers', []):
+        if not (REELS / f).exists(): bad.append(f'end_card: reels/{f} does not exist')
     for x in J.get('bed', []):
         if x.get('sound') not in lib: bad.append(f'bed: unknown sound {x.get("sound")}')
     for f in {lib[x['sound']]['path'] for x in [*J.get('bed', []), *(x for l in J['lines'] for x in l.get('sfx', []))] if x.get('sound') in lib}:
@@ -85,7 +96,8 @@ def times(P, J):
     if not f.exists(): raise SystemExit('no voice yet: run the voice step first')
     T = json.loads(f.read_text(encoding='utf-8')); S = shots(J)
     if len(T['lines']) != len(J['lines']): raise SystemExit('the lines changed: run the voice step again')
-    st = [0. if i == 0 else T['lines'][k - 1]['start'] - .12 for i, (k, _) in enumerate(S.values())]
+    st = [0. if i == 0 else T['lines'][k - 1]['start'] + q.get('at', -.12) for i, (k, q) in enumerate(S.values())]
+    if any(b - a < .5 for a, b in zip(st, st[1:] + [T['duration']])): raise SystemExit('a shot is shorter than half a second or starts too late: check "at"')
     return T, {n: (a, b) for n, a, b in zip(S, st, st[1:] + [T['duration']])}
 
 
@@ -96,7 +108,7 @@ def voice(P, J, a):
 
 
 def frames(P, J, a):
-    F = P / 'frames'; F.mkdir(exist_ok=True); A = {n: dict(picture=c) for n, c in J.get('cast', {}).items()} | {n: q for n, (_, q) in shots(J).items() if not own(P, q)}
+    F = P / 'frames'; F.mkdir(exist_ok=True); A = {n: c if isinstance(c, dict) else dict(picture=c) for n, c in J.get('cast', {}).items()} | {n: q for n, (_, q) in shots(J).items() if not own(P, q)}
     todo = [n for n in A if (not a.only or n in a.only) and (a.redo or not (F / f'{n}.png').exists())]
     (F / 'prompts.json').write_text(json.dumps(dict(_style=LOOKS[J.get('look', 'pahadi')][0], shots={n: q['picture'] for n, q in A.items()}, _refs={n: q['refs'] for n, q in A.items() if q.get('refs')}), ensure_ascii=False, indent=1), encoding='utf-8')
     for n in todo:
@@ -153,7 +165,7 @@ def clips(P, J, a):
             g['keep'] = node('SolidMask', value=0., width=1024, height=1024); g['aud'] = node('SetLatentNoiseMask', samples=['vlat', 0], mask=['keep', 0])
         return g
     ltx.graph = graph
-    ltx.CLIPS = {n: (f'{n}.png', f'{n}.png' if S[n][1].get('loop') else None, 8 * math.ceil((e - s + .4) * FPS / 8) + 1, (0, 0), 0, S[n][1]['motion']) for n, (s, e) in span.items()}
+    ltx.CLIPS = {n: (f'{n}.png', f'{n}.png' if S[n][1].get('loop') else S[n][1].get('end') and f"{S[n][1]['end']}.png", 8 * math.ceil((e - s + .4) * FPS / 8) + 1, (0, 0), 0, S[n][1]['motion']) for n, (s, e) in span.items()}
     def stale(n):          # no clip, a clip that is too short for a new voice, or a clip older than its picture
         c = ltx.newest(n)
         if not c: return True
@@ -175,7 +187,7 @@ def clips(P, J, a):
         if todo and not ltx.check(): raise SystemExit(1)
         for i, n in enumerate(todo):
             if i: time.sleep(REST)
-            old = ltx.newest(n); seed = S[n][1].get('seed', 42 + 10 * S[n][0]) + (int(time.time()) % 900 + 1 if a.redo else 0); ltx.make(n, seed); mv, even = movement(ltx.newest(n))
+            old = ltx.newest(n); seed = S[n][1].get('seed', 42 + 10 * S[n][0] + 300 * (ord(n[3]) - 96 if n[3:] else 0)) + (int(time.time()) % 900 + 1 if a.redo else 0); ltx.make(n, seed); mv, even = movement(ltx.newest(n))
             if mv < .25 or even < .4:
                 print(f'{n}: {"hardly moves" if mv < .25 else "jerky"}, trying once more', flush=True); first = ltx.newest(n); time.sleep(REST); ltx.make(n, seed + 7); m2, e2 = movement(ltx.newest(n))
                 if min(m2 / .25, 1) * min(e2 / .4, 1) < min(mv / .25, 1) * min(even / .4, 1): os.utime(first)      # the first take was better: keep it as the newest
@@ -248,7 +260,7 @@ def video(P, J, a):
         if k <= 0: return
         if k < 1: ov = ov.copy(); ov.putalpha(ov.getchannel('A').point(lambda v: int(v * k)))
         im.paste(ov, (0, round(y)), ov)
-    C = [c for l in T['lines'] for c in l['cards']]; SUB = [subtitle(c['words']) for c in C]; ends = [min(c['end'] + .5, C[i + 1]['start'] if i + 1 < len(C) else 1e9) for i, c in enumerate(C)]
+    C = [{**c, 'y': j.get('sub_y', 1330)} for j, l in zip(J['lines'], T['lines']) for c in l['cards']]; SUB = [subtitle(c['words']) for c in C]; ends = [min(c['end'] + .5, C[i + 1]['start'] if i + 1 < len(C) else 1e9) for i, c in enumerate(C)]
     TAG = [(t['start'], card(l['tag'].upper()), l.get('cards_at', 330)) for l, t in zip(J['lines'], T['lines']) if l.get('tag')]
     def number(v, label):
         """A live viewer count that runs up: red dot, big number, small label. Indian commas for Hindi reels."""
@@ -282,23 +294,25 @@ def video(P, J, a):
                 u = min(1, max(0, (t - s.t0) / s.len)); u = u * u * (3 - 2 * u); go = lambda k, d: (lambda a, b: a + (b - a) * u)(*s.cam.get(k, d))
                 z = go('zoom', [1, 1]); x0 += (w - w / z) * go('x', [.5, .5]); y0 += (h - h / z) * go('y', [.5, .5]); w, h = w / z, h / z
             return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+    EC = J.get('end_card'); CARD = EC and (span[EC['shot']][0], EC, [Image.open(REELS / f).convert('RGB') for f in EC.get('covers', [])])
     pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{P.name}.mp4'
     with av.open(str(out), 'w', options={'movflags': '+faststart'}) as o:
         v = o.add_stream('libx264', rate=FPS, options={'crf': str(J.get('crf', 18)), 'preset': 'medium'}); v.width, v.height, v.pix_fmt, v.time_base = W, H, 'yuv420p', Fraction(1, FPS); au = o.add_stream('aac', rate=48000); au.bit_rate = 256000; au.layout = 'stereo'
         for i in range(N):
             t = i / FPS
             while j + 1 < len(names) and t >= span[names[j + 1]][0] - 1e-6: j += 1; prev, cur = cur, Clip(names[j])
-            im = cur.at(t); u = (t - cur.t0) / X
+            im = cur.at(t); u = 1 if Q[names[j]].get('cut') else (t - cur.t0) / X
             if prev and u < 1: im = Image.blend(prev.at(t), im, max(0, u))
             if abs(t - tcov) < .5 / FPS: cover(P, im.copy(), cov)
             for c, ov, e in zip(C, SUB, ends):
-                if c['start'] - .08 <= t < e: put(im, ov, 1330, min(1, (t - c['start'] + .08) / .12)); break
+                if c['start'] - .08 <= t < e: put(im, ov, c['y'], min(1, (t - c['start'] + .08) / .12)); break
             for s, ov, y in TAG:
                 if s <= t < s + 3.2: k = min(1, (t - s) / .25); k = 1 - (1 - k) ** 3; put(im, ov, y - 40 * (1 - k), min(k, (s + 3.2 - t) / .3))
             for s, e, ov in CREDIT:
                 if s <= t < e: put(im, ov, 1515, min(1, (t - s) / .2, (e - t) / .2))
             for s, e, ov, y in NOTE:
                 if s <= t < e: put(im, ov, y, min(1, (t - s) / .2, (e - t) / .2))
+            if CARD and t >= CARD[0]: im = end_card(im, t - CARD[0], *CARD[1:])
             for s, e, q, y in COUNT:
                 if s <= t < e + .1: k = min(1, (t - s) / min(2.2, (e - s) * .7)); k = 1 - (1 - k) ** 3; a0 = q.get('start', 0); put(im, number(int(a0 + (q['to'] - a0) * k), q['label']), y, min(1, (t - s) / .2, (e + .1 - t) / .2))
             f = av.VideoFrame.from_image(im); f.pts = i; [o.mux(p) for p in v.encode(f)]
@@ -309,6 +323,25 @@ def video(P, J, a):
     ts = lambda s: f'{int(s // 3600):02}:{int(s // 60 % 60):02}:{int(s % 60):02},{int(s % 1 * 1000):03}'
     (P / f'output/{P.name}.srt').write_text('\n'.join(f'{k}\n{ts(c["start"])} --> {ts(e if e < 1e8 else c["end"])}\n{" ".join(w for w, _ in c["words"])}\n' for k, (c, e) in enumerate(zip(C, ends), 1)), encoding='utf-8')
     print(f'{out}: {N / FPS:.1f} s, {out.stat().st_size / 1e6:.0f} MB')
+
+
+def end_card(im, t, c, covers):
+    """The last picture of a series: title at the top, the covers of the other parts coming in one after another, and where to watch them."""
+    from PIL import Image, ImageDraw, ImageFont
+    ease = lambda a, d=.5: 1 - (1 - min(1, max(0, (t - a) / d))) ** 3; font = lambda f, s: ImageFont.truetype(f'C:/Windows/Fonts/{f}', s); im = im.convert('RGBA')
+    def layer(draw, k, dy=0):
+        ov = Image.new('RGBA', im.size); draw(ov, ImageDraw.Draw(ov)); ov.putalpha(ov.getchannel('A').point(lambda v: int(v * k))); im.alpha_composite(ov if not dy else Image.new('RGBA', im.size)); dy and im.paste(ov, (0, round(dy)), ov)
+    def text(s, y, f, size, fill): return lambda ov, d: d.text((W / 2, y), s, font=font(f, size), fill=(*fill, 255), anchor='mm', stroke_width=7, stroke_fill=(*INK, 215))
+    if (k := ease(.15)) > 0: layer(text(c['title'], c.get('y', 330), 'georgiab.ttf', 92, AMBER), k, 30 * (1 - k))
+    if c.get('sub') and (k := ease(.4)) > 0: layer(text(c['sub'], c.get('y', 330) + 100, 'segoeuib.ttf', 50, CREAM), k, 30 * (1 - k))
+    n, w, g = len(covers), c.get('width', 215), 24; h = w * 4 // 3; x0, y0 = (W - n * w - (n - 1) * g) / 2, c.get('covers_y', 1130)
+    for i, p in enumerate(covers):
+        if (k := ease(.6 + .22 * i)) <= 0: continue
+        top = (p.height - p.width * 4 / 3) / 2; pic = p.resize((w, h), Image.LANCZOS, box=(0, top, p.width, top + p.width * 4 / 3)); x = round(x0 + i * (w + g))
+        def one(ov, d): d.rounded_rectangle([x - 6, y0 - 6, x + w + 6, y0 + h + 6], 18, fill=(*CREAM, 255)); m = Image.new('L', (w, h)); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 13, fill=255); ov.paste(pic, (x, y0), m); d.ellipse([x + w / 2 - 34, y0 + h - 28, x + w / 2 + 34, y0 + h + 40], fill=(*AMBER, 255), outline=(*INK, 255), width=4); d.text((x + w / 2, y0 + h + 5), str(i + 1), font=font('segoeuib.ttf', 42), fill=(*INK, 255), anchor='mm')
+        layer(one, k, 60 * (1 - k))
+    if c.get('note') and (k := ease(.8 + .22 * n)) > 0: layer(lambda ov, d: (d.rounded_rectangle([W / 2 - 440, y0 + h + 85, W / 2 + 440, y0 + h + 195], 55, fill=(*CREAM, 245)), d.text((W / 2, y0 + h + 138), c['note'], font=font('segoeuib.ttf', 46), fill=(*INK, 255), anchor='mm')), k, 30 * (1 - k))
+    return im.convert('RGB')
 
 
 def cover(P, im, c):

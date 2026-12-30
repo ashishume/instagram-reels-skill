@@ -1,0 +1,518 @@
+{
+ "slug": "sati-yogagni",
+ "trend": "Mahadev and Sati, chapter 4: Her Own Fire (Bhagavata Purana 4.4 and 4.5.1, Shiva Purana, Sati Khanda 12 and 29-31). Script and sources: reels/shiva-sati",
+ "lang": "hi",
+ "look": "epic",
+ "crf": 21,
+ "recording": "audio/narration.mp3",
+ "cast": {
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "daksha": "Full-body portrait of Prajapati Daksha, a proud ancient Indian patriarch and king of about sixty: broad and upright, warm light-brown skin, a stern, haughty face with sharp eyebrows, a neat long grey beard and moustache, a tall ornate gold crown set with red stones, a cream-white silk dhoti with a wide maroon border, a maroon silk shawl over one shoulder, a sacred thread, heavy gold necklaces and rings. One hand holds a small golden ladle for the fire offering. He stands facing us with his chin raised, seen in full from head to bare feet. Plain bright sunlit pillared hall behind. Only one person.",
+  "devi": "Full-body portrait of the great Goddess Shakti in her divine form: a majestic, beautiful, fully and modestly dressed Indian goddess with deep dusky-blue skin that glows softly from within, large calm eyes with a warm reddish-gold light, long loose flowing black hair, a tall golden crown with a small crescent. She has exactly four arms: one hand holds a blue lotus, one holds a golden sword pointed down, one is raised in blessing, one is open towards us. She wears a deep red silk sari with a wide gold border covering her from shoulder to ankle, gold jewellery and a garland of red hibiscus. She sits upright on a calm, noble golden lion that stands on a bright cloud. A great soft golden halo behind her. Powerful, motherly and dignified. Plain bright golden sky. Only one person and one lion.",
+  "sati": "Full-body portrait of the goddess Sati as a grown woman of about twenty-five: a graceful, gentle, strong and beautiful Indian princess with glowing golden-brown skin, large calm dark eyes, a soft oval face, a small red dot on her forehead, long black hair in one thick braid with a red hibiscus flower tucked above her ear and a few loose strands. She is fully and modestly dressed: a marigold-yellow long-sleeved blouse up to the neck, a long red silk sari with a wide gold border covering her from shoulder to ankle, a red shawl over her shoulders, small gold earrings, a simple gold necklace, bangles and anklets. She stands facing us with a gentle, wise smile, seen in full. Plain bright palace garden with white marble behind. Only one person.",
+  "virini": "Full-body portrait of Queen Virini, Daksha's wife and Sati's mother: a gentle, graceful Indian queen of about forty with warm light-brown skin, a soft loving face, long black hair in a braid with white jasmine, a small red dot on her forehead, a cream and rose-pink silk sari with a gold border that covers her modestly, a light veil over her hair, gold necklaces and bangles. She stands facing us with a tender smile, seen in full. Plain bright sunlit palace room behind. Only one person.",
+  "narada": "Full-body portrait of the sage Narada: a slim, ageless, clean-shaven Indian man with fair golden skin, expressive dark eyes, black hair tied up in a high topknot wound with white flowers, a thin yellow sandal-paste mark on his forehead, a plain saffron dhoti and a light yellow shawl, flower garlands, a sacred thread, and a long wooden veena held against his shoulder. He looks serious and sad. He stands facing us, seen in full from head to bare feet. Plain bright pale morning mist behind. Only one person.",
+  "s08_end": {
+   "picture": "A breathtaking, sacred moment, seen from the front, from the knees up. the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, sits cross-legged in deep meditation with a straight back, her eyes closed, a tear on her cheek, both hands held open in front of her chest. Between her open hands, in front of her heart, floats one brilliant teardrop-shaped golden flame of divine light with a white centre. Golden rays spread from it over her hands, her red shawl and her calm face. Fine golden sparks float up. The hall behind her lies in soft warm shade, light brown and gold, with the small altar fire far behind. Her clothes are complete and untouched. Only one person.",
+   "refs": [
+    "sati"
+   ]
+  },
+  "s11_end": {
+   "picture": "A solemn, sacred, wide view, simple and clear. A tall, smooth, almond-shaped flame of brilliant golden-white divine light stands in the middle of the empty stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. Inside the light sits a woman in meditation, cross-legged with a straight back, seen in full from the front, the same pose and outline as the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair: she is only a clean, smooth, pure black silhouette, like a paper cut, with no face and no details, sharp against the glowing light. In front on the stone floor lies one fresh red hibiscus flower. Only one figure.",
+   "refs": [
+    "sati"
+   ]
+  },
+  "s09_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same hall, sky, clouds, floor and camera, and the same woman at exactly the same place, size and pose. Copy everything precisely. Only one thing is different: the ring of golden flames has grown much taller and has closed in around her like the closed petals of a huge lotus bud, high above her head, up to the top quarter of the picture. She sits inside it, still clearly visible in full colour through the transparent golden light, unharmed and calm. The hall around is lit warm gold by it.",
+   "refs": [
+    "s09",
+    "sati"
+   ]
+  },
+  "s15_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same mountains, sky, tree, cliff, path and camera, and the same Lord Shiva at exactly the same place, size and pose with the same red cloth and flower beside him. Copy everything precisely. Only one thing is different: the small sage Narada has walked a little further along the snowy path. He now stands about one body height further up and to the left on the same path, slightly smaller, still walking, seen from the side.",
+   "refs": [
+    "s15"
+   ]
+  }
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  }
+ ],
+ "cover": {
+  "shot": "s08",
+  "kicker": "Mahadev aur Sati",
+  "title": [
+   "Sati ne shareer",
+   "kyun tyaaga?"
+  ]
+ },
+ "lines": [
+  {
+   "say": "आँखों में आँसू लिए, सती अपने पिता के यज्ञ में पहुँचीं।",
+   "sub": "Aankhon mein **aansoo** liye, | **Sati** apne pita ke yagya mein pahunchi.",
+   "shot": {
+    "picture": "A wide, majestic view into the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In front in the middle, large, the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, walks in through a high carved gateway towards us, seen in full, her head high, tears on her cheeks. A little white snow still lies on the edge of her red shawl. Behind her through the gateway, far away, stand the snowy peaks of the Himalaya. On both sides long rows of small sages in white and nobles in silk turn their heads to her in silence. Warm golden daylight.",
+    "motion": "Sati walks two slow, steady steps towards us, a tear runs down her cheek, her red shawl and braid stir softly. The people on both sides stand as still as statues and look at her. The saffron flags wave gently. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "y": [
+      0.5,
+      0.4
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 4,
+     "db": -30
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "पर दक्ष ने उनसे एक शब्द भी नहीं कहा। सिर्फ़ माँ और बहनों ने उन्हें गले लगाया।",
+   "sub": "Par **Daksh** ne unse ek shabd bhi nahi kaha. | Sirf **maa** aur behnon ne unhe gale lagaya.",
+   "shot": {
+    "picture": "An emotional scene in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In front on the left, large, seen from the waist up, the grown-up Sati, exactly the same young woman as in the first attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, is held in a warm close embrace by her mother, exactly the same gentle queen in cream and rose-pink silk as in the second attached picture, with wet eyes. Two sisters, graceful young Indian women in green and blue silk saris, stand close and lay their hands on Sati's shoulders. Further back on the right, seen in full, Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the third attached picture, stands with his back half turned to them, his arms crossed and his chin raised, looking away coldly.",
+    "motion": "The mother holds Sati close and gently strokes her back, the two sisters keep their hands on her shoulders and breathe softly. Daksha stands as still as a statue in the background and looks away. Everyone stays in the same place. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati",
+     "virini",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.13
+     ],
+     "x": [
+      0.5,
+      0.75
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.45
+  },
+  {
+   "say": "फिर सती ने देखा, यज्ञ में देवताओं का हिस्सा था, पर शिव का नहीं।",
+   "sub": "Phir Sati ne dekha, | yagya mein **devtaon** ka hissa tha, par **Shiv** ka nahi.",
+   "shot": {
+    "picture": "A striking, simple view in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. A long row of round golden plates on low red-draped stands runs from the front into the distance towards the altar, each heaped with fruit, sweets, flowers and a small golden bowl. Only the one plate in the very front, large, is completely empty and shines like a mirror. In the empty golden plate we clearly see the reflected sad face of the young woman who stands behind it: the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, seen in full, looking down at the empty plate, one hand on her heart. Only one woman.",
+    "motion": "Sati stands rooted with both bare feet on the floor, looks down at the empty golden plate and breathes slowly, she blinks once. Only the edge of her shawl and a few strands of her hair stir. The plates, the fruit, the reflection and the floor stay exactly the same. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "y": [
+      0.3,
+      0.3
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.8,
+     "for": 4,
+     "db": -27
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "अब वो चुप नहीं रहीं। उन्होंने सबके सामने कहा, शिव का किसी से बैर नहीं। आपके सिवा उनसे कौन नफ़रत कर सकता है?",
+   "sub": "Ab woh **chup nahi** rahi. | Unhone sabke saamne kaha, | **“Shiv** ka kisi se bair nahi. | Aapke siwa unse kaun **nafrat** kar sakta hai?”",
+   "shot": {
+    "picture": "A powerful side view across the square brick fire altar in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. On the left stands the grown-up Sati, exactly the same young woman as in the first attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, seen in full, small but fearless, her back straight, wet shining eyes, one arm stretched out with an open hand towards the man on the other side. On the right, on a high golden throne above three stone steps, sits Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the second attached picture, much bigger and higher, looking down at her with a hard face. Between them the tall golden flames of the altar all lean to the right, away from her, as if her voice were a wind. Frightened sages in white far behind.",
+    "motion": "Sati stands firm and speaks a few brave words, her stretched hand trembles slightly, her red shawl streams behind her. The golden altar flames lean further away from her and flicker. Daksha sits as still as a statue on his throne and grips the armrest. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "x": [
+      0,
+      0
+     ],
+     "y": [
+      0.6,
+      0.6
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -26
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "मुझे शर्म है कि मेरा ये शरीर मुझे आपसे मिला है।",
+   "sub": "“Mujhe **sharm** hai ki | mera yeh **shareer** mujhe aapse mila hai.”",
+   "shot": {
+    "picture": "A close, very emotional and dignified portrait of the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, from the chest up, in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky, out of focus behind her. Her large dark eyes are full of tears but completely steady and proud, looking straight at someone just beside us. She holds her simple gold necklace, already taken off, in her raised closed hand in front of her. Warm golden light from the altar on one side of her face. Only one person.",
+    "motion": "Sati looks steadily ahead with wet eyes, breathes in deeply and speaks a few quiet words, one tear runs down her cheek. She stays where she is, her loose hair stirs softly. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.13
+     ],
+     "y": [
+      0.5,
+      0.3
+     ]
+    }
+   },
+   "pause": 0.6,
+   "sub_y": 1500
+  },
+  {
+   "say": "और तब देवी की शर्त सच हुई, अगर कभी तुमने मेरा आदर कम किया, तो मैं ये शरीर त्याग दूँगी।",
+   "sub": "Aur tab **Devi ki shart** sach hui, | “Agar kabhi tumne mera **aadar** kam kiya, | toh main yeh **shareer tyaag** dungi.”",
+   "shot": {
+    "picture": "A grand vision in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In front at the bottom, small, seen from behind and in full, stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the first attached picture, stepping back in shock with raised hands. High above him the sky is filled by a gigantic, softly glowing golden memory made of light and cloud: the face, crown, shoulders and four arms of the Goddess, exactly the same divine woman as in the second attached picture, looking down at him, calm, serious and completely still. Deep golden and rose sky. Only one man and the one great vision.",
+    "motion": "The great golden vision of the Goddess glows softly and looks down calmly, her face stays the same. Daksha stands rooted below with raised hands and trembles slightly, his maroon shawl stirs. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "daksha",
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "y": [
+      0.2,
+      0.5
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -23
+    }
+   ],
+   "pause": 0.6,
+   "sub_y": 1090
+  },
+  {
+   "say": "सती ज़मीन पर बैठ गईं। उन्होंने आँखें बंद कीं, और मन में सिर्फ़ शिव थे।",
+   "sub": "**Sati** zameen par baith gayin. | Unhone **aankhen band** kin, | aur mann mein sirf **Shiv** the.",
+   "shot": {
+    "picture": "A quiet, sacred, cinematic view. On the empty polished stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky, far away from the altar, sits the grown-up Sati, exactly the same young woman as in the first attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, cross-legged with a straight back, seen in full from the front, her palms resting open in her lap, her eyes closed, a tear on each cheek, her face peaceful. Behind her and above her, as large as the sky, the soft pale-blue and silver face and shoulders of Lord Shiva, exactly the same ash-blue ascetic as in the second attached picture, appear like a tender dream made of light, with closed eyes and a gentle smile, snowy Kailash fading into the bright sky around him. Only one woman and the one great vision.",
+    "motion": "Sati sits as still as a statue with closed eyes and breathes slowly and peacefully, her loose hair and the edge of her shawl stir in a light wind. The great face of Shiva in the blue sky behind her stays exactly the same, like a painting, with deep clear colours. The saffron flags wave softly. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati",
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "y": [
+      0.5,
+      0.7
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.7
+  },
+  {
+   "say": "फिर अचानक, उनके दिल से एक ज्योति निकली। ये यज्ञ की आग नहीं, उनके अपने योग की अग्नि थी।",
+   "sub": "Phir **achanak**, unke dil se ek **jyoti** nikli. | Yeh yagya ki aag nahi, | unke apne **yog ki agni** thi.",
+   "shot": {
+    "picture": "Exactly the same picture as the first attached picture: the same hall, sky, clouds, floor and camera, and the same woman at exactly the same place, size and pose. Copy everything precisely. Only one thing is different: there is no flame, no golden rays and no sparks at all. The space between her open hands is empty, her blouse and sari are clearly visible there, and the light on her is normal soft daylight. She is the woman in the second attached picture, without a necklace.",
+    "motion": "Suddenly a brilliant golden flame of light bursts out in front of her heart between her open hands. It shines brighter and brighter, golden rays spread over her face and hands and fine golden sparks rise. She sits as still as a statue with closed eyes and a peaceful face. Nobody and nothing new comes into the picture. The camera is completely still and the framing never changes.",
+    "refs": [
+     "s08_end",
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    },
+    "end": "s08_end"
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.85,
+     "db": -19
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "धीरे धीरे उस अग्नि ने उन्हें घेर लिया।",
+   "sub": "Dheere dheere us **agni** ne unhe **gher** liya.",
+   "shot": {
+    "picture": "A majestic, sacred, wide view. In the middle of the empty stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky, sits the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, cross-legged in deep meditation, seen in full from the front, calm, with closed eyes. Around her in a circle on the floor, at a clear distance from her, tall golden flames of divine light rise like the petals of a huge open lotus, higher behind her than in front, so that she is completely visible in the centre. Golden sparks rise into the sky. The flames do not touch her and her clothes are untouched. Only one person.",
+    "motion": "The golden lotus of flames around her slowly rises higher and higher and closes gently around her, golden sparks stream upwards. Sati sits in the centre as still as a statue with closed eyes and a peaceful face. Nobody and nothing new comes into the picture. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.55
+     ]
+    },
+    "end": "s09_end"
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 5,
+     "db": -25
+    }
+   ],
+   "pause": 0.5,
+   "sub_y": 1570
+  },
+  {
+   "say": "उनकी आँखों से आँसू बहते रहे, पर शिव का ध्यान नहीं टूटा।",
+   "sub": "Unki aankhon se **aansoo** behte rahe, | par **Shiv ka dhyaan** nahi toota.",
+   "shot": {
+    "picture": "An extreme, beautiful close-up of the face of the grown-up Sati, exactly the same young woman as in the only attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair, filling the picture. Her eyes are gently closed, long wet lashes, her face completely peaceful, a faint tender smile, closed lips. Bright teardrops shine like liquid gold on both cheeks. Warm golden firelight plays over her glowing healthy skin, and soft golden flames glow out of focus behind her on both sides. A red hibiscus above her ear. Only one person.",
+    "motion": "Two shining golden tears slowly roll down her cheeks one after the other. Her eyes stay closed and her lips stay closed, her face stays peaceful, she breathes softly. The golden light flickers gently on her skin and the flames behind her move softly out of focus. Nobody and nothing new comes into the picture. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.45
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -25
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "और उन्होंने वो शरीर त्याग दिया।",
+   "sub": "Aur unhone woh **shareer tyaag** diya.",
+   "shot": {
+    "picture": "Exactly the same picture as the first attached picture: the same hall, sky, clouds, floor and camera, and the same woman at exactly the same place, size and pose. Copy everything precisely. Only one thing is different: the woman inside the light is not a black silhouette. She is shown in full natural colour with all her details, exactly like the woman in the second attached picture: glowing golden-brown skin, a calm face with closed eyes, red silk sari, marigold-yellow blouse, red shawl, red hibiscus in her hair, no necklace. Her outline stays exactly the same as the silhouette. The tall flame of light around her, the red flower on the floor and everything else stay the same.",
+    "motion": "The tall golden flame of light around her streams slowly upwards and glows brighter. Slowly and evenly her figure grows darker and darker against the light, until she is a clean, smooth, pure black silhouette with the same outline. The red flower on the floor lies still. She sits as still as a statue with closed eyes and a peaceful face. Nobody and nothing new comes into the picture. The camera is completely still and the framing never changes.",
+    "refs": [
+     "s11_end",
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "y": [
+      0.6,
+      0.5
+     ]
+    },
+    "end": "s11_end"
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 3,
+     "db": -25
+    }
+   ],
+   "pause": 1.5,
+   "sub_y": 1480
+  },
+  {
+   "say": "तभी आकाश में आवाज़ गूँजी,",
+   "sub": "Tabhi **aakash** mein awaaz goonji,",
+   "shot": {
+    "picture": "An awe-inspiring, very wide low view, simple and clear. Above the tall sandstone pillars of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky, the whole bright golden sky is filled by one gigantic upright shadow: the clean, easily readable dark blue-black silhouette of the Goddess in the attached picture, standing without the lion, seen from the front, with a clear round head, a tall pointed crown, neck and shoulders, flowing hair, and exactly four separate slender arms spread out to the sides, one holding a lotus, one a sword, one a trident, one raised in blessing. No face and no details, only a thin brilliant golden light along her edge and golden rays behind her. Far below on the stone floor a small golden flame, and tiny people looking up. Only one goddess.",
+    "motion": "The gigantic dark shadow of the Goddess stands in the sky as still as a statue and keeps exactly the same outline with four arms. The golden light along her edge and the rays behind her glow brighter and slowly turn. The saffron flags below wave. Nobody and nothing new comes into the picture. The camera is completely still and the framing never changes.",
+    "refs": [
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.18,
+      1.0
+     ],
+     "y": [
+      1.0,
+      0.4
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0,
+     "db": -18
+    },
+    {
+     "sound": "rockslide",
+     "at": 0.2,
+     "for": 3,
+     "db": -28
+    }
+   ],
+   "pause": 1.2
+  },
+  {
+   "say": "सती ही शक्ति है, संसार की माँ। तुमने उनका आदर क्यों नहीं किया?",
+   "sub": "**“Sati hi Shakti hai**, | **sansaar ki maa**. | Tumne unka **aadar** kyun nahi kiya?”",
+   "shot": {
+    "picture": "A dramatic low view in the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In front, large, seen from the waist up, Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the first attached picture, looks up with wide, frightened, guilty eyes and an open mouth, his golden crown slipping sideways, one hand raised to shield himself. Behind him on an enormous smooth sunlit sandstone wall that fills the rest of the picture falls the gigantic clean dark blue shadow of the Goddess in the second attached picture: a round head with a tall pointed crown, shoulders and exactly four separate arms spread wide, with a thin golden edge of light, towering over him. Only one person and one shadow.",
+    "motion": "Daksha looks up in fear, breathes heavily and trembles, his beard and maroon shawl stir. He stays where he is. The great dark shadow on the wall behind him and the wall stay exactly the same, like a painting. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "daksha",
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "y": [
+      0,
+      0
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.3,
+     "for": 6,
+     "db": -26
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "पूरी सभा चुप रह गई।",
+   "sub": "Poori sabha **chup** reh gayi.",
+   "shot": {
+    "picture": "A very quiet, wide view from high above, looking down on the stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In the middle of a large empty circle of floor lie only a softly folded red silk shawl and one red hibiscus flower in a beam of warm golden light. At the edge of the circle, small and alone, stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the only attached picture, seen from above in full, looking down at them with hanging arms. Far around him, at a great distance, a ring of silent sages in white and nobles in silk with bowed heads.",
+    "motion": "Everyone stands as still as a statue with bowed head. Only the saffron flags at the edge stir softly. The folded red shawl and the flower lie flat, heavy and completely motionless on the floor. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.13
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.7
+  },
+  {
+   "say": "कैलाश पर शिव अभी ये नहीं जानते थे। तब नारद चल पड़े।",
+   "sub": "**Kailash** par Shiv abhi yeh nahi jaante the. | Tab **Narad** chal pade.",
+   "shot": {
+    "picture": "Snow-white Mount Kailash in quiet golden evening light, very wide. In front on the left, on a wide flat white rock with a tiger skin, sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, seen in full, cross-legged, calm and peaceful with closed eyes. The place beside him is empty: only one red hibiscus flower lies there on a folded red silk shawl. Far below on the right, small on a long winding snowy path, the sage Narada, exactly the same man as in the second attached picture, with topknot, saffron cloth and veena, climbs up towards him with a bowed head. Only two people.",
+    "motion": "The small sage Narada walks slowly and steadily along the snowy path, step by step. Shiva sits as still as a statue at the same place with closed eyes, only his long hair stirs softly. The red flower, the folded cloth, the cliff and the mountains stay exactly the same. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "refs": [
+     "shiva",
+     "narada"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "x": [
+      0.5,
+      0.7
+     ],
+     "y": [
+      0.5,
+      0.6
+     ]
+    },
+    "end": "s15_end"
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 5,
+     "db": -30
+    },
+    {
+     "sound": "deep-drum",
+     "at": 3.2,
+     "db": -24
+    }
+   ],
+   "sub_y": 1080
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "slug": "sati-vivah",
+ "trend": "Mahadev and Sati, chapter 3: She Chose Him (Shiva Purana, Sati Khanda 15-18 and 26-27, Bhagavata Purana 4.2-4.4). Script and sources: reels/shiva-sati",
+ "lang": "hi",
+ "look": "epic",
+ "crf": 21,
+ "recording": "audio/narration.mp3",
+ "cast": {
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "daksha": "Full-body portrait of Prajapati Daksha, a proud ancient Indian patriarch and king of about sixty: broad and upright, warm light-brown skin, a stern, haughty face with sharp eyebrows, a neat long grey beard and moustache, a tall ornate gold crown set with red stones, a cream-white silk dhoti with a wide maroon border, a maroon silk shawl over one shoulder, a sacred thread, heavy gold necklaces and rings. One hand holds a small golden ladle for the fire offering. He stands facing us with his chin raised, seen in full from head to bare feet. Plain bright sunlit pillared hall behind. Only one person.",
+  "devi": "Full-body portrait of the great Goddess Shakti in her divine form: a majestic, beautiful, fully and modestly dressed Indian goddess with deep dusky-blue skin that glows softly from within, large calm eyes with a warm reddish-gold light, long loose flowing black hair, a tall golden crown with a small crescent. She has exactly four arms: one hand holds a blue lotus, one holds a golden sword pointed down, one is raised in blessing, one is open towards us. She wears a deep red silk sari with a wide gold border covering her from shoulder to ankle, gold jewellery and a garland of red hibiscus. She sits upright on a calm, noble golden lion that stands on a bright cloud. A great soft golden halo behind her. Powerful, motherly and dignified. Plain bright golden sky. Only one person and one lion.",
+  "sati": "Full-body portrait of the goddess Sati as a grown woman of about twenty-five: a graceful, gentle, strong and beautiful Indian princess with glowing golden-brown skin, large calm dark eyes, a soft oval face, a small red dot on her forehead, long black hair in one thick braid with a red hibiscus flower tucked above her ear and a few loose strands. She is fully and modestly dressed: a marigold-yellow long-sleeved blouse up to the neck, a long red silk sari with a wide gold border covering her from shoulder to ankle, a red shawl over her shoulders, small gold earrings, a simple gold necklace, bangles and anklets. She stands facing us with a gentle, wise smile, seen in full. Plain bright palace garden with white marble behind. Only one person.",
+  "nandi": "Full-body portrait of Nandi, the loyal guardian of Lord Shiva: a tall, broad, powerful and noble being with the strong body of a man and the calm white head of a bull, with curved golden-tipped horns, large dark honest eyes and soft ears. Fully dressed in a saffron dhoti and a deep blue shawl, a broad gold collar with small bells, rudraksha beads, gold armbands, three pale ash stripes on his forehead, a tall golden staff in one hand. One head, two arms, two legs. Dignified and gentle, not a monster. He stands facing us, seen in full from head to feet. Plain bright snowy mountains behind. Only one person."
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -34
+  }
+ ],
+ "cover": {
+  "shot": "s05",
+  "kicker": "Mahadev aur Sati",
+  "title": [
+   "Sati ne Shiv ko",
+   "kaise paaya?"
+  ]
+ },
+ "lines": [
+  {
+   "say": "नन्ही सती जिसकी तस्वीर बनाती थीं, अब उनके दिल में बस वही थे।",
+   "sub": "**Nanhi Sati** jiski tasveer banati thin, ab unke **dil** mein bas wahi the.",
+   "shot": {
+    "picture": "A bright palace courtyard full of red hibiscus and white jasmine in golden evening light. the grown-up Sati, exactly the same young woman in red and marigold yellow as in the first attached picture, stands before a tall smooth white wall, seen in full from the side, one hand laid gently on her heart, a paint brush in the other, and looks up with love. On the wall is her large, simple, beautiful drawing in blue and ochre lines of Lord Shiva sitting in meditation with a crescent moon and trident, like the ascetic in the second attached picture. Above the wall, high in the glowing evening sky, soft golden clouds form the huge gentle face of the same Shiva with closed eyes. Only one woman, no writing.",
+    "motion": "She stands rooted in the same place and looks up at the drawing with a tender smile, breathing softly, her braid and red shawl stir a little. The lines of the drawing glow softly golden, the cloud face in the sky shimmers gently. The drawing stays the same. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "sati",
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "y": [
+      0.6,
+      0.3
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "songbirds",
+     "at": 0,
+     "for": 5,
+     "db": -31
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "पर शिव शादी करना ही नहीं चाहते थे।",
+   "sub": "Par Shiv **shaadi** karna hi nahi chahte the.",
+   "shot": {
+    "picture": "A very wide, majestic low view of a colossal snow-white wall of Mount Kailash with a deep blue morning sky and towering clouds. In front of it, very small on a flat rock, sits Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture, cross-legged with his back straight and his eyes closed, seen in full, turned a little away from us, completely alone. Long cool blue shadows, first sunlight only on the peak. Only one person.",
+    "motion": "Shiva sits as still as a statue, only his long hair stirs a little. The clouds high above drift slowly past the peak. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.16,
+      1.0
+     ],
+     "y": [
+      0.9,
+      0.5
+     ]
+    }
+   },
+   "pause": 0.4,
+   "sub_y": 1080
+  },
+  {
+   "say": "इसलिए सती ने साल भर उनके लिए व्रत रखे, और रात रात भर जागकर पूजा की।",
+   "sub": "Isliye Sati ne **saal bhar** unke liye **vrat** rakhe, | aur raat raat bhar **jaag kar** pooja ki.",
+   "shot": {
+    "picture": "A magical, clear moonlit night, bright with silver and warm gold light. On the stone steps of a wide calm river kneels the grown-up Sati, exactly the same young woman in red and marigold yellow as in the only attached picture, wrapped in her red shawl, seen in full from the side, her palms joined and eyes closed in prayer before a small smooth black Shiva stone decorated with leaves and white flowers. Hundreds of small clay lamps in leaf bowls float on the river far into the distance like a second sky full of stars. One bank carries autumn leaves, the other bank snow and spring blossom, as if all seasons were here together. A huge full moon. Only one woman.",
+    "motion": "She kneels rooted with joined palms and closed eyes and breathes calmly. The hundreds of little lamps drift slowly past on the river, their flames flicker softly and their light trembles on the water. The moon and stars shine quietly. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.6
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -32
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "फिर एक दिन उन्होंने आँखें खोलीं, तो शिव सामने खड़े थे।",
+   "sub": "Phir ek din unhone **aankhen** kholi, toh **Shiv** saamne khade the.",
+   "shot": {
+    "picture": "A breathtaking divine moment in a forest clearing by a river at dawn. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, stands tall and radiant on the right, seen in full, with a gentle smile, one hand raised in blessing, a great soft golden and silver halo of light behind him, light streaming through the high trees. In front of him on the left kneels the grown-up Sati, exactly the same young woman in red and marigold yellow as in the second attached picture, seen from the side, small lamps around her, her joined palms sinking, her wide eyes shining with tears of wonder as she looks up at him. Only two people.",
+    "motion": "The great halo behind Shiva glows softly and the rays of light between the trees slowly turn. Shiva stands still and smiles down at her, his hair stirs. Sati looks up at him in wonder and breathes in, a tear runs down her cheek. Both stay where they are. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "shiva",
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -25
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "सती शरमा गईं। वो कुछ कह पातीं, उससे पहले ही शिव ने कहा, तुम मेरी पत्नी बनो।",
+   "sub": "**Sati** sharma gayin. | Woh kuch keh paatin, usse pehle hi Shiv ne kaha, | “Tum meri **patni** bano.”",
+   "shot": {
+    "picture": "A tender, romantic and dignified scene under a huge old tree covered with pink and white blossom, bright golden morning light. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, stands on the left and holds out one open hand with a warm smile. the grown-up Sati, exactly the same young woman in red and marigold yellow as in the second attached picture, stands on the right, a step away from him, her face lowered shyly, smiling through happy tears, one hand holding the edge of her red shawl near her chin. Both seen from the knees up from the side. They do not touch. Only two people.",
+    "motion": "Sati lowers her face a little more and smiles shyly, her shawl stirs. Shiva keeps his open hand held out to her and smiles warmly. The blossoming branches sway gently. Both stay rooted where they are. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "shiva",
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.13
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "songbirds",
+     "at": 0,
+     "for": 6,
+     "db": -31
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "say": "दक्ष ने ख़ुशी ख़ुशी सती का हाथ शिव के हाथ में दिया।",
+   "sub": "Daksh ne **khushi khushi** Sati ka haath | Shiv ke haath mein diya.",
+   "shot": {
+    "picture": "A grand, joyful divine wedding in a high open white marble pavilion with garlands of marigold and hundreds of golden lamps, bright golden light, a small sacred fire in front. In the middle stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the first attached picture, beaming with a proud happy smile, and lays the hand of his daughter into the hand of the bridegroom. On the right the grown-up Sati, exactly the same young woman in red and marigold yellow as in the second attached picture, as a bride with a red veil and a flower garland, smiling with lowered eyes. On the left Lord Shiva, exactly the same ash-blue ascetic as in the third attached picture, with a garland of white flowers, calm and kind. All three seen in full. Small happy guests far behind. Fallen petals on the floor.",
+    "motion": "Daksha, Shiva and Sati stand quietly like statues with joined hands, in the same place. Daksha nods slowly and proudly once. Sati breathes softly with lowered eyes and her red veil stirs. Shiva blinks once. The small fire in front burns calmly. The marble pavilion, the garlands and the floor stay exactly as they are. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "daksha",
+     "sati",
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.4
+     ]
+    }
+   },
+   "pause": 0.7
+  },
+  {
+   "say": "फिर ऐसा क्या हुआ, कि वही दक्ष उनसे नफ़रत करने लगे?",
+   "sub": "Phir aisa kya hua, ki wahi **Daksh** unse **nafrat** karne lage?",
+   "shot": {
+    "picture": "A large, close, dramatic view of the face and shoulders of Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the only attached picture. He looks straight at us with a hard, cold, offended face and sharp narrowed eyes. One half of his face is in warm golden lamp light, the other half in cool blue shadow. Behind him, out of focus, rows of golden wedding lamps on the left still burn, while the lamps on the right have gone out. Only one person.",
+    "motion": "Daksha stares at us, his brows slowly draw together, his jaw tightens and his nostrils flare. The small lamps behind him flicker. He stays where he is. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.16
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.3,
+     "for": 4,
+     "db": -26
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "एक यज्ञ में दक्ष आए, तो सबने उनका सम्मान किया। पर शिव बैठे रहे।",
+   "sub": "Ek **yagya** mein Daksh aaye, toh sabne unka **samman** kiya. | Par **Shiv** baithe rahe.",
+   "shot": {
+    "picture": "A vast, bright, open-air sacrificial assembly between tall carved sandstone pillars with saffron flags. Many sages in white and gods in colourful silk with small crowns stand in long rows on both sides and bow with joined palms towards Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the second attached picture, who enters far behind in the middle, small, with raised chin. In front, large, in the middle of the standing crowd, one single person stays seated: Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, cross-legged on a tiger skin, calm, with half-closed eyes, seen in full from the front.",
+    "motion": "Shiva sits as still as a statue in front, only his long hair stirs. Behind him the rows of people stand quietly with joined palms and gently nod their heads. The saffron flags wave slowly in the blue sky. Everyone stays in his place. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "shiva",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "y": [
+      0.5,
+      0.75
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "दक्ष ने इसे अपना अपमान समझा, और श्राप दिया, शिव को यज्ञ में कोई हिस्सा नहीं मिलेगा!",
+   "sub": "Daksh ne ise apna **apmaan** samjha, aur **shraap** diya, | “Shiv ko **yagya** mein koi **hissa** nahi milega!”",
+   "shot": {
+    "picture": "Low, dramatic view across a square brick altar with high golden flames in front. Behind the fire stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the only attached picture, seen from the knees up, furious, with his normal warm light-brown skin colour, deep frown lines and blazing eyes, one arm stretched out and pointing past us with one finger, his maroon shawl flying. The sky behind the tall sandstone pillars glows deep copper. Frightened small sages in white far behind. Strong orange light on his face.",
+    "motion": "Daksha points with his stretched arm and speaks a few furious words, his beard and shawl shake. The golden flames of the altar leap up higher in front of him. He stays where he is, the pillars behind do not move. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "y": [
+      0.3,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -24
+    },
+    {
+     "sound": "rockslide",
+     "at": 2.5,
+     "for": 3,
+     "db": -30
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "नंदी ने भी श्राप दिया, दक्ष, तुम्हारा चेहरा बकरे का होगा!",
+   "sub": "**Nandi** ne bhi shraap diya, | “Daksh, tumhara chehra **bakre** ka hoga!”",
+   "shot": {
+    "picture": "In the bright sacrificial hall with tall sandstone pillars. On the left in front stands Nandi, exactly the same noble white bull-headed guardian as in the first attached picture, seen from the waist up, angry and proud, striking his golden staff on the ground and looking to the right. On the right, further back, stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the second attached picture, small, seen in full, startled. Behind Daksha on a huge bright sandstone wall falls his own giant soft dark shadow, but the shadow clearly has the head of a goat with two long curved horns and a beard. Copper sky. Only two people.",
+    "motion": "Nandi stands as firm as a statue and keeps his bull head turned to the right in profile, looking at Daksha the whole time. Only his white mane, his blue shawl and the bells on his collar stir in the wind. Daksha stands frozen in the distance. The horned shadow on the wall stays exactly the same. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "nandi",
+     "daksha"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.13
+     ],
+     "x": [
+      0.5,
+      0.75
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -22
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "say": "फिर दक्ष ने एक बहुत बड़ा यज्ञ रखा। देवताओं को बुलाया, पर सती और शिव को नहीं।",
+   "sub": "Phir Daksh ne ek bahut **bada yagya** rakha. | Devtaon ko bulaya, par **Sati aur Shiv** ko nahi.",
+   "shot": {
+    "picture": "A very wide, beautiful view from a snowy ledge of Mount Kailash. In front, seen from behind and in full, stands the grown-up Sati, exactly the same young woman in red and marigold yellow as in the only attached picture, small and alone in her red shawl on the white snow. High in the enormous golden evening sky many shining golden flying chariots with small gods in bright silk travel in a long line towards a far-off glowing palace city with tall towers on the horizon. Great sunlit clouds. Only one woman in front.",
+    "motion": "Sati stands as still as a statue with her back to us, seen in full from head to feet, in the same place on the snow, and only her red shawl and braid wave softly. The golden chariots drawn by galloping white horses glide slowly forward along their line. Everything else stays exactly as in a painting. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -30
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "सती ने कहा, पिता के घर जाने के लिए बुलावे की ज़रूरत नहीं होती।",
+   "sub": "Sati ne kaha, | **“Pita ke ghar** jaane ke liye **bulaave** ki zaroorat nahi hoti.”",
+   "shot": {
+    "picture": "A close, emotional view of the grown-up Sati, exactly the same young woman in red and marigold yellow as in the only attached picture, from the chest up, on snowy Mount Kailash in soft golden evening light. She turns to someone beside her outside the picture, with hopeful, wet, shining eyes and a small brave smile, one hand on her heart. Snowy peaks out of focus behind. Only one person.",
+    "motion": "Sati looks up with hopeful wet eyes and speaks a few soft words, her smile trembles a little. Loose strands of her hair and her red shawl stir in the wind. She stays where she is. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "sati"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.35
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.4
+  },
+  {
+   "say": "शिव ने समझाया, वहाँ तुम्हारा आदर नहीं होगा।",
+   "sub": "Shiv ne samjhaya, | “Wahan tumhara **aadar** nahi hoga.”",
+   "shot": {
+    "picture": "A close, quiet view of the face and shoulders of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture, same crescent moon, ash stripes, cobra and rudraksha beads, on snowy Mount Kailash in soft golden evening light. He looks down gently to the side with loving, deeply worried and sad open eyes and closed lips. Only one person.",
+    "motion": "Shiva looks down with sad loving eyes, slowly blinks once and shakes his head very slightly. Only his hair and the cobra's head move a little. His lips stay closed. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "y": [
+      0.5,
+      0.3
+     ]
+    },
+    "loop": true
+   },
+   "pause": 0.45
+  },
+  {
+   "say": "फिर भी, आँखों में आँसू लिए, सती चल पड़ीं।",
+   "sub": "Phir bhi, aankhon mein **aansoo** liye, **Sati** chal padin.",
+   "shot": {
+    "picture": "A very wide, sad and beautiful winter view. A long narrow path winds down through pure white snow from Mount Kailash. In front, large, the grown-up Sati, exactly the same young woman in red and marigold yellow as in the first attached picture, comes down the path towards us, seen in full, tears on her cheeks, her head high, her long red shawl streaming behind her, the only strong colour in the white landscape. Far behind her at the top of the path stands Lord Shiva, exactly the same ash-blue ascetic as in the second attached picture, very small, with his trident, watching her go. Pale golden sky. A single line of footprints between them. Only two people.",
+    "motion": "Sati walks slowly and steadily down the path towards us, only a few steps, her red shawl streams behind her and a tear runs down. Shiva stands completely still far behind on the hill. Light snow falls. Nobody and nothing new comes into the picture. The air stays perfectly clear, with no mist, no dust and no flash. The camera is completely still, no zoom, the framing never changes. The light keeps the same brightness until the last frame.",
+    "refs": [
+     "sati",
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "y": [
+      0.5,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 5,
+     "db": -28
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "say": "पर देवी की एक शर्त अभी बाक़ी थी, अगर तुमने मेरा आदर कम किया...",
+   "sub": "Par **Devi** ki ek **shart** abhi baaki thi, | “Agar tumne mera **aadar** kam kiya...”",
+   "shot": {
+    "picture": "A dramatic, bright, simple view in low golden sunlight. In front at the bottom, small, stands the grown-up Sati, exactly the same young woman in red and marigold yellow as in the first attached picture, seen in full from the front, her head bowed, on white snow. Directly behind her rises an enormous smooth, flat, pure white cliff of snow that fills the rest of the picture. On this white cliff falls one gigantic upright shadow that is much taller than she is. It is not the shape of Sati: it is the clean, easily readable dark blue silhouette of the Goddess in the second attached picture, standing upright without the lion, seen from the front, with a clear round head, a tall pointed crown, a neck and shoulders, and exactly four separate slender arms spread out to the sides, one holding a lotus, one holding a sword. Thin golden light along its edge. Only one woman.",
+    "motion": "Sati stands as still as a statue with bowed head. Only the edge of her red shawl and her braid stir softly. The great dark blue shadow on the white cliff behind her and the white cliff stay exactly the same, like a painting on a wall. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "sati",
+     "devi"
+    ],
+    "cam": {
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "y": [
+      0.95,
+      0.5
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.3,
+     "for": 6,
+     "db": -25
+    }
+   ],
+   "pause": 1.15,
+   "sub_y": 1120
+  },
+  {
+   "say": "और सती फिर कभी कैलाश नहीं लौटीं।",
+   "sub": "Aur **Sati** phir kabhi **Kailash** nahi lautin.",
+   "shot": {
+    "picture": "Snow-white Mount Kailash in quiet golden evening light. On a wide flat white rock with a tiger skin sits Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture, on the left half, seen in full, looking down the empty snowy path into the distance with calm, sad eyes. The place beside him on the right half is empty: only one red hibiscus flower lies there on a folded red silk shawl. A single old line of footprints leads away through the snow. Only one person.",
+    "motion": "Shiva sits as still as a statue and looks into the distance, only his long hair stirs softly in the wind. The folded red cloth and the red flower beside him lie flat, heavy and completely motionless on the rock, like stone. The picture stays bright, sunlit and crystal clear from the first to the last frame, with exactly the same steady daylight. The camera is completely still and the framing never changes.",
+    "refs": [
+     "shiva"
+    ],
+    "cam": {
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "x": [
+      0.5,
+      0.8
+     ],
+     "y": [
+      0.5,
+      0.75
+     ]
+    },
+    "loop": true
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.1,
+     "db": -24
+    }
+   ]
+  }
+ ]
+}

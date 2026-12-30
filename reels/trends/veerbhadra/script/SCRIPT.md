@@ -32,7 +32,7 @@ He was as tall as the sky, and even Daksha's great hall could not stop him.
 Watch till the end. What do you think Narada told Shiva? Tell me in the comments.
 
 Save this and send it to the friend who loves stories of Mahadev.
-Follow @aaashishdev for more.
+Follow @daily_fictions for more.
 
 ✍️ Writer: Maharshi Ved Vyasa (by tradition)
 📖 Books: Bhagavata Purana, Book 4, Chapter 5, and Shiva Purana, Rudra Samhita, Sati Khanda
@@ -48,5 +48,5 @@ Some later retellings name Kaal Bhairav here. These two books name Veerbhadra.
 Narada brought Shiva one piece of news, and a giant rose from a single lock of hair.
 The story of Veerbhadra and the sacrifice of Daksha.
 Source: Bhagavata Purana, Book 4, Chapter 5, and Shiva Purana, Sati Khanda, traditionally credited to Maharshi Ved Vyasa.
-Follow @axpolabs for more stories from the Puranas.
+Follow @daily_fictions on Instagram for more stories from the Puranas.
 #Mahadev #Shiva #Veerbhadra #HinduMythology

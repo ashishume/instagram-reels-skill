@@ -32,7 +32,7 @@ Flowers fell from the sky, and the newborn knew exactly who she was.
 Watch till the end. Do you think Daksha remembered the condition? Tell me in the comments.
 
 Save this and send it to the friend who loves stories of Mahadev.
-Follow @aaashishdev for more.
+Follow @daily_fictions for more.
 
 ✍️ Writer: Maharshi Ved Vyasa (by tradition)
 📖 Book: Shiva Purana, Rudra Samhita, Sati Khanda, Chapters 10 to 14 and 16
@@ -48,5 +48,5 @@ Other Puranas tell the birth of Sati differently. This is the Shiva Purana versi
 Daksha asked the Goddess to be born as his daughter. She agreed, but she warned him first.
 The story of the birth of Sati, and why Shiva was alone on Kailash.
 Source: Shiva Purana, Rudra Samhita, Sati Khanda, Chapters 10 to 14 and 16, traditionally credited to Maharshi Ved Vyasa.
-Follow @axpolabs for more stories from the Puranas.
+Follow @daily_fictions on Instagram for more stories from the Puranas.
 #Mahadev #Sati #Shiva #HinduMythology

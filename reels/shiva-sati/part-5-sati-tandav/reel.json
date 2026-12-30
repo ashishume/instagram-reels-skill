@@ -3,7 +3,7 @@
  "trend": "Mahadev and Sati, part 5: The Tandav (Mahabhagavata Purana 11, Brihaddharma Purana, Devi Bhagavata Purana 7.30, Bhagavata Purana 4.6-4.7). Script and sources: reels/shiva-sati",
  "lang": "hi",
  "look": "epic",
- "crf": 21,
+ "crf": 24,
  "recording": "audio/narration.mp3",
  "tail": 7.0,
  "cast": {
@@ -136,6 +136,24 @@
     "shiva",
     "sati"
    ]
+  },
+  "s19c_end": {
+   "picture": "Exactly the attached picture, seen from a little closer (cut out of s19c.png, 8 percent larger).",
+   "refs": [
+    "s19c"
+   ]
+  },
+  "s13b_end": {
+   "picture": "Exactly the attached picture again: the same view, the same size, the same place in the picture, the same tree, sky, serpent, beads and the same crescent moon in the same place in his hair, the same closed fist with the tip of the red petal on his heart. Only three things are different: his eyes are now gently closed, one last tear shines on his cheek, and his lips form a small, warm, forgiving smile. His long hair has swung softly a little further to the right in the wind, and the light on his face is a little more golden while his skin keeps its pale blue colour. Only one person.",
+   "refs": [
+    "s13b"
+   ]
+  },
+  "s19_end": {
+   "picture": "The same scene as in the attached picture, painted in exactly the same style, light and colours, but the camera has flown very far back: the snowy peak with Lord Shiva sitting cross-legged on top in front of the huge golden rising sun is now small and far away, exactly in the middle of the upper half of the picture, he is a tiny calm figure in front of the sun disc. All around and below, filling the picture, an endless glowing golden and pink sea of clouds with many smaller mountain tops, and tiny warm temple lamps glimmering on them. A few red flower petals fly close to the camera at the bottom. Only one person.",
+   "refs": [
+    "s19"
+   ]
   }
  },
  "bed": [
@@ -159,10 +177,10 @@
   "sub": "Poori katha, 5 parts",
   "note": "Saare parts profile par dekhiye",
   "covers": [
-   "trends/sati-tandav/covers/part-1.jpg",
-   "trends/sati-tandav/covers/part-2.jpg",
-   "trends/sati-tandav/covers/part-3.jpg",
-   "trends/sati-tandav/covers/part-4.jpg"
+   "shiva-sati/part-5-sati-tandav/covers/part-1.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-2.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-3.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-4.jpg"
   ]
  },
  "lines": [
@@ -668,10 +686,11 @@
    "cuts": [
     {
      "picture": "A close, luminous view from the chest up of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), under the green leaves of an old tree. His eyes are wet but gentle, one closed fist rests on his heart with the tip of a red petal showing between the fingers, the other hand is still low. Soft sun rays. Only one person.",
-     "motion": "He keeps his closed hand with the petal still on his heart the whole time. He breathes in deeply, closes his eyes, a tear runs down his cheek, then he opens his eyes again, looks at us and smiles gently and forgivingly. Warm golden sunlight grows on his face, green leaves float down past him, his hair moves in the wind. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "motion": "He keeps his closed hand with the petal still on his heart the whole time. He faces us all the time. In one slow, calm movement he breathes in deeply, his shoulders and chest rise, he lets his eyes close and a small, gentle, forgiving smile appears. His long hair and the leaves on the branches above sway softly in the wind. The air in front of him stays completely clear and empty, his skin keeps its pale blue colour. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
      "refs": [
       "shiva"
      ],
+     "end": "s13b_end",
      "at": 2.6
     }
    ],
@@ -700,7 +719,7 @@
    "cuts": [
     {
      "picture": "A solemn close view from the chest up of Nandi, exactly the same noble being with a white bull's head as in the attached picture, in a ruined sandstone hall in soft golden light, looking straight at us with serious, wet, dark eyes. Only one person.",
-     "motion": "Nandi breathes out heavily through his nose, slowly closes his eyes and bows his great horned head low in respect, the small bells around his neck swing. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "motion": "Nandi looks at us, blinks slowly, then closes his eyes and lowers his chin only a little in one calm, small nod of respect. His face stays fully visible from the front all the time. The wind moves his white mane and the blue cloth, the small bells around his neck swing. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
      "refs": [
       "nandi"
      ],
@@ -845,11 +864,12 @@
    "sub": "Aur yahin Mahadev aur Sati ki | yeh **katha poori** hoti hai. | **Har Har Mahadev.**",
    "shot": {
     "picture": "An immense, bright view at sunrise. In the middle distance on the highest snowy peak sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), small, seen in full, in meditation, the huge golden sun rising exactly behind him. Around the peak a glowing sea of clouds, and between the clouds, deep below, the land with many tiny golden temple lamps. A few red petals in the air close to us. Only one person.",
-    "motion": "The camera flies backwards and upwards away from the peak, over the glowing sea of clouds, the figure in front of the rising sun becomes smaller, clouds and red petals stream past close to the camera, the tiny lamps glimmer below. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "motion": "The camera flies steadily straight backwards away from the peak, over the glowing sea of clouds. The sitting figure and the rising sun stay exactly in the middle of the upper half of the picture all the time and only become smaller and smaller, clouds and red petals stream past close to the camera, the tiny lamps glimmer below. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
     "refs": [
      "shiva",
      "kailash"
-    ]
+    ],
+    "end": "s19_end"
    },
    "cuts": [
     {
@@ -864,12 +884,12 @@
     },
     {
      "picture": "A calm, beautiful picture for the end of a film series, very simply composed. In the upper half, on a snowy peak in soft golden dawn light, sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), in meditation with closed eyes and a faint smile, small enough to leave space above his head, and behind his shoulder, made of soft, warm, golden light, Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace, with her head leaning on his shoulder. The top quarter is only clear soft sky. The whole lower half is only a quiet, smooth sea of pale rose and blue clouds without any detail. Only these two figures.",
-     "motion": "Snowflakes and a few red petals float down slowly, his hair and her shawl of light move in the breeze, the golden light pulses softly, the sea of clouds below drifts by. Both stay in the same place with closed eyes. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "motion": "The camera moves very slowly and steadily closer to the two of them. They sit peacefully together with closed eyes and breathe calmly, her head rests on his shoulder. His hair and the end of her red shawl sway a little. The picture stays sharp and clear from the first moment to the last.  Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
      "refs": [
       "shiva",
       "sati"
      ],
-     "loop": true,
+     "end": "s19c_end",
      "at": 7.95
     }
    ],

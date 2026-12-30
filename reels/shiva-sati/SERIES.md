@@ -6,7 +6,7 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 
 ## Chapters and to-do
 
-**Progress • 4 of 5 uploaded, chapter 5 is being made.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. The covers with their part numbers are in [covers/](covers/). Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
+**Progress • 4 of 5 uploaded, chapter 5 is made and waits in the shared Drive folder.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. The covers with their part numbers are in [covers/](covers/). Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
 
 | Ch. | Title | Est. length | Script written | Script approved | Voice | Pictures | Video + cover | Posted |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 | 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/Dhi5ZhWsPir/) · [YouTube](https://www.youtube.com/shorts/fYCSG4eF_FQ) |
 | 3 | She Chose Him | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkYtjXTOxl/) · [YouTube](https://www.youtube.com/shorts/DFL7MLnWSIM) |
 | 4 | Her Own Fire | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkavEHvUoO/) · [YouTube](https://www.youtube.com/shorts/GhhG-kTzwiA) |
-| 5 | The Tandav (the finale) | 2:05 | ✅ | ✅ | ✅ | 🔄 | ⬜ | ⬜ |
+| 5 | The Tandav (the finale) | 2:05 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
 
 Lengths are estimates at the pace of the finished Rama reel (226 words in 88 seconds, pauses included). Chapter 1 also counts 4 seconds without voice.
 
@@ -25,7 +25,7 @@ Lengths are estimates at the pace of the finished Rama reel (226 words in 88 sec
 - [x] Pick one art style for all five: `"look": "epic"`, a grand hand-painted anime film, as the user asked
 - [x] Pick the narrator: Pavan M (`HvtjkB4qXezhvD9lP84O`), the deepest of the ten measured, because the user asked for a heavy voice
 - [x] Yes on the ElevenLabs credits, asked for each chapter
-- [ ] Subtitles, captions and YouTube text for each chapter (chapters 1 to 4 done)
+- [x] Subtitles, captions and YouTube text for each chapter
 
 ## Rules for every chapter
 

@@ -1,6 +1,6 @@
 # The Tandav
 
-Chapter 5, the last one, of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script and voice approved by the user on 2026-12-30. Sources: [FACTCHECK.md](../../../shiva-sati/FACTCHECK.md), rows marked 5.
+Chapter 5, the last one, of [Mahadev and Sati](../../SERIES.md). Script and voice approved by the user on 2026-12-30. Sources: [FACTCHECK.md](../../FACTCHECK.md), rows marked 5.
 
 **Voice** ElevenLabs, Pavan M (grand, heavy). **Look** `epic`, a grand hand-painted anime film, with action in every shot. The only text on the video besides the subtitles is the end card, which the user asked for.
 **Music** Rama Theme (From "Ramayana"), Hans Zimmer and A.R. Rahman, 30%, added in Edits. Confirm the song before posting.

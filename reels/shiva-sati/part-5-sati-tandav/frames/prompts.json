@@ -29,6 +29,9 @@
   "s15b_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: both now stand upright face to face, Shiva still holding him by the shoulders with a faint, kind smile. Daksha stands with bowed head and folded hands and wet eyes.",
   "s17b_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: behind him on the right, made of soft, warm, golden, slightly transparent light, is Sati, exactly the same young woman as in the third attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace. She lays her head on his shoulder with closed eyes and a tender smile, one hand on his chest. He smiles gently with closed eyes and a tear on his cheek.",
   "s18_end": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the two figures have become one single great figure facing us, from the waist up, with closed eyes and folded hands: the left half of the picture is the silver-blue half of Shiva with matted hair, crescent moon and beads, the right half is the golden-red half of Sati with her sari, earring and hibiscus. One face, one body, joined in a clean vertical line, with a great golden halo behind the head.",
+  "s19c_end": "Exactly the attached picture, seen from a little closer (cut out of s19c.png, 8 percent larger).",
+  "s13b_end": "Exactly the attached picture again: the same view, the same size, the same place in the picture, the same tree, sky, serpent, beads and the same crescent moon in the same place in his hair, the same closed fist with the tip of the red petal on his heart. Only three things are different: his eyes are now gently closed, one last tear shines on his cheek, and his lips form a small, warm, forgiving smile. His long hair has swung softly a little further to the right in the wind, and the light on his face is a little more golden while his skin keeps its pale blue colour. Only one person.",
+  "s19_end": "The same scene as in the attached picture, painted in exactly the same style, light and colours, but the camera has flown very far back: the snowy peak with Lord Shiva sitting cross-legged on top in front of the huge golden rising sun is now small and far away, exactly in the middle of the upper half of the picture, he is a tiny calm figure in front of the sun disc. All around and below, filling the picture, an endless glowing golden and pink sea of clouds with many smaller mountain tops, and tiny warm temple lamps glimmering on them. A few red flower petals fly close to the camera at the bottom. Only one person.",
   "s01": "Snow-white Mount Kailash in golden evening light, at the same place as in the third attached picture. A cinematic medium view: on the left Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), sits cross-legged on his tiger skin on the white rock with closed eyes, seen from the knees up. On the right the sage Narada, exactly the same slim man in saffron as in the second attached picture, has just arrived out of breath, standing one step away from him, his yellow scarf blown by the wind, one hand on his heart, his face full of sorrow. Only two people.",
   "s01b": "A very close, beautiful view of one large red hibiscus flower lying on a folded red silk shawl on a white snowy rock, in low golden evening sunlight. One of its petals is already half loose. Snow mountains out of focus behind.",
   "s02": "A dramatic low view in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the second attached picture. Veerbhadra, exactly the same giant storm-blue warrior as in the first attached picture, rises out of a huge bank of copper-coloured dust, on one knee, his head still lowered, his trident planted in the cracked floor, his wild hair flying, embers in the air. Light sky above. Only one person.",
@@ -139,6 +142,15 @@
    "s18",
    "shiva",
    "sati"
+  ],
+  "s19c_end": [
+   "s19c"
+  ],
+  "s13b_end": [
+   "s13b"
+  ],
+  "s19_end": [
+   "s19"
   ],
   "s01": [
    "shiva",

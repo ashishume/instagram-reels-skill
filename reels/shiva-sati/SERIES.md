@@ -213,3 +213,7 @@ Two moments carry no voice at all, about 2 seconds each: Veerbhadra rising (shot
 - **Mahakali** rises from the other half of the same lock of hair in the Shiva Purana (32.25). Chapter 1 follows the Bhagavata, which has only Veerbhadra.
 - **The injuries to Bhrigu, Bhaga and Pusha** (Bhagavata 4.5.19–21), and how they are healed.
 - **The ten forms of Sati**, the Dasha Mahavidya (Mahabhagavata Purana). Another possible reel.
+
+## Extra • Veerbhadra and the Sudarshan Chakra
+
+A 13-second fight scene with no part number, asked for on 2026-12-31: realistic animated look, no voice, fight sounds only. Texts, sources and what is our own staging: [SCRIPT.md](veerbhadra-vs-chakra/script/SCRIPT.md). Video made and in the shared Drive folder 2026-12-31. Posted: ⬜

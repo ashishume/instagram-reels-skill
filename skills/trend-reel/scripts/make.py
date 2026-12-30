@@ -1,4 +1,4 @@
-"""Build a narrated trend reel from one file, reels/trends/<slug>/reel.json (its format is in ../references/reel-json.md).
+"""Build a narrated trend reel from one file, reels/trends/<slug>/reel.json, or reels/<series>/part-<n>-<slug>/reel.json (its format is in ../references/reel-json.md).
 Run with ComfyUI's Python:  E:/AI/ComfyUI/venv/Scripts/python.exe make.py <slug> <step>
 
   check    read reel.json and look for mistakes (makes nothing)
@@ -32,9 +32,14 @@ INK, CREAM, AMBER = (38, 34, 40), (255, 248, 232), (255, 200, 92)
 
 
 def read(slug):
-    P = REELS / 'trends' / slug; f = P / 'reel.json'
+    P = next((d for d in [REELS / 'trends' / slug, *sorted(REELS.glob(f'*/{slug}')), *sorted(REELS.glob(f'*/part-[0-9]*-{slug}'))] if (d / 'reel.json').exists()), REELS / 'trends' / slug); f = P / 'reel.json'
     if not f.exists(): raise SystemExit(f'{f} does not exist yet')
     return P, json.loads(f.read_text(encoding='utf-8'))
+
+
+def name(P):
+    """The reel's slug: the folder's name, without the "part-1-" that a reel in a series folder has."""
+    return re.sub(r'^part-\d+-', '', P.name)
 
 
 def shots(J):
@@ -52,7 +57,7 @@ def sounds(): return {k: v for k, v in json.loads((HERE.parent / 'sounds.json').
 
 def check(P, J):
     bad, lib, S = [], sounds(), shots(J)
-    if J.get('slug') != P.name: bad.append(f'"slug" must be {P.name}')
+    if J.get('slug') != name(P): bad.append(f'"slug" must be the name of the folder, without "part-1-": {P.name}')
     if J.get('lang', 'en') not in ('en', 'hi'): bad.append('"lang" must be en or hi')
     if J.get('look', 'pahadi') not in LOOKS: bad.append(f'"look" must be one of {", ".join(LOOKS)}')
     if not J['lines'] or not J['lines'][0].get('shot'): bad.append('the first line needs a "shot"')
@@ -153,7 +158,7 @@ def movement(path):
 def clips(P, J, a):
     sys.path.insert(0, str(TOOLS)); import gen_ltx as ltx
     span = times(P, J)[1]; S = {n: q for n, q in shots(J).items() if not own(P, q[1])}; span = {n: span[n] for n in S}; _, ltx.STYLE, ltx.NEG = LOOKS[J.get('look', 'pahadi')]
-    ltx.P, ltx.PREFIX = P, 'trend_' + re.sub(r'\W', '_', P.name); talk = {n for n, (_, q) in S.items() if q.get('talk')}; plain = ltx.graph
+    ltx.P, ltx.PREFIX = P, 'trend_' + re.sub(r'\W', '_', name(P)); talk = {n for n, (_, q) in S.items() if q.get('talk')}; plain = ltx.graph
     def graph(first, last, prompt, length, seed, name):
         """A shot with "talk" is made to our own voice: the narration goes in as finished sound, so the lips follow it."""
         g = plain(first, last, prompt, length, seed, name)
@@ -232,7 +237,7 @@ def mix(P, J, T):
     for _ in range(5): G *= amp(-14 - kit.lufs(kit.limit(m * G)))
     db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9); t = talk > .5; print(f'sound: {kit.lufs(kit.limit(m * G)):.1f} LUFS, voice is {db(v[t]) - db((fx + bed)[t]):.0f} dB above the effects while talking')
     pcm = (np.clip(kit.limit(m * G), -1, 1) * 32767).astype('<i2')
-    with wave.open(str(P / f'output/{P.name}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
+    with wave.open(str(P / f'output/{name(P)}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
     return pcm
 
 
@@ -241,7 +246,7 @@ def video(P, J, a):
     from fractions import Fraction
     from PIL import Image, ImageDraw, ImageFilter, ImageFont
     sys.path.insert(0, str(TOOLS)); import gen_ltx as ltx
-    ltx.PREFIX = 'trend_' + re.sub(r'\W', '_', P.name); T, span = times(P, J); (P / 'output').mkdir(exist_ok=True); Q = {n: q for n, (_, q) in shots(J).items()}; src = {n: own(P, Q[n]) or ltx.newest(n) for n in span}
+    ltx.PREFIX = 'trend_' + re.sub(r'\W', '_', name(P)); T, span = times(P, J); (P / 'output').mkdir(exist_ok=True); Q = {n: q for n, (_, q) in shots(J).items()}; src = {n: own(P, Q[n]) or ltx.newest(n) for n in span}
     if miss := [n for n, c in src.items() if not c]: raise SystemExit(f'clips missing: {miss}')
     font = lambda f, s: ImageFont.truetype(f'C:/Windows/Fonts/{f}', s); FS, FT = font('segoeuib.ttf', 54), font('georgiab.ttf', 44); sp_ = FS.getlength(' ')
     def subtitle(ws):
@@ -295,7 +300,7 @@ def video(P, J, a):
                 z = go('zoom', [1, 1]); x0 += (w - w / z) * go('x', [.5, .5]); y0 += (h - h / z) * go('y', [.5, .5]); w, h = w / z, h / z
             return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
     EC = J.get('end_card'); CARD = EC and (span[EC['shot']][0], EC, [Image.open(REELS / f).convert('RGB') for f in EC.get('covers', [])])
-    pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{P.name}.mp4'
+    pcm = mix(P, J, T); names, X = list(span), 5 / FPS; N = round(T['duration'] * FPS); prev = cur = None; j = -1; cov = J['cover']; q0 = span[cov['shot']]; tcov = q0[0] + min(1., (q0[1] - q0[0]) / 2); out = P / f'output/{name(P)}.mp4'
     with av.open(str(out), 'w', options={'movflags': '+faststart'}) as o:
         v = o.add_stream('libx264', rate=FPS, options={'crf': str(J.get('crf', 18)), 'preset': 'medium'}); v.width, v.height, v.pix_fmt, v.time_base = W, H, 'yuv420p', Fraction(1, FPS); au = o.add_stream('aac', rate=48000); au.bit_rate = 256000; au.layout = 'stereo'
         for i in range(N):
@@ -321,7 +326,7 @@ def video(P, J, a):
             f = av.AudioFrame.from_ndarray(pcm[i:i + 1024].reshape(1, -1).copy(), format='s16', layout='stereo'); f.sample_rate = 48000; f.pts = i; f.time_base = Fraction(1, 48000); [o.mux(p) for p in au.encode(f)]
         [o.mux(p) for p in au.encode(None)]
     ts = lambda s: f'{int(s // 3600):02}:{int(s // 60 % 60):02}:{int(s % 60):02},{int(s % 1 * 1000):03}'
-    (P / f'output/{P.name}.srt').write_text('\n'.join(f'{k}\n{ts(c["start"])} --> {ts(e if e < 1e8 else c["end"])}\n{" ".join(w for w, _ in c["words"])}\n' for k, (c, e) in enumerate(zip(C, ends), 1)), encoding='utf-8')
+    (P / f'output/{name(P)}.srt').write_text('\n'.join(f'{k}\n{ts(c["start"])} --> {ts(e if e < 1e8 else c["end"])}\n{" ".join(w for w, _ in c["words"])}\n' for k, (c, e) in enumerate(zip(C, ends), 1)), encoding='utf-8')
     print(f'{out}: {N / FPS:.1f} s, {out.stat().st_size / 1e6:.0f} MB')
 
 
@@ -334,13 +339,13 @@ def end_card(im, t, c, covers):
     def text(s, y, f, size, fill): return lambda ov, d: d.text((W / 2, y), s, font=font(f, size), fill=(*fill, 255), anchor='mm', stroke_width=7, stroke_fill=(*INK, 215))
     if (k := ease(.15)) > 0: layer(text(c['title'], c.get('y', 330), 'georgiab.ttf', 92, AMBER), k, 30 * (1 - k))
     if c.get('sub') and (k := ease(.4)) > 0: layer(text(c['sub'], c.get('y', 330) + 100, 'segoeuib.ttf', 50, CREAM), k, 30 * (1 - k))
-    n, w, g = len(covers), c.get('width', 215), 24; h = w * 4 // 3; x0, y0 = (W - n * w - (n - 1) * g) / 2, c.get('covers_y', 1130)
+    n, w, g = len(covers), c.get('width', 200), 16; h = w * 4 // 3; x0, y0 = (W - n * w - (n - 1) * g) / 2, c.get('covers_y', 1130)
     for i, p in enumerate(covers):
         if (k := ease(.6 + .22 * i)) <= 0: continue
         top = (p.height - p.width * 4 / 3) / 2; pic = p.resize((w, h), Image.LANCZOS, box=(0, top, p.width, top + p.width * 4 / 3)); x = round(x0 + i * (w + g))
-        def one(ov, d): d.rounded_rectangle([x - 6, y0 - 6, x + w + 6, y0 + h + 6], 18, fill=(*CREAM, 255)); m = Image.new('L', (w, h)); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 13, fill=255); ov.paste(pic, (x, y0), m); d.ellipse([x + w / 2 - 34, y0 + h - 28, x + w / 2 + 34, y0 + h + 40], fill=(*AMBER, 255), outline=(*INK, 255), width=4); d.text((x + w / 2, y0 + h + 5), str(i + 1), font=font('segoeuib.ttf', 42), fill=(*INK, 255), anchor='mm')
+        def one(ov, d): d.rounded_rectangle([x - 6, y0 - 6, x + w + 6, y0 + h + 6], 18, fill=(*CREAM, 255)); m = Image.new('L', (w, h)); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 13, fill=255); ov.paste(pic, (x, y0), m); d.rounded_rectangle([x + w / 2 - 66, y0 + h + 18, x + w / 2 + 66, y0 + h + 68], 25, fill=(*AMBER, 255), outline=(*INK, 255), width=3); d.text((x + w / 2, y0 + h + 42), f'Part {i + 1}', font=font('segoeuib.ttf', 34), fill=(*INK, 255), anchor='mm')
         layer(one, k, 60 * (1 - k))
-    if c.get('note') and (k := ease(.8 + .22 * n)) > 0: layer(lambda ov, d: (d.rounded_rectangle([W / 2 - 440, y0 + h + 85, W / 2 + 440, y0 + h + 195], 55, fill=(*CREAM, 245)), d.text((W / 2, y0 + h + 138), c['note'], font=font('segoeuib.ttf', 46), fill=(*INK, 255), anchor='mm')), k, 30 * (1 - k))
+    if c.get('note') and (k := ease(.8 + .22 * n)) > 0: layer(lambda ov, d: (d.rounded_rectangle([W / 2 - 440, y0 + h + 98, W / 2 + 440, y0 + h + 208], 55, fill=(*CREAM, 245)), d.text((W / 2, y0 + h + 151), c['note'], font=font('segoeuib.ttf', 46), fill=(*INK, 255), anchor='mm')), k, 30 * (1 - k))
     return im.convert('RGB')
 
 
@@ -351,7 +356,7 @@ def cover(P, im, c):
     while max(font('georgiab.ttf', s).getlength(l) for l in L) > 820: s -= 4
     h = 110 + len(L) * s * 1.18 + 40; y = 1640 - h; d.rounded_rectangle([80, y, 1000, 1640], 28, fill=CREAM); d.text((540, y + 58), c.get('kicker', '').upper(), font=font('segoeuib.ttf', 38), fill=(176, 84, 40), anchor='mm')
     for i, l in enumerate(L): d.text((540, y + 110 + s * 1.18 * (i + .5)), l, font=font('georgiab.ttf', s), fill=INK, anchor='mm')
-    for f in (P / f'output/cover-{P.name}.jpg', REELS / f'covers/output/cover-{P.name}.jpg'): f.parent.mkdir(parents=True, exist_ok=True); im.save(f, quality=94)
+    for f in (P / f'output/cover-{name(P)}.jpg', REELS / f'covers/output/cover-{name(P)}.jpg'): f.parent.mkdir(parents=True, exist_ok=True); im.save(f, quality=94)
     print('cover', f)
 
 

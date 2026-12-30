@@ -27,6 +27,8 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 - YouTube title: `Part 1: The Rise of Veerbhadra | He Is Not Kaal Bhairav #Shorts`, at most 100 characters. The same first line opens the description.
 - The numbers come from the series list. A reel that is not part of a series gets no number.
 
+**All parts of a series stay in one folder** (the user's rule): `reels/<series>/part-<n>-<slug>/`, next to the series list, as in `reels/shiva-sati/part-1-veerbhadra/`. The commands still take just the slug.
+
 **Before any upload to YouTube or Instagram**, on either computer:
 
 ```
@@ -53,7 +55,7 @@ python skills/instagram-reels/scripts/share_reel.py done <name> youtube --link <
 
 Once a reel is on both, `done` deletes its video, cover and texts from the shared folder by itself (the user's rule). Only `posted.txt`, with the links, stays in `Posted`: it is the record against posting twice. So run `done` only for a post you have seen on the account. Deleted files stay in Drive's trash for 30 days.
 
-**Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
+**Keep every list current, without being asked.** In the same turn as an upload, or when the user says they posted one, run `done` and update the reel's series list, if it has one (`reels/DASHAVATARA-PLAN.md`, `reels/pahadi-rider/SERIES.md`, `reels/shiva-sati/SERIES.md`), with the link for each platform. Log only what you have seen on the account, and the right version when a story has two.
 
 If Google Drive or its `Reels` folder isn't found, say so and ask the user to start Drive or sign in to the axpolabs account. Don't make a new `Reels` folder in another account. Don't upload without the check.
 

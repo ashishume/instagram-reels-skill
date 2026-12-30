@@ -28,6 +28,6 @@ __pycache__/
 **/parts/*_debug.jpg
 
 # The user's own footage for a trend reel, and voice takes
-reels/trends/*/own/
-reels/trends/*/audio/takes.json
+reels/*/*/own/
+reels/*/*/audio/takes.json
 **/frames/old/

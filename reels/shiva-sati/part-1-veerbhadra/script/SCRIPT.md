@@ -1,6 +1,6 @@
 # The Rise of Veerbhadra
 
-Chapter 1 of [Mahadev and Sati](../../../shiva-sati/SERIES.md). Script approved by the user on 2026-12-29. Sources: [FACTCHECK.md](../../../shiva-sati/FACTCHECK.md), rows marked 1.
+Chapter 1 of [Mahadev and Sati](../../SERIES.md). Script approved by the user on 2026-12-29. Sources: [FACTCHECK.md](../../FACTCHECK.md), rows marked 1.
 
 **Voice** ElevenLabs, Pavan M (grand, heavy). **Look** `epic`, a grand hand-painted anime film. No text on the video except the subtitles.
 **Music** Rama Theme (From "Ramayana"), Hans Zimmer and A.R. Rahman, 30%, added in Edits.

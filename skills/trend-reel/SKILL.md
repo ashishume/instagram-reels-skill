@@ -27,6 +27,8 @@ With words after the command (`/trend-reel IN3`, `/trend-reel why is gold fallin
 
 ## 3. Write `reels/trends/<slug>/reel.json`
 
+A part of a series goes in the folder of its series instead: `reels/<series>/part-<n>-<slug>/reel.json`. The `slug` inside and in every command stays without the part number.
+
 The format is in [references/reel-json.md](references/reel-json.md). Rules:
 
 - **Voice:** the local voice is free and is the default. If the user wants an ElevenLabs voice: **Ask before every ElevenLabs generation.** Say roughly how many credits it will use (`estimate_only: true` gives the cost, `account_get_usage` what is left) and wait for a yes. This covers voice-overs, samples and retakes. Record the whole script in one take, save it as `audio/narration.mp3`, set `"recording"` in reel.json, then run the `voice` step.

@@ -454,10 +454,11 @@
    "say": "पूरी सभा चुप रह गई।",
    "sub": "Poori sabha **chup** reh gayi.",
    "shot": {
-    "picture": "A very quiet, wide view from high above, looking down on the stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In the middle of a large empty circle of floor lie only a softly folded red silk shawl and one red hibiscus flower in a beam of warm golden light. At the edge of the circle, small and alone, stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the only attached picture, seen from above in full, looking down at them with hanging arms. Far around him, at a great distance, a ring of silent sages in white and nobles in silk with bowed heads.",
-    "motion": "Everyone stands as still as a statue with bowed head. Only the saffron flags at the edge stir softly. The folded red shawl and the flower lie flat, heavy and completely motionless on the floor. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
+    "picture": "A very quiet, wide view from high above, looking down on the stone floor of the grand bright open-air sacrificial hall with tall carved sandstone pillars, saffron flags, a polished stone floor and a square brick fire altar, under a clear sunny sky. In the middle of a large empty circle of floor, in a beam of warm golden light, lies the grown-up Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and red shawl, with a red hibiscus in her hair: whole and unharmed, on her back, her eyes closed, peaceful as if asleep, her hands resting on her heart, her long red shawl spread over her like a blanket, a soft golden glow around her and one red hibiscus flower beside her. At the edge of the circle, small and alone, stands Prajapati Daksha, exactly the same crowned grey-bearded patriarch as in the first attached picture, seen from above in full, looking down at her with hanging arms. Far around him, at a great distance, a ring of silent sages in white and nobles in silk with bowed heads.",
+    "motion": "Everyone stands as still as a statue with bowed head. Only the saffron flags at the edge stir softly. Sati lies peacefully and completely motionless on the floor, the golden light on her glows softly. Nobody and nothing new comes into the picture. The picture stays bright and crystal clear from the first to the last frame, with exactly the same steady light. The camera is completely still and the framing never changes.",
     "refs": [
-     "daksha"
+     "daksha",
+     "sati"
     ],
     "cam": {
      "zoom": [

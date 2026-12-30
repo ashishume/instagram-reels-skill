@@ -25,12 +25,12 @@ POSTED = REELS / 'posted.json'
 
 
 def videos(name='*'):
-    """Finished videos. A reel is in reels/<slug>, or in its series' folder: reels/<series>/<slug>."""
+    """Finished videos. A reel is in reels/<slug>, or in its series' folder: reels/<series>/<slug> or reels/<series>/part-<n>-<slug>."""
     return sorted(v for d in ('*', '*/*') for v in REELS.glob(f'{d}/output/{name}.mp4'))
 
 
 def folder(slug):
-    return next((d for d in [REELS / slug, *sorted(REELS.glob(f'*/{slug}'))] if (d / 'script').is_dir()), REELS / slug)
+    return next((d for d in [REELS / slug, *sorted(REELS.glob(f'*/{slug}')), *sorted(REELS.glob(f'*/part-[0-9]*-{slug}'))] if (d / 'script').is_dir()), REELS / slug)
 
 # Instagram's reel limits, and Windsor's 300 MB per upload (checked 2026-12-24)
 MAX_MB, MIN_S, MAX_S, MAX_MBPS = 300, 3, 15 * 60, 25

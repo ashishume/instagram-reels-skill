@@ -6,25 +6,25 @@ Built from the handover document “Mahadev and Sati” and checked against the 
 
 ## Chapters and to-do
 
-**Progress • 0 of 5 uploaded, 4 of 5 made.** Chapters 1 to 4 are finished and wait for the user's yes before posting: [veerbhadra](../trends/veerbhadra/script/SCRIPT.md), [sati-janm](../trends/sati-janm/script/SCRIPT.md), [sati-vivah](../trends/sati-vivah/script/SCRIPT.md) and [sati-yogagni](../trends/sati-yogagni/script/SCRIPT.md). Chapter 4 joins the old chapters 4 and 5. Chapter 5 is a draft, and it is the last one (the user's rule). (Updated 2026-12-30.)
+**Progress • 4 of 5 uploaded, chapter 5 is being made.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
 
 | Ch. | Title | Est. length | Script written | Script approved | Voice | Pictures | Video + cover | Posted |
 |---|---|---|---|---|---|---|---|---|
-| 1 | The Rise of Veerbhadra 🔥 | 1:20 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 3 | She Chose Him | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 4 | Her Own Fire | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 5 | The Tandav (the finale) | ~1:59 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1 | The Rise of Veerbhadra 🔥 | 1:20 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-29 [Instagram](https://www.instagram.com/reel/DhiYjL9zsiJ/) · [YouTube](https://www.youtube.com/shorts/JE_BFC-efT0) |
+| 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/Dhi5ZhWsPir/) · [YouTube](https://www.youtube.com/shorts/fYCSG4eF_FQ) |
+| 3 | She Chose Him | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkYtjXTOxl/) · [YouTube](https://www.youtube.com/shorts/DFL7MLnWSIM) |
+| 4 | Her Own Fire | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkavEHvUoO/) · [YouTube](https://www.youtube.com/shorts/GhhG-kTzwiA) |
+| 5 | The Tandav (the finale) | 2:05 | ✅ | ✅ | ✅ | 🔄 | ⬜ | ⬜ |
 
 Lengths are estimates at the pace of the finished Rama reel (226 words in 88 seconds, pauses included). Chapter 1 also counts 4 seconds without voice.
 
 **Before the first voice**
 - [x] Read the handover document and check every claim
 - [x] Write the stories and scripts
-- [ ] Approve the scripts (chapters 1 and 2 approved 2026-12-29, chapters 3 and 4 on 2026-12-30)
-- [ ] Pick one art style for all five. Chapter 1 uses `"look": "epic"`, a grand hand-painted anime film, as the user asked
-- [ ] Pick the narrator. Chapter 1 has Pavan M (`HvtjkB4qXezhvD9lP84O`), the deepest of the ten measured, because the user asked for a heavy voice
-- [ ] Yes on the ElevenLabs credits, asked for each chapter. Chapter 1 took 569
+- [x] Approve the scripts (chapters 1 and 2 approved 2026-12-29, chapters 3 to 5 on 2026-12-30)
+- [x] Pick one art style for all five: `"look": "epic"`, a grand hand-painted anime film, as the user asked
+- [x] Pick the narrator: Pavan M (`HvtjkB4qXezhvD9lP84O`), the deepest of the ten measured, because the user asked for a heavy voice
+- [x] Yes on the ElevenLabs credits, asked for each chapter
 - [ ] Subtitles, captions and YouTube text for each chapter (chapters 1 to 4 done)
 
 ## Rules for every chapter
@@ -201,7 +201,7 @@ Two moments carry no voice at all, about 2 seconds each: Veerbhadra rising (shot
 
 **Caption note** Name the books. In the Devi Bhagavata Vishnu uses arrows. In the Mahabhagavata it is Sati's shadow form, Chaya Sati. The Shiva Purana says her body had turned to ash. Sati is born again as Parvati: a story for another time.
 
-**Changed** On 2026-12-30 the user asked for the Tandav with Sati's body and the Sudarshan Chakra, for this to be the last part, and to end with Shiva's dhyan and a closing line instead of the return as Parvati. Shot 14 of chapter 4 shows only a shawl and a flower. It has to show Sati lying there for the two to fit.
+**Changed** On 2026-12-30 the user asked for the Tandav with Sati's body and the Sudarshan Chakra, for this to be the last part, and to end with Shiva's dhyan and a closing line instead of the return as Parvati. Shot 14 of chapter 4 was repainted to match, but the version online went up before that and shows only her shawl and the flower.
 
 ---
 

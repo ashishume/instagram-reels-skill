@@ -25,6 +25,7 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 
 - First line of the Instagram caption: `Part 1: The Rise of Veerbhadra (Mahadev and Sati)`, then an empty line and the caption.
 - YouTube title: `Part 1: The Rise of Veerbhadra | He Is Not Kaal Bhairav #Shorts`, at most 100 characters. The same first line opens the description.
+- **The cover shows the part number too**, big enough to read in the profile grid: `PART 1`, `PART 2` and so on, above the title. The name of the series goes in the small line. This holds for every future series, whatever tool makes the cover.
 - The numbers come from the series list. A reel that is not part of a series gets no number.
 
 **All parts of a series stay in one folder** (the user's rule): `reels/<series>/part-<n>-<slug>/`, next to the series list, as in `reels/shiva-sati/part-1-veerbhadra/`. The commands still take just the slug.

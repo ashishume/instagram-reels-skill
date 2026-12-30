@@ -18,7 +18,7 @@ One file describes the whole reel. `reels/trends/instagram-live-million/reel.jso
  "lines": [ ... ],
  "tail": 1.8,                  // optional: seconds after the last word, e.g. 6 for an end card
  "end_card": {"shot": "s20c", "title": "...", "sub": "...", "note": "where to watch the rest", "covers": ["covers/output/cover-x.jpg"]},   // optional, only when the user asks for text on the video
- "cover": {"shot": "s03", "kicker": "Topic", "title": ["two short", "lines"]}
+ "cover": {"shot": "s03", "kicker": "Topic", "title": ["two short", "lines"], "part": 2}   // "part" only for a series: a big "PART 2" on the cover. A folder called part-2-<slug> sets it by itself
 }
 ```
 

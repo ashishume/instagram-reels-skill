@@ -42,6 +42,11 @@ def name(P):
     return re.sub(r'^part-\d+-', '', P.name)
 
 
+def part(P, c):
+    """The number a reel of a series shows on its cover: "part" in the cover's data, or the number in its folder's name. None for any other reel."""
+    m = re.match(r'part-(\d+)-', P.name); return c.get('part') or (m and int(m[1]))
+
+
 def shots(J):
     """Every line with a "shot" starts a new picture; a line without one stays on the picture before it. Its "cuts" follow as s03b, s03c ..."""
     return {f's{k:02}' + ('' if i == 0 else 'abcdefghij'[i]): (k, q) for k, l in enumerate(J['lines'], 1) if l.get('shot') for i, q in enumerate([l['shot'], *l.get('cuts', [])])}
@@ -89,6 +94,7 @@ def check(P, J):
         if x.get('sound') not in lib: bad.append(f'bed: unknown sound {x.get("sound")}')
     for f in {lib[x['sound']]['path'] for x in [*J.get('bed', []), *(x for l in J['lines'] for x in l.get('sfx', []))] if x.get('sound') in lib}:
         if not (REELS / f).exists(): bad.append(f'sound file missing: reels/{f}')
+    if (m := re.match(r'part-(\d+)-', P.name)) and J.get('cover', {}).get('part', int(m[1])) != int(m[1]): bad.append(f'"cover": "part" must be {m[1]}, as in the name of the folder')
     if J.get('cover', {}).get('shot') not in S: bad.append('"cover" needs a "shot" that exists, e.g. s01')
     for need in (MAYA, COMFY_PY):
         if not need.exists(): bad.append(f'missing {need}')
@@ -350,11 +356,13 @@ def end_card(im, t, c, covers):
 
 
 def cover(P, im, c):
-    """The hook on a real frame of the reel, inside the 3:4 crop of the profile grid."""
+    """The hook on a real frame of the reel, inside the 3:4 crop of the profile grid. A part of a series gets a big "PART 5" on top."""
     from PIL import ImageDraw, ImageFont
     font = lambda f, s: ImageFont.truetype(f'C:/Windows/Fonts/{f}', s); d = ImageDraw.Draw(im); L = c['title']; s = 96
     while max(font('georgiab.ttf', s).getlength(l) for l in L) > 820: s -= 4
-    h = 110 + len(L) * s * 1.18 + 40; y = 1640 - h; d.rounded_rectangle([80, y, 1000, 1640], 28, fill=CREAM); d.text((540, y + 58), c.get('kicker', '').upper(), font=font('segoeuib.ttf', 38), fill=(176, 84, 40), anchor='mm')
+    n = part(P, c); up = 44 if n else 0; h = 110 + up + len(L) * s * 1.18 + 40; y = 1640 - h; d.rounded_rectangle([80, y, 1000, 1640], 28, fill=CREAM)
+    if n: d.rounded_rectangle([360, y - 72, 720, y + 58], 65, fill=AMBER, outline=INK, width=6); d.text((540, y - 8), f'PART {n}', font=font('segoeuib.ttf', 84), fill=INK, anchor='mm')
+    y += up; d.text((540, y + 58), c.get('kicker', '').upper(), font=font('segoeuib.ttf', 38), fill=(176, 84, 40), anchor='mm')
     for i, l in enumerate(L): d.text((540, y + 110 + s * 1.18 * (i + .5)), l, font=font('georgiab.ttf', s), fill=INK, anchor='mm')
     for f in (P / f'output/cover-{name(P)}.jpg', REELS / f'covers/output/cover-{name(P)}.jpg'): f.parent.mkdir(parents=True, exist_ok=True); im.save(f, quality=94)
     print('cover', f)

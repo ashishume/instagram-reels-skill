@@ -40,6 +40,9 @@ def video(path):
 
 @lru_cache(4)
 def painting(name):
+    photo = P / 'frames/private' / f"{BY.get(name, {}).get('photo')}.png"           # the user's own photo, shown as it is
+    if photo.exists():                                                                  # photo_x: which part of a wide photo stays, 0 = left, 1 = right
+        im = Image.open(photo).convert('RGB'); w = min(im.width, round(im.height * 9 / 16)); x = round((im.width - w) * BY[name].get('photo_x', .5)); return im.crop((x, 0, x + w, im.height))
     f = P / 'frames' / f'{name}.png'
     if f.exists(): return Image.open(f).convert('RGB')
     n = [s['id'] for s in SHOTS].index(name) if name in BY else 0
@@ -48,9 +51,9 @@ def painting(name):
     d.text((540, 960), name, font=ImageFont.truetype(FONT, 70) if FONT else None, fill=(215, 220, 225), anchor='mm' if FONT else None); return im
 
 def moving(name, t, need):               # t: seconds since this painting came in
-    f = newest(name)
+    f = None if BY.get(name, {}).get('photo') else newest(name)
     if not f: return cover(painting(name), 1.02 + .05 * clamp(t / max(need, .1)))
-    fr, rate = video(f); speed = min(1., (len(fr) - 1) / rate / max(need, .1))     # slower only when the clip is too short
+    fr, rate = video(f); speed = BY.get(name, {}).get('speed') or min(1., (len(fr) - 1) / rate / max(need, .1))     # slower only when the clip is too short
     x = clamp(t * rate * speed, 0, len(fr) - 1); i = int(x); a = x - i
     return fr[i] if a < .06 or i + 1 >= len(fr) else Image.blend(fr[i], fr[i + 1], a)
 
@@ -127,19 +130,22 @@ def soft_text(im, draw):                 # text with a soft dark glow, so it can
 def words(im, t):
     for w in T['words']:
         if not w['from'] <= t < w['to']: continue
-        a = ease((t - w['from']) / .35) * (1 if w['to'] >= LENGTH else ease((w['to'] - t) / .3)); f = font(58); lines = ['']
+        a = ease((t - w['from']) / .35) * (1 if w['to'] >= LENGTH else ease((w['to'] - t) / .3)); f = font(w.get('size', 58)); lines = ['']
         for x in w['text'].split():
             if lines[-1] and f.getlength(lines[-1] + ' ' + x) > 800 * K: lines.append(x)
             else: lines[-1] = (lines[-1] + ' ' + x).strip()
-        if len(lines) == 2:              # two lines of about the same length
+        if '\n' in w['text']: lines = w['text'].split('\n')                                # the line break is set by hand
+        elif len(lines) == 2:              # two lines of about the same length
             ws = w['text'].split(); lines = min(([' '.join(ws[:i]), ' '.join(ws[i:])] for i in range(1, len(ws))), key=lambda l: max(map(f.getlength, l)))
         def draw(d):
-            for i, l in enumerate(lines): d.text((W / 2, (1420 + 76 * (i - (len(lines) - 1) / 2)) * K), l, font=f, fill=255, anchor='mm')
+            for i, l in enumerate(lines): d.text((W / 2, (w.get('y', 1420) + 1.31 * w.get('size', 58) * (i - (len(lines) - 1) / 2)) * K), l, font=f, fill=255, anchor='mm')
             if w.get('month'): d.text((W / 2, 340 * K), w['month'], font=font(44), fill=255, anchor='mm')
-        lay, glow = soft_text(im, draw); im = Image.composite(Image.new('RGB', im.size, (8, 14, 22)), im, glow.point(lambda v: int(v * .62 * a))); im = Image.composite(Image.new('RGB', im.size, (255, 252, 244)), im, lay.point(lambda v: int(v * a)))
+        lay, glow = soft_text(im, draw); im = Image.composite(Image.new('RGB', im.size, (8, 14, 22)), im, glow.point(lambda v: int(v * w.get('glow', .62) * a))); im = Image.composite(Image.new('RGB', im.size, (255, 252, 244)), im, lay.point(lambda v: int(v * a)))
     v = level(t)
     if v is None or t >= BY['end_pov']['start']: return im
-    x, y, w, h = [q * K for q in (505, 388, 62, 28)]; colour = (232, 84, 72) if v <= 12 else (240, 200, 80) if v <= 24 else (255, 252, 244); d = ImageDraw.Draw(im)
+    x, y, w, h = [q * K for q in (505, 388, 62, 28)]; colour = (232, 84, 72) if v <= 12 else (240, 200, 80) if v <= 24 else (255, 252, 244)
+    shade = Image.new('L', im.size); ImageDraw.Draw(shade).rounded_rectangle((x - 5 * K, y - 5 * K, x + w + 11 * K, y + h + 5 * K), 10 * K, fill=110)      # so it can be seen on a bright sky
+    im = Image.composite(Image.new('RGB', im.size, (8, 14, 22)), im, shade.filter(ImageFilter.GaussianBlur(7 * K))); d = ImageDraw.Draw(im)
     d.rounded_rectangle((x, y, x + w, y + h), 7 * K, outline=colour, width=max(1, round(3 * K))); d.rectangle((x + w + 2 * K, y + 9 * K, x + w + 6 * K, y + h - 9 * K), fill=colour); d.rectangle((x + 6 * K, y + 6 * K, x + 6 * K + (w - 12 * K) * max(v, 4) / 100, y + h - 6 * K), fill=colour)
     return im
 
@@ -162,10 +168,12 @@ def chunk(job):
     return path
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--draft', action='store_true'); ap.add_argument('--stills', nargs='+', type=float); ap.add_argument('--sheet', action='store_true'); ap.add_argument('--workers', type=int, default=4); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--draft', action='store_true'); ap.add_argument('--stills', nargs='+', type=float); ap.add_argument('--sheet', action='store_true'); ap.add_argument('--to', type=float, default=LENGTH, help='stop here, for a first part to look at'); ap.add_argument('--workers', type=int, default=4); a = ap.parse_args()
     if a.draft and K == 1: os.environ['RECAP_SCALE'] = '.5'; os.execv(os.sys.executable, [os.sys.executable, *os.sys.argv]) if os.name != 'nt' else os.sys.exit(__import__('subprocess').call([os.sys.executable, *os.sys.argv]))
     out = P / 'output'; out.mkdir(exist_ok=True)
     for s in SHOTS:
+        if s['start'] >= a.to: break
+        if s.get('photo') and (P / 'frames/private' / f"{s['photo']}.png").exists() or s.get('real', {}).get('style') == 'all' and (P / 'private/cut' / s['real']['file']).exists(): continue
         need = [] if s.get('screen') or s['id'] == 'aug_hills' else ([] if newest(s['id']) else ['clip'])
         if s['id'] != 'aug_hills' and not (P / 'frames' / f"{s['id']}.png").exists(): need.append('painting')
         if s.get('real') and not (P / 'private/cut' / s['real']['file']).exists(): need.append('your clip ' + s['real']['file'])
@@ -177,7 +185,7 @@ def main():
         w, h = 216, 384; page = Image.new('RGB', (w * 8, h * -(-len(ims) // 8)))
         for i, im in enumerate(ims): page.paste(im.resize((w, h)), (w * (i % 8), h * (i // 8)))
         page.save(out / 'sheet.jpg', quality=88); print(out / 'sheet.jpg'); return
-    total = round(LENGTH * FPS); cuts = [round(s['start'] * FPS) for s in SHOTS] + [total]
+    total = round(a.to * FPS); cuts = [c for s in SHOTS if (c := round(s['start'] * FPS)) < total] + [total]
     jobs = [(x, y, out / f'.part{i:02d}.mp4') for i, (x, y) in enumerate(zip(cuts, cuts[1:]))]
     with ProcessPoolExecutor(a.workers) as ex: parts = list(ex.map(chunk, jobs))
     dst = out / ('recap-2026-draft.mp4' if K < 1 else 'recap-2026-silent.mp4')

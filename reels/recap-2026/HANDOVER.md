@@ -1,9 +1,17 @@
 # Handover: 2026 Recap (for Claude on the PC)
 
-A 62-second, hand-painted anime reel. A boy opens his phone at night, taps **2026 Recap**, and falls into his year. The sea carries the story from month to month. The words and the pictures are agreed with the user: see [script/SCRIPT.md](script/SCRIPT.md).
+A 76-second, hand-painted anime reel. A boy opens his phone at night, taps **2026 Recap**, and falls into his year. The sea carries the story from month to month. The words and the pictures are agreed with the user: see [script/SCRIPT.md](script/SCRIPT.md).
 
-**What is done:** script, timings, 21 picture prompts, 18 video prompts, and the scripts that prepare the files, build the film and mix the sound.
-**What is left, on the PC:** paint, animate, find the music, build, review.
+## Where it stands (2027-01-01, made on the PC). This goes before anything below
+
+- **Painted:** all pictures (they stay on the PC). **Animated:** every painted shot except `ny_sky`, whose render the user stopped. It takes about 8 minutes: `python h3.py ny_sky`. Until then `build.py` zooms slowly over the painting. `ny_lantern` is finished but nobody has looked at it yet.
+- **Animation is MiniMax H3, not LTX** (the user's choice): `python h3.py <shot>`, or `<shot>=7` for another take with seed 7. Free, about 6 minutes a clip. `clips.py` (LTX) is only a fallback.
+- **The user's own material is shown as it is:** `feb.mp4`, `march.mp4` and `august_hills.mp4` for their whole shots, and the June and boat photos (`"photo"` in `timeline.json`). They are not painted and were not sent to Codex.
+- **Words:** made more motivating at the user's wish, with a New Year ending. The user has not approved the whole list yet.
+- **Song:** Outro by M83 from 2:18, fading in at 2.6 s when we see the phone in his hands (the user wrote "2.18secs"; not confirmed). `sound.py --song` mixes a copy in for listening on this PC only. The finished video stays without it, and the song is added in Edits. This replaces the four pieces of music planned below.
+- **Left:** `ny_sky`, a full build (`build.py`, then `sound.py`), rain and sea sounds if the user wants them, cover, captions, `share_reel.py add`.
+
+**What was done on the Mac:** script, timings, 21 picture prompts, 18 video prompts, and the scripts that prepare the files, build the film and mix the sound.
 
 Tested on the Mac with made-up test files: file import (including HDR and rotation), the whole film with placeholder pictures, the water transition, the phone screen, the sound mix, the silence and the drop. **Not tested:** real paintings, LTX clips, the user's real files, and anything on Windows.
 
@@ -104,16 +112,16 @@ The bird from February comes back in July, October and December, and as a dot in
 
 ## 6. Where this reel differs from the house rules
 
-- **Music is built in**, because the user asked for a dark drop in April, sad music in May and calm for October, and these have to hit exact moments. So no second song on Instagram. `music.txt` should say that.
-- **English words, no voice.** The lines are the user's own. Do not translate, shorten or correct them.
+- **The silence and the boom in April are built in.** The song is not, see the top of this page. `music.txt` should give its start point: 2:18 of the song at 2.6 s of the film.
+- **English words, no voice.** Do not translate or change them without asking.
 - **24 fps**, like Pahadi Rider, because the clips are 24 fps.
 - Still in force: words inside the safe area (already set), no whooshes, chimes or bells, and the user posts by hand.
 
 ## 7. Ask the user
 
-1. Is it fine to send the June and boat photos to Codex? (before `jun` and `aug`)
-2. Do the friends in `august.MOV` agree to be seen for a second? If not, delete the `aug_hills` line in `timeline.json`.
-3. Which music? If it costs ElevenLabs credits, say how many first.
+1. Are the new words fine, and does the song start at 2:18 or at 2.18 seconds?
+2. Do the family and friends agree to be seen (June photo, boat photo, `august.MOV`)? If not, delete the `aug_hills` line in `timeline.json`.
+3. Rain and sea sounds under the song, or only the song?
 4. Is there a Durga Puja photo or clip of their own? It could replace or guide `oct`.
 5. The caption: this one is personal. Should it name `@daily_fictions`, as the other reels do?
 

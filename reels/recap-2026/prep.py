@@ -13,8 +13,8 @@ from PIL import Image, ImageOps
 P = Path(__file__).resolve().parent; SRC, CUT, REF = P / 'private', P / 'private/cut', P / 'frames/private'
 W, H, FPS = 1080, 1920, 24
 VIDEOS = {  # original: (cut name, start, seconds, {picture: second in the original})
-  'Feb.mov':    ('feb.mp4', 1.0, 3.0, {'feb_start': 2.3, 'you_feb': 5.5}),                  # bird overhead; the painting takes over at 2.3
-  'march.MOV':  ('march.mp4', 2.0, 3.0, {'march_start': 3.2, 'you_march': 8.5}),            # the foam reaches him at about 4.0
+  'Feb.mov':    ('feb.mp4', 1.0, 3.7, {'feb_start': 2.3, 'you_feb': 5.5}),                  # bird overhead; the painting takes over at 2.3
+  'march.MOV':  ('march.mp4', 2.0, 4.9, {'march_start': 3.2, 'you_march': 8.5}),            # the foam reaches him at about 4.0
   'august.MOV': ('august_hills.mp4', 84.2, 2.2, {}),                                        # an arm points at the hills
 }
 STILLS = {'June': 'june', 'July': 'boat'}

@@ -59,7 +59,7 @@ def cards(text):
 
 def split(x, lines, hw):
     """Cut one recording of the whole script into its lines: the heard words say roughly where, the longest silence near there says exactly."""
-    bare_ = lambda s: re.sub(r'[\W\d_]|[\u093c\u0901\u0902]', '', s.lower()); A = ''.join(bare_(l['say']) for l in lines); B, at = '', []
+    bare_ = lambda s: re.sub(r'[^\w\u0900-\u0963]|[\d_\u093c\u0901\u0902]', '', s.lower()); A = ''.join(bare_(l['say']) for l in lines); B, at = '', []
     for w in hw:
         b = bare_(w.word); at += [w.start + (w.end - w.start) * i / max(1, len(b)) for i in range(len(b))]; B += b
     xs, ys = [0], [0.]
@@ -130,7 +130,7 @@ def main():
         xs.append(1.); ys.append(d); C = cards(l.get('sub') or l['say']); size = [sum(len(w) + 1 for w, _ in c) for c in C]; at = np.concatenate([[0], np.cumsum(size)[:-1]]) / sum(size)
         st = [t + float(np.interp(p, xs, ys)) for p in at]
         tl.append(dict(start=round(t, 2), end=round(t + d, 2), cards=[dict(start=round(s, 2), end=round(e, 2), words=c) for s, e, c in zip(st, st[1:] + [t + d], C)]))
-        gap = l.get('pause', .35) if n < len(J['lines']) else TAIL; out += [x, np.zeros(int(gap * SR), np.float32)]; t += d + int(gap * SR) / SR
+        gap = l.get('pause', .35) if n < len(J['lines']) else J.get('tail', TAIL); out += [x, np.zeros(int(gap * SR), np.float32)]; t += d + int(gap * SR) / SR
     sf.write(a.reel / 'audio/voice.wav', np.concatenate(out), SR)
     (a.reel / 'audio/timeline.json').write_text(json.dumps(dict(voice=voice, duration=round(t, 2), lines=tl), ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'voice {voice}, {t:.1f} s'); [print(f'CHECK line {n}: only {p["match"]:.0%} understood. Heard: {p["heard"]}') for n, p in weak]

@@ -1,6 +1,7 @@
 """Put a finished reel in the shared Google Drive folder, so the Mac, the PC and the phone all have it.
 
   share_reel.py add <slug>                       copy the video, cover and captions to Reels/Ready to post/<name>
+                                                 (output/<slug>-v2.mp4 goes into the same folder)
   share_reel.py status <name> [instagram|youtube]  before any upload: is it there, and is it posted already
   share_reel.py done <name> instagram|youtube    note where it was posted; after both, its files are deleted and
                                                  only the links stay, in Reels/Posted
@@ -145,6 +146,8 @@ def add(a):
         if not (to / video.name).exists() and size > free:
             sys.exit(f'Not enough space: the video is {size / 1e6:.0f} MB and {free / 1e6:.0f} MB is free')
         print(f'  {video.name}: {copy(video, to / video.name)}, {size / 1e6:.0f} MB')
+        for more in sorted(video.parent.glob(f'{name}-v[0-9].mp4')):      # a second version goes next to the first
+            print(f'  {more.name}: {copy(more, to / more.name)}, {more.stat().st_size / 1e6:.0f} MB')
     if cover:
         print(f'  cover.jpg: {copy(cover, to / "cover.jpg")}')
     for file, text in texts.items():

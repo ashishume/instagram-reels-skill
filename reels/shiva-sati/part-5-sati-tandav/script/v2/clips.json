@@ -1,0 +1,62 @@
+{
+ "t2": {
+  "first": "t2.png",
+  "last": "t2_end.png",
+  "seed": 21,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Lord Shiva hangs at the highest point of a mighty leap in front of the burning sun, then falls faster and faster straight down towards the snowy summit, hair and shawl streaming upwards, and lands with both feet at once in a deep wide stance. At the impact the summit bursts open in a star of glowing cracks and a huge round wave of snow, rocks and golden dust explodes outwards. The camera falls with him and shakes at the impact. After the landing he lifts his head, rocks and dust keep flying. All the time his very long black hair stays loose and wild, never tied up, his eyes glow gold, his skin and both sides of his hands keep the same pale ash-blue colour, and Sati sleeps with closed eyes, held firmly on his shoulder, her long red shawl with golden border flying. Exactly two arms and two legs, correct anatomy, sharp clean lines. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "t1": {
+  "first": "t1.png",
+  "last": "t1.png",
+  "seed": 31,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Lord Shiva dances the furious Tandava in the great ring of roaring fire: he stamps the lifted foot down, whips his whole body round on one foot in two very fast, complete spins, the hair, the red shawl and the tiger skin flying out in a wide circle, stamps again and swings his leg up high across his body into the same proud Nataraja pose as at the start, arm stretched out. The ring of flames roars and turns, embers and snow whirl up around his foot. The camera moves in a fast low arc around him. All the time his very long black hair stays loose and wild, never tied up, his eyes glow gold, his skin and both sides of his hands keep the same pale ash-blue colour, and Sati sleeps with closed eyes, held firmly on his shoulder, her long red shawl with golden border flying. Exactly two arms and two legs, correct anatomy, sharp clean lines. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "t5": {
+  "first": "t5.png",
+  "last": "t5_end.png",
+  "seed": 51,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Lord Shiva, as tall as the sky, dances above the snow-covered Himalaya. He swings his raised arm down and out to the side, hops with great power from one foot to the other and stamps down on the mountains; at the stamp the peaks burst, snow, rocks and golden dust shoot up, a shock wave runs through the sea of clouds. His other knee swings up high to the other side, hair and shawl sweep across to the other side. The wheel of fire turns, stars race past. All the time his very long black hair stays loose and wild, never tied up, his eyes glow gold, his skin and both sides of his hands keep the same pale ash-blue colour, and Sati sleeps with closed eyes, held firmly on his shoulder, her long red shawl with golden border flying. Exactly two arms and two legs, correct anatomy, sharp clean lines. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "t6": {
+  "first": "t6_start.png",
+  "last": "t6.png",
+  "seed": 61,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Very close at the ground. The strong ash-blue foot with the golden bell anklet is lifted high, then slams down on the stone floor with enormous force. At the moment of the impact the floor bursts, black cracks with golden light race out in a star over the whole floor towards the camera, stone slabs tilt up, sharp splinters and sand-coloured dust fly outwards in a ring, the bells swing. The camera shakes at the impact. One single foot, five toes. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "m1": {
+  "first": "t1.png",
+  "size": [
+   256,
+   448
+  ],
+  "length": 345,
+  "seed": 71,
+  "prompt": "A dancer dances in a ring of fire while a huge drum ensemble plays, one continuous shot. Audio: an epic, thunderous Indian percussion piece for the Tandava of Shiva, instrumental, cinematic studio recording: a very deep booming taiko-like drum on every main beat, fast driving dhol and mridangam patterns, rattling damaru rolls, bright temple bells and one long deep conch call at the start. Steady tempo, about 110 beats per minute, energy rising to the end. No voice, no singing, no speech, no wind noise."
+ },
+ "t4": {
+  "first": "t4.png",
+  "last": "t4.png",
+  "seed": 41,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Seen exactly from above. Lord Shiva whirls round and round on the round stone summit like a spinning wheel, very fast, two complete turns, always in the exact centre of the picture. His long hair and the red shawl whirl around him in two great spirals, the circle of fire spins and throws sparks outwards, the clouds below rotate slowly the other way. At the end he is in the same position as at the start. All the time his very long black hair stays loose and wild, never tied up, his eyes glow gold, his skin and both sides of his hands keep the same pale ash-blue colour, and Sati sleeps with closed eyes, held firmly on his shoulder, her long red shawl with golden border flying. Exactly two arms and two legs, correct anatomy, sharp clean lines. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "t7": {
+  "first": "t7.png",
+  "seed": 81,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. The strong ash-blue hand twists the damaru drum fast left and right, the two knotted red cords whip round and strike both drum skins again and again in a quick rhythm; with every beat a golden ring of sound shoots out through the clouds and sparks spring off. The long black hair whirls past below. The hand always holds the drum by its narrow waist, five fingers, the same pale ash-blue skin. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "t3": {
+  "first": "t3.png",
+  "seed": 91,
+  "prompt": "Hand-painted Japanese anime fantasy film, epic action scene with powerful, fluid, full hand-drawn animation, rich painted detail and glowing golden light, exactly the painting style of the first picture. Close view. Lord Shiva throws his head from one side to the other in the dance and cries out in grief and fury to the sky, his golden eyes blaze brighter, tears of light fly off, his long hair whips across the picture, walls of fire roar up behind him and sparks race past the camera, which pushes in towards his face. All the time his very long black hair stays loose and wild, never tied up, his eyes glow gold, his skin and both sides of his hands keep the same pale ash-blue colour, and Sati sleeps with closed eyes, held firmly on his shoulder, her long red shawl with golden border flying. Exactly two arms and two legs, correct anatomy, sharp clean lines. Audio: thunderous, fast Indian dhol and mridangam drums, a rattling damaru, temple bells and deep booming drum hits on every step, no voice, no singing."
+ },
+ "m2": {
+  "first": "t1.png",
+  "size": [
+   256,
+   448
+  ],
+  "length": 345,
+  "seed": 72,
+  "prompt": "A dancer dances in a ring of fire while a huge drum ensemble plays, one continuous shot. Audio: an epic, thunderous Indian percussion piece for the Tandava of Shiva, instrumental, cinematic studio recording: a very deep booming taiko-like drum on every main beat, fast driving dhol and mridangam patterns, rattling damaru rolls, bright temple bells and one long deep conch call at the start. Steady tempo, about 110 beats per minute, energy rising to the end. No voice, no singing, no speech, no wind noise."
+ }
+}

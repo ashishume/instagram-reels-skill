@@ -1,6 +1,6 @@
-# Uploading to Instagram (only when the user asks)
+# Preparing a reel for Instagram and YouTube
 
-Never upload on your own. Uploading publishes content, so it happens only when the user asks for this reel.
+**The user posts by hand (their rule, since 2026-12-30).** Never upload, and don't offer to. Use this file for the captions, the cover and the song, and put everything in the shared folder. The upload steps below are kept only in case the user asks for uploads again.
 
 ## First: the shared folder and the duplicate check
 
@@ -30,9 +30,10 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
   2. A "watch till the end" line.
   3. Optionally, one teaser of what the reel covers, without the answer (e.g. "Plus: concentrate vs isolate").
   4. "Save this and send it to the friend who …": a save and share line.
-  5. **"Follow @daily_fictions for more …"** in every Instagram caption. This is the only page a caption names. If a saved caption says to follow any other page (`@aaashishdev`, `@daily_new_stories9`, `@axpolabs` …), change it to `@daily_fictions` before showing or posting it. Use another page only if the user asks for it for that reel. This is about the caption only: the account that posts is still `aaashishdev`.
+  5. **"Follow @daily_fictions for more …"** in every Instagram caption. This is the only page an Instagram caption names (the YouTube description names the YouTube channel instead). If a saved caption says to follow any other page (`@aaashishdev`, `@daily_new_stories9`, `@axpolabs` …), change it to `@daily_fictions` before showing or posting it. Use another page only if the user asks for it for that reel. This is about the caption only: the account that posts is still `aaashishdev`.
   6. "Not medical advice." for health topics.
   7. 5 English hashtags: popular, high-reach tags for the story's category (horror, mythology, crime, health, money …), plus one for the exact topic. No brand names anywhere.
+  - **A series:** the part number and the name come before everything else, e.g. `Part 1: The Rise of Veerbhadra (Mahadev and Sati)`, as the first line of the Instagram caption, at the start of the YouTube title and as the first line of its description (the user's rule, see CLAUDE.md).
 - **Language:** always English, for the caption and the hashtags, even when the voiceover is Hindi or Hinglish. Natural, with no hype words (see [writing-style.md](writing-style.md)).
 
 ## YouTube title and description (always)
@@ -40,7 +41,7 @@ Both computers do this before any upload, to YouTube or Instagram. Run `share_re
 Whenever you give a caption, also give a YouTube Shorts title and description, without being asked. Both are in English and follow the same rules: tease, never give the answer, no brand names.
 
 - **Title:** under 100 characters, with the words people search for (the place, person or topic) near the front, ending in `#Shorts`.
-- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), "Follow @daily_fictions on Instagram for more …" (the same rule as the caption: no other page), then 3–5 of the same category hashtags.
+- **Description:** 2–4 short lines (the hook, what the story covers, whether it is folklore, scripture or fact), "Follow https://www.youtube.com/@axpolabs for more …" (the user's rule: on YouTube always this channel, no other page), then 3–5 of the same category hashtags.
 
 ## Flow
 

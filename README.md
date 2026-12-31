@@ -24,7 +24,7 @@ The skill covers:
 | `references/subtitles.md` | Hinglish captions and Instagram safe zones |
 | `references/production.md` | Picking a style, building, review, folder layout |
 | `references/lemo-styles.md` | All 99 Lemo-Opuscar styles, with demo films and posters, for picking a look |
-| `references/instagram-upload.md` | Uploading to Instagram, only when the user asks |
+| `references/instagram-upload.md` | How captions, covers and music are prepared for Instagram. The user posts by hand |
 | `scripts/post_reel.py` | Checks a finished video and its caption before posting, and records what was posted in `reels/posted.json` |
 
 ## Repo layout
@@ -46,6 +46,8 @@ reels/pahadi-rider/            the old-rider series: SERIES.md (plan, locked cha
                                and one folder per reel
 skills/trend-reel/             trending topics to finished reel, typed as /trend-reel
 reels/trends/<slug>/           one folder per trend reel: reel.json, script/ (facts and captions), CREDITS
+reels/shiva-sati/              the Mahadev and Sati series: SERIES.md, FACTCHECK.md and one folder per part,
+                               part-1-veerbhadra to part-5-sati-tandav
 voiceovers/                    voice files supplied for some reels (local only, not committed)
 ```
 
@@ -90,7 +92,7 @@ Needs Python with numpy, scipy, soundfile, opencv and Pillow, plus ffmpeg.
 | `kurma-avatar` | Dashavatara 02: The Mountain That Sank | Leather puppet | Built, cover made |
 | `varaha-avatar` | Dashavatara 03: The Day Earth Disappeared | Leather puppet | Built, cover made |
 | `parashurama-avatar` | Dashavatara 06: The Son Who Brought His Mother Back | Leather puppet | Posted |
-| `shiva-sati` | Mahadev and Sati, 6 chapters: opens with the rise of Veerbhadra, then goes back to show why Shiva was so furious. Shakti Peeths planned next | Not chosen yet | Script drafts and to-do list in `SERIES.md` |
+| `shiva-sati` | Mahadev and Sati, 5 parts: opens with the rise of Veerbhadra, goes back to show why Shiva was so furious, and ends with his Tandav and the Shakti Peethas | Hand-painted anime film | Parts 1 to 4 posted, part 5 made and not posted yet. Links in `SERIES.md` |
 | `gandhari-curse` | Gandhari's curse on Krishna | Leather puppet | Script and puppets, cover made |
 | `krishna-and-jara` | Krishna forgives the hunter Jara | Leather puppet (proposed) | Script only on main; build code on branch `claude/project-thread-s5w58i`, never rendered |
 | `protein-powder-file` | What protein powder is, concentrate vs isolate, steroid and kidney myths | Halftone Dossier | Built, cover made |

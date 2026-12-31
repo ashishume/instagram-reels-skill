@@ -1,0 +1,157 @@
+{
+ "hook_at": 6.95,
+ "hook_from": 4.82,
+ "shift_a": 10.5,
+ "back_at": 10.4,
+ "shift_b": 4.58,
+ "duck": 12,
+ "opening": [
+  {
+   "pic": "t2",
+   "t": 0,
+   "clip": "t2_00001_.mp4",
+   "from": 1.24,
+   "speed": 1.2,
+   "hits": [
+    1.1
+   ]
+  },
+  {
+   "pic": "t1",
+   "t": 2.3,
+   "clip": "t1_00001_.mp4",
+   "from": 0.35,
+   "speed": 1.25
+  },
+  {
+   "pic": "t5",
+   "t": 4.3,
+   "clip": "t5_00001_.mp4",
+   "from": 0.25,
+   "speed": 1.2,
+   "hits": [
+    0.8
+   ]
+  },
+  {
+   "pic": "t3",
+   "t": 6.7,
+   "clip": "t3slow_00001_.mp4",
+   "from": 0.15
+  }
+ ],
+ "dance": [
+  {
+   "pic": "t6",
+   "t": 34.1,
+   "clip": "t6_00001_.mp4",
+   "from": 0.025,
+   "speed": 0.7,
+   "hits": [
+    1.25
+   ]
+  },
+  {
+   "pic": "t7",
+   "t": 35.75,
+   "clip": "t7_00001_.mp4",
+   "from": 0.45
+  },
+  {
+   "pic": "t4",
+   "t": 37.35,
+   "clip": "t4_00001_.mp4",
+   "from": 0.45,
+   "speed": 1.2
+  },
+  {
+   "pic": "t1",
+   "t": 38.95,
+   "clip": "t1_00001_.mp4",
+   "from": 2.0,
+   "speed": 1.3
+  },
+  {
+   "pic": "t2",
+   "t": 40.55,
+   "clip": "t2_00001_.mp4",
+   "from": 1.12,
+   "speed": 1.2,
+   "hits": [
+    1.2
+   ]
+  },
+  {
+   "pic": "t3",
+   "t": 42.95,
+   "clip": "t3_00001_.mp4",
+   "from": 3.55
+  }
+ ],
+ "five": [
+  {
+   "pic": "t5",
+   "t": 44.15,
+   "clip": "t5_00001_.mp4",
+   "from": 0.3,
+   "hits": [
+    0.91
+   ]
+  }
+ ],
+ "sfx0": [
+  {
+   "sound": "falling-rock",
+   "at": -5.9,
+   "db": -21,
+   "for": 1.6
+  }
+ ],
+ "sfx4_until": 2,
+ "sfx4": [
+  {
+   "sound": "falling-rock",
+   "at": 5.97,
+   "db": -19,
+   "for": 1.6
+  },
+  {
+   "sound": "falling-rock",
+   "at": 12.37,
+   "db": -20,
+   "for": 1.8
+  }
+ ],
+ "sfx5": [
+  {
+   "sound": "rockslide",
+   "at": 0.05,
+   "db": -24,
+   "for": 4
+  }
+ ],
+ "sfx6": [
+  {
+   "sound": "rockslide",
+   "at": 0,
+   "db": -25,
+   "for": 3
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/song-open.wav",
+   "at": 0,
+   "db": -11,
+   "out": 0.6
+  },
+  {
+   "file": "audio/song-dance.wav",
+   "at": 35.35,
+   "db": -11,
+   "for": 20.55,
+   "in": 0.02,
+   "out": 2.6
+  }
+ ]
+}

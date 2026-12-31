@@ -1,0 +1,1027 @@
+{
+ "slug": "sati-tandav",
+ "trend": "Mahadev and Sati, part 5: The Tandav (Mahabhagavata Purana 11, Brihaddharma Purana, Devi Bhagavata Purana 7.30, Bhagavata Purana 4.6-4.7). Script and sources: reels/shiva-sati",
+ "lang": "hi",
+ "look": "epic",
+ "crf": 24,
+ "recording": "audio/hook.mp3 and audio/narration.mp3",
+ "tail": 7.0,
+ "cast": {
+  "shiva": "Full-body portrait of Lord Shiva as a calm, kind ascetic: a tall, strong man with pale ash-blue skin, long black matted hair piled up in a topknot with a thin silver crescent moon in it, a closed third eye as a thin vertical line on his forehead under three pale ash stripes, half-closed gentle eyes and a soft smile, clean-shaven. A small quiet cobra rests around his neck, strings of brown rudraksha beads, a tiger skin wrapped around his waist, a tall silver trident held upright beside him. One head, two arms. He stands facing us, seen in full from head to bare feet. Plain bright pale-gold dawn mist and snowy mountains far behind.",
+  "daksha": "Full-body portrait of Prajapati Daksha, a proud ancient Indian patriarch and king of about sixty: broad and upright, warm light-brown skin, a stern, haughty face with sharp eyebrows, a neat long grey beard and moustache, a tall ornate gold crown set with red stones, a cream-white silk dhoti with a wide maroon border, a maroon silk shawl over one shoulder, a sacred thread, heavy gold necklaces and rings. One hand holds a small golden ladle for the fire offering. He stands facing us with his chin raised, seen in full from head to bare feet. Plain bright sunlit pillared hall behind. Only one person.",
+  "sati": "Full-body portrait of the goddess Sati as a grown woman of about twenty-five: a graceful, gentle, strong and beautiful Indian princess with glowing golden-brown skin, large calm dark eyes, a soft oval face, a small red dot on her forehead, long black hair in one thick braid with a red hibiscus flower tucked above her ear and a few loose strands. She is fully and modestly dressed: a marigold-yellow long-sleeved blouse up to the neck, a long red silk sari with a wide gold border covering her from shoulder to ankle, a red shawl over her shoulders, small gold earrings, a simple gold necklace, bangles and anklets. She stands facing us with a gentle, wise smile, seen in full. Plain bright palace garden with white marble behind. Only one person.",
+  "devi": "Full-body portrait of the great Goddess Shakti in her divine form: a majestic, beautiful, fully and modestly dressed Indian goddess with deep dusky-blue skin that glows softly from within, large calm eyes with a warm reddish-gold light, long loose flowing black hair, a tall golden crown with a small crescent. She has exactly four arms: one hand holds a blue lotus, one holds a golden sword pointed down, one is raised in blessing, one is open towards us. She wears a deep red silk sari with a wide gold border covering her from shoulder to ankle, gold jewellery and a garland of red hibiscus. She sits upright on a calm, noble golden lion that stands on a bright cloud. A great soft golden halo behind her. Powerful, motherly and dignified. Plain bright golden sky. Only one person and one lion.",
+  "nandi": "Full-body portrait of Nandi, the loyal guardian of Lord Shiva: a tall, broad, powerful and noble being with the strong body of a man and the calm white head of a bull, with curved golden-tipped horns, large dark honest eyes and soft ears. Fully dressed in a saffron dhoti and a deep blue shawl, a broad gold collar with small bells, rudraksha beads, gold armbands, three pale ash stripes on his forehead, a tall golden staff in one hand. One head, two arms, two legs. Dignified and gentle, not a monster. He stands facing us, seen in full from head to feet. Plain bright snowy mountains behind. Only one person.",
+  "veerbhadra": "Full-body portrait of Veerbhadra, the giant warrior born from Shiva's anger: an immensely tall, powerful man with deep storm-blue skin, a fierce, noble face with a thick black moustache and short beard, three glowing amber eyes (the third upright on his forehead), long wild black matted hair that rises and glows copper at the tips like embers. He wears a tiger skin, a dark copper breastplate, heavy gold anklets with bells, gold armbands, a garland of simple round pale beads, and holds one huge copper trident upright. One head, two arms in this picture. Fierce but dignified, a divine guardian and not a monster, no fangs, no blood, no skulls. He stands facing us, seen in full from head to bare feet, from slightly below. Plain bright saffron and copper sky behind. Only one person.",
+  "narada": "Full-body portrait of the sage Narada: a slim, ageless, clean-shaven Indian man with fair golden skin, expressive dark eyes, black hair tied up in a high topknot wound with white flowers, a thin yellow sandal-paste mark on his forehead, a plain saffron dhoti and a light yellow shawl, flower garlands, a sacred thread, and a long wooden veena held against his shoulder. He looks serious and sad. He stands facing us, seen in full from head to bare feet. Plain bright pale morning mist behind. Only one person.",
+  "brahma": "Full-body portrait of Lord Brahma, the creator: a dignified old god with warm golden skin, exactly four faces around one head (one facing us, one at each side, the fourth hardly visible behind), each with a long white beard and a small golden crown. Exactly four arms, holding a small water pot, prayer beads, a palm-leaf book without writing and a lotus. White and pale-red silk robes, gold jewellery. He stands on an open pink lotus, seen in full, with a thoughtful, worried, kind face. Plain bright pale-gold sky with soft clouds behind. Only one person.",
+  "ruin": "Only an object, no people: the tall ornate gold crown with red stones from the attached picture lies on its side on the bright, dusty, cracked stone floor of the ruined hall, large in the picture, seen from low down. Behind it, out of focus, the cold square altar with a thin thread of smoke and broken sandstone pillars. Soft golden light. No person, no body, no blood.",
+  "kailash": "Snow-white Mount Kailash in quiet golden evening light, very wide. In front on the left, on a wide flat white rock with a tiger skin, sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture, seen in full, cross-legged, calm and peaceful with closed eyes. The place beside him is empty: only one red hibiscus flower lies there on a folded red silk shawl. Far below on the right, small on a long winding snowy path, the sage Narada, exactly the same man as in the second attached picture, with topknot, saffron cloth and veena, climbs up towards him with a bowed head. Only two people.",
+  "vishnu": "Full-body portrait of Lord Vishnu: a tall, calm, majestic Indian god with deep clear blue skin, a noble, gentle clean-shaven face, large kind eyes, a tall golden crown with a peacock feather, long black wavy hair, gold earrings, a garland of forest flowers, bright yellow silk around the hips and a long golden shawl over his shoulders, golden armlets. Four arms: the upper right hand has one raised finger with a shining golden spinning disc with a fine toothed edge, the upper left hand holds a white conch, the lower left hand a lotus, the lower right hand is open in blessing. He stands on a white cloud in a luminous blue and gold sky. Only one person.",
+  "tandav": {
+   "picture": "A key portrait for a grand animated film. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), dances the great cosmic Tandava, seen in full from slightly below: standing on one bent leg with the other leg lifted high across, his body turned with enormous power, one arm stretched wide, all of his very long black matted hair loose and flying out in a wide circle. Over his left shoulder, held safely and tenderly by his arm, lies Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace: her eyes closed, peaceful as if asleep, her head resting on his shoulder, her very long red shawl streaming in a great curve through the air. His face is full of grief and power, his eyes glow golden. Exactly two arms and two legs for him. Around them a wide ring of golden fire, behind them a copper and deep blue sky. Only these two figures.",
+   "refs": [
+    "shiva",
+    "sati"
+   ]
+  },
+  "goat": {
+   "picture": "Full-body portrait of Daksha after he was given new life: the strong upright body, cream silk robe with gold border, maroon shawl and golden jewellery of the king in the attached picture, but with the noble, dignified white head of a goat, with two long curved horns, soft ears, a long grey beard and large, wise, sad, human-like dark eyes. No crown. Humble posture, his hands folded in front of his chest. Not funny and not frightening: solemn and touching, like a figure in a sacred story. A bright sandstone hall and blue sky behind him. Only one person.",
+   "refs": [
+    "daksha"
+   ]
+  },
+  "s04_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he is now standing at his full height on both legs, seen in full, still holding her in both arms with her head on his shoulder. His topknot is open and all his long black hair flies wildly to the right. Her long red shawl streams far out to the right in the wind. Dust and embers whirl around his feet.",
+   "refs": [
+    "s04",
+    "shiva",
+    "sati"
+   ]
+  },
+  "s04f_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has turned and stamped down: the foot that was raised now stands hard on the rock right in front of the camera, very large at the bottom of the picture, golden fire and pebbles burst out from under it. The other leg is lifted behind him, his free arm is now stretched straight up into the sky, his body leans to the other side, and his long hair and the red shawl have swung round to the opposite side in a wide circle. Sati still rests safely on his shoulder with closed eyes.",
+   "refs": [
+    "s04f",
+    "tandav"
+   ]
+  },
+  "s05_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has danced on: he now stands on the other leg and the first leg is lifted, his free arm is raised high above his head, his hair and the red shawl have swung to the other side. The mountains are breaking: huge avalanches of white snow pour down all the slopes, and a gigantic boiling cloud of snow and ice blocks rolls towards us and fills the lower third of the picture. The pines are bent and snowy dust flies high.",
+   "refs": [
+    "s05",
+    "tandav"
+   ]
+  },
+  "s05b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the gigantic long black hair has swept across like a whip and now reaches in a mighty curve over the top of the picture to the upper right corner. All the big golden stars have been hit and fly apart: dozens of blazing stars shoot off in all directions with long bright golden trails and showers of sparks, filling the whole sky. The shoulder and the crescent moon are at the same place.",
+   "refs": [
+    "s05b"
+   ]
+  },
+  "s06_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the wave has broken: the whole wall of turquoise water has crashed down, a gigantic boiling mass of white foam and spray rolls towards us and fills the lower half of the picture, fountains of water shoot up high. The dark dancing giant in front of the sun has turned and stands on the other leg with his free arm raised high, his hair and the shawl swung to the other side. The sun glows deep red-gold.",
+   "refs": [
+    "s06",
+    "tandav"
+   ]
+  },
+  "s07_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: he has just thrown the golden disc: the arm that held it is now stretched out far towards us with open fingers, his body leans forward with power, his eyes are open and resolute, his hair and golden shawl fly back. The golden toothed disc, now blazing with light, flies tilted towards the camera, very large in the lower left of the picture, with a bright spiral trail of golden light from his hand. His other three arms and what they hold are unchanged.",
+   "refs": [
+    "s07",
+    "vishnu"
+   ]
+  },
+  "s07b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: we have flown almost all the way: the mountain top with the dancing god and the ring of golden fire is now very near and fills the upper two thirds of the picture, he is seen in full with Sati safe on his shoulder, on the other leg, his arm lifted. The golden wheel has shot ahead and is now smaller, in the lower middle just in front of the mountain, with a long bright trail of light that leads from the camera to it. Torn clouds rush past at both edges.",
+   "refs": [
+    "s07b",
+    "tandav"
+   ]
+  },
+  "s08_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: Sati is no longer there. His left shoulder and his arm are empty, his arm still held as if he carried her. In her place a great swirl of red flower petals and small golden lights streams from his shoulder to the upper right of the sky.",
+   "refs": [
+    "s08",
+    "shiva"
+   ]
+  },
+  "s09b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: on the spot where the golden light touched the hilltop now stands a small, beautiful carved sandstone temple with a pointed tower, a saffron flag on top, a brass bell in the entrance and a warm oil lamp burning in the open doorway. The tree, the flowers, the river and the mountains are exactly the same.",
+   "refs": [
+    "s09b"
+   ]
+  },
+  "s09c_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: now evening has come over the land, it is a little darker and deep blue-green, and about fifty bright golden points shine all over it, on mountains, along the river, in the forests, on the plains and along the coast. Each is a tiny temple in a large round golden glow, and from each one a tall, thin, shining beam of golden light rises straight up into the sky. Magnificent, like a sky full of stars on the earth.",
+   "refs": [
+    "s09c"
+   ]
+  },
+  "s11_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: his eyes do not glow any more. They are dark brown, wide, wet and full of sorrow, he looks up slightly, tears run down both cheeks, his brows are raised in pain and his lips are slightly open.",
+   "refs": [
+    "s11",
+    "shiva"
+   ]
+  },
+  "s14_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the figure has turned round to face us and is now brightly lit: we clearly see his noble white goat's head with curved horns, grey beard and large wet human-like dark eyes. He sits upright and holds one hand to his cheek in wonder.",
+   "refs": [
+    "s14",
+    "goat"
+   ]
+  },
+  "s15b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: both now stand upright face to face, Shiva still holding him by the shoulders with a faint, kind smile. Daksha stands with bowed head and folded hands and wet eyes.",
+   "refs": [
+    "s15b",
+    "shiva",
+    "goat"
+   ]
+  },
+  "s17b_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: behind him on the right, made of soft, warm, golden, slightly transparent light, is Sati, exactly the same young woman as in the third attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace. She lays her head on his shoulder with closed eyes and a tender smile, one hand on his chest. He smiles gently with closed eyes and a tear on his cheek.",
+   "refs": [
+    "s17b",
+    "shiva",
+    "sati"
+   ]
+  },
+  "s18_end": {
+   "picture": "Exactly the same picture as the first attached picture: the same place, sky, light and camera, and everything at the same position and size. Copy everything precisely. Only this is different: the two figures have become one single great figure facing us, from the waist up, with closed eyes and folded hands: the left half of the picture is the silver-blue half of Shiva with matted hair, crescent moon and beads, the right half is the golden-red half of Sati with her sari, earring and hibiscus. One face, one body, joined in a clean vertical line, with a great golden halo behind the head.",
+   "refs": [
+    "s18",
+    "shiva",
+    "sati"
+   ]
+  },
+  "s19c_end": {
+   "picture": "Exactly the attached picture, seen from a little closer (cut out of s19c.png, 8 percent larger).",
+   "refs": [
+    "s19c"
+   ]
+  },
+  "s13b_end": {
+   "picture": "Exactly the attached picture again: the same view, the same size, the same place in the picture, the same tree, sky, serpent, beads and the same crescent moon in the same place in his hair, the same closed fist with the tip of the red petal on his heart. Only three things are different: his eyes are now gently closed, one last tear shines on his cheek, and his lips form a small, warm, forgiving smile. His long hair has swung softly a little further to the right in the wind, and the light on his face is a little more golden while his skin keeps its pale blue colour. Only one person.",
+   "refs": [
+    "s13b"
+   ]
+  },
+  "s19_end": {
+   "picture": "The same scene as in the attached picture, painted in exactly the same style, light and colours, but the camera has flown very far back: the snowy peak with Lord Shiva sitting cross-legged on top in front of the huge golden rising sun is now small and far away, exactly in the middle of the upper half of the picture, he is a tiny calm figure in front of the sun disc. All around and below, filling the picture, an endless glowing golden and pink sea of clouds with many smaller mountain tops, and tiny warm temple lamps glimmering on them. A few red flower petals fly close to the camera at the bottom. Only one person.",
+   "refs": [
+    "s19"
+   ]
+  },
+  "t1": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The classical Nataraja pose seen from the front and a little from below: his right leg stands deeply bent, the knee turned out, his left leg is swung up high across the body, his free right arm is stretched out to the side in an elegant dance gesture, his head thrown proudly back, eyes glowing gold. The hair fans out like rays to both sides. He stands in the middle of a perfect huge circle of roaring golden flames on a snowy mountain summit, golden storm clouds and deep blue sky behind, embers flying. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "tandav"
+   ]
+  },
+  "t2": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The moment of the leap, seen from far below: he flies high in the air above a sharp snowy summit, both legs bent under him in a powerful classical jump, his free arm thrown straight up, his very long hair and her endless red shawl stream upwards like flames, the golden sun directly behind them makes a burning halo with long rays. Far below him clouds and tiny mountains. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "tandav"
+   ]
+  },
+  "t2_end": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The moment of the landing on the sharp snowy summit of the first attached picture, same sky, same sun: he has come down in a deep, wide, powerful classical stance with both knees bent outwards and both feet flat on the rock, his free arm is stretched out low to the side for balance, his head raised, eyes blazing gold. Under his feet the summit has burst open in a star of deep cracks shining with golden light, and a round wall of snow, rocks and golden dust shoots outwards in all directions. His hair and her red shawl still fly high above them from the fall. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "t2",
+    "tandav"
+   ]
+  },
+  "t3": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. An intense close-up from the chest up of Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. His face in three-quarter view fills the upper half of the picture, tears of light on his cheeks, his brows drawn together, his mouth open in a mighty cry, both eyes blazing with golden light, his hair whipping around his face. Sati's calm sleeping face rests on his shoulder, untouched by the storm. Walls of golden fire behind them, sparks flying past close to us. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "tandav",
+    "shiva",
+    "sati"
+   ]
+  },
+  "t4": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Seen exactly from above, straight down from the sky, like looking at a mandala: Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them, whirls on a round flat mountain summit of pale stone. We see the top of his head with the silver crescent, his shoulders, his outstretched free arm. His very long black hair lies spread out around him in one great spiral, and her long red shawl with golden border draws a second wide spiral around it. A perfect circle of golden fire encloses them, beyond its edge clouds and tiny green valleys far below. Everything is arranged as a spinning wheel around the exact centre of the picture. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "tandav"
+   ]
+  },
+  "t5": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Cosmic scale: Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them, as tall as the sky, dances among golden clouds above the whole snow-covered Himalaya, which reaches only up to his ankles. He is seen in full from the front in a wide pose, one knee lifted high to the side, his free arm raised above his head. Behind him a gigantic wheel of golden fire with stars and glowing star clouds in deep blue, his hair flows out into the stars. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "tandav"
+   ]
+  },
+  "t5_end": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. The same place, sky, wheel of fire and mountains as in the first attached picture, exactly the same two figures at the same size, but the dance has gone on: he has stamped down with the lifted leg and now lifts the other knee high to the other side, his free arm sweeps out wide to the side, his body leans the other way, the hair and the red shawl have swung over to the other side. At his feet the mountains are bursting, white avalanches and golden dust shoot up around his foot. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+   "refs": [
+    "t5",
+    "tandav"
+   ]
+  },
+  "t6": "A low, dramatic, very close view of the stone floor. A strong ash-blue bare foot of a dancing god with a broad golden bell anklet has just stamped down in the middle of the picture. The floor has burst: deep black cracks run out from the foot in a star over the whole floor to the edges of the picture, golden light shines up out of the cracks, broken stone slabs are tilted up, sharp grey stone splinters and fine sand-coloured dust fly outwards in a ring, the little bells swing. The hem of a tiger skin above. Golden storm clouds behind. No liquid, no balls. Exactly one foot with five toes. Hand-painted epic film look.",
+  "t6_start": {
+   "picture": "Exactly the same view, light, sky, mountains, tiger skin, golden bell anklet and the same strong ash-blue foot as in the attached picture, at the same size, but one moment earlier: the foot is lifted high above the floor, seen from below at the sole's edge, about to stamp down with full force. The wide grey stone floor below is still completely whole, flat and polished, no cracks, no light, no stones in the air, no dust. Exactly one leg and one foot with five toes. No other person.",
+   "refs": [
+    "t6"
+   ]
+  },
+  "t7": {
+   "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Close dynamic view from below of a strong ash-blue forearm with rudraksha beads, thrust straight up into the sky, the hand gripping the narrow waist of a wooden hourglass drum, the damru, with red cords, at the very top of its swing. From both drum skins golden rings of sound spread out through the clouds like waves in water. Whirling long black hair crosses the lower part of the picture, golden sparks, a glowing copper and blue sky. Only one hand and one drum.",
+   "refs": [
+    "s04e"
+   ]
+  }
+ },
+ "bed": [
+  {
+   "sound": "breeze",
+   "db": -35
+  }
+ ],
+ "cover": {
+  "shot": "s04d",
+  "kicker": "Mahadev aur Sati",
+  "part": 5,
+  "title": [
+   "Shiv ka Tandav",
+   "kisne roka?"
+  ]
+ },
+ "end_card": {
+  "shot": "s19c",
+  "title": "Mahadev aur Sati",
+  "sub": "Poori katha, 5 parts",
+  "note": "Saare parts profile par dekhiye",
+  "covers": [
+   "shiva-sati/part-5-sati-tandav/covers/part-1.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-2.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-3.jpg",
+   "shiva-sati/part-5-sati-tandav/covers/part-4.jpg"
+  ]
+ },
+ "lines": [
+  {
+   "say": "ये शिव का तांडव है, जिससे पूरी सृष्टि काँप उठी थी। पर इसकी शुरुआत, सिर्फ़ एक ख़बर से हुई थी।",
+   "sub": "Yeh **Shiv ka Tandav** hai, jisse poori srishti **kaanp uthi** thi. Par iski **shuruaat** sirf **ek khabar** se hui thi.",
+   "shot": {
+    "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The moment of the leap, seen from far below: he flies high in the air above a sharp snowy summit, both legs bent under him in a powerful classical jump, his free arm thrown straight up, his very long hair and her endless red shawl stream upwards like flames, the golden sun directly behind them makes a burning halo with long rays. Far below him clouds and tiny mountains. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+    "motion": "Made with MiniMax H3, see \"file\".",
+    "file": "clips/t2_00001_.mp4",
+    "cut": true,
+    "from": 1.233,
+    "speed": 1.15,
+    "hits": [
+     1.154
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The classical Nataraja pose seen from the front and a little from below: his right leg stands deeply bent, the knee turned out, his left leg is swung up high across the body, his free right arm is stretched out to the side in an elegant dance gesture, his head thrown proudly back, eyes glowing gold. The hair fans out like rays to both sides. He stands in the middle of a perfect huge circle of roaring golden flames on a snowy mountain summit, golden storm clouds and deep blue sky behind, embers flying. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t1_00001_.mp4",
+     "at": 0.0,
+     "cut": true,
+     "from": 0.35,
+     "speed": 1.2,
+     "hits": []
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Cosmic scale: Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them, as tall as the sky, dances among golden clouds above the whole snow-covered Himalaya, which reaches only up to his ankles. He is seen in full from the front in a wide pose, one knee lifted high to the side, his free arm raised above his head. Behind him a gigantic wheel of golden fire with stars and glowing star clouds in deep blue, his hair flows out into the stars. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t5_00001_.mp4",
+     "at": 2.307,
+     "cut": true,
+     "from": 0.46,
+     "speed": 1.3,
+     "hits": [
+      0.577
+     ]
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. An intense close-up from the chest up of Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. His face in three-quarter view fills the upper half of the picture, tears of light on his cheeks, his brows drawn together, his mouth open in a mighty cry, both eyes blazing with golden light, his hair whipping around his face. Sati's calm sleeping face rests on his shoulder, untouched by the storm. Walls of golden fire behind them, sparks flying past close to us. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t3slow_00001_.mp4",
+     "at": 4.615,
+     "cut": true,
+     "from": 0.15,
+     "speed": 1,
+     "hits": [
+      0
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "say": "नारद ने शिव को वो ख़बर दी, सती अब नहीं रहीं।",
+   "sub": "**Narad** ne Shiv ko woh khabar di, | **“Sati** ab nahi rahi.”",
+   "shot": {
+    "picture": "Snow-white Mount Kailash in golden evening light, at the same place as in the third attached picture. A cinematic medium view: on the left Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), sits cross-legged on his tiger skin on the white rock with closed eyes, seen from the knees up. On the right the sage Narada, exactly the same slim man in saffron as in the second attached picture, has just arrived out of breath, standing one step away from him, his yellow scarf blown by the wind, one hand on his heart, his face full of sorrow. Only two people.",
+    "motion": "Narada takes one step closer, folds his hands and bows his head low in grief, his shoulders shake. Shiva slowly opens his eyes and lifts his head towards him. The wind pulls hard at the yellow scarf and at Shiva's long hair. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "narada",
+     "kailash"
+    ],
+    "at": -0.45000000000000107,
+    "cut": false
+   },
+   "cuts": [
+    {
+     "picture": "A very close, beautiful view of one large red hibiscus flower lying on a folded red silk shawl on a white snowy rock, in low golden evening sunlight. One of its petals is already half loose. Snow mountains out of focus behind.",
+     "motion": "A sudden gust of wind blows over the flower. One red petal tears loose, lifts off, turns over in the air and flies away out of the picture to the right. Fine snow grains race over the rock. The camera follows the petal a little to the right. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "refs": [
+      "kailash"
+     ],
+     "at": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 5,
+     "db": -27
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "say": "शिव के ग़ुस्से से वीरभद्र उठे, और दक्ष का यज्ञ ख़त्म हो गया। पर शिव का दुख नहीं।",
+   "sub": "Shiv ke gusse se **Veerbhadra** uthe, | aur Daksh ka yagya khatam ho gaya. | Par **Shiv ka dukh** nahi.",
+   "shot": {
+    "picture": "A dramatic low view in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the second attached picture. Veerbhadra, exactly the same giant storm-blue warrior as in the first attached picture, rises out of a huge bank of copper-coloured dust, on one knee, his head still lowered, his trident planted in the cracked floor, his wild hair flying, embers in the air. Light sky above. Only one person.",
+    "motion": "In one slow, continuous and powerful movement the giant lifts his head, pushes himself up from his knee and rises to his full height, his hand firmly on the trident that stands on the ground. Then he stands tall with his chest out and breathes, his hair and red cloth whipping in the wind, dust rolling along the ground. The camera stands still and far enough away to show his whole body from head to feet all the time. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "refs": [
+     "veerbhadra",
+     "ruin"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A very wide, quiet, moving view into the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the second attached picture, soft morning light, fine ash drifting down like snow. In the middle, small in the huge empty hall, Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), walks in alone through a broken archway towards us, seen in full, his shoulders low, his trident in his hand. Far behind him at the side the giant Veerbhadra from the third attached picture kneels with a deeply bowed head. Only two people.",
+     "motion": "Shiva strides quickly and steadily towards the camera with long steps, one leg after the other, and becomes bigger and bigger in the picture until he fills half its height, his long hair and tiger skin swinging with each step. The kneeling giant behind him bows lower. Ash floats down. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva",
+      "ruin",
+      "veerbhadra"
+     ],
+     "at": 5.45
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "rockslide",
+     "at": 0.1,
+     "for": 3,
+     "db": -25
+    },
+    {
+     "sound": "deep-drum",
+     "at": 0.5,
+     "db": -20
+    },
+    {
+     "sound": "breeze",
+     "at": 5.4,
+     "for": 2.5,
+     "db": -28
+    }
+   ],
+   "pause": 0.7
+  },
+  {
+   "say": "वहाँ सती को देखते ही शिव रो पड़े, मेरी सती! मेरी सती!",
+   "sub": "Wahan Sati ko dekhte hi **Shiv ro pade**, | **“Meri Sati! Meri Sati!”**",
+   "shot": {
+    "picture": "A deeply emotional low wide view in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the third attached picture. In front, large, Sati, exactly the same young woman as in the first attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace, lies on the stone floor on her back, whole and unharmed, her eyes closed, peaceful as if asleep, her red shawl spread over her like a blanket, a soft golden glow around her. Behind her, in the middle distance, Lord Shiva, exactly the same ash-blue ascetic as in the second attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), runs towards her with one arm stretched out, his hair flying, his face full of pain. Only these two people.",
+    "motion": "Shiva runs up to her with long strides, stumbles and falls on both knees right beside her, bends over her and stretches out his hands to her. Sati lies completely still with closed eyes. Ash whirls up. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "sati",
+     "shiva",
+     "ruin"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "An extreme emotional close-up. The face of Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), filling the picture, his eyes squeezed shut, tears on his cheeks. He presses a woman's slender hand with golden bangles and a marigold-yellow sleeve against his cheek with both his hands. Warm soft light, ash drifting behind out of focus. Only his face, his hands and her hand.",
+     "motion": "He presses her hand to his cheek, his lips tremble, big tears run down his face, then he throws his head back and cries out in grief towards the sky. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva",
+      "sati"
+     ],
+     "at": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.2,
+     "for": 5,
+     "db": -25
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "उन्होंने सती को अपने कंधे पर उठाया, और उनका दुख तांडव बन गया।",
+   "sub": "Unhone Sati ko apne **kandhe** par uthaya, | aur unka dukh **Tandav** ban gaya.",
+   "shot": {
+    "picture": "A powerful view from slightly below in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the third attached picture. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), kneels on one knee and holds Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace in both arms against his chest: her eyes closed, her head resting on his shoulder, her long red shawl hanging down to the floor. The first gust of wind lifts his hair. Dramatic golden clouds above. Only these two people.",
+    "motion": "He rises slowly and powerfully from his knee to his full height with Sati in his arms, a strong wind comes up, his topknot bursts open and all his long black hair flies loose, her red shawl unrolls and streams out in the wind. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "sati",
+     "ruin"
+    ],
+    "end": "s04_end"
+   },
+   "cuts": [
+    {
+     "picture": "An extreme close-up of only the eyes and forehead of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), filling the whole picture: both eyes closed, wet lashes, the thin vertical line of the third eye on the forehead, loose black strands of hair across the face, dark copper light.",
+     "motion": "Suddenly both eyes snap wide open and blaze with golden light, his brows draw together in fury and pain, golden sparks fly past, his loose hair whips across the picture. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva"
+     ],
+     "cut": true,
+     "at": 2.75
+    },
+    {
+     "picture": "A low, dramatic, very close view of the stone floor. A strong ash-blue bare foot of a dancing god with a broad golden bell anklet has just stamped down in the middle of the picture. The floor has burst: deep black cracks run out from the foot in a star over the whole floor to the edges of the picture, golden light shines up out of the cracks, broken stone slabs are tilted up, sharp grey stone splinters and fine sand-coloured dust fly outwards in a ring, the little bells swing. The hem of a tiger skin above. Golden storm clouds behind. No liquid, no balls. Exactly one foot with five toes. Hand-painted epic film look.",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t6_00001_.mp4",
+     "at": 4.7,
+     "cut": true,
+     "from": 0.025,
+     "speed": 0.7,
+     "hits": [
+      1.25
+     ]
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The classical Nataraja pose seen from the front and a little from below: his right leg stands deeply bent, the knee turned out, his left leg is swung up high across the body, his free right arm is stretched out to the side in an elegant dance gesture, his head thrown proudly back, eyes glowing gold. The hair fans out like rays to both sides. He stands in the middle of a perfect huge circle of roaring golden flames on a snowy mountain summit, golden storm clouds and deep blue sky behind, embers flying. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t1_00001_.mp4",
+     "at": 7.104,
+     "cut": true,
+     "from": 1.8,
+     "speed": 1.15,
+     "hits": []
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Close dynamic view from below of a strong ash-blue forearm with rudraksha beads, thrust straight up into the sky, the hand gripping the narrow waist of a wooden hourglass drum, the damru, with red cords, at the very top of its swing. From both drum skins golden rings of sound spread out through the clouds like waves in water. Whirling long black hair crosses the lower part of the picture, golden sparks, a glowing copper and blue sky. Only one hand and one drum.",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t7_00001_.mp4",
+     "at": 9.412,
+     "cut": true,
+     "from": 0.1,
+     "speed": 1,
+     "hits": []
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Seen exactly from above, straight down from the sky, like looking at a mandala: Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them, whirls on a round flat mountain summit of pale stone. We see the top of his head with the silver crescent, his shoulders, his outstretched free arm. His very long black hair lies spread out around him in one great spiral, and her long red shawl with golden border draws a second wide spiral around it. A perfect circle of golden fire encloses them, beyond its edge clouds and tiny green valleys far below. Everything is arranged as a spinning wheel around the exact centre of the picture. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t4_00001_.mp4",
+     "at": 10.565,
+     "cut": true,
+     "from": 0.45,
+     "speed": 1.2,
+     "hits": []
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. An intense close-up from the chest up of Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. His face in three-quarter view fills the upper half of the picture, tears of light on his cheeks, his brows drawn together, his mouth open in a mighty cry, both eyes blazing with golden light, his hair whipping around his face. Sati's calm sleeping face rests on his shoulder, untouched by the storm. Walls of golden fire behind them, sparks flying past close to us. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t3_00001_.mp4",
+     "at": 12.296,
+     "cut": true,
+     "from": 3.68,
+     "speed": 1.0,
+     "hits": []
+    },
+    {
+     "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them. The moment of the leap, seen from far below: he flies high in the air above a sharp snowy summit, both legs bent under him in a powerful classical jump, his free arm thrown straight up, his very long hair and her endless red shawl stream upwards like flames, the golden sun directly behind them makes a burning halo with long rays. Far below him clouds and tiny mountains. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+     "motion": "Made with MiniMax H3, see \"file\".",
+     "file": "clips/t2_00001_.mp4",
+     "at": 13.45,
+     "cut": true,
+     "from": 0.57,
+     "speed": 1.15,
+     "hits": [
+      1.731
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 5,
+     "db": -25
+    },
+    {
+     "sound": "deep-drum",
+     "at": 2.55,
+     "db": -19
+    }
+   ],
+   "pause": 5.2
+  },
+  {
+   "say": "धरती काँपने लगी, पहाड़ हिलने लगे, और उनकी खुली जटाएँ तारों से टकराने लगीं।",
+   "sub": "**Dharti** kaanpne lagi, | **pahaad** hilne lage, | aur unki khuli jatayein **taaron** se takrane lagi.",
+   "shot": {
+    "picture": "Epic, breathtaking key frame of a grand hand-painted animated film, as powerful as the best action scene. Cosmic scale: Lord Shiva in the great dance, exactly as in the only attached picture: ash-blue skin, his long black matted hair loose and flying, and on his shoulder, held safely by his arm, Sati, fully dressed in red and gold, her eyes closed, peaceful as if asleep, her very long red shawl streaming behind them, as tall as the sky, dances among golden clouds above the whole snow-covered Himalaya, which reaches only up to his ankles. He is seen in full from the front in a wide pose, one knee lifted high to the side, his free arm raised above his head. Behind him a gigantic wheel of golden fire with stars and glowing star clouds in deep blue, his hair flows out into the stars. Exact, strong, beautiful anatomy like a trained classical Indian dancer: exactly two arms, two legs, five fingers on each hand. Bright, luminous, saturated colours. Only these two figures. ",
+    "motion": "Made with MiniMax H3, see \"file\".",
+    "file": "clips/t5_00001_.mp4",
+    "at": -0.135,
+    "cut": true,
+    "from": 0.3,
+    "speed": 1,
+    "hits": [
+     0.99
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A vast, luminous deep-blue night sky full of large golden stars and glowing star clouds. From the lower left a gigantic wave of long black flying hair of a dancing god sweeps across the sky; at the very bottom left only his ash-blue shoulder and a thin silver crescent moon. The first stars are touched by the strands. No face.",
+     "motion": "The gigantic long black hair sweeps like a whip across the whole sky from left to right, it strikes the golden stars, they burst loose, tumble and fly off in all directions like showers of sparks, leaving bright trails. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "tandav"
+     ],
+     "end": "s05b_end",
+     "at": 3.1
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.87,
+     "db": -19
+    },
+    {
+     "sound": "rockslide",
+     "at": 0.9,
+     "db": -22,
+     "for": 4
+    },
+    {
+     "sound": "falling-rock",
+     "at": 1.6,
+     "db": -22,
+     "for": 3
+    }
+   ],
+   "pause": 0.35
+  },
+  {
+   "say": "पूरी सृष्टि ख़त्म होने वाली थी, और देवता भी डर गए।",
+   "sub": "Poori **srishti** khatam hone wali thi, | aur **devta** bhi darr gaye.",
+   "shot": {
+    "picture": "A terrifying and beautiful low view over a stormy turquoise ocean. An enormous wave rises like a wall, higher than the clouds, its crest curling over and catching golden light. Through the thin water and spray behind it glows a huge trembling orange sun with the dark outline of the dancing giant god from the attached picture in front of it. Two tiny seabirds.",
+    "motion": "The gigantic wave rises higher and higher, its crest curls over and crashes down towards the camera in white foam, spray flies everywhere. Behind it the dancing silhouette turns in front of the shaking sun. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "refs": [
+     "tandav"
+    ],
+    "end": "s06_end"
+   },
+   "cuts": [
+    {
+     "picture": "A group of frightened gods on a white cloud high in a stormy golden sky: in front Lord Brahma, the same white-bearded god with four faces as in the first attached picture, holding on to Lord Vishnu, exactly the same blue-skinned god in yellow silk as in the second attached picture, beside them three young crowned Indian gods in coloured silks who clutch each other. The cloud is tilted. All look up in fear at something huge. Hair and silk scarves blown sideways.",
+     "motion": "A violent gust hits the cloud and tips it to the side. The gods stagger, are thrown against each other and grab each other's arms, their silk scarves whip in the storm. A huge shadow sweeps over them. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "brahma",
+      "vishnu"
+     ],
+     "at": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "rockslide",
+     "at": 0,
+     "db": -24,
+     "for": 3
+    }
+   ],
+   "pause": 0.6
+  },
+  {
+   "say": "तब सृष्टि को बचाने के लिए, विष्णु ने अपना सुदर्शन चक्र चलाया।",
+   "sub": "Tab srishti ko bachane ke liye, | Vishnu ne apna **Sudarshan Chakra** chalaya.",
+   "shot": {
+    "picture": "A majestic, calm medium view from the waist up of Lord Vishnu, exactly the same blue-skinned god in yellow silk as in the only attached picture, on a cloud in front of a wide golden sky. His face is sad and full of compassion, one tear in the corner of his eye. His upper right hand is raised, and above its one raised finger floats the golden toothed disc, still motionless. Only one person.",
+    "motion": "He opens his eyes with calm resolve, swings his raised arm back and then forward in one powerful, flowing movement and sends off the golden disc: it spins, blazes up and flies towards the camera. His hair and his golden shawl fly back in the rush of air. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "vishnu"
+    ],
+    "end": "s07_end"
+   },
+   "cuts": [
+    {
+     "picture": "A spectacular view from close behind a flying golden wheel of light with a fine toothed edge, the Sudarshana Chakra, large in the centre of the picture, racing away from us through a deep blue sky full of golden stars and torn clouds, with a long trail of golden light. Far ahead, small, on a mountain top in a ring of golden fire, dances the god with the red shawl from the attached picture.",
+     "motion": "The camera flies at great speed close behind the spinning golden wheel towards the mountain top. Clouds rush past on both sides, sparks stream off the wheel's edge, the wheel shoots ahead and the dancing god in his ring of fire comes closer and closer and grows larger and larger. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "refs": [
+      "tandav"
+     ],
+     "cut": true,
+     "end": "s07b_end",
+     "at": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0,
+     "for": 3,
+     "db": -24
+    },
+    {
+     "sound": "breeze",
+     "at": 2.9,
+     "for": 3,
+     "db": -20
+    },
+    {
+     "sound": "deep-drum",
+     "at": 3.05,
+     "db": -19
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "चक्र ने सती के शरीर को कई हिस्सों में बाँट दिया।",
+   "sub": "Chakra ne **Sati ke shareer** ko | kai hisson mein baant diya.",
+   "shot": {
+    "picture": "A sacred, solemn view, seen from the front from the knees up. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), with all his long hair loose, stands with closed eyes and holds Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace, on his left shoulder: her eyes closed, peaceful as if asleep, her head next to his. A bright wave of golden light arrives from the right edge of the picture. Deep blue sky with stars behind. Only these two figures.",
+    "motion": "A wave of golden light sweeps over them. From her feet upwards Sati gently turns into hundreds of red flower petals and small golden lights, which lift off his shoulder and stream away in a great swirl to the upper right until she is gone. He stands with closed eyes. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "sati"
+    ],
+    "end": "s08_end"
+   },
+   "cuts": [
+    {
+     "picture": "Looking up into a deep blue evening sky: a great spiral of hundreds of red hibiscus petals and small glowing golden lights rises from the bottom of the picture up into the sky and starts to spread out in all directions. At the bottom, out of focus, two ash-blue hands reach up after them.",
+     "motion": "The red petals and golden lights whirl upwards in a wide spiral, spread out over the whole sky and fly off in all directions like birds. The two hands at the bottom reach up after them and slowly sink. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "refs": [
+      "shiva"
+     ],
+     "at": 2.7
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 4,
+     "db": -24
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "जहाँ जहाँ सती के अंग गिरे, वहाँ शक्ति पीठ बने। कई परंपराओं में ये इक्यावन माने जाते हैं।",
+   "sub": "Jahan jahan Sati ke ang gire, | wahan **Shakti Peeth** bane. | Kai paramparaon mein yeh **51** maane jaate hain.",
+   "shot": {
+    "picture": "High above the world at dusk, a breathtaking view down from the sky: below, between soft golden clouds, lie snowy mountains, a winding silver river, green plains and far away the blue sea. Dozens of golden lights with long glowing tails fall like slow shooting stars from the top of the picture towards the land.",
+    "motion": "The camera dives down together with the falling golden lights, through the clouds, which rush past, towards the mountains and the river below. The lights spread out and fall towards different places. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "refs": []
+   },
+   "cuts": [
+    {
+     "picture": "A round green hilltop above a river valley in blue and rose dusk, with one old tree and wild flowers. In the middle of the hilltop one golden light with a long glowing tail has just touched the grass, a round golden glow spreads around it. There is no building. Mountains far behind.",
+     "motion": "The golden light sinks into the grass, the glow swells, and out of the light a small carved stone temple rises from the ground, stone by stone, until it stands complete. A flame lights up in its doorway, its saffron flag unfolds in the wind, the bell swings. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [],
+     "end": "s09b_end",
+     "at": 2.45
+    },
+    {
+     "picture": "A vast, bright panorama from high above over the land of India in luminous blue dusk, with a rose and gold horizon: snowy mountains at the top, a long winding river, forests, plains, and the sea coast at the bottom. No lights and no buildings are visible yet.",
+     "motion": "One after another, bright golden lights flare up all over the land and shoot tall beams of light into the sky, first near the river, then on the hills, then along the coast, quickly more and more, until the whole land shines with dozens of beams. The clouds drift past. The camera glides slowly forward. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "refs": [],
+     "end": "s09c_end",
+     "at": 5.0
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -26
+    },
+    {
+     "sound": "deep-drum",
+     "at": 2.6,
+     "db": -24
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "say": "शिव का कंधा ख़ाली हो गया, और तांडव थम गया।",
+   "sub": "Shiv ka **kandha khaali** ho gaya, | aur **Tandav** tham gaya.",
+   "shot": {
+    "picture": "A lonely mountain top after a storm, seen from slightly below. Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), with all his long hair loose, seen in full, is caught at the end of a turn, one arm stretched out, the other hand reaching for his own empty left shoulder. The ring of golden fire around him is small and dying, dust settles, the clouds open to a pale quiet sky. Nobody is on his shoulder. Only one person.",
+    "motion": "He turns more and more slowly, his hand feels for his empty shoulder and finds nothing, he stops, his arms sink down, his long hair falls and comes to rest on his back, the last flames go out and the dust settles. Everything becomes quiet. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A close, tender view of an open ash-blue hand with rudraksha beads around the wrist, held out palm upwards. Above it, in the air, one single red hibiscus petal floats down. Behind it, out of focus, a pale golden and blue sky after a storm. Only one hand and one petal.",
+     "motion": "The red petal floats down, swinging gently from side to side, and lands softly in the open palm. The fingers tremble and slowly close around it. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva"
+     ],
+     "at": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 2.5,
+     "db": -27
+    }
+   ],
+   "pause": 0.9
+  },
+  {
+   "say": "उन्होंने पूछा, मेरी सती कहाँ है?",
+   "sub": "Unhone poocha, | **“Meri Sati kahan hai?”**",
+   "shot": {
+    "picture": "A very close portrait of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), with loose long black hair falling around his face, looking straight ahead. Both his eyes glow bright golden, his brows are tense. Pale quiet sky behind. Only one person.",
+    "motion": "The golden glow in his eyes slowly fades until they are dark, human and full of tears. His brows relax, his lips tremble, he looks up searching and quietly speaks a few words, a tear runs down his cheek. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva"
+    ],
+    "end": "s11_end"
+   },
+   "pause": 0.7
+  },
+  {
+   "say": "नारद ने कहा, वो आपको फिर मिलेंगी।",
+   "sub": "Narad ne kaha, | “Woh aapko **phir milengi**.”",
+   "shot": {
+    "picture": "A gentle medium view, from the waist up, of the sage Narada, exactly the same slim man in saffron as in the only attached picture, on a mountain top in front of a clear rose and blue evening sky, his veena on his back, his hands held apart in front of him, his eyes wet, a warm comforting expression. High in the sky behind him the first tiny star. Only one person.",
+    "motion": "Narada steps closer, brings his hands together in front of his chest, tilts his head and smiles through his tears, he nods gently. Behind him the small star in the sky grows brighter until it sparkles. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "narada"
+    ]
+   },
+   "pause": 0.8
+  },
+  {
+   "say": "फिर जिसके कारण सती गई थीं, उस दक्ष को भी शिव ने माफ़ कर दिया।",
+   "sub": "Phir jiske kaaran Sati gayi thi, | us **Daksh** ko bhi Shiv ne **maaf** kar diya.",
+   "shot": {
+    "picture": "A peaceful wide view under a gigantic old banyan tree with hanging roots, sun rays falling through its leaves. In the middle, on a flat stone, sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), cross-legged, calm and sad, seen in full. In front of him, seen from behind, stand Lord Brahma from the second attached picture, Lord Vishnu, exactly the same blue-skinned god in yellow silk as in the third attached picture and two crowned gods in coloured silk. Leaves drift down.",
+    "motion": "The gods bend their knees and kneel down before Shiva one after another, fold their hands and bow their heads to the ground. Shiva sits perfectly upright and still the whole time, with a straight back and his hands on his knees, only his long hair moves in the wind. Leaves float down through the sun rays. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "brahma",
+     "vishnu"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A close, luminous view from the chest up of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), under the green leaves of an old tree. His eyes are wet but gentle, one closed fist rests on his heart with the tip of a red petal showing between the fingers, the other hand is still low. Soft sun rays. Only one person.",
+     "motion": "He keeps his closed hand with the petal still on his heart the whole time. He faces us all the time. In one slow, calm movement he breathes in deeply, his shoulders and chest rise, he lets his eyes close and a small, gentle, forgiving smile appears. His long hair and the leaves on the branches above sway softly in the wind. The air in front of him stays completely clear and empty, his skin keeps its pale blue colour. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva"
+     ],
+     "end": "s13b_end",
+     "at": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "forest",
+     "at": 0,
+     "for": 6,
+     "db": -31
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "दक्ष बकरे के सर के साथ जी उठे। नंदी का श्राप सच हो गया।",
+   "sub": "Daksh **bakre ke sar** ke saath jee uthe. | **Nandi ka shraap** sach ho gaya.",
+   "shot": {
+    "picture": "A sacred moment in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the second attached picture, now flooded with golden light. In the middle of the floor, in a beam of light, sits Daksha reborn, exactly the same dignified figure as in the first attached picture: the body and cream and maroon robes of the old king and the noble white head of a goat with curved horns, a grey beard and wise dark human-like eyes, seen from behind and from the side as a dark outline against the light, his head deeply lowered, a cream cloth around his shoulders. Only one person.",
+    "motion": "The figure in the light breathes in for the first time, slowly lifts his head, turns round towards us into the light and looks at his own hands in wonder, then touches his face. Golden dust whirls in the beam. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "goat",
+     "ruin"
+    ],
+    "end": "s14_end"
+   },
+   "cuts": [
+    {
+     "picture": "A solemn close view from the chest up of Nandi, exactly the same noble being with a white bull's head as in the attached picture, in a ruined sandstone hall in soft golden light, looking straight at us with serious, wet, dark eyes. Only one person.",
+     "motion": "Nandi looks at us, blinks slowly, then closes his eyes and lowers his chin only a little in one calm, small nod of respect. His face stays fully visible from the front all the time. The wind moves his white mane and the blue cloth, the small bells around his neck swing. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "nandi"
+     ],
+     "at": 3.15
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 0.2,
+     "db": -22
+    },
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 4,
+     "db": -28
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "उन्होंने रोकर कहा, मैंने आपका अपमान किया, फिर भी आपने मुझ पर दया की।",
+   "sub": "Unhone ro kar kaha, | “Maine aapka **apmaan** kiya, | phir bhi aapne mujh par **daya** ki.”",
+   "shot": {
+    "picture": "An emotional view from the side in the ruined grand open-air sacrificial hall with broken carved sandstone pillars, a cracked stone floor and a cold altar, like the place in the third attached picture, in warm light. On the left stands Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), seen in full, calm. On the right Daksha reborn, exactly the same dignified figure as in the second attached picture: the body and cream and maroon robes of the old king and the noble white head of a goat with curved horns, a grey beard and wise dark human-like eyes, stands before him with trembling, half-raised hands, tears in his eyes. Only these two people.",
+    "motion": "Daksha falls heavily on both knees before Shiva, presses his palms together, bows his horned head and weeps, his shoulders shake. Shiva looks down at him with compassion. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "goat",
+     "ruin"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A warm, close view from the waist up, from the side. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), on the left, bends down and lays both hands on the shoulders of Daksha reborn, exactly the same dignified figure as in the second attached picture: the body and cream and maroon robes of the old king and the noble white head of a goat with curved horns, a grey beard and wise dark human-like eyes, on the right, who kneels before him and looks up at him with wet eyes and folded hands. Golden light between them. Only these two people.",
+     "motion": "Shiva takes him by the shoulders and gently raises him up until both stand face to face. Daksha bows his head, a tear falls, Shiva nods with a faint, sad smile. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva",
+      "goat"
+     ],
+     "end": "s15b_end",
+     "at": 3.45
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.3,
+     "for": 4,
+     "db": -28
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "फिर शिव कैलाश लौट आए, और सती की याद में गहरे ध्यान में चले गए।",
+   "sub": "Phir Shiv **Kailash** laut aaye, | aur Sati ki yaad mein gehre **dhyan** mein chale gaye.",
+   "shot": {
+    "picture": "A majestic, lonely, very wide view in clear blue evening light: a long narrow snowy ridge leads up to snow-white Mount Kailash, which glows rose and gold in the last sun. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), seen in full from behind, walks up the ridge alone with his trident, his long hair blowing, leaving footprints in the fresh snow. Sea of clouds on both sides. Only one person.",
+    "motion": "Shiva walks slowly up the snowy ridge away from us, step by step, the wind blows snow over the ridge and pulls at his long hair. The sea of clouds rolls below him. The camera follows slowly behind him. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "refs": [
+     "shiva",
+     "kailash"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "A calm view from the front on the flat white rock on Mount Kailash at blue hour, a warm oil lamp beside it. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), sits cross-legged on his tiger skin, seen in full, his back straight, his eyes open and sad, one hand held out over the empty place beside him with one red petal on his palm. Only one person.",
+     "motion": "He lays the red petal gently on the empty place beside him, brings his hands to rest on his knees, breathes in deeply and slowly closes his eyes. His face becomes completely calm. Large snowflakes begin to fall around him. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva",
+      "kailash"
+     ],
+     "at": 2.7
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -27
+    }
+   ],
+   "pause": 1.0
+  },
+  {
+   "say": "वहाँ उन्हें सती की आवाज़ सुनाई दी, मैं आपसे कभी अलग नहीं हुई।",
+   "sub": "Wahan unhe Sati ki awaaz sunayi di, | “Main aapse kabhi **alag nahi** hui.”",
+   "shot": {
+    "picture": "A close, sacred portrait from the chest up of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), in deep meditation with closed eyes, snowflakes on his long hair, in deep blue evening light. In front of his heart a tiny warm golden light has just begun to glow, and one red petal floats beside it. Only one person.",
+    "motion": "The small golden light in front of his heart grows and pulses softly like a heartbeat, warm light spreads over his face. The red petal rises and circles around him, then more and more red petals appear out of the light and circle around him in a slow spiral. His eyes stay closed. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva"
+    ]
+   },
+   "cuts": [
+    {
+     "picture": "The most tender picture of the film. Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), sits in deep meditation with closed eyes, seen from the waist up, slightly to the left, in blue evening light. Red petals and warm golden sparks circle around him. Behind his shoulder on the right the golden sparks begin to gather, but there is no figure yet. Only one person.",
+     "motion": "The golden sparks behind him gather and form Sati out of warm light. She leans down, puts her arms around him from behind and gently lays her head on his shoulder. A tear runs down his cheek, and he begins to smile with closed eyes. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva"
+     ],
+     "end": "s17b_end",
+     "at": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": 0.2,
+     "for": 5.5,
+     "db": -26
+    }
+   ],
+   "pause": 1.4
+  },
+  {
+   "say": "शरीर मिट जाता है, पर प्रेम नहीं। जहाँ शिव हैं, वहाँ शक्ति हैं।",
+   "sub": "Shareer mit jaata hai, par **prem** nahi. | Jahan **Shiv** hain, wahan **Shakti** hain.",
+   "shot": {
+    "picture": "A monumental vision in the sky above the Himalaya at dawn. On the left, as large as the sky, the calm figure of Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), made of silver-blue light, from the waist up. On the right, just as large, Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace, made of golden-red light, from the waist up. They face each other with closed eyes and folded hands, a small gap of bright light between them. Snowy peaks small below.",
+    "motion": "The two great figures of light slowly glide towards each other and flow into one single figure, streams of blue and golden light circle around them. The clouds part and sun rays spread over the peaks. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+    "refs": [
+     "shiva",
+     "sati"
+    ],
+    "end": "s18_end"
+   },
+   "sfx": [
+    {
+     "sound": "deep-drum",
+     "at": 3.3,
+     "db": -23
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "say": "और यहीं महादेव और सती की ये कथा पूरी होती है। हर हर महादेव।",
+   "sub": "Aur yahin Mahadev aur Sati ki | yeh **katha poori** hoti hai. | **Har Har Mahadev.**",
+   "shot": {
+    "picture": "An immense, bright view at sunrise. In the middle distance on the highest snowy peak sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), small, seen in full, in meditation, the huge golden sun rising exactly behind him. Around the peak a glowing sea of clouds, and between the clouds, deep below, the land with many tiny golden temple lamps. A few red petals in the air close to us. Only one person.",
+    "motion": "The camera flies steadily straight backwards away from the peak, over the glowing sea of clouds. The sitting figure and the rising sun stay exactly in the middle of the upper half of the picture all the time and only become smaller and smaller, clouds and red petals stream past close to the camera, the tiny lamps glimmer below. Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+    "refs": [
+     "shiva",
+     "kailash"
+    ],
+    "end": "s19_end"
+   },
+   "cuts": [
+    {
+     "picture": "A monumental, symmetrical low view of Lord Shiva, exactly the same ash-blue ascetic as in the only attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), sitting in meditation on a white peak, seen in full, as large as the picture, his trident planted beside him, his long hair and a red shawl over his arm blowing in the wind, a blinding golden sun disc behind his head, rays filling the whole sky, clouds at his feet. Only one person.",
+     "motion": "The sun behind him flares up, great golden rays turn slowly across the sky, a gust lifts his hair and the red shawl, hundreds of red petals whirl up around him, and he slowly opens his eyes and looks at us. Nobody new comes into the picture. Bright, clear colours from the first to the last frame. The camera stands still.",
+     "refs": [
+      "shiva",
+      "kailash"
+     ],
+     "cut": true,
+     "at": 5.2
+    },
+    {
+     "picture": "A calm, beautiful picture for the end of a film series, very simply composed. In the upper half, on a snowy peak in soft golden dawn light, sits Lord Shiva, exactly the same ash-blue ascetic as in the first attached picture (crescent moon, closed third eye as a thin vertical line, rudraksha beads, tiger skin around the hips), in meditation with closed eyes and a faint smile, small enough to leave space above his head, and behind his shoulder, made of soft, warm, golden light, Sati, exactly the same young woman as in the second attached picture, fully dressed in her red silk sari, marigold-yellow long-sleeved blouse and long red shawl, a red hibiscus in her hair, no necklace, with her head leaning on his shoulder. The top quarter is only clear soft sky. The whole lower half is only a quiet, smooth sea of pale rose and blue clouds without any detail. Only these two figures.",
+     "motion": "The camera moves very slowly and steadily closer to the two of them. They sit peacefully together with closed eyes and breathe calmly, her head rests on his shoulder. His hair and the end of her red shawl sway a little. The picture stays sharp and clear from the first moment to the last.  Nobody new comes into the picture. Bright, clear colours from the first to the last frame.",
+     "refs": [
+      "shiva",
+      "sati"
+     ],
+     "end": "s19c_end",
+     "at": 7.95
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "breeze",
+     "at": 0,
+     "for": 6,
+     "db": -28
+    },
+    {
+     "sound": "deep-drum",
+     "at": 5.3,
+     "db": -17
+    },
+    {
+     "sound": "songbirds",
+     "at": 8,
+     "for": 6,
+     "db": -32
+    }
+   ]
+  }
+ ],
+ "first": 0,
+ "music": [
+  {
+   "file": "audio/tandav-open.wav",
+   "at": 0,
+   "db": -13,
+   "out": 2.0
+  },
+  {
+   "file": "audio/tandav-dance.wav",
+   "at": 35.5,
+   "db": -12,
+   "out": 2.0
+  },
+  {
+   "file": "audio/tandav-calm.wav",
+   "at": 45.885,
+   "db": -17,
+   "for": 11.0,
+   "out": 2.5
+  }
+ ],
+ "duck": 9
+}

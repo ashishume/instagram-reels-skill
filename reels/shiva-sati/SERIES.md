@@ -1,50 +1,47 @@
-# Mahadev and Sati • 8 chapters
+# Mahadev and Sati • 5 chapters
 
-The series opens at the peak: Shiva's rage and the rise of Veerbhadra. Then it goes back to show why. Chapters 2 to 5 tell how it came to that. Chapter 6 returns to the ruined sacrifice, where Shiva gives Daksha his life back. Chapter 7 is Shiva's grief, and in chapter 8 Sati returns as Parvati. Each chapter is one reel, from about 0:43 to 1:29. Together they run about 9 minutes.
+The series opens at the peak: Shiva's rage and the rise of Veerbhadra. Then it goes back to show why. Chapters 2 to 4 tell how it came to that. Chapter 5 ends the story: Shiva's Tandav, the Shakti Peethas, his mercy for Daksha, and his dhyan. Chapters 1 to 4 run up to 1:30, and the finale is longer. Together they run about 8 minutes.
 
 Built from the handover document “Mahadev and Sati” and checked against the texts in [FACTCHECK.md](FACTCHECK.md). An earlier three-reel version is in [drafts/](drafts/three-reel-version.md).
 
 ## Chapters and to-do
 
-**Progress • 0 of 8 uploaded, 2 of 8 made.** Chapters 1 and 2 are finished and wait for the user's yes before posting: [veerbhadra](../trends/veerbhadra/script/SCRIPT.md) and [sati-janm](../trends/sati-janm/script/SCRIPT.md). Chapter 3 has an approved script, the other five are drafts. (Updated 2026-12-30.)
+**Progress • 4 of 5 uploaded, chapter 5 is made and waits in the shared Drive folder.** Each part has its own folder here: [part 1](part-1-veerbhadra/script/SCRIPT.md), [part 2](part-2-sati-janm/script/SCRIPT.md), [part 3](part-3-sati-vivah/script/SCRIPT.md), [part 4](part-4-sati-yogagni/script/SCRIPT.md) and [part 5](part-5-sati-tandav/script/SCRIPT.md). The video and the cover are in the part's `output` folder, on the computer that made it. The covers with their part numbers are in [covers/](covers/). Chapter 4 joins the old chapters 4 and 5. Chapter 5 is the last one (the user's rule). (Updated 2026-12-30.)
 
 | Ch. | Title | Est. length | Script written | Script approved | Voice | Pictures | Video + cover | Posted |
 |---|---|---|---|---|---|---|---|---|
-| 1 | The Rise of Veerbhadra 🔥 | 1:20 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
-| 3 | She Chose Him | ~1:29 | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 4 | Her Father's House | ~0:51 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 5 | Her Own Fire | ~0:50 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 6 | A Second Life | ~0:56 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 7 | Where Sati Fell | ~1:28 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 8 | She Came Back | ~0:43 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1 | The Rise of Veerbhadra 🔥 | 1:20 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-29 [Instagram](https://www.instagram.com/reel/DhiYjL9zsiJ/) · [YouTube](https://www.youtube.com/shorts/JE_BFC-efT0) |
+| 2 | The Condition | 1:30 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/Dhi5ZhWsPir/) · [YouTube](https://www.youtube.com/shorts/fYCSG4eF_FQ) |
+| 3 | She Chose Him | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkYtjXTOxl/) · [YouTube](https://www.youtube.com/shorts/DFL7MLnWSIM) |
+| 4 | Her Own Fire | 1:29 (made) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 2026-12-30 [Instagram](https://www.instagram.com/reel/DhkavEHvUoO/) · [YouTube](https://www.youtube.com/shorts/GhhG-kTzwiA) |
+| 5 | The Tandav (the finale) | 2:05 (made), version 2 with the Tandav as the opening 2:21, version 3 with the Shiv Tandav Stotram 2:20 | ✅ | ✅ | ✅ | ✅ | ✅ | ⬜ |
 
 Lengths are estimates at the pace of the finished Rama reel (226 words in 88 seconds, pauses included). Chapter 1 also counts 4 seconds without voice.
 
 **Before the first voice**
 - [x] Read the handover document and check every claim
 - [x] Write the stories and scripts
-- [ ] Approve the scripts (chapters 1 and 2 approved 2026-12-29, chapter 3 on 2026-12-30)
-- [ ] Pick one art style for all eight. Chapter 1 uses `"look": "epic"`, a grand hand-painted anime film, as the user asked
-- [ ] Pick the narrator. Chapter 1 has Pavan M (`HvtjkB4qXezhvD9lP84O`), the deepest of the ten measured, because the user asked for a heavy voice
-- [ ] Yes on the ElevenLabs credits, asked for each chapter. Chapter 1 took 569
-- [ ] Subtitles, captions and YouTube text for each chapter (chapter 1 done)
+- [x] Approve the scripts (chapters 1 and 2 approved 2026-12-29, chapters 3 to 5 on 2026-12-30)
+- [x] Pick one art style for all five: `"look": "epic"`, a grand hand-painted anime film, as the user asked
+- [x] Pick the narrator: Pavan M (`HvtjkB4qXezhvD9lP84O`), the deepest of the ten measured, because the user asked for a heavy voice
+- [x] Yes on the ElevenLabs credits, asked for each chapter
+- [x] Subtitles, captions and YouTube text for each chapter
 
 ## Rules for every chapter
 
-**Format** 9:16 vertical · lengths as in the table, never over 1:30 · one narrator, no character voices · no brand names · Hindi in Roman script · Hinglish subtitles with one highlight per card · the headlines below are ideas for the covers, not text on the video
+**Format** 9:16 vertical · lengths as in the table, never over 1:30, except chapter 5, up to 2:30 (the user's choice) · one narrator, no character voices · no brand names · Hindi in Roman script · Hinglish subtitles with one highlight per card · the headlines below are ideas for the covers, not text on the video
 
 **Pauses** / short breath (~0.3 s) · // clear pause (~0.6 s)
 
-**On screen** Only the subtitles (the user's rule). The book, chapter and traditional author go in the caption. No chapter tells viewers to watch another one.
+**On screen** Only the subtitles (the user's rule). The book, chapter and traditional author go in the caption. No chapter tells viewers to watch another one, except the end card of chapter 5 (the user's wish).
 
-**Main source** Bhagavata Purana, Skandha 4. The Shiva Purana fills in what it leaves out, and the caption says so. Chapter 7 follows the Devi Bhagavata.
+**Main source** Bhagavata Purana, Skandha 4. The Shiva Purana fills in what it leaves out, and the caption says so. Chapter 5 follows the Mahabhagavata, the Brihaddharma and the Devi Bhagavata.
 
 **Dialogue** Every quoted line is a shortened paraphrase of a line in the text. None is presented as a word-for-word quotation.
 
-**Pictures** Devotional, warm and dignified, always on a light ground. Sati's departure is shown only as golden light and an empty place, never as a burning figure. Never show it as something to admire or copy. No blood, no blow and no severed head.
+**Pictures** Devotional, warm and dignified, always on a light ground. Sati's departure is a calm golden yogic fire that turns her into a black silhouette and then into the shadow of Shakti (the user's choice for chapter 4). Never burnt skin or pain. Never show it as something to admire or copy. No blood, no blow and no severed head.
 
-**Same faces throughout** Shiva, Sati, Daksha (with a goat's head from chapter 6) and Veerbhadra. The hall in chapter 6 must match the one destroyed in chapter 1.
+**Same faces throughout** Shiva, Sati, Daksha (with a goat's head in chapter 5) and Veerbhadra. The hall in chapter 5 must match the one destroyed in chapter 1.
 
 ---
 
@@ -128,77 +125,95 @@ Two moments carry no voice at all, about 2 seconds each: Veerbhadra rising (shot
 
 ---
 
-## Chapter 4 • Her Father's House
+## Chapter 4 • Her Own Fire
 
-**Story** Only her mother and sisters hold her. Her father says nothing. Then she sees that every god has a share except Shiva, and she speaks in front of everyone.
+**Story** Goes on where chapter 3 stops. Sati arrives in tears, and Shiva's warning comes true: her father does not say a word to her. She sees that the gods have a share and Shiva has none, and she speaks in front of everyone. The Goddess's condition from chapter 2 is fulfilled. She does not jump into the sacrificial fire. She sits, thinks only of Shiva and leaves her body through her own yoga. A voice from the sky tells Daksha whom he has insulted, and Narada sets out with the news that opens chapter 1.
 
-**Source line** `Bhagavata Purana 4.4 • Shiva Purana` · **Headline** `HER FATHER SAID NOTHING`
+**Source line** `Bhagavata Purana 4.4, 4.5.1 • Shiva Purana, Sati Khanda 12, 29–31` · **Headline idea** `HER OWN FIRE`
 
-**Shots** A crowded hall turns quiet as Sati enters. Her mother and sisters hold her. Daksha looks away. A short memory of the old sage Dadhichi walking out alone. A long row of offerings with one empty place. Sati faces her father, and her voice moves the flames.
+| # | Words | Picture |
+|---|---|---|
+| 1 | Aankhon mein aansoo liye, Sati apne pita ke yagya mein pahunchi. | The snowy path of chapter 3 turns into the bright yagya hall. Sati enters in her red shawl, and the crowd falls quiet. |
+| 2 | Par Daksh ne unse ek shabd bhi nahi kaha. Sirf maa aur behnon ne unhe gale lagaya. | Daksha turns his face away. Her mother Virini and her sisters hold her close. |
+| 3 | Phir Sati ne dekha, yagya mein devtaon ka hissa tha, par Shiv ka nahi. | A long golden row of offerings, with one place empty. Her reflection in the empty gold plate. |
+| 4 | Ab woh chup nahi rahi. Unhone sabke saamne kaha, “Shiv ka kisi se bair nahi. Aapke siwa unse kaun nafrat kar sakta hai?” | Sati faces her father across the fire, small and fearless. The flames lean away from her voice. |
+| 5 | “Mujhe sharm hai ki mera yeh shareer mujhe aapse mila hai.” | Close on her wet, steady eyes. She lets the gold necklace of her father's house fall. |
+| 6 | Aur tab Devi ki shart sach hui, “Agar kabhi tumne mera aadar kam kiya, toh main yeh shareer tyaag dungi.” | A memory of chapter 2: the four-armed Goddess gives Daksha her condition, in soft gold. He steps back. |
+| 7 | Sati zameen par baith gayin. Unhone aankhen band kin, aur mann mein sirf Shiv the. | **The hall goes silent.** She sits down far from the altar and slowly closes her eyes. Shiva's calm face appears in soft light around her, as she sees him in her mind. |
+| 8 | Phir achanak, unke dil se ek jyoti nikli. Yeh yagya ki aag nahi, unke apne yog ki agni thi. | **Sudden.** A small golden flame bursts from her heart. The light runs over her folded hands and her face. The altar fire behind her bows down. |
+| 9 | Dheere dheere us agni ne unhe gher liya. | The flame opens like a lotus and slowly rises around her in rings, until she sits inside a tall golden fire. She does not move. |
+| 10 | Unki aankhon se aansoo behte rahe, par Shiv ka dhyaan nahi toota. | Extreme close-up. Eyes closed, face calm, one tear after another rolls down and shines like gold in the firelight. |
+| 11 | Aur unhone woh shareer tyaag diya. | Wide. Inside the fire she slowly darkens, from her red clothes to a pure black silhouette, still sitting in meditation. One red hibiscus falls on the floor. |
+| 12 | (no voice, about 2.5 s) | **Hero shot.** The black silhouette grows upwards out of the fire, wider and taller, until it is the giant shadow of Shakti with four arms, filling the sky above the hall. Low drum. |
+| 13 | Tabhi aakash mein awaaz goonji, “Sati hi Shakti hai, sansaar ki maa. Tumne unka aadar kyun nahi kiya?” | The shadow of Shakti towers over a tiny Daksha, a thin golden edge around her. His crown slips. Everyone looks up. |
+| 14 | Poori sabha chup reh gayi. | The fire is gone. The still hall from above: Daksha alone, and before him only a red shawl and the hibiscus. |
+| 15 | Kailash par Shiv abhi yeh nahi jaante the. Tab Narad chal pade. | Shiva sits calm beside the empty seat with the hibiscus. Far below, tiny Narada climbs the snowy path. (Leads into shot 2 of chapter 1.) |
 
-> Sati apne pita ke ghar pahunchi, / par Daksh ne unse ek shabd bhi nahi kaha. // Sirf maa aur behnon ne unhe gale lagaya. / Baaki sab log Daksh se darte the. // Rishi Dadhichi pehle hi keh chuke the ki / Shiv ke bina yeh yagya poora nahi hoga. / Daksh nahi maane, / toh woh wahan se chale gaye the. // Phir Sati ne dekha ki / yagya mein Shiv ke liye koi hissa nahi rakha gaya hai. // Ab woh chup nahi rahi. / Unhone sabke saamne kaha, / “Shiv ka kisi se bair nahi hai. / Aapke siwa unse kaun nafrat kar sakta hai? // Aap doosron mein sirf buraai dhoondhte hain, / aur Shiv doosron ki chhoti si achhaai ko bhi / bahut bada maante hain. // Mujhe is baat ki sharm hai ki / mera yeh shareer mujhe aapse mila hai.”
+**Hook** The last line leads into chapter 1, where Narada tells Shiva. The hibiscus and the empty seat match chapters 1 and 3.
 
+**Look** Shots 7 to 13 are the peak, and slow. The user asked for this scene on 2026-12-30: the flame from her heart, the fire around her, her tears, her figure turning black, then the shadow of Shakti. The black is a clean silhouette inside golden light, never burnt skin. Her face stays calm, and there is no body afterwards.
 
----
+**Caption note** Say plainly that this is the story of a Goddess leaving one form, and not an example to follow. Name both books.
 
-## Chapter 5 • Her Own Fire
-
-**Story** She does not jump into the sacrificial fire. She sits, closes her eyes, thinks only of Shiva and leaves her body through the fire of her own yoga. A voice from the sky tells Daksha whom he has insulted.
-
-**Source line** `Bhagavata Purana 4.4 • Shiva Purana` · **Headline** `HER OWN FIRE`
-
-**Shots** The sacrificial fire burns on one side, and Sati sits far from it. Her eyes close. Soft golden light grows until it fills the frame. An empty place, a few petals. The ganas rush forward, and bright figures from the altar drive them back. Light breaks through the clouds and the shape of the Goddess fills the sky.
-
-**Caption note** Say plainly that this is the story of a Goddess leaving one form, and not an example to follow.
-
-> Kai log maante hain ki Sati yagya ki aag mein kood gayi thi. / Par Bhagavat Puran mein aisa nahi likha hai. // Us mein Sati zameen par baith gayi, / aankhen band ki, / aur yog mein leen ho gayi. // Unke mann mein ab sirf Shiv the. // Phir unke apne yog se agni prakat hui, / aur unhone woh shareer tyaag diya / jo unhe Daksh se mila tha. // Unke saath aaye Shiv ke gan / gusse mein Daksh ki taraf daude, / par rishi Bhrigu ke mantron ne unhe bhaga diya. // Shiv Puran kehta hai ki / phir aakash se ek awaaz aayi. / Usne Daksh se kaha, / “Sati hi Shakti hai, / is poore sansaar ki maa hai. / Tumne apne ghar aayi beti ka aadar kyun nahi kiya?” // Yeh sun kar poori sabha chup reh gayi.
-
-
----
-
-## Chapter 6 • A Second Life
-
-**Story** We are back at the ruined hall of chapter 1. Brahma leads the gods to Kailash and finds Shiva calm under a tree. Shiva agrees to give Daksha his life back. Daksha wakes with a goat's head, remembers his daughter and cannot speak. Then he finishes the sacrifice, and this time Shiva has a share.
-
-**Source line** `Bhagavata Purana 4.6–4.7` · **Headline** `A SECOND LIFE`
-
-**Shots** The empty hall from chapter 1, with ash still falling. The gods climb to Kailash. Shiva sits under a huge tree in soft light. Light passes over Daksha and he opens his eyes with a goat's head. Shiva stands before him. Daksha's eyes fill, and he folds his hands. End on the row of offerings from chapter 4: the empty place is filled.
-
-> Narad se Sati ke jaane ki khabar sun kar / Shiv ne Veerbhadra ko bheja tha, / aur Daksh ka ant ho gaya tha. // Par usi Shiv ne Daksh ko naya jeevan bhi diya. // Brahma sab devtaon ko lekar Kailash pahunche. / Wahan Shiv ek ped ke neeche / bilkul shaant baithe the. // Brahma ne unse kaha, / “Daksh ko uska jeevan lauta dijiye.” / Aur Shiv maan gaye. // Daksh ka sar jal chuka tha, / isliye unke dhad par bakre ka sar lagaya gaya. / Nandi ka shraap sach ho gaya tha. // Woh aise uthe jaise neend se jaage hon, / aur unke saamne Shiv khade the. // Daksh kuch kehna chahte the, / par Sati ko yaad karke unka gala bhar aaya. // Phir unhone kaha, / “Maine aapka apmaan kiya, / aur aapne phir bhi mujh par daya ki.” // Phir Daksh ne apna adhoora yagya poora kiya, / aur is baar, / usmein Shiv ka hissa bhi rakha.
+**Merged** The user asked on 2026-12-30 to join the old chapters 4, “Her Father's House”, and 5, “Her Own Fire”. Left out for length: Dadhichi walking out, “you look for faults…”, and Shiva's ganas driven back by Bhrigu's mantras.
 
 ---
 
-## Chapter 7 • Where Sati Fell
+## Chapter 5 • The Tandav (the finale)
 
-**Story** Daksha lives again, but Sati does not. Shiva lifts her and wanders from land to land. Vishnu parts her body with his arrows, and each place where a part falls becomes a Shakti Peeth.
+**Story** Goes on where chapter 4 stops. Shiva's grief becomes the Tandav that nearly ends creation. To save it, Vishnu parts Sati's body with his Sudarshan Chakra, and the Shakti Peethas arise. Shiva forgives even Daksha, goes back to Kailash and sinks into dhyan, where he finds that Sati never left him. The narrator closes the whole series, and an end card points to the other parts.
 
-**Source line** `Devi Bhagavata Purana 7.30` · **Headline** `HE COULD NOT LET GO`
+**Source line** `Mahabhagavata Purana 11 • Brihaddharma Purana • Devi Bhagavata Purana 7.30 • Bhagavata Purana 4.6–4.7` · **Headline idea** `THE TANDAV`
 
-**Shots** A lone figure walks across snow, desert and forest, carrying someone wrapped in golden cloth. Shiva kneels by a low golden glow. Vishnu lifts a bow with a heavy heart. The cloth turns into falling petals of light. A small temple lamp appears wherever one lands. Shiva meditates beside one lamp, and its flame leans towards him. No body parts are shown.
+| # | Words | Picture | What moves |
+|---|---|---|---|
+| 1 | Narad ne Shiv ko woh khabar di, “Sati ab nahi rahi.” | Kailash, exactly where chapter 4 stopped. Narada before Shiva. | Narada walks the last steps through the snow and bows his head. Shiva's eyes open. Cut to the hibiscus: a petal comes loose and blows away. |
+| 2 | Shiv ke gusse se Veerbhadra uthe, aur Daksh ka yagya khatam ho gaya. Par Shiv ka dukh nahi. | The ruined hall of chapter 1, ash falling. | Two cuts. Veerbhadra rises out of smoke with burning eyes, then kneels and lowers his head. Shiva walks past him into the empty hall, his hair and tiger skin moving. |
+| 3 | Wahan Sati ko dekhte hi Shiv ro pade, “Meri Sati! Meri Sati!” | Sati lies as if asleep, softly glowing, under her red shawl. | Shiva runs, falls to his knees and lifts her hand to his face. Close-up: his lips shake, a tear falls. |
+| 4 | Unhone Sati ko apne kandhe par uthaya, aur unka dukh Tandav ban gaya. | Shiva with Sati in his arms, wrapped in red and gold. | He stands up with her, his hair bursts loose in the wind. Close-up: his eyes snap open and blaze gold. His foot comes down and a ring of fire runs out over the floor. |
+| 5 | (no voice, about 4 s) | **Hero scene.** The Tandav in a ring of golden fire, Sati on his shoulder. | Three fast cuts on the drums: he whirls and his hair draws a circle. The foot stamps and the stone cracks. The damru in his hand, then the whole figure turning, the red shawl streaming behind. |
+| 6 | Dharti kaanpne lagi, pahaad hilne lage, aur unki khuli jatayein taaron se takrane lagi. | Giant Shiva above the earth. | Two cuts. Snow breaks off the peaks and the mountains sway like trees. His hair sweeps across the sky and stars fly off like sparks. |
+| 7 | Poori srishti khatam hone wali thi, aur devta bhi darr gaye. | The sea and the gods on a cloud. | A giant wave rises towards us. The gods are thrown sideways on their cloud and catch each other, while his huge shadow turns behind them. |
+| 8 | Tab srishti ko bachane ke liye, Vishnu ne apna Sudarshan Chakra chalaya. | Vishnu, sad and calm, the golden wheel on his finger. | The wheel starts to spin, faster and faster, and leaves his finger. We fly behind it through the stars towards Shiva. |
+| 9 | Chakra ne Sati ke shareer ko kai hisson mein baant diya. | The wheel passes in one wave of light. | From her feet up, Sati turns into red petals and golden lights that swirl off his shoulder into the sky. No body parts, no wound. |
+| 10 | Jahan jahan Sati ke ang gire, wahan Shakti Peeth bane. Kai paramparaon mein yeh 51 maane jaate hain. | Mountains, rivers and sea from above, at dusk. | We fall with the lights through the clouds. One lands on a hill, a small temple rises out of the glow, its lamp catches fire and its bell swings. Then lamp after lamp lights up over the whole land. |
+| 11 | Shiv ka kandha khaali ho gaya, aur Tandav tham gaya. | **Sudden quiet.** Shiva alone. | He is still turning, reaches for his shoulder and finds nothing. He slows and stops, his hair sinks down. One last petal floats into his open hand. |
+| 12 | Unhone poocha, “Meri Sati kahan hai?” | Close on his face. | The gold fades from his eyes, they fill with tears, he looks up. |
+| 13 | Narad ne kaha, “Woh aapko phir milengi.” | Narada, with the evening sky behind him. | Narada steps closer, folds his hands and smiles through tears. Behind him one star begins to shine. |
+| 14 | Phir jiske kaaran Sati gayi thi, us Daksh ko bhi Shiv ne maaf kar diya. | A huge old tree in soft light. | The gods kneel down one after another. Shiva closes his hand over the petal, breathes out, and lifts the other hand in blessing. Light runs from his palm. |
+| 15 | Daksh bakre ke sar ke saath jee uthe. Nandi ka shraap sach ho gaya. | The hall in golden light. | The light sweeps over the floor. Daksha sits up in it, first a silhouette, then he turns to us, dignified, with a goat's head, and touches his face. |
+| 16 | Unhone ro kar kaha, “Maine aapka apmaan kiya, phir bhi aapne mujh par daya ki.” | Daksha before Shiva. | Daksha falls to his knees, tears run down, he joins his palms. Shiva bends and raises him by the shoulders. |
+| 17 | Phir Shiv Kailash laut aaye, aur Sati ki yaad mein gehre dhyan mein chale gaye. | **Shiva in dhyan.** Kailash, blue evening, fresh snow. | He walks up the peak alone, sits down, lays the petal beside him and slowly closes his eyes. Snow begins to fall and the clouds sink below him. |
+| 18 | Wahan unhe Sati ki awaaz sunayi di, “Main aapse kabhi alag nahi hui.” | Close on Shiva in dhyan. | A warm light wakes on his chest. The petal rises, more petals circle round him, and out of them Sati forms in golden light behind him and lays her head on his shoulder. A tear, and then he smiles. |
+| 19 | Shareer mit jaata hai, par prem nahi. Jahan Shiv hain, wahan Shakti hain. | Shiva and Shakti as one great form. | The two lights flow into one: half Shiva, half Shakti, as high as the sky. The sun rises behind them over the whole Himalaya. |
+| 20 | Aur yahin Mahadev aur Sati ki yeh katha poori hoti hai. Har Har Mahadev. | **Last picture.** Shiva small on the peak, far away, the sun behind him. | We fly slowly back over the clouds. The 51 lamps shine on the land below, a bell rings, petals drift past us. |
+| 21 | (no voice, about 4 s) | **End card.** The series cover, painted: Shiva in dhyan with Sati in light. On it the four earlier covers in a row and the words “Mahadev aur Sati”, “Poori katha, 5 parts” and “Saare parts profile par dekhiye”. | The petals of the last shot blow across and leave the card behind. The covers come in one after another. Snow and light keep moving. |
 
-**Caption note** Name the Devi Bhagavata. In the Shiva Purana her body has already turned to ash.
+**Movement (the user's rule for this reel)** No still picture with a zoom. In every shot somebody or something acts, and the shot ends in another pose than it began. Big actions get a painted first and last picture (`end`), so the model has to play the action between them. The long lines are cut into two or three shots of 2 to 4 seconds. `cam` zoom is not used to fake movement. A take where only hair and cloth stir is redone.
 
-> Sati ke jaane ke baad / Shiv unhe chhod hi nahi paaye. // Devi Bhagavat Puran kehta hai ki / woh unka shareer uthaye / ek desh se doosre desh bhatakte rahe. // Aur unke isi dukh se / Shakti Peeth bane. // Sati ne apne pita Daksh ke yagya mein / apna shareer tyaag diya tha, / kyunki Daksh Shiv ka apmaan karte the. // Shiv ne Daksh ko saza di, / aur phir unhe naya jeevan bhi de diya. // Par Sati ab bhi wapas nahi aayi thi. // Shiv yagya ki jagah pahunche, / toh Sati ko dekh kar ro pade. // Unhone zor se pukaara, / “Meri Sati! Meri Sati!” // Phir unhone Sati ko apne kandhe par uthaya, / aur kisi deewane ki tarah / jagah jagah ghoomne lage. // Yeh dekh kar Brahma aur baaki devta / chinta mein pad gaye. // Tab Vishnu ne Sati ke shareer ke hisse alag kar diye. / Aksar kaha jaata hai ki unhone Sudarshan Chakra chalaya tha, / par is Puran mein woh baan chalate hain. // Jahan jahan Sati ke ang gire, / wahan Shiv bhi alag alag roop mein reh gaye. // Unhi jagahon ko hum Shakti Peeth kehte hain. / Is Puran mein aisi 108 jagahon ke naam hain, / aur kai paramparaon mein 51 maane jaate hain. // Shiv ne devtaon se kaha ki / Devi in jagahon par / hamesha apne bhakton ke paas rahengi. // Aur Sati ke viyog mein, / Shiv khud bhi unhi jagahon par / dhyaan mein baithe rahe.
+**Feeling** Grief (1–4), storm (5–10), silence (11–13), mercy (14–16), dhyan and peace (17–20). The last petal and his shoulder carry it.
 
+**Look** Light even at its fiercest: gold, copper and deep sky blue. Sati is always whole, covered and peaceful, as if asleep. Never a wound, blood or body parts.
 
----
+**Text on the video** The end card only, because the user asked for it. No page name on it.
 
-## Chapter 8 • She Came Back
+**Before posting** Trial reels do not show on the profile, so parts 1 to 4 must be visible there before this one goes out.
 
-**Story** Shiva returns to Kailash and keeps telling Sati's story. She is born again as Parvati, daughter of the Himalaya. Everyone says Shiva is out of reach. She wins him with her penance, and they are together again.
+**Caption note** Name the books. In the Devi Bhagavata Vishnu uses arrows. In the Mahabhagavata it is Sati's shadow form, Chaya Sati. The Shiva Purana says her body had turned to ash. Sati is born again as Parvati: a story for another time.
 
-**Source line** `Bhagavata Purana 4.7 • Shiva Purana` · **Headline** `SHE CAME BACK`
-
-**Shots** Shiva speaks softly to his ganas by a small lamp. Spring arrives in the mountains and a child is born. Parvati meditates through changing seasons, in the same pose as Sati in chapter 3. Himavat places her hand in Shiva's. End on the two of them together. Hold for two seconds.
-
-> Sati ne woh shareer chhoda tha jo Daksh se mila tha, / Shiv ko nahi. // Unke jaane ke baad Shiv Kailash laut aaye, / aur kai dinon tak apne ganon ko / Sati ki baatein sunate rahe. // Phir Himalaya ke raja Himavat aur rani Mena ke ghar / Parvati ka janm hua. / Woh koi aur nahi, Sati hi thi. // Parvati ne Shiv ko paane ke liye tapasya ki, / toh sabne kaha ki Shiv ko paana namumkin hai. / Par woh nahi ruki. // Aur ek din Himavat ne apni beti ka haath / Shiv ke haath mein de diya. // Devi ne Daksh se bahut pehle hi keh diya tha, / “Main har janm mein Shiv ki hi rahungi.”
+**Changed** On 2026-12-30 the user asked for the Tandav with Sati's body and the Sudarshan Chakra, for this to be the last part, and to end with Shiva's dhyan and a closing line instead of the return as Parvati. Shot 14 of chapter 4 was repainted to match, but the version online went up before that and shows only her shawl and the flower.
 
 ---
 
 ## Left out on purpose
 
+- **Sati's return as Parvati** (Shiva Purana, Sati Khanda 43 and Parvati Khanda 6–48). The user ended the series before it on 2026-12-30. The scenes are checked in FACTCHECK.md and would make a good separate reel.
 - **Why Shakti left Shiva, in the Devi Bhagavata** (7.29–30). After a victory Shiva and Vishnu boast and insult Gauri and Lakshmi, who leave, and both gods lose their power. Then one Shakti is born in Daksha's house. It has no condition, so it can't be mixed into chapter 2. It would make a good separate reel.
 - **Sati tests Rama.** She takes the form of Sita, Rama knows her at once, and Shiva quietly gives her up in his heart. Later they are happy again (Shiva Purana, Sati Khanda 24–25). It is a full story of its own and would slow this one down. It would make a good separate reel.
 - **Mahakali** rises from the other half of the same lock of hair in the Shiva Purana (32.25). Chapter 1 follows the Bhagavata, which has only Veerbhadra.
 - **The injuries to Bhrigu, Bhaga and Pusha** (Bhagavata 4.5.19–21), and how they are healed.
 - **The ten forms of Sati**, the Dasha Mahavidya (Mahabhagavata Purana). Another possible reel.
+
+## Extra • Veerbhadra and the Sudarshan Chakra
+
+A 13-second fight scene with no part number, asked for on 2026-12-31: realistic animated look, no voice, fight sounds only. Texts, sources and what is our own staging: [SCRIPT.md](veerbhadra-vs-chakra/script/SCRIPT.md). Video made and in the shared Drive folder 2026-12-31. Posted: ⬜

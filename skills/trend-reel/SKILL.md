@@ -27,6 +27,8 @@ With words after the command (`/trend-reel IN3`, `/trend-reel why is gold fallin
 
 ## 3. Write `reels/trends/<slug>/reel.json`
 
+A part of a series goes in the folder of its series instead: `reels/<series>/part-<n>-<slug>/reel.json`. The `slug` inside and in every command stays without the part number.
+
 The format is in [references/reel-json.md](references/reel-json.md). Rules:
 
 - **Voice:** the local voice is free and is the default. If the user wants an ElevenLabs voice: **Ask before every ElevenLabs generation.** Say roughly how many credits it will use (`estimate_only: true` gives the cost, `account_get_usage` what is left) and wait for a yes. This covers voice-overs, samples and retakes. Record the whole script in one take, save it as `audio/narration.mp3`, set `"recording"` in reel.json, then run the `voice` step.
@@ -55,6 +57,6 @@ The format is in [references/reel-json.md](references/reel-json.md). Rules:
 
 ## 5. Hand over
 
-Send the video, its cover (`output/cover-<slug>.jpg`) and `script/CAPTION.md` (written with the rules in [instagram-upload.md](../instagram-reels/references/instagram-upload.md)). Say the length, and list anything in the reel that is only "reportedly" true. **Never post it without a clear yes** for that reel; posting follows the same file. Put the reel in the shared Google Drive folder with `skills/instagram-reels/scripts/share_reel.py add <slug>` (see [CLAUDE.md](../../CLAUDE.md)).
+Send the video, its cover (`output/cover-<slug>.jpg`) and `script/CAPTION.md` (written with the rules in [instagram-upload.md](../instagram-reels/references/instagram-upload.md)). Say the length, and list anything in the reel that is only "reportedly" true. **Never post it**: the user posts by hand. Put the reel in the shared Google Drive folder with `skills/instagram-reels/scripts/share_reel.py add <slug>` (see [CLAUDE.md](../../CLAUDE.md)).
 
 Then delete the pictures the final render does not use (`frames/old/`, character pictures, check images), before any commit. Keep the shot pictures and the cover.

@@ -1,0 +1,102 @@
+{
+  "_style": "Style: hand-painted Japanese animated feature film still. Soft watercolour and gouache backgrounds with visible brushwork, big expressive clouds and water, clean thin ink outlines and simple flat colours on people and objects, natural light, gentle and nostalgic. An original design, not a character from any existing film. Very tall, narrow 9:16 phone-screen portrait, exactly 1080 by 1920 pixels. Keep the most important things between 16 and 70 percent of the height; the band from 70 to 80 percent is calm, because words go there. No text, no letters, no numbers, no logos, no watermark, no border.",
+  "_refs": {
+    "him": [
+      "private/you_feb",
+      "private/you_march"
+    ],
+    "o1_room": [
+      "him"
+    ],
+    "o2_pov": [],
+    "jan": [
+      "him"
+    ],
+    "feb": [
+      "private/feb_start"
+    ],
+    "mar": [
+      "private/march_start"
+    ],
+    "apr_rise": [
+      "mar"
+    ],
+    "may_sink": [
+      "him"
+    ],
+    "may_floor": [
+      "him",
+      "may_sink"
+    ],
+    "jun": [
+      "private/june",
+      "him"
+    ],
+    "jul": [
+      "him"
+    ],
+    "aug": [
+      "private/boat"
+    ],
+    "sep": [
+      "him",
+      "jul"
+    ],
+    "oct": [
+      "him",
+      "jul"
+    ],
+    "nov": [],
+    "dec_push": [
+      "feb",
+      "him"
+    ],
+    "dec_sea": [
+      "dec_push",
+      "him"
+    ],
+    "end_pov": [
+      "o2_pov"
+    ],
+    "end_room": [
+      "o1_room",
+      "him"
+    ],
+    "end_desk": [
+      "end_room"
+    ],
+    "ny_lantern": [
+      "him",
+      "dec_push"
+    ],
+    "ny_sky": [
+      "ny_lantern",
+      "him"
+    ]
+  },
+  "shots": {
+    "him": "A character sheet on a plain warm paper background, no room and no scenery: the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character. Four views of him side by side in two rows: front, three-quarter, side profile, and from behind, all the same height and build. No sunglasses, calm brown eyes. Keep his real skin colour from the photographs: deep, rich dark brown, not lightened, not tan or orange. The figures are large and fill the page. He wears a soft white linen shirt with rolled sleeves and light blue jeans, barefoot.",
+    "o1_room": "Night, inside a small bedroom. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in a plain grey t-shirt, sits on the edge of his bed, seen from behind his right shoulder at three-quarter angle. He holds a phone low in both hands; its screen faces away from us and is only a soft white glow that lights his face, beard and hands. Behind him a large window with rain running down the glass and blurred warm city lights. A wooden desk with a closed laptop stands under the window. The room is deep blue, the phone is the only bright light.",
+    "o2_pov": "First-person view, looking down through his own eyes at night: two hands of a man with deep, rich dark brown skin (never light or tan) hold one modern phone upright in the exact centre of the picture. The phone faces the viewer perfectly flat, straight and upright, not tilted or turned, and its whole screen is ONE flat pure bright green rectangle (#00FF00) with softly rounded corners, no reflections, nothing on it. The phone is about 55 percent of the picture's width. He wears a grey short-sleeved t-shirt, so both forearms are bare, with a silver watch on the left wrist. Both thumbs rest on the side edges and do not cover the green. Behind, out of focus: his knees under a dark blue blanket and faint rainy window light on the floor.",
+    "jan": "Grey dawn on a wide empty beach. The tide has pulled back far too far: a huge stretch of wet, shining sea floor, with four small wooden fishing boats lying tilted on the sand. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, stands alone, small, seen from behind in the lower third, looking at a flat pale line of sea far away. The air is completely still. Pale grey-blue colours, a thin sickly yellow line at the horizon. Uneasy calm.",
+    "feb": "Repaint the attached photograph as a painted anime frame. Keep exactly the same framing, camera angle, pose, clothes, sunglasses, yellow railing, turquoise sea, boats and beach, with every shape in the same place, so that the painting can dissolve over the photograph. Keep his real skin colour from the photograph: deep, rich dark brown on face, neck, arms and hands, not lightened, not tan or orange. Keep the sky as in the photograph: a clear, smooth blue without any clouds. One dark sea bird with long wings in the same place in the sky. One change only: far away on the horizon there is a thin, dark blue line of heavy weather.",
+    "mar": "Repaint the attached photograph as a painted anime frame. Keep exactly the same framing, camera angle, pose, patterned shirt, waves, foam line, wet sand, reflection, clouds and sun, with every shape in the same place, so that the painting can wash over the photograph. His skin is deep, rich dark brown, in shadow against the light. Warm pale gold evening light. Leave out the distant swimmer.",
+    "apr_rise": "The same beach and the same man as in the attached picture, seen from behind and further back, so that he is small at the bottom of the picture, now standing. In front of him one single gigantic dark wave has risen like a wall and fills the upper three quarters of the picture. Its top curls over and blocks the sun; only a thin rim of gold light is left along the crest. Deep green-black water with long painted streaks. His skin is deep, rich dark brown, arms and legs too. He has not moved. Enormous scale, silence before the fall.",
+    "apr_crash": "Under water, the moment after a giant wave has fallen. Dark churning blue-black water full of white bubbles and torn foam, spiralling. An open brown cardboard box tumbles in the middle, and around it drift a blank white ID card on a dark lanyard, some blank sheets of paper, a pen and a small potted plant. No person. No writing on anything. Strong diagonal movement from upper left to lower right.",
+    "may_sink": "Deep under water, wide and very quiet. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in the white shirt and light jeans, sinks slowly, on his back, arms loosely open, eyes open and calm as in a dream. He is small, in the middle of a huge dark blue emptiness. A phone floats a little above his hand, its screen a small weak white glow. Far above, the surface is only a faint pale patch. A few tiny bubbles.",
+    "may_floor": "The bottom of the sea, nearly black-blue. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, sits on pale sand hugging his knees, seen from the side, tiny in the lower quarter of the picture. The phone lies next to him with a last small glow. From very far above, one single thin thread of warm light comes down and touches the sand just in front of him; he has begun to lift his head towards it. Dreamlike and gentle, not frightening.",
+    "jun": "Night in a garden under a big old mango tree. Warm string lights are wound along its thick branches and green mangoes hang from it. Around a low round table with a black and white patterned cloth, four friends sit on colourful cushions in the grass, all seen from behind or in soft shadow, faces not recognisable. At the left, a little apart, the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in a still damp white shirt, sits and smiles politely, but his eyes look away to the right, where dark water glints behind the garden. On his feet are plain black office shoes, clearly much too big for him. A small blank wooden sign hangs from a branch. Lantern green and deep night blue.",
+    "jul": "A narrow, dim river through a mangrove forest. Two old mangrove trees lean towards each other and their branches and roots form a tall natural doorway, and brilliant warm white-gold light pours out through it across the water. An empty small white boat with a blue rim glides out of the light towards us, with nobody in it and one empty seat. In the foreground at the lower left the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, stands on the bank, seen from behind, lit by the light, surprised. One dark sea bird with long wings flies out through the doorway.",
+    "aug": "Repaint the attached photograph as a painted anime frame: a family of four standing together at the front of a white boat with a blue rim, under a tunnel of green mangrove branches. Keep the same framing, the same four people, places, poses, clothes, life jackets, glasses and the orange lifebuoy. All look relaxed and warm. Sunlight falls through the leaves in bright spots on the deck. The richest, brightest greens and golds of the whole film. Leave out the words painted on the boat.",
+    "sep": "Seen from straight above: the small white boat with a blue rim lies still at anchor on completely smooth, pale water that mirrors soft white clouds. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, lies resting in it on a pillow, a light blue cotton blanket up to his chest, one arm behind his head, eyes open, awake, peacefully watching the sky. One green leaf floats beside the boat in the middle of a single round ripple. Almost white, very quiet, much empty space.",
+    "oct": "Night on a calm river. Hundreds of small clay oil lamps float on the dark water and give golden light. In the foreground the side of the white boat with the blue rim, and the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in a simple cream kurta, leans over it with folded hands, at the upper left, looking down at the water. In the water, where his reflection should be, is the calm, dignified face of Goddess Durga in the traditional Bengali style: large almond-shaped eyes, a third eye on the forehead, golden crown, nose ring and red and gold ornaments, glowing softly and rippling a little. White kash grass on the far bank. One dark sea bird with long wings rests on the edge of the boat. Reverent and peaceful.",
+    "nov": "A quiet living room on a rainy evening. Two simple wooden chairs stand close together in front of a window with rain on the glass. Close view from behind and between them: only two hands are seen, a man's hand resting gently on a woman's hand on the armrest, both Indian, both with deep brown skin, she with thin gold bangles. An ordinary Indian city home, with other apartment buildings and a neem tree outside in the rain. On a small table in front stand two cups of milky tea with thin steam. No faces. Soft grey-blue daylight and one small warm lamp.",
+    "dec_push": "Sunrise. The same yellow railing bridge as in the attached picture is now high up in the background, seen from the beach below. On the sand the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in the white shirt with rolled sleeves, barefoot at the edge of the water, pushes a small simple hand-built wooden rowing boat, honey-coloured planks, slightly uneven, one white painted stripe into the shallow sea with both hands, leaning into it with all his weight, seen from the side. In the boat an open laptop glows warmly. Wood shavings, a hammer and a saw lie on the sand behind him. Orange and rose light, first sun on the wet sand.",
+    "dec_sea": "The open sea at sunrise. A small simple hand-built wooden rowing boat, honey-coloured planks, slightly uneven, one white painted stripe, seen from behind, rises over the top of one big, smooth, friendly green-gold wave. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, sits in it upright and rows, an open laptop glowing at his feet. The huge sun stands half over the horizon straight ahead. One dark sea bird with long wings flies ahead of him. Wide, bright and full of air, in the full range of colours.",
+    "end_pov": "Exactly the same first-person picture as the attached one, with the same two hands and the same phone in the same place, the phone facing the viewer perfectly flat and upright and its whole screen ONE flat pure bright green rectangle (#00FF00). The skin stays deep, rich dark brown and the forearms bare. Only the light has changed: it is now early morning, soft gold sunlight falls across the hands and the blanket, and the window light on the floor is dry and bright.",
+    "end_room": "The same bedroom as in the attached picture, now in early morning. The rain has stopped, the last drops on the window sparkle, and gold sunlight fills the room. the same man as in the attached picture, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, redrawn as a gentle painted anime character, the same as in the character sheet, in the plain grey t-shirt, sits on the edge of his bed, now seen from the front at three-quarter angle. He has just put the phone down on the blanket and looks towards the window with a small, quiet smile.",
+    "end_desk": "Close view of the wooden desk under the window from the same bedroom, in early morning sun. An open laptop with a plain softly glowing blank screen. Beside it a small folded paper boat, wet, standing in a tiny puddle of water, and a few grains of pale sand scattered on the wood. Behind, the window with the last drops of rain and a clear sky, in which a tiny distant sea bird flies. No person.",
+    "ny_lantern": "New Year's Eve night on the same beach as in the attached picture. In the middle of the picture the same man as in the character sheet, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, in the white shirt with rolled sleeves and light blue jeans, barefoot, seen from the side at three-quarter angle, stands at the edge of the calm sea and holds a large glowing paper sky lantern in both raised hands, just about to let it go; its warm golden light falls on his face, which looks up with a quiet, hopeful smile. The small honey-coloured wooden rowing boat with one white painted stripe lies beside him on the sand. Far behind, a few other lanterns already float over the dark blue water and their light glitters on it. Deep blue and gold.",
+    "ny_sky": "The same New Year's night, now a very wide view from behind. The same man as in the character sheet, with the same face shape, the same deep, rich dark brown skin (never lightened or tan), short messy curly black hair and short full black beard, in the white shirt with rolled sleeves and light blue jeans, barefoot, sits small in the small honey-coloured wooden rowing boat with one white painted stripe, seen from behind in the lower middle, on a calm sea, oars resting, looking ahead. The whole huge sky is full of hundreds of glowing golden paper lanterns and several big soft fireworks in gold, rose and turquoise, all mirrored in the water. Along the horizon the very first light of dawn begins, pale gold. One dark sea bird with long wings flies towards it. The sky between 30 and 50 percent of the height is a calmer, darker area. Festive, wide and full of hope."
+  }
+}

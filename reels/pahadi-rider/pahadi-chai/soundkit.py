@@ -56,17 +56,17 @@ def limit(x, c=amp(-1.6)):
     k = np.minimum(1, c / (maximum_filter1d(np.abs(x).max(1), n(.008)) + 1e-9)); return x * uniform_filter1d(k, n(.004))[:, None]
 
 
-def finish(layers, clips, cut, out, name):
-    """Add the layers up at -16 LUFS (gentle, not pushed), print the levels and put the sound under out/name-silent.mp4."""
+def finish(layers, clips, cut, out, name, save=None):
+    """Add the layers up at -16 LUFS (gentle, not pushed), print the levels and put the sound under out/name-silent.mp4 (or name-draft.mp4). `save`: another name for the result."""
     mix = sum(layers.values()); k = n(.9); mix[-k:] *= np.cos(np.linspace(0, np.pi / 2, k))[:, None]; G = 1.
     for _ in range(5): G *= amp(-16 - lufs(limit(mix * G)))
     m = limit(mix * G); pcm = (np.clip(m, -1, 1) * 32767).astype('<i2')
-    with wave.open(str(out / f'{name}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
+    with wave.open(str(out / f'{save or name}.wav'), 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(S); w.writeframes(pcm.tobytes())
     db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
     print(f'{cut[-1]:.2f} s  {lufs(m):.1f} LUFS  peak {20 * np.log10(np.abs(m).max()):.1f} dB')
     for nm, a, z in zip(clips, cut, cut[1:]): print(f'  {nm:9s} {a:5.2f}-{z:5.2f}', *(f' {l} {db(x[n(a):n(z)] * G):5.0f}' for l, x in layers.items()))
-    silent = out / f'{name}-silent.mp4'
-    if not silent.exists(): return
+    silent = next((f for k in ('silent', 'draft') if (f := out / f'{name}-{k}.mp4').exists()), None); name = save or name
+    if not silent: return
     with av.open(str(silent)) as src, av.open(str(out / f'{name}.mp4'), 'w', options={'movflags': '+faststart'}) as o:
         v = src.streams.video[0]; vo = o.add_stream_from_template(v); ao = o.add_stream('aac', rate=S); ao.bit_rate = 256000; ao.layout = 'stereo'
         for pk in src.demux(v):

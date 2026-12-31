@@ -39,6 +39,15 @@ Asked for by the user: the reel opens on the Tandav, the dance is new and longer
 - **Files:** `reel-v2.json`, `audio/timeline-v2.json`, video `output/sati-tandav-v2.mp4`. Made with `make.py sati-tandav video --v 2`. The scripts that made the music, the clips and the new timeline are in `script/v2/`.
 - **In Edits:** the drums are already in the video from 0:00 to 0:10 and from 0:35 to 0:57. Let Rama Theme start after 0:10 and pause it between 0:35 and 0:57, or the two will play over each other.
 
+## Version 3 (2026-12-31)
+
+Asked for by the user: no drums of our own, the Shiv Tandav Stotram (Shankar Mahadevan) from the user's file instead, and no voice over the opening dance. Versions 1 and 2 stay. The cover and the captions are the same.
+
+- **Opening:** 6.7 seconds of Tandav with only the song ("Jatatavi galajjala…"). Then the end of the recorded hook line, nothing new recorded: Par iski shuruaat, sirf ek khabar se hui thi.
+- **The Tandav after line 4:** the song's own damru line ("damad damad… chanda tandavam"), about 9 seconds without voice, cut on its beat (150 a minute). It stays low under lines 5 and 6.
+- **Files:** `reel-v3.json`, `audio/timeline-v3.json`, `script/v2/cuts-v3.json`, video `output/sati-tandav-v3.mp4`. Made with `script/v2/timeline.py 3`, then `make.py sati-tandav video --v 3`. The song itself is not in the repo.
+- **In Edits:** the song is already in the video from 0:00 to 0:08 and from 0:35 to 0:56. Keep Rama Theme off there.
+
 ## Instagram caption
 
 Part 5: The Tandav (Mahadev and Sati)

@@ -10,3 +10,6 @@ Version 2 (2026-12-30)
 Opening line: the same ElevenLabs voice and model, one take, 46 credits (audio/hook.mp3).
 New Tandav shots: painted with the Codex CLI image tool, animated with MiniMax H3 (8-step turbo) on the local ComfyUI.
 Tandav music: put together in script/v2/drums.py. The drums and the horn are Mixkit recordings 2780, 559 and 2785 (Mixkit Sound Effects Free License), the bells, manjira, tanpura and drum-stick clicks are calculated. No film music.
+
+Version 3 (2026-12-31)
+Tandav music: two short parts of Shiv Tandav Stotram, sung by Shankar Mahadevan, from a file the user supplied and asked to use. The song file is not in the repo.

@@ -22,8 +22,9 @@ It copies the video, `cover.jpg`, `instagram.txt` and `youtube.txt`, and says wh
 
 - **Instagram caption:** `Follow @daily_fictions for more …`
 - **YouTube description:** `Follow https://www.youtube.com/@axpolabs for more …`
+- **YouTube description of a Pixar-style reel** (the 3D cartoon stories, which live in `reels/flair-imagination/`): always `Follow https://www.youtube.com/@flairimagination for more …`, never `@axpolabs`. This is for YouTube only; the Instagram caption stays as above.
 
-If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page, change it, and run `add` again if the reel is in the shared folder. The user posts from `aaashishdev` on Instagram and `@axpolabs` on YouTube.
+If a caption, a script or an `instagram.txt` or `youtube.txt` in the shared folder names any other page, change it, and run `add` again if the reel is in the shared folder. The user posts from `aaashishdev` on Instagram and `@axpolabs` on YouTube; Pixar-style reels go to `@flairimagination` on YouTube.
 
 **A reel that belongs to a series starts with its part number** (the user's rule), on Instagram and on YouTube: the part first, then the name, then the usual description.
 

@@ -1,0 +1,25 @@
+{
+ "_style": "Stylized 3D animated feature film look, appealing exaggerated cartoon proportions, large expressive eyes, high-end 3D render, vivid colours, cinematic light. No text, no letters, no logo, no watermark, no frame.",
+ "_refs": {
+  "profile_kitten": [
+   "kitten"
+  ],
+  "thumb": [
+   "eyes",
+   "girl"
+  ],
+  "banner": [
+   "profile_kitten",
+   "girl",
+   "boy",
+   "dog"
+  ]
+ },
+ "shots": {
+  "profile_kitten": "Square 1:1 profile picture for a cartoon channel, one centred subject that is readable at the size of a coin and fits inside a circle: the head and one raised paw of the same small fluffy grey kitten as in the reference picture, very large, huge round glowing amber eyes full of wonder with tiny stars reflected in them, small happy smile. A swirl of golden magic sparks rises from its paw. Smooth deep violet to turquoise gradient background with a soft glow behind the head, empty corners.",
+  "profile_book": "Square 1:1 profile picture for a cartoon channel, one centred subject that is readable at the size of a coin and fits inside a circle: an open magic storybook, out of its pages bursts a swirl of golden light in which a cute round fluffy little creature made of light laughs with two huge happy eyes. Smooth deep violet to turquoise gradient background, empty corners.",
+  "thumb": "Vertical 9:16 cover picture for a short cartoon. The first reference picture shows a bed at night with two glowing amber eyes in the dark under it, the second shows the little girl. Same bedroom, same patchwork quilt, same girl: she kneels on top of the bed in the middle of the picture, large, clutches the quilt up to her chin and looks down over the edge in fear with huge eyes. Under the bed in deep black darkness two big round glowing amber monster eyes look up, bright and large, only the eyes are visible, no animal and no body. The upper 28 percent of the picture is calm dark blue wall and moonlight, empty, for a title. Important things stay in the middle 1:1 part of the picture. Strong contrast, readable at tiny size.",
+  "banner": "Very wide 16:9 landscape banner for a cartoon channel. The reference pictures show the characters: 1 the grey kitten with amber eyes, 2 the little girl with ginger hair and turquoise star pyjamas, 3 the boy with curly black hair, orange headphones and yellow hoodie, 4 the golden retriever. A dreamy night sky world of soft violet and turquoise clouds, stars and golden swirls of magic light. LEFT of the centre, close together: the kitten with a raised paw from which golden sparks fly, and behind it the girl, laughing. RIGHT of the centre, close together: the boy with headphones, smiling, and the golden retriever beside him. All four faces are at the same height, exactly on the horizontal middle line of the picture, rather small: each face about one sixth of the picture height; all of them inside the middle 58 percent of the width. Between the two groups, exactly in the centre, is a wide calm empty space of soft glowing dark violet sky, about one quarter of the picture width, for a title. The upper third, the lower third and the far left and right edges show only sky, clouds, stars and golden swirls. Exactly four characters, each only once.",
+  "channel": "Very wide 16:9 landscape banner for a cartoon story channel, about imagination in general: no people, no main character. A dreamy night sky world of soft violet, magenta and turquoise clouds with many stars. At the bottom centre, low in the picture, lies a large open magic storybook; from its pages golden light and sparkling swirls rise and spread to both sides, and out of the light a whole dream world appears in the clouds: on the left a small fairy-tale castle on a floating island and a colourful hot-air balloon, on the right a little wooden ship sailing on the clouds, a small friendly rocket and a crescent moon, a tiny gentle whale far away in the sky. These things are small and stand between 24 and 36 percent and between 64 and 76 percent of the picture width, at the height of the horizontal middle line. The centre of the picture, from 36 to 64 percent of the width and from 34 to 64 percent of the height, is calm, empty, softly glowing dark violet sky for a title. The outer edges show only clouds, stars and golden swirls."
+ }
+}

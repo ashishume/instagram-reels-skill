@@ -1,0 +1,7 @@
+# This repo is public. Personal footage, and paintings made from it, stay on the PC.
+private/
+frames/**
+!frames/prompts.json
+audio/*
+!audio/README.md
+output/

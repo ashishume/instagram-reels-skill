@@ -102,5 +102,6 @@ Needs Python with numpy, scipy, soundfile, opencv and Pillow, plus ffmpeg.
 | `diamond-illusion` | Why engagement rings have diamonds | Comic History Cartoon | Built, cover made |
 | `trends/instagram-live-million` | How Instagram Live reaches 15 lakh people at once, after Scout's and Qazi's Lives | Photographic, with a speaking teacher | Built, cover made |
 | `diamond-india` | India Se Shuru, India Pe Khatam: the diamond's story from India and back | Art Deco | Built |
+| `recap-2026` | 2026 Recap: a year told through the sea, with painted scenes and a few real clips | Hand-painted anime film | Script, prompts and build scripts ready. Paint and render on the PC, start with `HANDOVER.md` |
 
 Music and voices are credited in each reel's `CREDITS` file.
